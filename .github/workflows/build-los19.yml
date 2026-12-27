@@ -25,8 +25,12 @@ jobs:
         run: |
           sudo swapoff -a || true
           sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc \
-            /opt/hostedtoolcache/CodeQL /usr/local/share/boost /usr/share/swift \
-            /usr/local/.ghcup /usr/local/share/chromium /opt/microsoft /usr/local/share/powershell || true
+            /opt/hostedtoolcache /usr/local/share/boost /usr/share/swift \
+            /usr/local/.ghcup /usr/local/share/chromium /opt/microsoft /usr/local/share/powershell \
+            /usr/local/go /usr/share/java /usr/local/cuda* 2>/dev/null || true
+          sudo apt-get clean || true
+          sudo docker system prune -af --volumes 2>/dev/null || true
+          sudo journalctl --vacuum-size=50M 2>/dev/null || true
           df -h
 
       - name: Deps
@@ -35,7 +39,7 @@ jobs:
           sudo apt-get install -y -qq git-core gnupg flex bison build-essential zip curl \
             zlib1g-dev libc6-dev-i386 lib32ncurses5-dev x11proto-core-dev libx11-dev \
             lib32z-dev libgl1-mesa-dev libxml2-utils xsltproc unzip fontconfig \
-            python3 lz4 rsync ccache cpio gzip brotli 2>&1 | tail -5
+            python3 lz4 rsync ccache cpio gzip brotli android-sdk-libsparse-utils 2>&1 | tail -5
           sudo apt-get install -y -qq openjdk-11-jdk 2>&1 | tail -3
           if [ ! -e /usr/lib/x86_64-linux-gnu/libtinfo.so.5 ]; then sudo ln -sf /usr/lib/x86_64-linux-gnu/libtinfo.so.6 /usr/lib/x86_64-linux-gnu/libtinfo.so.5 || true; fi
           echo "JAVA_HOME=/usr/lib/jvm/java-11-openjdk-amd64" >> $GITHUB_ENV
@@ -166,6 +170,8 @@ jobs:
 
       - name: Build ROM
         timeout-minutes: 330
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           cd $GITHUB_WORKSPACE/src
           export PATH=$HOME/bin:$PATH
@@ -174,33 +180,47 @@ jobs:
           lunch lineage_c7ltechn-userdebug
           du -sh .repo out 2>/dev/null || true
           rm -rf .repo
-          if [ "$(awk '/MemTotal/{print int($2/1024)}' /proc/meminfo)" -lt 12000 ]; then
-            sudo rm -f /swapfile || true
-            (sudo fallocate -l 8G /swapfile && sudo chmod 600 /swapfile && sudo mkswap /swapfile >/dev/null && sudo swapon /swapfile) || echo 'swap setup failed'
-          fi
+          sudo rm -f /swapfile || true
+          (sudo fallocate -l 6G /swapfile && sudo chmod 600 /swapfile && sudo mkswap /swapfile >/dev/null && sudo swapon /swapfile) || echo 'swap setup failed'
           free -h; df -h
           LOG=$GITHUB_WORKSPACE/build.log
+          RES=$GITHUB_WORKSPACE/resources.log
           : > "$LOG"
+          : > "$RES"
           ( while true; do
               sleep 60
-              t=$(stat -c %Y "$LOG" 2>/dev/null || echo 0); now=$(date +%s)
-              if [ $((now - t)) -gt 600 ]; then
-                echo "=== BUILD STALLED ==="
-                free -m; cat /proc/loadavg
-                pkill -9 -x ninja || true
-                pkill -9 -f 'soong_ui' || true
-                exit 124
-              fi
+              { date -u; free -m | head -2; df -h / | tail -1; cat /proc/loadavg; } >> "$RES"
             done ) &
-          WATCH=$!
+          MON=$!
+          ( set +e
+            mkdir -p /tmp/logpush
+            cd /tmp/logpush
+            git init -q
+            git config user.email c7@example.com
+            git config user.name c7
+            export GIT_TERMINAL_PROMPT=0
+            while true; do
+              sleep 30
+              tail -c 300000 "$LOG" > build.log
+              tail -c 50000 "$RES" > resources.log
+              git add -f build.log resources.log
+              git commit -qm "log $(date -u +%H:%M:%S)" >/dev/null 2>&1 || true
+              git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:refs/heads/buildlog >/dev/null 2>&1 || true
+              sleep 150
+            done ) &
+          PUSH=$!
           set +e
           set -o pipefail
-          mka -j$(nproc) bacon 2>&1 | tee "$LOG"
+          mka -j$(nproc) systemimage bootimage 2>&1 | tee "$LOG"
           rc=$?
-          kill $WATCH 2>/dev/null || true
+          kill $MON $PUSH 2>/dev/null || true
+          wait 2>/dev/null || true
           echo "mka exit=$rc"
           grep -nE 'error:|Error [0-9]|FAILED|No such file|not found' "$LOG" 2>/dev/null | head || true
           tail -40 "$LOG"
+          tail -c 300000 "$LOG" > /tmp/logpush/build.log
+          cp "$RES" /tmp/logpush/resources.log
+          ( cd /tmp/logpush && git add -f build.log resources.log && git commit -qm final >/dev/null 2>&1; git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:refs/heads/buildlog >/dev/null 2>&1 || true )
           exit $rc
 
       - name: Append SEANDROIDENFORCE
@@ -210,12 +230,29 @@ jobs:
       - name: Collect
         if: always()
         run: |
+          PROD=$GITHUB_WORKSPACE/src/out/target/product/c7ltechn
           mkdir -p $GITHUB_WORKSPACE/out
-          cp $GITHUB_WORKSPACE/src/out/target/product/c7ltechn/lineage-19.1-*.zip $GITHUB_WORKSPACE/out/ 2>/dev/null || true
-          cp $GITHUB_WORKSPACE/src/out/target/product/c7ltechn/boot.img $GITHUB_WORKSPACE/out/ 2>/dev/null || true
-          cp $GITHUB_WORKSPACE/build.log $GITHUB_WORKSPACE/out/ 2>/dev/null || true
-          if [ -f $GITHUB_WORKSPACE/src/out/target/product/c7ltechn/system.img ]; then
-            gzip -1 -c $GITHUB_WORKSPACE/src/out/target/product/c7ltechn/system.img > $GITHUB_WORKSPACE/out/system.img.gz
+          cp $PROD/lineage-19.1-*.zip $GITHUB_WORKSPACE/out/ 2>/dev/null || true
+          cp $PROD/boot.img $GITHUB_WORKSPACE/out/ 2>/dev/null || true
+          cp $GITHUB_WORKSPACE/build.log $GITHUB_WORKSPACE/resources.log $GITHUB_WORKSPACE/out/ 2>/dev/null || true
+          if [ -f $PROD/system.img ]; then
+            mv $PROD/system.img $GITHUB_WORKSPACE/out/system.img
+            rm -rf $GITHUB_WORKSPACE/src/out/soong $GITHUB_WORKSPACE/src/out/host \
+              $GITHUB_WORKSPACE/src/out/target/product/c7ltechn/obj \
+              $GITHUB_WORKSPACE/src/out/target/product/c7ltechn/system \
+              $GITHUB_WORKSPACE/src/out/target/product/c7ltechn/vendor \
+              $GITHUB_WORKSPACE/src/out/target/common 2>/dev/null || true
+            magic=$(python3 -c "import sys;print(open(sys.argv[1],'rb').read(4).hex())" $GITHUB_WORKSPACE/out/system.img)
+            if [ "$magic" = "3aff26ed" ]; then
+              echo 'converting sparse system image to raw'
+              if command -v simg2img >/dev/null; then
+                simg2img $GITHUB_WORKSPACE/out/system.img $GITHUB_WORKSPACE/out/system.raw
+                mv $GITHUB_WORKSPACE/out/system.raw $GITHUB_WORKSPACE/out/system.img
+              else
+                echo 'WARN: simg2img missing, leaving sparse image'
+              fi
+            fi
+            gzip -1 $GITHUB_WORKSPACE/out/system.img
             ls -lh $GITHUB_WORKSPACE/out/system.img.gz
           fi
           cd $GITHUB_WORKSPACE/out
@@ -237,10 +274,10 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           cd $GITHUB_WORKSPACE/out
-          if [ -z "$(ls lineage-19.1-*.zip 2>/dev/null)" ]; then echo 'no zip'; exit 0; fi
+          if [ ! -f system.img.gz ] && [ -z "$(ls lineage-19.1-*.zip 2>/dev/null)" ]; then echo 'no build outputs'; exit 0; fi
           TAG="c7-los19-${{ inputs.release_name }}"
-          gh release view "$TAG" -R ${{ github.repository }} >/dev/null 2>&1 || gh release create "$TAG" -R ${{ github.repository }} --title "$TAG" --notes "C7 LOS19.1 initial bring-up build"
-          for f in lineage-19.1-*.zip boot.img system.img.gz SHA256SUMS build.log; do
+          gh release view "$TAG" -R ${{ github.repository }} >/dev/null 2>&1 || gh release create "$TAG" -R ${{ github.repository }} --title "$TAG" --notes "C7 LOS19.1 bring-up build"
+          for f in lineage-19.1-*.zip boot.img system.img.gz SHA256SUMS build.log resources.log; do
             [ -f "$f" ] || continue
             if [ "$(stat -c%s "$f")" -gt 2000000000 ]; then
               echo "splitting large asset $f"
