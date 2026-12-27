@@ -1,0 +1,50 @@
+name: c7 relay artifact to CNB
+
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: 'GitHub build run id'
+        required: true
+      artifact:
+        description: 'artifact name'
+        default: 'c7-los19-build'
+      tag:
+        description: 'CNB release tag'
+        default: 'c7-los19-v1'
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  relay:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Download build artifact
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          rm -rf artifact
+          mkdir -p artifact
+          gh run download "${{ inputs.run_id }}" -R "${{ github.repository }}" -n "${{ inputs.artifact }}" -D artifact
+          ls -lh artifact
+          find artifact -maxdepth 2 -type f -printf '%s %p\n' | sort -n
+
+      - name: Upload to CNB release
+        env:
+          CNB_TOKEN: ${{ secrets.CNB_TOKEN }}
+        run: |
+          python3 -m py_compile scripts/cnb-upload.py
+          python3 scripts/cnb-upload.py \
+            --repo tjsyz-2026/cnb-aosp-build \
+            --tag "${{ inputs.tag }}" \
+            --create \
+            --commitish lineage \
+            --name "C7 LOS19.1 ${{ inputs.run_id }}" \
+            --body "LineageOS 19.1 c7ltechn artifact relayed from GitHub Actions run ${{ inputs.run_id }}" \
+            --ttl 0 \
+            artifact/*
