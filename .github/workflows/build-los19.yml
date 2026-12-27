@@ -192,6 +192,7 @@ jobs:
               fi
             done ) &
           WATCH=$!
+          set +e
           set -o pipefail
           mka -j$(nproc) bacon 2>&1 | tee "$LOG"
           rc=$?
