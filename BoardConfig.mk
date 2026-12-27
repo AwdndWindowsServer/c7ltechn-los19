@@ -104,6 +104,7 @@ TARGET_RECOVERY_FSTAB := $(DEVICE_PATH)/fstab.qcom
 
 # Speed up first builds
 WITH_DEXPREOPT := true
+WITH_DEXPREOPT_BOOT_IMG_AND_SYSTEM_SERVER_ONLY := true
 
 # Vendor security patch
 VENDOR_SECURITY_PATCH := 2018-10-01
