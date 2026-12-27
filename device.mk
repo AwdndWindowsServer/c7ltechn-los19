@@ -58,6 +58,7 @@ PRODUCT_DEFAULT_PROPERTY_OVERRIDES += \
     ro.hardware.egl=adreno \
     ro.hardware.vulkan=adreno \
     ro.crypto.state=unencrypted \
+    ro.kernel.ebpf.supported=false \
     debug.sf.disable_backpressure=1
 
 # Audio: stock 32-bit audio.primary.msm8953.so blob is loaded by the HIDL
