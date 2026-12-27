@@ -31,8 +31,10 @@ GitHub Actions：<https://github.com/AwdndWindowsServer/c7ltechn-los19/actions>�
 
 ```sh
 cat system.img.gz.part* > system.img.gz  # 只有在文件被拆分时才需要
-sha256sum -c SHA256SUMS
+sha256sum -c SHA256SUMS --ignore-missing
 ```
+
+`SHA256SUMS` 也列出了 `build.log` / `resources.log`，没有下载这两个日志时用 `--ignore-missing` 即可只校验已下载的镜像；下载了日志就去掉该参数。
 
 ## 刷入方式（raw 镜像）
 
@@ -45,7 +47,8 @@ sha256sum -c SHA256SUMS
 ```sh
 umount /system 2>/dev/null; umount /vendor 2>/dev/null
 zcat /external_sd/system.img.gz > /dev/block/bootdevice/by-name/system
-# 或者：dd if=/external_sd/system.img of=/dev/block/bootdevice/by-name/system bs=1M
+# zcat 不存在时用：gzip -dc /external_sd/system.img.gz > /dev/block/bootdevice/by-name/system
+# 或者（已解压的 raw system.img）：dd if=/external_sd/system.img of=/dev/block/bootdevice/by-name/system bs=1M
 dd if=/external_sd/boot.img of=/dev/block/bootdevice/by-name/boot bs=1M
 sync
 ```
