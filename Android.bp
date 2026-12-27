@@ -49,3 +49,14 @@ java_defaults {
     name: "mts-target-sdk-version-current",
     target_sdk_version: "10000",
 }
+
+// Host test libraries from the pruned cts/ tree. Only test modules in other
+// packages reference these; empty host Java libraries are enough for Soong to
+// resolve the dependency graph during a systemimage/bootimage build.
+java_library_host {
+    name: "cts-tradefed",
+}
+
+java_library_host {
+    name: "cts-host-utils",
+}
