@@ -2,6 +2,10 @@
 // live under test/, which CI prunes to save disk space. Soong's
 // hidl_interface generator still creates *-vts.* modules for every HIDL
 // interface, so provide empty defaults to keep the build graph resolvable.
+//
+// The cts/ tree is kept in the CI source tree, so CTS modules and defaults
+// (cts_support_defaults, cts-tradefed, jsonlib, cts-install-lib-host, ...)
+// come from cts itself and are not stubbed here.
 cc_defaults {
     name: "VtsHalDriverDefaults",
 }
@@ -12,61 +16,4 @@ cc_defaults {
 
 cc_defaults {
     name: "vts_proto_fuzzer_default",
-}
-
-// The CTS suite tree is pruned as well. These top-level defaults are still
-// referenced by test modules that live in other packages.
-java_defaults {
-    name: "cts_error_prone_rules",
-}
-
-java_defaults {
-    name: "cts_error_prone_rules_tests",
-}
-
-java_defaults {
-    name: "cts_support_defaults",
-    defaults: ["cts_error_prone_rules_tests"],
-    dex_preopt: {
-        enabled: false,
-    },
-    optimize: {
-        enabled: false,
-    },
-}
-
-java_defaults {
-    name: "cts_defaults",
-    defaults: ["cts_support_defaults"],
-    target: {
-        android: {
-            static_libs: ["platform-test-annotations"],
-        },
-    },
-}
-
-java_defaults {
-    name: "mts-target-sdk-version-current",
-    target_sdk_version: "10000",
-}
-
-// Host test libraries from the pruned cts/ tree. Only test modules in other
-// packages reference these; empty host Java libraries are enough for Soong to
-// resolve the dependency graph during a systemimage/bootimage build.
-java_library_host {
-    name: "cts-tradefed",
-}
-
-java_library_host {
-    name: "cts-host-utils",
-}
-
-// Host JSON and staged-install helpers from cts/libs, also referenced by
-// modules that remain in the tree.
-java_library_host {
-    name: "jsonlib",
-}
-
-java_library_host {
-    name: "cts-install-lib-host",
 }
