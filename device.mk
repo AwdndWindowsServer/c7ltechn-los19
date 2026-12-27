@@ -86,6 +86,16 @@ PRODUCT_PACKAGES += \
     android.hardware.usb@1.0-service \
     netutils-wrapper-1.0
 
+# HIDL runtime libraries and vendor AIDL servicemanager for the Oreo blobs.
+PRODUCT_PACKAGES += \
+    android.hidl.base@1.0 \
+    android.hidl.manager@1.0 \
+    libhidlbase \
+    libhidltransport \
+    libhwbinder \
+    vndservicemanager \
+    libion
+
 # Audio configuration (msm8953)
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/audio/audio_policy_configuration.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_policy_configuration.xml \
