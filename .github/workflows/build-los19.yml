@@ -53,6 +53,8 @@ jobs:
           chmod a+x $HOME/bin/repo
           mkdir -p $GITHUB_WORKSPACE/src
           cd $GITHUB_WORKSPACE/src
+          git config --global user.email "c7@example.com"
+          git config --global user.name "c7"
           repo init -u https://github.com/LineageOS/android.git -b lineage-19.1 --depth=1
           mkdir -p .repo/local_manifests
           cat > .repo/local_manifests/c7.xml <<'X'
@@ -100,7 +102,7 @@ jobs:
         run: |
           cd $GITHUB_WORKSPACE/src
           mkdir -p device/samsung/c7ltechn
-          rsync -a --exclude .git --exclude .github --exclude README.md --exclude Image.gz-dtb --exclude scripts $GITHUB_WORKSPACE/ device/samsung/c7ltechn/
+          rsync -a --exclude .git --exclude .github --exclude README.md --exclude Image.gz-dtb --exclude scripts --exclude kout --exclude out $GITHUB_WORKSPACE/ device/samsung/c7ltechn/
           cp $GITHUB_WORKSPACE/kout/Image.gz-dtb device/samsung/c7ltechn/Image.gz-dtb
           ls -la device/samsung/c7ltechn | head
 
