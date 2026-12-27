@@ -1,0 +1,37 @@
+name: c7 upload test
+
+on:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 20
+    steps:
+      - name: Upload small file through tunnel
+        env:
+          UPLOAD_URL: ${{ secrets.C7_UPLOAD_URL }}
+          UPLOAD_TOKEN: ${{ secrets.C7_UPLOAD_TOKEN }}
+        run: |
+          set -euo pipefail
+          test -n "$UPLOAD_URL"
+          test -n "$UPLOAD_TOKEN"
+          curl -fsS --max-time 30 "$UPLOAD_URL/health"
+          echo
+          head -c 10485760 /dev/urandom > /tmp/c7-upload-test.bin
+          sha256sum /tmp/c7-upload-test.bin
+          ID="test-${GITHUB_RUN_ID}-$(date +%s)"
+          curl -fsS --max-time 600 -X POST \
+            -H "X-Upload-Token: $UPLOAD_TOKEN" \
+            -H "X-Upload-Id: $ID" \
+            -H "X-Offset: 0" \
+            -H "X-Filename: c7-upload-test.bin" \
+            --data-binary @/tmp/c7-upload-test.bin \
+            "$UPLOAD_URL/upload"
+          echo
+          curl -fsS --max-time 300 -X POST \
+            -H "X-Upload-Token: $UPLOAD_TOKEN" \
+            -H "X-Upload-Id: $ID" \
+            -H "X-Filename: c7-upload-test.bin" \
+            -d '' "$UPLOAD_URL/complete"
+          echo
