@@ -1,0 +1,16 @@
+name: runner probe
+on:
+  workflow_dispatch:
+jobs:
+  probe:
+    runs-on: ubuntu-22.04
+    steps:
+      - name: Show disks
+        run: |
+          df -h
+          echo ---
+          lsblk
+          echo ---
+          findmnt -t ext4,xfs -o TARGET,SOURCE,SIZE,USED,AVAIL
+          echo ---
+          free -h
