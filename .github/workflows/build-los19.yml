@@ -287,7 +287,7 @@ jobs:
           mkdir -p "$KEEP"
           cp -a test/vts-testcase/hal/treble/vintf/libvts_vintf_test_common "$KEEP/"
           rm -rf .repo pdk test developers/build \
-            kernel/prebuilts kernel/tests \
+            kernel/tests \
             prebuilts/gcc \
             prebuilts/clang/host/darwin-x86 prebuilts/go/darwin-x86 \
             prebuilts/bazel/darwin-x86_64 prebuilts/gdb/darwin-x86 prebuilts/python/darwin-x86 \
