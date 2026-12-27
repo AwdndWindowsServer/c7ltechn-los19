@@ -1,0 +1,17 @@
+name: runner disk probe
+on: workflow_dispatch
+jobs:
+  probe:
+    runs-on: ubuntu-22.04
+    steps:
+      - name: disk inventory
+        run: |
+          nproc
+          free -h
+          df -h
+          echo "=== top dirs ==="
+          du -xhd1 /usr /opt /home /var 2>/dev/null | sort -h | tail -60
+          echo "=== candidates ==="
+          for d in /usr/share/miniconda /opt/conda /usr/local/rustup /usr/local/cargo /root/.rustup /root/.cargo /home/runner/.rustup /home/runner/.cargo /usr/lib/jvm /opt/google /opt/microsoft /usr/lib/firefox /usr/lib/thunderbird /snap /var/lib/snapd /usr/share/code /usr/local/share/nvm /usr/local/lib/node_modules /usr/share/mono /usr/lib/mono /usr/lib/postgresql /usr/lib/mysql /var/lib/mysql /var/lib/postgresql /usr/local/share/chromium /usr/share/chromium /usr/local/share/boost /usr/lib/android-sdk /usr/local/lib/android /usr/share/dotnet /opt/hostedtoolcache /usr/local/go /usr/local/cuda /usr/share/java /usr/share/swift /usr/local/.ghcup /opt/ghc /usr/local/share/powershell /usr/share/az_6.0.0 /usr/share/az_8.0.0; do
+            if [ -e "$d" ]; then du -sh "$d" 2>/dev/null; else echo "absent $d"; fi
+          done
