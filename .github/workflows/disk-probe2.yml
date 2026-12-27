@@ -1,0 +1,17 @@
+name: runner disk probe 2
+on: workflow_dispatch
+jobs:
+  probe:
+    runs-on: ubuntu-22.04
+    steps:
+      - name: deep inventory
+        run: |
+          set +e
+          for base in /usr/local /usr/share /usr/lib /opt /home/runner /var/lib; do
+            echo "=== $base ==="
+            sudo timeout 200 du -xhd1 "$base" 2>/dev/null | sort -h | tail -25
+          done
+          echo "=== candidates ==="
+          for d in /usr/local/lib /usr/local/share /usr/local/bin /usr/share/code /usr/local/share/nvm /usr/local/lib/node_modules /usr/share/mono /usr/lib/mono /usr/lib/postgresql /usr/lib/mysql /var/lib/mysql /var/lib/postgresql /var/lib/snapd /usr/local/share/boost /usr/share/swift /usr/local/.ghcup /opt/ghc /usr/local/share/powershell /usr/share/az_6.0.0 /usr/share/az_8.0.0 /usr/local/rustup /usr/local/cargo /usr/share/az; do
+            if [ -e "$d" ]; then sudo du -sh "$d" 2>/dev/null; else echo "absent $d"; fi
+          done
