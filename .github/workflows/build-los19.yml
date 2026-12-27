@@ -261,7 +261,9 @@ jobs:
             prebuilts/gcc prebuilts/clang/host/darwin-x86 prebuilts/go/darwin-x86 \
             prebuilts/android-emulator prebuilts/qemu-kernel device/google/cuttlefish* \
             device/generic/goldfish* 2>/dev/null || true
-          rm -rf .repo cts pdk platform_testing test developers/build \
+          # platform_testing is small and provides platform-test-annotations,
+          # which cts_* defaults in other packages depend on; keep it.
+          rm -rf .repo cts pdk test developers/build \
             kernel/prebuilts kernel/tests \
             prebuilts/gcc \
             prebuilts/clang/host/darwin-x86 prebuilts/go/darwin-x86 \
