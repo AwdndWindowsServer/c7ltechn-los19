@@ -54,6 +54,9 @@ TARGET_USERIMAGES_USE_F2FS := true
 TARGET_COPY_OUT_VENDOR := system/vendor
 TARGET_COPY_OUT_PRODUCT := system/product
 BOARD_AVB_ENABLE := false
+# Legacy stock vendor blobs are installed with PRODUCT_COPY_FILES.
+BUILD_BROKEN_ELF_PREBUILT_PRODUCT_COPY_FILES := true
+BUILD_BROKEN_DUP_RULES := true
 
 # Graphics
 TARGET_USES_ION := true
