@@ -296,7 +296,8 @@ jobs:
             device/generic/goldfish device/generic/goldfish-opengl \
             device/generic/mini-emulator-arm64 device/generic/mini-emulator-armv7-a-neon \
             device/generic/mini-emulator-x86 device/generic/mini-emulator-x86_64 \
-            device/generic/qemu device/generic/uml device/generic/vulkan-cereal
+            device/generic/qemu device/generic/uml
+          # vulkan-cereal provides libgfxstream_backend (needed by external/crosvm).
           # Restore the one real test library that non-test host tools need.
           mkdir -p test/vts-testcase/hal/treble/vintf
           cp -a "$KEEP/libvts_vintf_test_common" test/vts-testcase/hal/treble/vintf/
