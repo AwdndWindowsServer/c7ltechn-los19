@@ -279,6 +279,13 @@ jobs:
           # remain in other packages reference CTS defaults/host libraries
           # (cts_support_defaults, jsonlib, cts-tradefed, cts-install-lib-host,
           # cts-shim-host-lib, ...), and stubbing them kept revealing more.
+          #
+          # The real libvts_vintf_test_common is needed to link the host tool
+          # assemble_vintf, so keep just that directory while pruning test/.
+          KEEP=/tmp/c7-prune-keep
+          rm -rf "$KEEP"
+          mkdir -p "$KEEP"
+          cp -a test/vts-testcase/hal/treble/vintf/libvts_vintf_test_common "$KEEP/"
           rm -rf .repo pdk test developers/build \
             kernel/prebuilts kernel/tests \
             prebuilts/gcc \
@@ -290,6 +297,9 @@ jobs:
             device/generic/mini-emulator-arm64 device/generic/mini-emulator-armv7-a-neon \
             device/generic/mini-emulator-x86 device/generic/mini-emulator-x86_64 \
             device/generic/qemu device/generic/uml device/generic/vulkan-cereal
+          # Restore the one real test library that non-test host tools need.
+          mkdir -p test/vts-testcase/hal/treble/vintf
+          cp -a "$KEEP/libvts_vintf_test_common" test/vts-testcase/hal/treble/vintf/
           df -h
           du -sh . 2>/dev/null || true
 
