@@ -275,14 +275,16 @@ jobs:
             prebuilts/gcc prebuilts/clang/host/darwin-x86 prebuilts/go/darwin-x86 \
             prebuilts/android-emulator prebuilts/qemu-kernel device/google/cuttlefish* \
             device/generic/goldfish* 2>/dev/null || true
-          # cts/, platform_testing/, test/, pdk/, developers/build and
-          # kernel/tests stay: Soong scans every Android.bp in the tree, and
-          # many remaining packages reference VTS/CTS defaults and host
-          # libraries (for example VtsHalDriverDefaults lives in
-          # test/vts-testcase/hal/Android.bp). Pruning any of them triggers
-          # cascades of undefined-module errors. Prune only large prebuilts
-          # and emulator-only device trees instead.
-          rm -rf .repo prebuilts/gcc prebuilts/clang/host/darwin-x86 prebuilts/go/darwin-x86 prebuilts/bazel/darwin-x86_64 prebuilts/gdb/darwin-x86 prebuilts/python/darwin-x86 prebuilts/android-emulator prebuilts/qemu-kernel device/google/cuttlefish device/google/cuttlefish_prebuilts device/generic/goldfish device/generic/goldfish-opengl device/generic/mini-emulator-arm64 device/generic/mini-emulator-armv7-a-neon device/generic/mini-emulator-x86 device/generic/mini-emulator-x86_64 device/generic/qemu device/generic/uml
+          # cts/, platform_testing/, test/, pdk/, developers/build,
+          # kernel/tests and ALL device/ trees stay: Soong scans every
+          # Android.bp in the tree, and unrelated packages reference modules
+          # defined there (VTS/CTS defaults, libcdisk_spec/libcuttlefish_fs
+          # from device/google/cuttlefish, libgfxstream_backend from
+          # device/generic/vulkan-cereal). Pruning any of them triggers
+          # cascades of undefined-module errors. Prune only large non-Linux
+          # prebuilts (Darwin toolchains, Android emulator binaries, qemu
+          # kernels, legacy GCC). kernel/prebuilts stays for Virtualization.
+          rm -rf .repo prebuilts/gcc prebuilts/clang/host/darwin-x86 prebuilts/go/darwin-x86 prebuilts/bazel/darwin-x86_64 prebuilts/gdb/darwin-x86 prebuilts/python/darwin-x86 prebuilts/android-emulator prebuilts/qemu-kernel
           # vulkan-cereal provides libgfxstream_backend (needed by external/crosvm).
           df -h
           du -sh . 2>/dev/null || true
