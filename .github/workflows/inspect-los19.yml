@@ -1,0 +1,59 @@
+name: Inspect C7 LOS19 artifacts
+
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: 'build run id'
+        required: true
+      artifact:
+        description: 'artifact name'
+        default: 'c7-los19-build'
+
+permissions:
+  contents: write
+  actions: read
+
+jobs:
+  inspect:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Download build artifact
+        uses: actions/download-artifact@v4
+        with:
+          name: ${{ inputs.artifact }}
+          run-id: ${{ inputs.run_id }}
+          github-token: ${{ github.token }}
+          path: dl
+
+      - name: Install tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq e2fsprogs android-sdk-libsparse-utils file lz4 cpio gzip
+          df -h
+
+      - name: Inspect images
+        run: |
+          set -uo pipefail
+          ls -lh dl
+          python3 scripts/inspect-artifacts.py dl report.md 2>&1 | tee inspect.log
+          cat report.md >> $GITHUB_STEP_SUMMARY || true
+
+      - name: Save report to branch
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -e
+          git config --global user.email c7@example.com
+          git config --global user.name c7
+          git checkout -B inspect-report
+          cp report.md inspect-report.md 2>/dev/null || echo 'no report' > inspect-report.md
+          cp inspect.log inspect.log 2>/dev/null || true
+          cp inspect.log inspect-run.log 2>/dev/null || touch inspect-run.log
+          git add inspect-report.md inspect-run.log
+          git commit -m "inspect run ${{ inputs.run_id }}" || true
+          git push -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:refs/heads/inspect-report
