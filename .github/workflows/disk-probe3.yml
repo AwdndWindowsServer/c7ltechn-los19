@@ -1,0 +1,29 @@
+name: runner disk probe 3
+on:
+  workflow_dispatch:
+jobs:
+  probe:
+    runs-on: ubuntu-22.04
+    steps:
+      - name: Disk detail
+        run: |
+          set +e
+          echo "=== nproc mem swap ==="
+          nproc
+          free -h
+          swapon --show
+          lsblk -o NAME,SIZE,TYPE,FSTYPE,MOUNTPOINT
+          echo "=== jvm ==="
+          ls -1 /usr/lib/jvm
+          echo "=== swapon files ==="
+          cat /proc/swaps
+          echo "=== /usr/local/lib ==="
+          sudo timeout 120 du -xhd1 /usr/local/lib 2>/dev/null | sort -h | tail -30
+          echo "=== /usr/local/bin ==="
+          sudo timeout 120 du -xhd1 /usr/local/bin 2>/dev/null | sort -h | tail -25
+          echo "=== /usr/local/share ==="
+          sudo timeout 120 du -xhd1 /usr/local/share 2>/dev/null | sort -h | tail -20
+          echo "=== large top-level dirs after free candidates ==="
+          du -xhd1 / 2>/dev/null | sort -h | tail -25
+          echo "=== gcc/llvm bins ==="
+          ls /usr/bin/*clang* /usr/bin/*gcc* 2>/dev/null | head -20
