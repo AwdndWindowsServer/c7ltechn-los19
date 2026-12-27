@@ -88,13 +88,14 @@ jobs:
           mkdir -p $GITHUB_WORKSPACE/kout
           gh release download c7-src-v27 -R AwdndWindowsServer/c7ltechn-los16 -p boot.img -D $GITHUB_WORKSPACE/kout
           python3 - <<'PY'
-          import struct, hashlib
-          p='$GITHUB_WORKSPACE/kout/boot.img'
+          import struct, hashlib, os
+          base=os.environ['GITHUB_WORKSPACE']
+          p=os.path.join(base,'kout','boot.img')
           b=open(p,'rb').read()
           page=struct.unpack_from('<I', b, 36)[0]
           ksize=struct.unpack_from('<I', b, 8)[0]
           k=b[page:page+ksize]
-          open('$GITHUB_WORKSPACE/kout/Image.gz-dtb','wb').write(k)
+          open(os.path.join(base,'kout','Image.gz-dtb'),'wb').write(k)
           print('page',page,'kernel',ksize,'sha256',hashlib.sha256(k).hexdigest())
           PY
 
