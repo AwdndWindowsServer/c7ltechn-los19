@@ -1,0 +1,15 @@
+// VTS vendor interface tests are not built for C7. The VTS defaults modules
+// live under test/, which CI prunes to save disk space. Soong's
+// hidl_interface generator still creates *-vts.* modules for every HIDL
+// interface, so provide empty defaults to keep the build graph resolvable.
+cc_defaults {
+    name: "VtsHalDriverDefaults",
+}
+
+cc_defaults {
+    name: "VtsHalProfilerDefaults",
+}
+
+cc_defaults {
+    name: "vts_proto_fuzzer_default",
+}
