@@ -170,6 +170,53 @@ jobs:
             echo 'disabled -Werror in all hardware/qcom-caf makefiles'
           fi
 
+      - name: Patch old-kernel eBPF fallback
+        run: |
+          cd $GITHUB_WORKSPACE/src
+          python3 - <<'PY'
+          import os
+
+          def add_include(s, header, anchor):
+              if header not in s and anchor in s:
+                  s = s.replace(anchor, header + '\n' + anchor, 1)
+              return s
+
+          p = 'system/bpf/bpfloader/BpfLoader.cpp'
+          if os.path.exists(p):
+              s = open(p).read()
+              if 'ro.kernel.ebpf.supported' not in s:
+                  s = add_include(s, '#include <android-base/properties.h>', '#include <android-base/stringprintf.h>')
+                  old = 'int main() {\n'
+                  if old not in s:
+                      raise SystemExit('PATCH FAILED: BpfLoader main not found')
+                  s = s.replace(old, 'int main() {\n    if (!android::base::GetBoolProperty("ro.kernel.ebpf.supported", true)) {\n        android::base::SetProperty("bpf.progs_loaded", "1");\n        return 0;\n    }\n', 1)
+                  open(p, 'w').write(s)
+                  print('patched BpfLoader for kernels without eBPF')
+              else:
+                  print('BpfLoader already patched')
+          else:
+              print('WARN: BpfLoader.cpp not found')
+
+          p = 'system/netd/server/Controllers.cpp'
+          if os.path.exists(p):
+              s = open(p).read()
+              if 'ro.kernel.ebpf.supported' not in s:
+                  s = add_include(s, '#include <android-base/properties.h>', '#include <android-base/stringprintf.h>')
+                  old = 'void Controllers::init() {\n'
+                  if old not in s:
+                      raise SystemExit('PATCH FAILED: Controllers::init not found')
+                  s = s.replace(old, 'void Controllers::init() {\n    bool ebpf_supported = android::base::GetBoolProperty("ro.kernel.ebpf.supported", true);\n\n', 1)
+                  if 'if (!isOk(tcStatus)) {' not in s:
+                      raise SystemExit('PATCH FAILED: tcStatus check not found')
+                  s = s.replace('if (!isOk(tcStatus)) {', 'if (!isOk(tcStatus) && ebpf_supported) {', 1)
+                  open(p, 'w').write(s)
+                  print('patched netd for kernels without eBPF')
+              else:
+                  print('netd already patched')
+          else:
+              print('WARN: netd Controllers.cpp not found')
+          PY
+
       - name: Build ROM
         timeout-minutes: 330
         env:
