@@ -103,7 +103,7 @@ jobs:
         run: |
           cd $GITHUB_WORKSPACE/src
           mkdir -p device/samsung/c7ltechn
-          rsync -a --exclude .git --exclude .github --exclude README.md --exclude Image.gz-dtb --exclude scripts --exclude kout --exclude out $GITHUB_WORKSPACE/ device/samsung/c7ltechn/
+          rsync -a --exclude .git --exclude .github --exclude README.md --exclude Image.gz-dtb --exclude scripts --exclude kout --exclude out --exclude src $GITHUB_WORKSPACE/ device/samsung/c7ltechn/
           cp $GITHUB_WORKSPACE/kout/Image.gz-dtb device/samsung/c7ltechn/Image.gz-dtb
           ls -la device/samsung/c7ltechn | head
 
