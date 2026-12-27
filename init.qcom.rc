@@ -44,8 +44,3 @@ service c7capture /system/bin/sh /system/bin/c7capture.sh
     oneshot
     disabled
 
-service qcom_init /vendor/bin/init.qcom.sh
-    class late_start
-    user root
-    oneshot
-    disabled
