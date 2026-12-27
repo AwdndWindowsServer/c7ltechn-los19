@@ -60,13 +60,14 @@ sync
 第一次开机可能停在黑屏/开机动画数分钟。请先告诉我卡在什么画面：Samsung 标志、`KERNEL IS NOT SEANDROID ENFORCING` 警告、自动进 Download 模式、黑屏还是自动重启。若失败，重新进 TWRP，Terminal 执行并保存：
 
 ```sh
-cat /proc/last_kmsg > /sdcard/last_kmsg.txt
+cat /proc/last_kmsg > /sdcard/last_kmsg.txt 2>/dev/null
+cat /sys/fs/pstore/console-ramoops* > /sdcard/pstore.txt 2>/dev/null
 dmesg > /sdcard/dmesg.txt
 cat /tmp/recovery.log > /sdcard/recovery.log
 sync
 ```
 
-`c7capture` 会把 logcat 以 `LC:` 行写入 `/dev/kmsg`，`c7diag` 会写入 `DIAG:` 行，所以 `/proc/last_kmsg` 里通常能看到 system_server、zygote 或 HAL 的错误。把 `last_kmsg.txt`、`recovery.log` 发回即可继续定位。
+`c7capture` 会把 logcat 以 `LC:` 行写入 `/dev/kmsg`，`c7diag` 会写入 `DIAG:` 行，所以 `/proc/last_kmsg` 里通常能看到 system_server、zygote 或 HAL 的错误。把 `last_kmsg.txt`（若不存在则用 `pstore.txt`）、`recovery.log` 发回即可继续定位。
 
 ## 重建
 
