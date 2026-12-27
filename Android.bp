@@ -60,3 +60,13 @@ java_library_host {
 java_library_host {
     name: "cts-host-utils",
 }
+
+// Host JSON and staged-install helpers from cts/libs, also referenced by
+// modules that remain in the tree.
+java_library_host {
+    name: "jsonlib",
+}
+
+java_library_host {
+    name: "cts-install-lib-host",
+}
