@@ -253,6 +253,20 @@ jobs:
           print('removed build-manifest from vendor/lineage/config/common.mk')
           PY
 
+      - name: Drop pruned prebuilt kernel-module deps
+        run: |
+          cd $GITHUB_WORKSPACE/src
+          python3 - <<'PY'
+          p = 'packages/modules/Virtualization/microdroid/Android.bp'
+          s = open(p).read()
+          s = s.replace('deps: ["virt_device_prebuilts_kernel_modules-5.10-arm64"]', 'deps: []')
+          s = s.replace('deps: ["virt_device_prebuilts_kernel_modules-5.10-x86_64"]', 'deps: []')
+          if 'virt_device_prebuilts_kernel_modules' in s:
+              raise SystemExit('PATCH FAILED: virt prebuilt deps remain')
+          open(p, 'w').write(s)
+          print('removed pruned virtual-device 5.10 kernel module prebuilt deps')
+          PY
+
       - name: Prune non-build sources
         run: |
           cd $GITHUB_WORKSPACE/src
