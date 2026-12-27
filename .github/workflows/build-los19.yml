@@ -217,6 +217,29 @@ jobs:
               print('WARN: netd Controllers.cpp not found')
           PY
 
+      - name: Drop build-manifest package
+        run: |
+          cd $GITHUB_WORKSPACE/src
+          python3 - <<'PY'
+          p = 'vendor/lineage/config/common.mk'
+          s = open(p).read()
+          lines = s.splitlines(keepends=True)
+          out = []
+          removed = 0
+          for line in lines:
+              if line.strip() == 'build-manifest':
+                  if out and out[-1].strip() == 'PRODUCT_PACKAGES += ' + chr(92):
+                      out.pop()
+                  removed += 1
+                  continue
+              out.append(line)
+          s2 = ''.join(out)
+          if removed == 0 or 'build-manifest' in s2:
+              raise SystemExit('PATCH FAILED: build-manifest not cleanly removed from common.mk')
+          open(p, 'w').write(s2)
+          print('removed build-manifest from vendor/lineage/config/common.mk')
+          PY
+
       - name: Build ROM
         timeout-minutes: 330
         env:
