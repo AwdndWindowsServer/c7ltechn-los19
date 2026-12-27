@@ -164,10 +164,10 @@ jobs:
               open(f,'w').write('<?xml version="1.0" encoding="utf-8"?>\n<manifest xmlns:android="http://schemas.android.com/apk/res/android" coreApp="true" package="com.android.server.robotests"><application/></manifest>\n')
               print('created robotests manifest')
           PY
-          if [ -d hardware/qcom-caf/msm8996 ]; then
-            find hardware/qcom-caf/msm8996 -type f \( -name Android.mk -o -name Android.bp \) -print0 \
+          if [ -d hardware/qcom-caf ]; then
+            find hardware/qcom-caf -type f \( -name Android.mk -o -name Android.bp \) -print0 \
               | xargs -0 -r sed -i -E 's/-Werror(=[A-Za-z0-9_-]+)?/-Wno-error\1/g'
-            echo 'disabled -Werror in hardware/qcom-caf/msm8996'
+            echo 'disabled -Werror in all hardware/qcom-caf makefiles'
           fi
 
       - name: Build ROM
