@@ -31,6 +31,13 @@ jobs:
           rm -rf artifact
           mkdir -p artifact
           gh run download "${{ inputs.run_id }}" -R "${{ github.repository }}" -n "${{ inputs.artifact }}" -D artifact
+          # CNB upload is one PUT per asset; split anything above 1.8 GB so
+          # very large images stay under common per-asset / request limits.
+          find artifact -type f -size +1800M -print0 | while IFS= read -r -d '' f; do
+            echo "splitting $f"
+            split -b 1800000000 "$f" "$f.part"
+            rm -f "$f"
+          done
           ls -lh artifact
           find artifact -maxdepth 2 -type f -printf '%s %p\n' | sort -n
 
