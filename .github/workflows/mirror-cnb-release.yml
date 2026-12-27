@@ -1,0 +1,107 @@
+name: Mirror CNB release to GitHub
+
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "CNB release tag, e.g. lineage-19.1-v20261227_091700"
+        required: true
+        type: string
+      include_system:
+        description: "Also mirror system.img (may exceed GitHub's 2 GiB asset limit)"
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+jobs:
+  mirror:
+    runs-on: ubuntu-22.04
+    steps:
+      - name: Download assets from CNB release
+        env:
+          CNB_TOKEN: ${{ secrets.CNB_TOKEN }}
+          TAG: ${{ inputs.tag }}
+          INCLUDE_SYSTEM: ${{ inputs.include_system }}
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import json, os, sys, urllib.parse, urllib.request
+
+          token = os.environ["CNB_TOKEN"]
+          tag = os.environ["TAG"]
+          include_system = os.environ.get("INCLUDE_SYSTEM", "false").lower() == "true"
+          repo = "tjsyz-2026/cnb-aosp-build"
+          api = "https://api.cnb.cool/" + repo
+          headers = {
+              "Authorization": "Bearer " + token,
+              "Accept": "application/vnd.cnb.api+json",
+              "User-Agent": "c7ltechn-los19-mirror",
+          }
+          request = urllib.request.Request(api + "/-/releases/tags/" + urllib.parse.quote(tag), headers=headers)
+          with urllib.request.urlopen(request, timeout=120) as response:
+              release = json.load(response)
+
+          assets = release.get("assets", [])
+          print("release assets:")
+          for asset in assets:
+              print("  %-70s %12d" % (asset.get("name", ""), asset.get("size", 0)))
+
+          selected = []
+          for asset in assets:
+              name = asset.get("name", "")
+              if name in ("boot.img", "recovery.img", "SHA256SUMS", "build.log"):
+                  selected.append(asset)
+              elif name.endswith(".zip") and name.startswith("lineage-"):
+                  selected.append(asset)
+              elif name == "system.img" and include_system:
+                  selected.append(asset)
+
+          if not selected:
+              print("no matching assets", file=sys.stderr)
+              sys.exit(1)
+
+          os.makedirs("dist", exist_ok=True)
+          for asset in selected:
+              name = asset["name"]
+              size = int(asset.get("size") or 0)
+              if size > 2 * 1024 ** 3:
+                  print("SKIP %s: %.2f GiB exceeds GitHub's 2 GiB asset limit" % (name, size / 1024 ** 3))
+                  continue
+              url = asset.get("browser_download_url") or (
+                  api + "/-/releases/download/" + urllib.parse.quote(tag) + "/" + urllib.parse.quote(name)
+              )
+              request = urllib.request.Request(url, headers=headers)
+              print("downloading", name, "from", url)
+              with urllib.request.urlopen(request, timeout=600) as response, open("dist/" + name, "wb") as out:
+                  total = 0
+                  while True:
+                      chunk = response.read(1024 * 1024)
+                      if not chunk:
+                          break
+                      out.write(chunk)
+                      total += len(chunk)
+                  print("  wrote %d bytes" % total)
+                  if size and total != size:
+                      print("  WARNING: expected %d bytes" % size)
+          PY
+      - name: Publish GitHub release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG: ${{ inputs.tag }}
+        run: |
+          set -euo pipefail
+          shopt -s nullglob
+          files=(dist/*)
+          if [ ${#files[@]} -eq 0 ]; then
+            echo "no files downloaded"
+            exit 1
+          fi
+          ls -lh dist
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" "${files[@]}" --clobber
+          else
+            gh release create "$TAG" "${files[@]}" --title "$TAG" --notes "Mirrored from CNB (tjsyz-2026/cnb-aosp-build)."
+          fi
