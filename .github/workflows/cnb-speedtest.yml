@@ -1,0 +1,30 @@
+name: c7 CNB speed test
+
+on:
+  workflow_dispatch:
+    inputs:
+      size_mb:
+        description: 'file size in MiB'
+        default: '256'
+
+permissions:
+  contents: read
+
+jobs:
+  speedtest:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Generate test file
+        run: |
+          head -c $(( ${{ inputs.size_mb }} * 1048576 )) /dev/urandom > /tmp/speedtest.bin
+          ls -lh /tmp/speedtest.bin
+          sha256sum /tmp/speedtest.bin
+
+      - name: Upload to CNB
+        env:
+          CNB_TOKEN: ${{ secrets.CNB_TOKEN }}
+        run: |
+          time python3 scripts/cnb-upload.py --repo tjsyz-2026/cnb-aosp-build --tag c7-transfer-test-20261227 --ttl 0 --asset-name "speedtest-${{ inputs.size_mb }}m.bin" /tmp/speedtest.bin
