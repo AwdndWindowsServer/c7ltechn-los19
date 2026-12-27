@@ -100,7 +100,7 @@ DEVICE_MANIFEST_FILE := $(DEVICE_PATH)/manifest.xml
 TARGET_RECOVERY_FSTAB := $(DEVICE_PATH)/fstab.qcom
 
 # Speed up first builds
-WITH_DEXPREOPT := false
+WITH_DEXPREOPT := true
 
 # Vendor security patch
 VENDOR_SECURITY_PATCH := 2018-10-01
