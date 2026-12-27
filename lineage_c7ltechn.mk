@@ -24,3 +24,7 @@ BUILD_FINGERPRINT := "samsung/c7ltechn/c7ltechn:8.0.0/R16NW/C7000ZCS3CRJ1:user/r
 
 # Bring-up: VINTF is not enforced while the HAL manifest is still being filled in.
 PRODUCT_ENFORCE_VINTF_MANIFEST_OVERRIDE := false
+
+# CI deletes .repo before building to save disk; skip Lineage's source manifest module
+# (build-manifest would otherwise invoke `.repo/repo/repo manifest` during the build).
+PRODUCT_PACKAGES := $(filter-out build-manifest,$(PRODUCT_PACKAGES))
