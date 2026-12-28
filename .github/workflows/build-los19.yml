@@ -9,6 +9,9 @@ on:
       publish:
         description: 'publish release (1/0)'
         default: '1'
+      mka_jobs:
+        description: 'parallel jobs for mka'
+        default: '3'
 
 permissions:
   contents: write
@@ -352,7 +355,7 @@ jobs:
           PUSH=$!
           set +e
           set -o pipefail
-          mka -j3 systemimage bootimage 2>&1 | tee "$LOG"
+          mka -j${{ inputs.mka_jobs }} systemimage bootimage 2>&1 | tee "$LOG"
           rc=$?
           kill $MON $PUSH 2>/dev/null || true
           wait 2>/dev/null || true
