@@ -1,372 +1,4 @@
-:libhidlmemory static link libhidlmemory.a [apex30]
-[ 59% 73408/123809] //system/libhidl:libhidlbase clang++ android/hidl/base/1.0/BaseAll.cpp
-[ 59% 73409/123809] //system/libhidl/libhidlmemory:libhidlmemory clang++ HidlMemoryToken.cpp [apex29]
-[ 59% 73410/123809] //system/libhidl/libhidlmemory:libhidlmemory header-abi-dumper mapping.cpp [apex30]
-[ 59% 73411/123809] //system/libhidl/libhidlmemory:libhidlmemory clang++ mapping.cpp [apex29]
-[ 59% 73412/123809] //system/libhidl/libhidlmemory:libhidlmemory static link libhidlmemory.a [apex29]
-[ 59% 73413/123809] //system/libhidl/libhidlmemory:libhidlmemory clang++ HidlMemoryToken.cpp [arm]
-[ 59% 73414/123809] //system/libhidl/libhidlmemory:libhidlmemory clang++ mapping.cpp [arm]
-[ 59% 73415/123809] //system/libhidl/libhidlmemory:libhidlmemory clang++ HidlMemoryToken.cpp [arm apex30]
-[ 59% 73416/123809] //system/hwservicemanager:libhwservicemanager clang++ AccessControl.cpp
-[ 59% 73417/123809] //system/libhidl/libhidlmemory:libhidlmemory clang++ mapping.cpp [arm apex30]
-[ 59% 73418/123809] //system/libhidl/libhidlmemory:libhidlmemory header-abi-dumper HidlMemoryToken.cpp [arm apex30]
-[ 59% 73419/123809] //system/libhidl/libhidlmemory:libhidlmemory static link libhidlmemory.a [arm apex30]
-[ 59% 73420/123809] //system/libhidl/libhidlmemory:libhidlmemory header-abi-dumper mapping.cpp [arm apex30]
-[ 59% 73421/123809] //system/hwservicemanager:libhwservicemanager clang++ HidlService.cpp
-[ 59% 73422/123809] //system/hwservicemanager:libhwservicemanager clang++ Vintf.cpp
-[ 59% 73423/123809] //frameworks/native/cmds/idlcli:libidlcli clang++ CommandVibrator.cpp
-[ 59% 73424/123809] //frameworks/native/cmds/idlcli:libidlcli clang++ vibrator/CommandAlwaysOnDisable.cpp
-[ 59% 73425/123809] //system/hwservicemanager:libhwservicemanager clang++ ServiceManager.cpp
-[ 59% 73426/123809] //system/hwservicemanager:libhwservicemanager static link libhwservicemanager.a
-[ 59% 73427/123809] //frameworks/native/cmds/idlcli:libidlcli clang++ vibrator/CommandAlwaysOnEnable.cpp
-[ 59% 73428/123809] //frameworks/native/cmds/idlcli:libidlcli clang++ vibrator/CommandCompose.cpp
-[ 59% 73429/123809] //frameworks/native/cmds/idlcli:libidlcli clang++ vibrator/CommandGetBandwidthAmplitudeMap.cpp
-[ 59% 73430/123809] //frameworks/native/cmds/idlcli:libidlcli clang++ vibrator/CommandComposePwle.cpp
-[ 59% 73431/123809] //frameworks/native/cmds/idlcli:libidlcli clang++ vibrator/CommandGetCapabilities.cpp
-[ 59% 73432/123809] //frameworks/native/cmds/idlcli:libidlcli clang++ vibrator/CommandGetCompositionDelayMax.cpp
-[ 59% 73433/123809] //frameworks/native/cmds/idlcli:libidlcli clang++ vibrator/CommandGetCompositionSizeMax.cpp
-[ 59% 73434/123809] //frameworks/native/cmds/idlcli:libidlcli clang++ vibrator/CommandGetFrequencyMinimum.cpp
-[ 59% 73435/123809] //frameworks/native/cmds/idlcli:libidlcli clang++ vibrator/CommandGetFrequencyResolution.cpp
-[ 59% 73436/123809] //frameworks/native/cmds/idlcli:libidlcli clang++ vibrator/CommandGetPrimitiveDuration.cpp
-[ 59% 73437/123809] //frameworks/native/cmds/idlcli:libidlcli clang++ vibrator/CommandGetPwleCompositionSizeMax.cpp
-[ 59% 73438/123809] //frameworks/native/cmds/idlcli:libidlcli clang++ vibrator/CommandGetPwlePrimitiveDurationMax.cpp
-[ 59% 73439/123809] //frameworks/native/cmds/idlcli:libidlcli clang++ vibrator/CommandGetQFactor.cpp
-[ 59% 73440/123809] //frameworks/native/cmds/idlcli:libidlcli clang++ vibrator/CommandGetResonantFrequency.cpp
-[ 59% 73441/123809] //frameworks/native/cmds/idlcli:libidlcli clang++ vibrator/CommandGetSupportedAlwaysOnEffects.cpp
-[ 59% 73442/123809] //frameworks/native/cmds/idlcli:libidlcli clang++ vibrator/CommandGetSupportedBraking.cpp
-[ 59% 73443/123809] //frameworks/native/cmds/idlcli:libidlcli clang++ vibrator/CommandGetSupportedEffects.cpp
-[ 59% 73444/123809] //frameworks/native/cmds/idlcli:libidlcli clang++ vibrator/CommandGetSupportedPrimitives.cpp
-[ 59% 73445/123809] //frameworks/native/cmds/idlcli:libidlcli clang++ vibrator/CommandOff.cpp
-[ 59% 73446/123809] //frameworks/native/cmds/idlcli:libidlcli clang++ vibrator/CommandOn.cpp
-[ 59% 73447/123809] //frameworks/native/cmds/idlcli:libidlcli clang++ vibrator/CommandSetAmplitude.cpp
-[ 59% 73448/123809] //frameworks/native/cmds/idlcli:libidlcli clang++ vibrator/CommandPerform.cpp
-[ 59% 73449/123809] //frameworks/base/cmds/idmap2:libidmap2daidl gen aidl
-[ 59% 73450/123809] //frameworks/native/cmds/idlcli:libidlcli clang++ vibrator/CommandSetExternalControl.cpp
-[ 59% 73451/123809] //frameworks/native/cmds/idlcli:libidlcli clang++ vibrator/CommandSupportsAmplitudeControl.cpp
-[ 59% 73452/123809] //frameworks/base/cmds/idmap2:libidmap2daidl clang++ android/os/IIdmap2.cpp
-[ 59% 73453/123809] //frameworks/native/cmds/idlcli:libidlcli clang++ vibrator/CommandSupportsExternalControl.cpp
-[ 59% 73454/123809] //frameworks/base/cmds/idmap2:idmap2d clang++ idmap2d/Main.cpp
-[ 59% 73455/123809] //frameworks/native/cmds/idlcli:libidlcli static link libidlcli.a
-[ 59% 73456/123809] //frameworks/base/cmds/idmap2:libidmap2daidl clang++ android/os/FabricatedOverlayInternal.cpp
-[ 59% 73457/123809] //frameworks/base/cmds/idmap2:libidmap2daidl clang++ android/os/FabricatedOverlayInternalEntry.cpp
-[ 59% 73458/123809] //frameworks/native/libs/incidentcompanion:libincidentcompanion gen aidl
-[ 59% 73459/123809] //frameworks/base/cmds/idmap2:libidmap2daidl clang++ android/os/FabricatedOverlayInfo.cpp
-[ 59% 73460/123809] //frameworks/base/cmds/idmap2:idmap2d clang++ idmap2d/Idmap2Service.cpp
-[ 59% 73461/123809] //frameworks/native/cmds/dumpstate:dumpstate clang++ TaskQueue.cpp
-[ 59% 73462/123809] //frameworks/native/cmds/dumpstate:dumpstate clang++ DumpstateService.cpp
-[ 59% 73463/123809] //frameworks/native/cmds/dumpstate:dumpstate clang++ DumpPool.cpp
-[ 59% 73464/123809] //frameworks/native/cmds/dumpstate:dumpstate clang++ main.cpp
-[ 59% 73465/123809] //frameworks/base/cmds/idmap2:libidmap2daidl static link libidmap2daidl.a
-[ 59% 73466/123809] //frameworks/native/libs/incidentcompanion:libincidentcompanion clang++ android/os/IIncidentAuthListener.cpp
-[ 59% 73467/123809] //frameworks/native/libs/incidentcompanion:libincidentcompanion clang++ android/os/IIncidentCompanion.cpp
-[ 59% 73468/123809] //frameworks/native/libs/incidentcompanion:libincidentcompanion clang++ src/IncidentManager.cpp
-[ 59% 73469/123809] //frameworks/native/libs/incidentcompanion:libincidentcompanion static link libincidentcompanion.a
-[ 59% 73470/123809] //frameworks/native/libs/incidentcompanion:libincidentcompanion gen aidl [arm]
-[ 59% 73471/123809] //frameworks/native/libs/incidentcompanion:libincidentcompanion clang++ android/os/IIncidentAuthListener.cpp [arm]
-[ 59% 73472/123809] //frameworks/native/libs/incidentcompanion:libincidentcompanion clang++ android/os/IIncidentCompanion.cpp [arm]
-[ 59% 73473/123809] //frameworks/native/libs/incidentcompanion:libincidentcompanion clang++ src/IncidentManager.cpp [arm]
-[ 59% 73474/123809] //frameworks/native/libs/incidentcompanion:libincidentcompanion static link libincidentcompanion.a [arm]
-[ 59% 73475/123809] //frameworks/base/libs/incident:libincidentpriv gen aidl
-[ 59% 73476/123809] //frameworks/base/cmds/incident:incident clang++ main.cpp
-[ 59% 73477/123809] //frameworks/base/cmds/incident:incident clang++ incident_sections.cpp
-[ 59% 73478/123809] //frameworks/base/libs/incident:libincident clang++ src/incident_report.cpp
-[ 59% 73479/123809] //frameworks/base/libs/incident:libincident header-abi-dumper src/incident_report.cpp
-[ 59% 73480/123809] //frameworks/base/libs/incident:libincidentpriv clang++ android/os/IIncidentDumpCallback.cpp
-[ 59% 73481/123809] //frameworks/base/libs/incident:libincidentpriv clang++ android/os/IIncidentManager.cpp
-[ 59% 73482/123809] //frameworks/base/cmds/idmap2:idmap2d clang-tidy idmap2d/Main.cpp
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Result.h:32:12: warning: copy constructor should not be declared explicit [google-explicit-constructor]
-  explicit Error(const Error& parent) = default;
-  ~~~~~~~~~^
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Result.h:41:3: warning: function 'GetMessage' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  inline std::string GetMessage() const {
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Result.h:52:3: warning: single-argument constructors must be marked explicit to avoid unintentional implicit conversions [google-explicit-constructor]
-  Result(const T& value);      // NOLINT(runtime/explicit)
-  ^
-  explicit 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Result.h:53:3: warning: single-argument constructors must be marked explicit to avoid unintentional implicit conversions [google-explicit-constructor]
-  Result(T&& value) noexcept;  // NOLINT(runtime/explicit)
-  ^
-  explicit 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Result.h:55:3: warning: single-argument constructors must be marked explicit to avoid unintentional implicit conversions [google-explicit-constructor]
-  Result(const Error& error);      // NOLINT(runtime/explicit)
-  ^
-  explicit 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Result.h:56:3: warning: single-argument constructors must be marked explicit to avoid unintentional implicit conversions [google-explicit-constructor]
-  Result(Error&& error) noexcept;  // NOLINT(runtime/explicit)
-  ^
-  explicit 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Result.h:71:3: warning: function 'GetErrorMessage' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  std::string GetErrorMessage() const;
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Result.h:72:3: warning: function 'GetError' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  Error GetError() const;
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Result.h:75:3: warning: function 'is_ok' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  bool is_ok() const;
-  ^
-  [[nodiscard]] 
-frameworks/base/cmds/idmap2/libidmap2_policies/include/idmap2/Policies.h:29:1: warning: using declarations in the global namespace in headers are prohibited [google-global-names-in-headers]
-using android::base::StringPrintf;
-^
-out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm64_armv8-a_cortex-a53_static/gen/aidl/android/os/FabricatedOverlayInfo.h:35:17: warning: member variable 'path' has public visibility [misc-non-private-member-variables-in-classes]
-  ::std::string path;
-                ^
-out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm64_armv8-a_cortex-a53_static/gen/aidl/android/os/FabricatedOverlayInfo.h:36:17: warning: member variable 'packageName' has public visibility [misc-non-private-member-variables-in-classes]
-  ::std::string packageName;
-                ^
-out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm64_armv8-a_cortex-a53_static/gen/aidl/android/os/FabricatedOverlayInfo.h:37:17: warning: member variable 'overlayName' has public visibility [misc-non-private-member-variables-in-classes]
-  ::std::string overlayName;
-                ^
-out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm64_armv8-a_cortex-a53_static/gen/aidl/android/os/FabricatedOverlayInfo.h:38:17: warning: member variable 'targetPackageName' has public visibility [misc-non-private-member-variables-in-classes]
-  ::std::string targetPackageName;
-                ^
-out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm64_armv8-a_cortex-a53_static/gen/aidl/android/os/FabricatedOverlayInfo.h:39:17: warning: member variable 'targetOverlayable' has public visibility [misc-non-private-member-variables-in-classes]
-  ::std::string targetOverlayable;
-                ^
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm64_armv8-a_cortex-a53_static/gen/aidl/android/os/FabricatedOverlayInfo.h:46:3: warning: function 'toString' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  inline std::string toString() const {
-  ^
-  [[nodiscard]] 
-out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm64_armv8-a_cortex-a53_static/gen/aidl/android/os/FabricatedOverlayInternal.h:37:17: warning: member variable 'packageName' has public visibility [misc-non-private-member-variables-in-classes]
-  ::std::string packageName;
-                ^
-out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm64_armv8-a_cortex-a53_static/gen/aidl/android/os/FabricatedOverlayInternal.h:38:17: warning: member variable 'overlayName' has public visibility [misc-non-private-member-variables-in-classes]
-  ::std::string overlayName;
-                ^
-out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm64_armv8-a_cortex-a53_static/gen/aidl/android/os/FabricatedOverlayInternal.h:39:17: warning: member variable 'targetPackageName' has public visibility [misc-non-private-member-variables-in-classes]
-  ::std::string targetPackageName;
-                ^
-out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm64_armv8-a_cortex-a53_static/gen/aidl/android/os/FabricatedOverlayInternal.h:40:17: warning: member variable 'targetOverlayable' has public visibility [misc-non-private-member-variables-in-classes]
-  ::std::string targetOverlayable;
-                ^
-out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm64_armv8-a_cortex-a53_static/gen/aidl/android/os/FabricatedOverlayInternal.h:41:64: warning: member variable 'entries' has public visibility [misc-non-private-member-variables-in-classes]
-  ::std::vector<::android::os::FabricatedOverlayInternalEntry> entries;
-                                                               ^
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm64_armv8-a_cortex-a53_static/gen/aidl/android/os/FabricatedOverlayInternal.h:48:3: warning: function 'toString' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  inline std::string toString() const {
-  ^
-  [[nodiscard]] 
-out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm64_armv8-a_cortex-a53_static/gen/aidl/android/os/FabricatedOverlayInternalEntry.h:36:17: warning: member variable 'resourceName' has public visibility [misc-non-private-member-variables-in-classes]
-  ::std::string resourceName;
-                ^
-out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm64_armv8-a_cortex-a53_static/gen/aidl/android/os/FabricatedOverlayInternalEntry.h:37:11: warning: member variable 'dataType' has public visibility [misc-non-private-member-variables-in-classes]
-  int32_t dataType = int32_t(0);
-          ^
-out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm64_armv8-a_cortex-a53_static/gen/aidl/android/os/FabricatedOverlayInternalEntry.h:38:11: warning: member variable 'data' has public visibility [misc-non-private-member-variables-in-classes]
-  int32_t data = int32_t(0);
-          ^
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm64_armv8-a_cortex-a53_static/gen/aidl/android/os/FabricatedOverlayInternalEntry.h:45:3: warning: function 'toString' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  inline std::string toString() const {
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm64_armv8-a_cortex-a53_static/gen/aidl/android/os/IIdmap2.h:38:62: warning: all parameters should be named in a function [readability-named-parameter]
-  ::android::binder::Status getIdmapPath(const ::std::string&, int32_t, ::std::string*) override {
-                                                             ^
-                                                              /*overlayApkPath*/  /*userId*/  /*_aidl_return*/
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm64_armv8-a_cortex-a53_static/gen/aidl/android/os/IIdmap2.h:41:61: warning: all parameters should be named in a function [readability-named-parameter]
-  ::android::binder::Status removeIdmap(const ::std::string&, int32_t, bool*) override {
-                                                            ^
-                                                             /*overlayApkPath*/  /*userId*/  /*_aidl_return*/
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm64_armv8-a_cortex-a53_static/gen/aidl/android/os/IIdmap2.h:44:61: warning: all parameters should be named in a function [readability-named-parameter]
-  ::android::binder::Status verifyIdmap(const ::std::string&, const ::std::string&, const ::std::string&, int32_t, bool, int32_t, bool*) override {
-                                                            ^
-                                                             /*targetApkPath*/     /*overlayApkPath*/    /*overlayName*/  /*fulfilledPolicies*/  /*enforceOverlayable*/  /*userId*/  /*_aidl_return*/
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm64_armv8-a_cortex-a53_static/gen/aidl/android/os/IIdmap2.h:47:61: warning: all parameters should be named in a function [readability-named-parameter]
-  ::android::binder::Status createIdmap(const ::std::string&, const ::std::string&, const ::std::string&, int32_t, bool, int32_t, ::std::optional<::std::string>*) override {
-                                                            ^
-                                                             /*targetApkPath*/     /*overlayApkPath*/    /*overlayName*/  /*fulfilledPolicies*/  /*enforceOverlayable*/  /*userId*/  /*_aidl_return*/
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm64_armv8-a_cortex-a53_static/gen/aidl/android/os/IIdmap2.h:50:100: warning: all parameters should be named in a function [readability-named-parameter]
-  ::android::binder::Status createFabricatedOverlay(const ::android::os::FabricatedOverlayInternal&, ::std::optional<::android::os::FabricatedOverlayInfo>*) override {
-                                                                                                   ^
-                                                                                                    /*overlay*/                                             /*_aidl_return*/
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm64_armv8-a_cortex-a53_static/gen/aidl/android/os/IIdmap2.h:53:73: warning: all parameters should be named in a function [readability-named-parameter]
-  ::android::binder::Status deleteFabricatedOverlay(const ::std::string&, bool*) override {
-                                                                        ^
-                                                                         /*path*/  /*_aidl_return*/
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm64_armv8-a_cortex-a53_static/gen/aidl/android/os/IIdmap2.h:62:108: warning: all parameters should be named in a function [readability-named-parameter]
-  ::android::binder::Status nextFabricatedOverlayInfos(::std::vector<::android::os::FabricatedOverlayInfo>*) override {
-                                                                                                           ^
-                                                                                                            /*_aidl_return*/
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm64_armv8-a_cortex-a53_static/gen/aidl/android/os/IIdmap2.h:65:59: warning: all parameters should be named in a function [readability-named-parameter]
-  ::android::binder::Status dumpIdmap(const ::std::string&, ::std::string*) override {
-                                                          ^
-                                                           /*overlayApkPath*/  /*_aidl_return*/
-[ 59% 73483/123809] //frameworks/base/libs/incident:libincidentpriv clang++ android/os/IIncidentReportStatusListener.cpp
-[ 59% 73484/123809] //frameworks/base/libs/incident:libincidentpriv gen aidl [arm]
-[ 59% 73485/123809] //frameworks/base/libs/incident:libincident clang++ src/incident_report.cpp [arm]
-[ 59% 73486/123809] //frameworks/base/libs/incident:libincidentpriv clang++ src/IncidentReportArgs.cpp
-[ 59% 73487/123809] //frameworks/base/libs/incident:libincident header-abi-dumper src/incident_report.cpp [arm]
-[ 59% 73488/123809] //frameworks/base/libs/incident:libincidentpriv clang++ android/os/IIncidentDumpCallback.cpp [arm]
-[ 59% 73489/123809] //frameworks/base/libs/incident:libincidentpriv clang++ android/os/IIncidentReportStatusListener.cpp [arm]
-[ 59% 73490/123809] //frameworks/native/cmds/dumpstate:dumpstate clang++ dumpstate.cpp
-[ 59% 73491/123809] //frameworks/base/core/java:libincremental_aidl-cpp gen aidl
-[ 59% 73492/123809] //frameworks/base/libs/incident:libincidentpriv clang++ android/os/IIncidentManager.cpp [arm]
-[ 59% 73493/123809] //frameworks/base/core/java:libdataloader_aidl-cpp clang++ android/content/pm/DataLoaderType.cpp
-[ 59% 73494/123809] //frameworks/base/core/java:libdataloader_aidl-cpp clang++ android/content/pm/DataLoaderParamsParcel.cpp
-[ 59% 73495/123809] //frameworks/base/core/java:libdataloader_aidl-cpp clang++ android/content/pm/FileSystemControlParcel.cpp
-[ 59% 73496/123809] //frameworks/base/libs/incident:libincidentpriv clang++ src/IncidentReportArgs.cpp [arm]
-[ 59% 73497/123809] //frameworks/base/core/java:libdataloader_aidl-cpp clang++ android/content/pm/IDataLoaderManager.cpp
-[ 59% 73498/123809] //frameworks/base/core/java:libdataloader_aidl-cpp clang++ android/content/pm/InstallationFileParcel.cpp
-[ 59% 73499/123809] //frameworks/base/core/java:libdataloader_aidl-cpp clang++ android/content/pm/InstallationFileLocation.cpp
-[ 59% 73500/123809] //frameworks/base/core/java:libdataloader_aidl-cpp clang++ android/content/pm/IDataLoader.cpp
-[ 59% 73501/123809] //frameworks/base/core/java:libdataloader_aidl-cpp clang++ android/content/pm/IPackageInstallerSessionFileSystemConnector.cpp
-[ 59% 73502/123809] //frameworks/base/core/java:libdataloader_aidl-cpp clang++ android/content/pm/IDataLoaderStatusListener.cpp
-[ 59% 73503/123809] //frameworks/base/core/java:libdataloader_aidl-cpp static link libdataloader_aidl-cpp.a
-[ 59% 73504/123809] //frameworks/base/core/java:libincremental_aidl-cpp clang++ android/os/incremental/IIncrementalServiceConnector.cpp
-[ 59% 73505/123809] //frameworks/base/core/java:libincremental_aidl-cpp gen aidl [arm]
-[ 59% 73506/123809] //frameworks/base/core/java:libincremental_manager_aidl-cpp gen aidl
-[ 59% 73507/123809] //frameworks/base/core/java:libdataloader_aidl-cpp clang++ android/content/pm/DataLoaderType.cpp [arm]
-[ 59% 73508/123809] //frameworks/base/core/java:libincremental_aidl-cpp clang++ android/os/incremental/IncrementalFileSystemControlParcel.cpp
-[ 59% 73509/123809] //frameworks/base/core/java:libdataloader_aidl-cpp clang++ android/content/pm/DataLoaderParamsParcel.cpp [arm]
-[ 59% 73510/123809] //frameworks/base/core/java:libdataloader_aidl-cpp clang++ android/content/pm/FileSystemControlParcel.cpp [arm]
-[ 59% 73511/123809] //frameworks/base/core/java:libdataloader_aidl-cpp clang++ android/content/pm/InstallationFileParcel.cpp [arm]
-[ 59% 73512/123809] //frameworks/base/core/java:libdataloader_aidl-cpp clang++ android/content/pm/InstallationFileLocation.cpp [arm]
-[ 59% 73513/123809] //frameworks/base/core/java:libdataloader_aidl-cpp clang++ android/content/pm/IDataLoader.cpp [arm]
-[ 59% 73514/123809] //frameworks/base/core/java:libdataloader_aidl-cpp clang++ android/content/pm/IDataLoaderManager.cpp [arm]
-[ 59% 73515/123809] //frameworks/base/core/java:libincremental_aidl-cpp static link libincremental_aidl-cpp.a
-[ 59% 73516/123809] //frameworks/base/cmds/idmap2:idmap2d clang-tidy idmap2d/Idmap2Service.cpp
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:91:3: warning: function 'GetMagic' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  inline uint32_t GetMagic() const {
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:95:3: warning: function 'GetVersion' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  inline uint32_t GetVersion() const {
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:99:3: warning: function 'GetTargetCrc' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  inline uint32_t GetTargetCrc() const {
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:103:3: warning: function 'GetOverlayCrc' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  inline uint32_t GetOverlayCrc() const {
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:107:3: warning: function 'GetFulfilledPolicies' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  inline uint32_t GetFulfilledPolicies() const {
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:111:3: warning: function 'GetEnforceOverlayable' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  bool GetEnforceOverlayable() const {
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:115:3: warning: function 'GetTargetPath' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  const std::string& GetTargetPath() const {
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:119:3: warning: function 'GetOverlayPath' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  const std::string& GetOverlayPath() const {
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:123:3: warning: function 'GetOverlayName' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  const std::string& GetOverlayName() const {
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:127:3: warning: function 'GetDebugInfo' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  const std::string& GetDebugInfo() const {
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:134:3: warning: function 'IsUpToDate' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  Result<Unit> IsUpToDate(const TargetResourceContainer& target,
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:138:3: warning: function 'IsUpToDate' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  Result<Unit> IsUpToDate(const std::string& target_path, const std::string& overlay_path,
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:160:3: warning: prefer deleting copy constructor and assignment operator over using macro 'DISALLOW_COPY_AND_ASSIGN' [modernize-replace-disallow-copy-and-assign-macro]
-  DISALLOW_COPY_AND_ASSIGN(IdmapHeader);
-  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:168:5: warning: function 'GetTargetEntryCount' should be marked [[nodiscard]] [modernize-use-nodiscard]
-    inline uint32_t GetTargetEntryCount() const {
-    ^
-    [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:172:5: warning: function 'GetTargetInlineEntryCount' should be marked [[nodiscard]] [modernize-use-nodiscard]
-    inline uint32_t GetTargetInlineEntryCount() const {
-    ^
-    [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:176:5: warning: function 'GetOverlayEntryCount' should be marked [[nodiscard]] [modernize-use-nodiscard]
-    inline uint32_t GetOverlayEntryCount() const {
-    ^
-    [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:180:5: warning: function 'GetStringPoolIndexOffset' should be marked [[nodiscard]] [modernize-use-nodiscard]
-    inline uint32_t GetStringPoolIndexOffset() const {
-    ^
-    [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:195:5: warning: prefer deleting copy constructor and assignment operator over using macro 'DISALLOW_COPY_AND_ASSIGN' [modernize-replace-disallow-copy-and-assign-macro]
-    DISALLOW_COPY_AND_ASSIGN(Header);
-    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:218:3: warning: function 'GetHeader' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  const std::unique_ptr<const Header>& GetHeader() const {
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:222:3: warning: function 'GetTargetEntries' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  const std::vector<TargetEntry>& GetTargetEntries() const {
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:226:3: warning: function 'GetTargetInlineEntries' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  const std::vector<TargetInlineEntry>& GetTargetInlineEntries() const {
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:230:3: warning: function 'GetOverlayEntries' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  const std::vector<OverlayEntry>& GetOverlayEntries() const {
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:234:3: warning: function 'GetStringPoolData' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  const std::string& GetStringPoolData() const {
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:250:3: warning: prefer deleting copy constructor and assignment operator over using macro 'DISALLOW_COPY_AND_ASSIGN' [modernize-replace-disallow-copy-and-assign-macro]
-  DISALLOW_COPY_AND_ASSIGN(IdmapData);
-  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:269:3: warning: function 'GetHeader' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  const std::unique_ptr<const IdmapHeader>& GetHeader() const {
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:273:3: warning: function 'GetData' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  const std::vector<std::unique_ptr<const IdmapData>>& GetData() const {
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:285:3: warning: prefer deleting copy constructor and assignment operator over using macro 'DISALLOW_COPY_AND_ASSIGN' [modernize-replace-disallow-copy-and-assign-macro]
-  DISALLOW_COPY_AND_ASSIGN(Idmap);
-  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/LogInfo.h:69:3: warning: function 'GetString' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  inline std::string GetString() const {
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Result.h:32:12: warning: copy constructor should not be declared explicit [google-explicit-constructor]
-  explicit Error(const Error& parent) = default;
-  ~~~~~~~~~^
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Result.h:41:3: warning: function 'GetMessage' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  inline std::string GetMessage() const {
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Result.h:52:3: warning: single-argument constructors must be marked explicit to avoid unintentional implicit conversions [google-explicit-constructor]
-  Result(const T& value);      // NOLINT(runtime/explicit)
-  ^
-  explicit 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Result.h:53:3: warning: single-argument constructors must be marked explicit to avoid unintentional implicit conversions [google-explicit-constructor]
-  Result(T&& value) noexcept;  // NOLINT(runtime/explicit)
-  ^
-  explicit 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Result.h:55:3: warning: single-argument constructors must be marked explicit to avoid unintentional implicit conversions [google-explicit-constructor]
-  Result(const Error& error);      // NOLINT(runtime/explicit)
-  ^
-  explicit 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Result.h:56:3: warning: single-argument constructors must be marked explicit to avoid unintentional implicit conversions [google-explicit-constructor]
-  Result(Error&& error) noexcept;  // NOLINT(runtime/explicit)
-  ^
-  explicit 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Result.h:71:3: warning: function 'GetErrorMessage' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  std::string GetErrorMessage() const;
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Result.h:72:3: warning: function 'GetError' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  Error GetError() const;
-  ^
+
   [[nodiscard]] 
 /home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Result.h:75:3: warning: function 'is_ok' should be marked [[nodiscard]] [modernize-use-nodiscard]
   bool is_ok() const;
@@ -2534,3 +2166,261 @@ warning: Renderscript is deprecated: Please refer to the migration guide (https:
 [ 60% 75323/123809] //packages/modules/NeuralNetworks/common:neuralnetworks_types header-abi-dumper Validation.cpp [apex30]
 [ 60% 75324/123809] //hardware/interfaces/neuralnetworks/1.0/utils:neuralnetworks_utils_hal_1_0 header-abi-dumper src/Execution.cpp [apex30]
 [ 60% 75325/123809] //hardware/interfaces/neuralnetworks/1.0/utils:neuralnetworks_utils_hal_1_0 clang++ src/Assertions.cpp [arm apex30]
+[ 60% 75326/123809] //hardware/interfaces/neuralnetworks/1.0/utils:neuralnetworks_utils_hal_1_0 clang++ src/Service.cpp [apex30]
+[ 60% 75327/123809] //hardware/interfaces/neuralnetworks/1.0/utils:neuralnetworks_utils_hal_1_0 header-abi-dumper src/Assertions.cpp [arm apex30]
+[ 60% 75328/123809] //packages/modules/NeuralNetworks/common:neuralnetworks_types clang++ Validation.cpp [arm apex30]
+[ 60% 75329/123809] //hardware/interfaces/neuralnetworks/1.0/utils:neuralnetworks_utils_hal_1_0 header-abi-dumper src/Service.cpp [apex30]
+[ 60% 75330/123809] //packages/modules/NeuralNetworks/common:neuralnetworks_types static link neuralnetworks_types.a [arm apex30]
+[ 60% 75331/123809] //hardware/interfaces/neuralnetworks/1.0/utils:neuralnetworks_utils_hal_1_0 clang++ src/Burst.cpp [arm apex30]
+[ 60% 75332/123809] //hardware/interfaces/neuralnetworks/1.0/utils:neuralnetworks_utils_hal_1_0 clang++ src/PreparedModel.cpp [apex30]
+[ 60% 75333/123809] //hardware/interfaces/neuralnetworks/1.0/utils:neuralnetworks_utils_hal_1_0 header-abi-dumper src/Burst.cpp [arm apex30]
+[ 60% 75334/123809] //packages/modules/NeuralNetworks/common:neuralnetworks_types header-abi-dumper Validation.cpp [arm apex30]
+[ 60% 75335/123809] //hardware/interfaces/neuralnetworks/1.0/utils:neuralnetworks_utils_hal_1_0 header-abi-dumper src/PreparedModel.cpp [apex30]
+[ 60% 75336/123809] //hardware/interfaces/neuralnetworks/1.0/utils:neuralnetworks_utils_hal_1_0 clang++ src/Callbacks.cpp [arm apex30]
+[ 60% 75337/123809] //hardware/interfaces/neuralnetworks/1.0/utils:neuralnetworks_utils_hal_1_0 header-abi-dumper src/Callbacks.cpp [arm apex30]
+[ 60% 75338/123809] //hardware/interfaces/neuralnetworks/1.0/utils:neuralnetworks_utils_hal_1_0 clang++ src/Execution.cpp [arm apex30]
+[ 60% 75339/123809] //hardware/interfaces/neuralnetworks/1.0/utils:neuralnetworks_utils_hal_1_0 header-abi-dumper src/Execution.cpp [arm apex30]
+[ 60% 75340/123809] //hardware/interfaces/neuralnetworks/1.0/utils:neuralnetworks_utils_hal_1_0 clang++ src/Device.cpp [arm apex30]
+[ 60% 75341/123809] //hardware/interfaces/neuralnetworks/1.0/utils:neuralnetworks_utils_hal_1_0 clang++ src/Service.cpp [arm apex30]
+[ 60% 75342/123809] //hardware/interfaces/neuralnetworks/1.0/utils:neuralnetworks_utils_hal_1_0 clang++ src/PreparedModel.cpp [arm apex30]
+[ 60% 75343/123809] //hardware/interfaces/neuralnetworks/1.0/utils:neuralnetworks_utils_hal_1_0 header-abi-dumper src/Device.cpp [arm apex30]
+[ 60% 75344/123809] //hardware/interfaces/neuralnetworks/1.0/utils:neuralnetworks_utils_hal_1_0 header-abi-dumper src/Service.cpp [arm apex30]
+[ 60% 75345/123809] //hardware/interfaces/neuralnetworks/1.1/utils:neuralnetworks_utils_hal_1_1 clang++ src/Assertions.cpp [apex30]
+[ 60% 75346/123809] //hardware/interfaces/neuralnetworks/1.0/utils:neuralnetworks_utils_hal_1_0 header-abi-dumper src/PreparedModel.cpp [arm apex30]
+[ 60% 75347/123809] //hardware/interfaces/neuralnetworks/1.1/utils:neuralnetworks_utils_hal_1_1 header-abi-dumper src/Assertions.cpp [apex30]
+[ 60% 75348/123809] //hardware/interfaces/neuralnetworks/1.0/utils:neuralnetworks_utils_hal_1_0 clang++ src/Conversions.cpp [arm apex30]
+[ 60% 75349/123809] //hardware/interfaces/neuralnetworks/1.1/utils:neuralnetworks_utils_hal_1_1 clang++ src/Service.cpp [apex30]
+[ 60% 75350/123809] //hardware/interfaces/neuralnetworks/1.1/utils:neuralnetworks_utils_hal_1_1 header-abi-dumper src/Service.cpp [apex30]
+[ 60% 75351/123809] //hardware/interfaces/neuralnetworks/1.0/utils:neuralnetworks_utils_hal_1_0 header-abi-dumper src/Conversions.cpp [arm apex30]
+[ 60% 75352/123809] //hardware/interfaces/neuralnetworks/1.1/utils:neuralnetworks_utils_hal_1_1 clang++ src/Assertions.cpp [arm apex30]
+[ 60% 75353/123809] //hardware/interfaces/neuralnetworks/1.1/utils:neuralnetworks_utils_hal_1_1 clang++ src/Device.cpp [apex30]
+[ 60% 75354/123809] //hardware/interfaces/neuralnetworks/1.1/utils:neuralnetworks_utils_hal_1_1 header-abi-dumper src/Assertions.cpp [arm apex30]
+[ 60% 75355/123809] //hardware/interfaces/neuralnetworks/1.1/utils:neuralnetworks_utils_hal_1_1 clang++ src/Conversions.cpp [apex30]
+[ 60% 75356/123809] //hardware/interfaces/neuralnetworks/1.1/utils:neuralnetworks_utils_hal_1_1 header-abi-dumper src/Device.cpp [apex30]
+[ 60% 75357/123809] //hardware/interfaces/neuralnetworks/1.1/utils:neuralnetworks_utils_hal_1_1 header-abi-dumper src/Conversions.cpp [apex30]
+[ 60% 75358/123809] //hardware/interfaces/neuralnetworks/1.1/utils:neuralnetworks_utils_hal_1_1 clang++ src/Service.cpp [arm apex30]
+[ 60% 75359/123809] //hardware/interfaces/neuralnetworks/1.2/utils:neuralnetworks_utils_hal_1_2 clang++ src/Assertions.cpp [apex30]
+[ 60% 75360/123809] //hardware/interfaces/neuralnetworks/1.1/utils:neuralnetworks_utils_hal_1_1 header-abi-dumper src/Service.cpp [arm apex30]
+[ 60% 75361/123809] //hardware/interfaces/neuralnetworks/1.1/utils:neuralnetworks_utils_hal_1_1 clang++ src/Device.cpp [arm apex30]
+[ 60% 75362/123809] //hardware/interfaces/neuralnetworks/1.2/utils:neuralnetworks_utils_hal_1_2 header-abi-dumper src/Assertions.cpp [apex30]
+[ 60% 75363/123809] //hardware/interfaces/neuralnetworks/1.1/utils:neuralnetworks_utils_hal_1_1 clang++ src/Conversions.cpp [arm apex30]
+[ 60% 75364/123809] //hardware/interfaces/neuralnetworks/1.1/utils:neuralnetworks_utils_hal_1_1 header-abi-dumper src/Device.cpp [arm apex30]
+[ 60% 75365/123809] //hardware/interfaces/neuralnetworks/1.2/utils:neuralnetworks_utils_hal_1_2 clang++ src/Callbacks.cpp [apex30]
+[ 60% 75366/123809] //hardware/interfaces/neuralnetworks/1.1/utils:neuralnetworks_utils_hal_1_1 header-abi-dumper src/Conversions.cpp [arm apex30]
+[ 60% 75367/123809] //hardware/interfaces/neuralnetworks/1.2/utils:neuralnetworks_utils_hal_1_2 header-abi-dumper src/Callbacks.cpp [apex30]
+[ 60% 75368/123809] //hardware/interfaces/neuralnetworks/1.2/utils:neuralnetworks_utils_hal_1_2 clang++ src/Execution.cpp [apex30]
+[ 60% 75369/123809] //hardware/interfaces/neuralnetworks/1.2/utils:neuralnetworks_utils_hal_1_2 header-abi-dumper src/Execution.cpp [apex30]
+[ 60% 75370/123809] //hardware/interfaces/neuralnetworks/1.2/utils:neuralnetworks_utils_hal_1_2 clang++ src/Device.cpp [apex30]
+[ 60% 75371/123809] //hardware/interfaces/neuralnetworks/1.2/utils:neuralnetworks_utils_hal_1_2 header-abi-dumper src/Device.cpp [apex30]
+[ 60% 75372/123809] //hardware/interfaces/neuralnetworks/1.2/utils:neuralnetworks_utils_hal_1_2 clang++ src/ExecutionBurstController.cpp [apex30]
+[ 60% 75373/123809] //hardware/interfaces/neuralnetworks/1.2/utils:neuralnetworks_utils_hal_1_2 clang++ src/ExecutionBurstServer.cpp [apex30]
+[ 60% 75374/123809] //hardware/interfaces/neuralnetworks/1.2/utils:neuralnetworks_utils_hal_1_2 clang++ src/Conversions.cpp [apex30]
+[ 60% 75375/123809] //hardware/interfaces/neuralnetworks/1.2/utils:neuralnetworks_utils_hal_1_2 header-abi-dumper src/ExecutionBurstController.cpp [apex30]
+[ 60% 75376/123809] //hardware/interfaces/neuralnetworks/1.2/utils:neuralnetworks_utils_hal_1_2 header-abi-dumper src/ExecutionBurstServer.cpp [apex30]
+[ 60% 75377/123809] //hardware/interfaces/neuralnetworks/1.2/utils:neuralnetworks_utils_hal_1_2 clang++ src/ExecutionBurstUtils.cpp [apex30]
+[ 60% 75378/123809] //hardware/interfaces/neuralnetworks/1.2/utils:neuralnetworks_utils_hal_1_2 clang++ src/Service.cpp [apex30]
+[ 60% 75379/123809] //hardware/interfaces/neuralnetworks/1.2/utils:neuralnetworks_utils_hal_1_2 header-abi-dumper src/Conversions.cpp [apex30]
+[ 60% 75380/123809] //hardware/interfaces/neuralnetworks/1.2/utils:neuralnetworks_utils_hal_1_2 header-abi-dumper src/Service.cpp [apex30]
+[ 60% 75381/123809] //hardware/interfaces/neuralnetworks/1.2/utils:neuralnetworks_utils_hal_1_2 header-abi-dumper src/ExecutionBurstUtils.cpp [apex30]
+[ 60% 75382/123809] //hardware/interfaces/neuralnetworks/1.2/utils:neuralnetworks_utils_hal_1_2 clang++ src/Assertions.cpp [arm apex30]
+[ 60% 75383/123809] //hardware/interfaces/neuralnetworks/1.2/utils:neuralnetworks_utils_hal_1_2 clang++ src/PreparedModel.cpp [apex30]
+[ 60% 75384/123809] //hardware/interfaces/neuralnetworks/1.2/utils:neuralnetworks_utils_hal_1_2 header-abi-dumper src/Assertions.cpp [arm apex30]
+[ 60% 75385/123809] //hardware/interfaces/neuralnetworks/1.2/utils:neuralnetworks_utils_hal_1_2 clang++ src/Callbacks.cpp [arm apex30]
+[ 60% 75386/123809] //hardware/interfaces/neuralnetworks/1.2/utils:neuralnetworks_utils_hal_1_2 header-abi-dumper src/PreparedModel.cpp [apex30]
+[ 60% 75387/123809] //hardware/interfaces/neuralnetworks/1.2/utils:neuralnetworks_utils_hal_1_2 header-abi-dumper src/Callbacks.cpp [arm apex30]
+[ 60% 75388/123809] //hardware/interfaces/neuralnetworks/1.2/utils:neuralnetworks_utils_hal_1_2 clang++ src/Execution.cpp [arm apex30]
+[ 60% 75389/123809] //hardware/interfaces/neuralnetworks/1.2/utils:neuralnetworks_utils_hal_1_2 header-abi-dumper src/Execution.cpp [arm apex30]
+[ 60% 75390/123809] //hardware/interfaces/neuralnetworks/1.2/utils:neuralnetworks_utils_hal_1_2 clang++ src/Device.cpp [arm apex30]
+[ 60% 75391/123809] //hardware/interfaces/neuralnetworks/1.2/utils:neuralnetworks_utils_hal_1_2 header-abi-dumper src/Device.cpp [arm apex30]
+[ 60% 75392/123809] //hardware/interfaces/neuralnetworks/1.2/utils:neuralnetworks_utils_hal_1_2 clang++ src/ExecutionBurstController.cpp [arm apex30]
+[ 60% 75393/123809] //hardware/interfaces/neuralnetworks/1.2/utils:neuralnetworks_utils_hal_1_2 clang++ src/ExecutionBurstServer.cpp [arm apex30]
+[ 60% 75394/123809] //hardware/interfaces/neuralnetworks/1.2/utils:neuralnetworks_utils_hal_1_2 clang++ src/Conversions.cpp [arm apex30]
+[ 60% 75395/123809] //hardware/interfaces/neuralnetworks/1.2/utils:neuralnetworks_utils_hal_1_2 header-abi-dumper src/ExecutionBurstServer.cpp [arm apex30]
+[ 60% 75396/123809] //hardware/interfaces/neuralnetworks/1.2/utils:neuralnetworks_utils_hal_1_2 header-abi-dumper src/ExecutionBurstController.cpp [arm apex30]
+[ 60% 75397/123809] //hardware/interfaces/neuralnetworks/1.2/utils:neuralnetworks_utils_hal_1_2 clang++ src/ExecutionBurstUtils.cpp [arm apex30]
+[ 60% 75398/123809] //hardware/interfaces/neuralnetworks/1.2/utils:neuralnetworks_utils_hal_1_2 clang++ src/Service.cpp [arm apex30]
+[ 60% 75399/123809] //hardware/interfaces/neuralnetworks/1.2/utils:neuralnetworks_utils_hal_1_2 header-abi-dumper src/ExecutionBurstUtils.cpp [arm apex30]
+[ 60% 75400/123809] //hardware/interfaces/neuralnetworks/1.2/utils:neuralnetworks_utils_hal_1_2 header-abi-dumper src/Conversions.cpp [arm apex30]
+[ 60% 75401/123809] //hardware/interfaces/neuralnetworks/1.2/utils:neuralnetworks_utils_hal_1_2 header-abi-dumper src/Service.cpp [arm apex30]
+[ 60% 75402/123809] //hardware/interfaces/neuralnetworks/1.3/utils:neuralnetworks_utils_hal_1_3 clang++ src/Assertions.cpp [apex30]
+[ 60% 75403/123809] //hardware/interfaces/neuralnetworks/1.2/utils:neuralnetworks_utils_hal_1_2 clang++ src/PreparedModel.cpp [arm apex30]
+[ 60% 75404/123809] //hardware/interfaces/neuralnetworks/1.3/utils:neuralnetworks_utils_hal_1_3 header-abi-dumper src/Assertions.cpp [apex30]
+[ 60% 75405/123809] //hardware/interfaces/neuralnetworks/1.3/utils:neuralnetworks_utils_hal_1_3 clang++ src/Buffer.cpp [apex30]
+[ 60% 75406/123809] //hardware/interfaces/neuralnetworks/1.3/utils:neuralnetworks_utils_hal_1_3 header-abi-dumper src/Buffer.cpp [apex30]
+[ 60% 75407/123809] //hardware/interfaces/neuralnetworks/1.2/utils:neuralnetworks_utils_hal_1_2 header-abi-dumper src/PreparedModel.cpp [arm apex30]
+[ 60% 75408/123809] //hardware/interfaces/neuralnetworks/1.3/utils:neuralnetworks_utils_hal_1_3 clang++ src/Callbacks.cpp [apex30]
+[ 60% 75409/123809] //hardware/interfaces/neuralnetworks/1.3/utils:neuralnetworks_utils_hal_1_3 header-abi-dumper src/Callbacks.cpp [apex30]
+[ 60% 75410/123809] //hardware/interfaces/neuralnetworks/1.3/utils:neuralnetworks_utils_hal_1_3 clang++ src/Execution.cpp [apex30]
+[ 60% 75411/123809] //hardware/interfaces/neuralnetworks/1.3/utils:neuralnetworks_utils_hal_1_3 header-abi-dumper src/Execution.cpp [apex30]
+[ 60% 75412/123809] //hardware/interfaces/neuralnetworks/1.3/utils:neuralnetworks_utils_hal_1_3 clang++ src/Service.cpp [apex30]
+[ 60% 75413/123809] //hardware/interfaces/neuralnetworks/1.3/utils:neuralnetworks_utils_hal_1_3 clang++ src/Device.cpp [apex30]
+[ 60% 75414/123809] //hardware/interfaces/neuralnetworks/1.3/utils:neuralnetworks_utils_hal_1_3 header-abi-dumper src/Service.cpp [apex30]
+[ 60% 75415/123809] //hardware/interfaces/neuralnetworks/1.3/utils:neuralnetworks_utils_hal_1_3 clang++ src/Assertions.cpp [arm apex30]
+[ 60% 75416/123809] //hardware/interfaces/neuralnetworks/1.3/utils:neuralnetworks_utils_hal_1_3 header-abi-dumper src/Device.cpp [apex30]
+[ 60% 75417/123809] //hardware/interfaces/neuralnetworks/1.3/utils:neuralnetworks_utils_hal_1_3 clang++ src/PreparedModel.cpp [apex30]
+[ 60% 75418/123809] //hardware/interfaces/neuralnetworks/1.3/utils:neuralnetworks_utils_hal_1_3 header-abi-dumper src/Assertions.cpp [arm apex30]
+[ 60% 75419/123809] //hardware/interfaces/neuralnetworks/1.3/utils:neuralnetworks_utils_hal_1_3 clang++ src/Buffer.cpp [arm apex30]
+[ 60% 75420/123809] //hardware/interfaces/neuralnetworks/1.3/utils:neuralnetworks_utils_hal_1_3 header-abi-dumper src/PreparedModel.cpp [apex30]
+[ 60% 75421/123809] //hardware/interfaces/neuralnetworks/1.3/utils:neuralnetworks_utils_hal_1_3 clang++ src/Callbacks.cpp [arm apex30]
+[ 60% 75422/123809] //hardware/interfaces/neuralnetworks/1.3/utils:neuralnetworks_utils_hal_1_3 header-abi-dumper src/Buffer.cpp [arm apex30]
+[ 60% 75423/123809] //hardware/interfaces/neuralnetworks/1.3/utils:neuralnetworks_utils_hal_1_3 clang++ src/Conversions.cpp [apex30]
+[ 60% 75424/123809] //hardware/interfaces/neuralnetworks/1.3/utils:neuralnetworks_utils_hal_1_3 header-abi-dumper src/Callbacks.cpp [arm apex30]
+[ 60% 75425/123809] //hardware/interfaces/neuralnetworks/1.3/utils:neuralnetworks_utils_hal_1_3 clang++ src/Execution.cpp [arm apex30]
+[ 60% 75426/123809] //hardware/interfaces/neuralnetworks/1.3/utils:neuralnetworks_utils_hal_1_3 header-abi-dumper src/Conversions.cpp [apex30]
+[ 60% 75427/123809] //hardware/interfaces/neuralnetworks/1.3/utils:neuralnetworks_utils_hal_1_3 header-abi-dumper src/Execution.cpp [arm apex30]
+[ 60% 75428/123809] //hardware/interfaces/neuralnetworks/1.3/utils:neuralnetworks_utils_hal_1_3 clang++ src/Device.cpp [arm apex30]
+[ 60% 75429/123809] //hardware/interfaces/neuralnetworks/1.3/utils:neuralnetworks_utils_hal_1_3 clang++ src/Service.cpp [arm apex30]
+[ 60% 75430/123809] //hardware/interfaces/neuralnetworks/1.3/utils:neuralnetworks_utils_hal_1_3 header-abi-dumper src/Service.cpp [arm apex30]
+[ 60% 75431/123809] //hardware/interfaces/neuralnetworks/1.3/utils:neuralnetworks_utils_hal_1_3 header-abi-dumper src/Device.cpp [arm apex30]
+[ 60% 75432/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl clang++ src/Assertions.cpp [com.android.neuralnetworks]
+[ 60% 75433/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl clang++ src/Buffer.cpp [com.android.neuralnetworks]
+[ 60% 75434/123809] //hardware/interfaces/neuralnetworks/1.3/utils:neuralnetworks_utils_hal_1_3 clang++ src/PreparedModel.cpp [arm apex30]
+[ 60% 75435/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl header-abi-dumper src/Assertions.cpp [com.android.neuralnetworks]
+[ 60% 75436/123809] //hardware/interfaces/neuralnetworks/1.3/utils:neuralnetworks_utils_hal_1_3 clang++ src/Conversions.cpp [arm apex30]
+[ 60% 75437/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl header-abi-dumper src/Buffer.cpp [com.android.neuralnetworks]
+[ 60% 75438/123809] //hardware/interfaces/neuralnetworks/1.3/utils:neuralnetworks_utils_hal_1_3 header-abi-dumper src/PreparedModel.cpp [arm apex30]
+[ 60% 75439/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl clang++ src/Callbacks.cpp [com.android.neuralnetworks]
+[ 60% 75440/123809] //hardware/interfaces/neuralnetworks/1.3/utils:neuralnetworks_utils_hal_1_3 header-abi-dumper src/Conversions.cpp [arm apex30]
+[ 60% 75441/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl clang++ src/Burst.cpp [com.android.neuralnetworks]
+[ 60% 75442/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl header-abi-dumper src/Callbacks.cpp [com.android.neuralnetworks]
+[ 60% 75443/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl header-abi-dumper src/Burst.cpp [com.android.neuralnetworks]
+[ 60% 75444/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl clang++ src/Execution.cpp [com.android.neuralnetworks]
+[ 60% 75445/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl clang++ src/Device.cpp [com.android.neuralnetworks]
+[ 60% 75446/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl header-abi-dumper src/Execution.cpp [com.android.neuralnetworks]
+[ 60% 75447/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl clang++ src/InvalidDevice.cpp [com.android.neuralnetworks]
+[ 60% 75448/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl header-abi-dumper src/Device.cpp [com.android.neuralnetworks]
+[ 60% 75449/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl header-abi-dumper src/InvalidDevice.cpp [com.android.neuralnetworks]
+[ 60% 75450/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl clang++ src/Service.cpp [com.android.neuralnetworks]
+[ 60% 75451/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl clang++ src/ProtectCallback.cpp [com.android.neuralnetworks]
+[ 60% 75452/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl clang++ src/PreparedModel.cpp [com.android.neuralnetworks]
+[ 60% 75453/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl header-abi-dumper src/Service.cpp [com.android.neuralnetworks]
+[ 60% 75454/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl header-abi-dumper src/ProtectCallback.cpp [com.android.neuralnetworks]
+[ 60% 75455/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl header-abi-dumper src/PreparedModel.cpp [com.android.neuralnetworks]
+[ 60% 75456/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl clang++ src/Assertions.cpp [arm com.android.neuralnetworks]
+[ 60% 75457/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl header-abi-dumper src/Assertions.cpp [arm com.android.neuralnetworks]
+[ 60% 75458/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl clang++ src/Utils.cpp [com.android.neuralnetworks]
+[ 60% 75459/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl clang++ src/Buffer.cpp [arm com.android.neuralnetworks]
+[ 60% 75460/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl clang++ src/Conversions.cpp [com.android.neuralnetworks]
+[ 60% 75461/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl header-abi-dumper src/Utils.cpp [com.android.neuralnetworks]
+[ 60% 75462/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl header-abi-dumper src/Buffer.cpp [arm com.android.neuralnetworks]
+[ 60% 75463/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl clang++ src/Callbacks.cpp [arm com.android.neuralnetworks]
+[ 60% 75464/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl clang++ src/Burst.cpp [arm com.android.neuralnetworks]
+[ 60% 75465/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl header-abi-dumper src/Conversions.cpp [com.android.neuralnetworks]
+[ 60% 75466/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl header-abi-dumper src/Callbacks.cpp [arm com.android.neuralnetworks]
+[ 60% 75467/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl header-abi-dumper src/Burst.cpp [arm com.android.neuralnetworks]
+[ 60% 75468/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl clang++ src/Execution.cpp [arm com.android.neuralnetworks]
+[ 60% 75469/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl clang++ src/InvalidDevice.cpp [arm com.android.neuralnetworks]
+[ 60% 75470/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl header-abi-dumper src/Execution.cpp [arm com.android.neuralnetworks]
+[ 60% 75471/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl clang++ src/Device.cpp [arm com.android.neuralnetworks]
+[ 60% 75472/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl header-abi-dumper src/InvalidDevice.cpp [arm com.android.neuralnetworks]
+[ 60% 75473/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl header-abi-dumper src/Device.cpp [arm com.android.neuralnetworks]
+[ 60% 75474/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl clang++ src/ProtectCallback.cpp [arm com.android.neuralnetworks]
+[ 60% 75475/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl clang++ src/Service.cpp [arm com.android.neuralnetworks]
+[ 60% 75476/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl clang++ src/PreparedModel.cpp [arm com.android.neuralnetworks]
+[ 60% 75477/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl header-abi-dumper src/ProtectCallback.cpp [arm com.android.neuralnetworks]
+[ 60% 75478/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl header-abi-dumper src/Service.cpp [arm com.android.neuralnetworks]
+[ 60% 75479/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl header-abi-dumper src/PreparedModel.cpp [arm com.android.neuralnetworks]
+[ 60% 75480/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common clang++ src/InvalidBuffer.cpp [apex30]
+[ 60% 75481/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common header-abi-dumper src/InvalidBuffer.cpp [apex30]
+[ 60% 75482/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl clang++ src/Utils.cpp [arm com.android.neuralnetworks]
+[ 60% 75483/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common clang++ src/InvalidBurst.cpp [apex30]
+[ 60% 75484/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common header-abi-dumper src/InvalidBurst.cpp [apex30]
+[ 60% 75485/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl clang++ src/Conversions.cpp [arm com.android.neuralnetworks]
+[ 60% 75486/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common clang++ src/CommonUtils.cpp [apex30]
+[ 60% 75487/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common clang++ src/InvalidDevice.cpp [apex30]
+[ 60% 75488/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl header-abi-dumper src/Utils.cpp [arm com.android.neuralnetworks]
+[ 60% 75489/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common header-abi-dumper src/InvalidDevice.cpp [apex30]
+[ 60% 75490/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common header-abi-dumper src/CommonUtils.cpp [apex30]
+[ 60% 75491/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common clang++ src/InvalidExecution.cpp [apex30]
+[ 60% 75492/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common clang++ src/InvalidPreparedModel.cpp [apex30]
+[ 60% 75493/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common header-abi-dumper src/InvalidExecution.cpp [apex30]
+[ 60% 75494/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common clang++ src/ProtectCallback.cpp [apex30]
+[ 60% 75495/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common header-abi-dumper src/InvalidPreparedModel.cpp [apex30]
+[ 60% 75496/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common clang++ src/ResilientBuffer.cpp [apex30]
+[ 60% 75497/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common header-abi-dumper src/ProtectCallback.cpp [apex30]
+[ 60% 75498/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common header-abi-dumper src/ResilientBuffer.cpp [apex30]
+[ 60% 75499/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl header-abi-dumper src/Conversions.cpp [arm com.android.neuralnetworks]
+[ 60% 75500/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common clang++ src/ResilientBurst.cpp [apex30]
+[ 60% 75501/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common header-abi-dumper src/ResilientBurst.cpp [apex30]
+[ 60% 75502/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common clang++ src/ResilientExecution.cpp [apex30]
+[ 60% 75503/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common clang++ src/ResilientDevice.cpp [apex30]
+[ 60% 75504/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common clang++ src/ResilientPreparedModel.cpp [apex30]
+[ 60% 75505/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common header-abi-dumper src/ResilientExecution.cpp [apex30]
+[ 60% 75506/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common header-abi-dumper src/ResilientDevice.cpp [apex30]
+[ 60% 75507/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common header-abi-dumper src/ResilientPreparedModel.cpp [apex30]
+[ 60% 75508/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common clang++ src/InvalidBuffer.cpp [arm apex30]
+[ 60% 75509/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common clang++ src/InvalidBurst.cpp [arm apex30]
+[ 60% 75510/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common header-abi-dumper src/InvalidBuffer.cpp [arm apex30]
+[ 60% 75511/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common clang++ src/InvalidDevice.cpp [arm apex30]
+[ 60% 75512/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common header-abi-dumper src/InvalidBurst.cpp [arm apex30]
+[ 60% 75513/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common header-abi-dumper src/InvalidDevice.cpp [arm apex30]
+[ 60% 75514/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common clang++ src/InvalidExecution.cpp [arm apex30]
+[ 60% 75515/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common clang++ src/InvalidPreparedModel.cpp [arm apex30]
+[ 60% 75516/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common header-abi-dumper src/InvalidExecution.cpp [arm apex30]
+[ 60% 75517/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common clang++ src/ProtectCallback.cpp [arm apex30]
+[ 60% 75518/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common header-abi-dumper src/InvalidPreparedModel.cpp [arm apex30]
+[ 60% 75519/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common clang++ src/CommonUtils.cpp [arm apex30]
+[ 60% 75520/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common header-abi-dumper src/ProtectCallback.cpp [arm apex30]
+[ 60% 75521/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common clang++ src/ResilientBuffer.cpp [arm apex30]
+[ 60% 75522/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common clang++ src/ResilientBurst.cpp [arm apex30]
+[ 60% 75523/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common header-abi-dumper src/ResilientBuffer.cpp [arm apex30]
+[ 61% 75524/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common header-abi-dumper src/CommonUtils.cpp [arm apex30]
+[ 61% 75525/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common header-abi-dumper src/ResilientBurst.cpp [arm apex30]
+[ 61% 75526/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common clang++ src/ResilientExecution.cpp [arm apex30]
+[ 61% 75527/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common clang++ src/ResilientDevice.cpp [arm apex30]
+[ 61% 75528/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common clang++ src/ResilientPreparedModel.cpp [arm apex30]
+[ 61% 75529/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common header-abi-dumper src/ResilientExecution.cpp [arm apex30]
+[ 61% 75530/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common header-abi-dumper src/ResilientDevice.cpp [arm apex30]
+[ 61% 75531/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common header-abi-dumper src/ResilientPreparedModel.cpp [arm apex30]
+[ 61% 75532/123809] //hardware/interfaces/neuralnetworks/utils/service:neuralnetworks_utils_hal_service clang++ src/Service.cpp [com.android.neuralnetworks]
+[ 61% 75533/123809] //hardware/interfaces/neuralnetworks/utils/service:neuralnetworks_utils_hal_service clang++ src/Service.cpp [arm com.android.neuralnetworks]
+[ 61% 75534/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common static link libneuralnetworks_common.a [com.android.neuralnetworks]
+[ 61% 75535/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common static link libneuralnetworks_common.a [arm com.android.neuralnetworks]
+[ 61% 75536/123809] //hardware/interfaces/neuralnetworks/utils/service:neuralnetworks_utils_hal_service header-abi-dumper src/Service.cpp [com.android.neuralnetworks]
+[ 61% 75537/123809] //hardware/interfaces/neuralnetworks/utils/service:neuralnetworks_utils_hal_service header-abi-dumper src/Service.cpp [arm com.android.neuralnetworks]
+[ 61% 75538/123809] //system/security/ondevice-signing:odsign clang++ CertUtils.cpp
+[ 61% 75539/123809] //system/security/ondevice-signing:odsign clang++ odsign_main.cpp
+[ 61% 75540/123809] //system/security/ondevice-signing:odsign clang-tidy CertUtils.cpp
+[ 61% 75541/123809] //system/security/ondevice-signing:odsign clang++ KeystoreKey.cpp
+[ 61% 75542/123809] //art/oatdump:oatdump clang++ oatdump.cc [apex31]
+[ 61% 75543/123809] //art/oatdump:oatdump clang++ oatdump.cc [linux_glibc]
+[ 61% 75544/123809] //system/security/ondevice-signing:odsign clang++ VerityUtils.cpp
+[ 61% 75545/123809] //system/security/ondevice-signing:odsign clang++ KeystoreHmacKey.cpp
+[ 61% 75546/123809] //system/security/ondevice-signing:odsign clang-tidy odsign_main.cpp
+/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/system/security/ondevice-signing/proto/lib_odsign_proto/android_arm64_armv8-a_cortex-a53_static_cfi/gen/proto/system/security/ondevice-signing/proto/odsign_info.pb.h:91:3: warning: single-argument constructors must be marked explicit to avoid unintentional implicit conversions [google-explicit-constructor]
+  OdsignInfo_FileHashesEntry_DoNotUse(::PROTOBUF_NAMESPACE_ID::Arena* arena);
+  ^
+  explicit 
+/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/system/security/ondevice-signing/proto/lib_odsign_proto/android_arm64_armv8-a_cortex-a53_static_cfi/gen/proto/system/security/ondevice-signing/proto/odsign_info.pb.h:125:22: warning: operator=() does not handle self-assignment properly [cert-oop54-cpp]
+  inline OdsignInfo& operator=(const OdsignInfo& from) {
+                     ^
+[ 61% 75547/123809] AIDL cpp system/netd/server/binder/com/android/internal/net/IOemNetd.aidl
+[ 61% 75548/123809] AIDL cpp system/netd/server/binder/com/android/internal/net/IOemNetdUnsolicitedEventListener.aidl
+[ 61% 75549/123809] //system/netd/server:netd clang++ DummyNetwork.cpp
+[ 61% 75550/123809] //system/security/ondevice-signing:odsign clang-tidy KeystoreKey.cpp
+[ 61% 75551/123809] //system/netd/server:netd clang++ EventReporter.cpp
+[ 61% 75552/123809] //system/security/ondevice-signing:odsign clang-tidy VerityUtils.cpp
+[ 61% 75553/123809] //system/netd/server:netd clang++ FwmarkServer.cpp
+[ 61% 75554/123809] //system/security/ondevice-signing:odsign clang-tidy KeystoreHmacKey.cpp
+[ 61% 75555/123809] //system/netd/server:netd clang-tidy DummyNetwork.cpp
+[ 61% 75556/123809] //system/netd/server:netd clang++ MDnsSdListener.cpp
+[ 61% 75557/123809] //system/netd/server:netd clang++ LocalNetwork.cpp
+[ 61% 75558/123809] //system/netd/server:netd clang-tidy EventReporter.cpp
+[ 61% 75559/123809] //system/netd/server:netd clang++ NetdCommand.cpp
+[ 61% 75560/123809] //system/netd/server:netd clang-tidy NetdCommand.cpp
+[ 61% 75561/123809] //system/netd/server:netd clang++ NetdHwService.cpp
+[ 61% 75562/123809] //system/netd/server:netd clang-tidy LocalNetwork.cpp
+[ 61% 75563/123809] //system/netd/server:netd clang-tidy FwmarkServer.cpp
+[ 61% 75564/123809] //system/netd/server:netd clang-tidy MDnsSdListener.cpp
+[ 61% 75565/123809] //system/netd/server:netd clang++ NetlinkHandler.cpp
+[ 61% 75566/123809] //system/netd/server:netd clang++ Network.cpp
+[ 61% 75567/123809] //system/netd/server:netd clang++ NetdNativeService.cpp
+[ 61% 75568/123809] //system/netd/server:netd clang-tidy NetdHwService.cpp
+[ 61% 75569/123809] //system/netd/server:netd clang++ NetworkController.cpp
+[ 61% 75570/123809] //system/netd/server:netd clang-tidy NetlinkHandler.cpp
+[ 61% 75571/123809] //system/netd/server:netd clang++ OemNetdListener.cpp
+[ 61% 75572/123809] //system/netd/server:netd clang-tidy Network.cpp
+[ 61% 75573/123809] //system/netd/server:netd clang++ PhysicalNetwork.cpp
+[ 61% 75574/123809] //system/netd/server:netd clang-tidy OemNetdListener.cpp
+[ 61% 75575/123809] //system/netd/server:netd clang++ PppController.cpp
+[ 61% 75576/123809] //system/netd/server:netd clang-tidy PppController.cpp
