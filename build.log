@@ -1,286 +1,4 @@
-faces/power/aidl/aidl_api/android.hardware.power/2
-[ 54% 67348/123809] create out/soong/.intermediates/hardware/interfaces/power/aidl/android.hardware.power-V1-cpp-source/gen/timestamp
-[ 54% 67349/123809] AIDL cpp hardware/interfaces/power/aidl/aidl_api/android.hardware.power/1/android/hardware/power/Boost.aidl
-[ 54% 67350/123809] AIDL cpp hardware/interfaces/power/aidl/aidl_api/android.hardware.power/1/android/hardware/power/IPower.aidl
-[ 54% 67351/123809] AIDL cpp hardware/interfaces/power/aidl/aidl_api/android.hardware.power/1/android/hardware/power/Mode.aidl
-[ 54% 67352/123809] rm -rf "out/soong/.intermediates/hardware/interfaces/power/stats/aidl/android.hardware.power.stats-api/dump" && mkdir -p "out/soong/.intermediates/hardware/interfaces/power/stats/aidl/android.hardware.power.stats-api/dump" && out/soong/host/linux-x86/bin/aidl --dumpapi --structured -Ihardware/interfaces/power/stats/aidl -Ihardware/interfaces/power/stats/aidl --stability vintf --out out/soong/.intermediates/hardware/interfaces/power/stats/aidl/android.hardware.power.stats-api/dump hardware/interfaces/power/stats/aidl/android/hardware/power/stats/Channel.aidl hardware/interfaces/power/stats/aidl/android/hardware/power/stats/EnergyConsumer.aidl hardware/interfaces/power/stats/aidl/android/hardware/power/stats/EnergyConsumerAttribution.aidl hardware/interfaces/power/stats/aidl/android/hardware/power/stats/EnergyConsumerResult.aidl hardware/interfaces/power/stats/aidl/android/hardware/power/stats/EnergyConsumerType.aidl hardware/interfaces/power/stats/aidl/android/hardware/power/stats/EnergyMeasurement.aidl hardware/interfaces/power/stats/aidl/android/hardware/power/stats/IPowerStats.aidl hardware/interfaces/power/stats/aidl/android/hardware/power/stats/PowerEntity.aidl hardware/interfaces/power/stats/aidl/android/hardware/power/stats/State.aidl hardware/interfaces/power/stats/aidl/android/hardware/power/stats/StateResidency.aidl hardware/interfaces/power/stats/aidl/android/hardware/power/stats/StateResidencyResult.aidl && (cd out/soong/.intermediates/hardware/interfaces/power/stats/aidl/android.hardware.power.stats-api/dump && find ./ -name "*.aidl" -print0 | LC_ALL=C sort -z | xargs -0 sha1sum && echo 1) | sha1sum | cut -d " " -f 1 > out/soong/.intermediates/hardware/interfaces/power/stats/aidl/android.hardware.power.stats-api/dump/.hash 
-[ 54% 67353/123809] create out/soong/.intermediates/hardware/interfaces/power/aidl/android.hardware.power-V1-java-source/gen/timestamp
-[ 54% 67354/123809] AIDL Java hardware/interfaces/power/aidl/aidl_api/android.hardware.power/1/android/hardware/power/Boost.aidl
-[ 54% 67355/123809] create out/soong/.intermediates/hardware/interfaces/power/aidl/android.hardware.power-V2-cpp-source/gen/timestamp
-[ 54% 67356/123809] AIDL Java hardware/interfaces/power/aidl/aidl_api/android.hardware.power/1/android/hardware/power/Mode.aidl
-[ 54% 67357/123809] AIDL Java hardware/interfaces/power/aidl/aidl_api/android.hardware.power/1/android/hardware/power/IPower.aidl
-[ 54% 67358/123809] AIDL cpp hardware/interfaces/power/aidl/aidl_api/android.hardware.power/2/android/hardware/power/Boost.aidl
-[ 54% 67359/123809] AIDL cpp hardware/interfaces/power/aidl/aidl_api/android.hardware.power/2/android/hardware/power/IPower.aidl
-[ 54% 67360/123809] AIDL cpp hardware/interfaces/power/aidl/aidl_api/android.hardware.power/2/android/hardware/power/IPowerHintSession.aidl
-[ 54% 67361/123809] AIDL cpp hardware/interfaces/power/aidl/aidl_api/android.hardware.power/2/android/hardware/power/Mode.aidl
-[ 54% 67362/123809] AIDL cpp hardware/interfaces/power/aidl/aidl_api/android.hardware.power/2/android/hardware/power/WorkDuration.aidl
-[ 54% 67363/123809] AIDL CHECK API: out/soong/.intermediates/hardware/interfaces/power/stats/aidl/android.hardware.power.stats-api/dump against hardware/interfaces/power/stats/aidl/aidl_api/android.hardware.power.stats/current
-[ 54% 67364/123809] AIDL CHECK API: hardware/interfaces/power/stats/aidl/aidl_api/android.hardware.power.stats/current against hardware/interfaces/power/stats/aidl/aidl_api/android.hardware.power.stats/1
-[ 54% 67365/123809] create out/soong/.intermediates/hardware/interfaces/power/stats/aidl/android.hardware.power.stats-V1-cpp-source/gen/timestamp
-[ 54% 67366/123809] rm -rf "out/soong/.intermediates/hardware/interfaces/rebootescrow/aidl/android.hardware.rebootescrow-api/dump" && mkdir -p "out/soong/.intermediates/hardware/interfaces/rebootescrow/aidl/android.hardware.rebootescrow-api/dump" && out/soong/host/linux-x86/bin/aidl --dumpapi --structured -Ihardware/interfaces/rebootescrow/aidl -Ihardware/interfaces/rebootescrow/aidl --stability vintf --out out/soong/.intermediates/hardware/interfaces/rebootescrow/aidl/android.hardware.rebootescrow-api/dump hardware/interfaces/rebootescrow/aidl/android/hardware/rebootescrow/IRebootEscrow.aidl && (cd out/soong/.intermediates/hardware/interfaces/rebootescrow/aidl/android.hardware.rebootescrow-api/dump && find ./ -name "*.aidl" -print0 | LC_ALL=C sort -z | xargs -0 sha1sum && echo 1) | sha1sum | cut -d " " -f 1 > out/soong/.intermediates/hardware/interfaces/rebootescrow/aidl/android.hardware.rebootescrow-api/dump/.hash 
-[ 54% 67367/123809] AIDL cpp hardware/interfaces/power/stats/aidl/aidl_api/android.hardware.power.stats/1/android/hardware/power/stats/Channel.aidl
-[ 54% 67368/123809] AIDL cpp hardware/interfaces/power/stats/aidl/aidl_api/android.hardware.power.stats/1/android/hardware/power/stats/EnergyConsumer.aidl
-[ 54% 67369/123809] AIDL cpp hardware/interfaces/power/stats/aidl/aidl_api/android.hardware.power.stats/1/android/hardware/power/stats/EnergyConsumerAttribution.aidl
-[ 54% 67370/123809] AIDL cpp hardware/interfaces/power/stats/aidl/aidl_api/android.hardware.power.stats/1/android/hardware/power/stats/EnergyConsumerResult.aidl
-[ 54% 67371/123809] AIDL cpp hardware/interfaces/power/stats/aidl/aidl_api/android.hardware.power.stats/1/android/hardware/power/stats/EnergyConsumerType.aidl
-[ 54% 67372/123809] AIDL cpp hardware/interfaces/power/stats/aidl/aidl_api/android.hardware.power.stats/1/android/hardware/power/stats/EnergyMeasurement.aidl
-[ 54% 67373/123809] AIDL cpp hardware/interfaces/power/stats/aidl/aidl_api/android.hardware.power.stats/1/android/hardware/power/stats/IPowerStats.aidl
-[ 54% 67374/123809] AIDL cpp hardware/interfaces/power/stats/aidl/aidl_api/android.hardware.power.stats/1/android/hardware/power/stats/PowerEntity.aidl
-[ 54% 67375/123809] AIDL cpp hardware/interfaces/power/stats/aidl/aidl_api/android.hardware.power.stats/1/android/hardware/power/stats/State.aidl
-[ 54% 67376/123809] AIDL cpp hardware/interfaces/power/stats/aidl/aidl_api/android.hardware.power.stats/1/android/hardware/power/stats/StateResidency.aidl
-[ 54% 67377/123809] AIDL cpp hardware/interfaces/power/stats/aidl/aidl_api/android.hardware.power.stats/1/android/hardware/power/stats/StateResidencyResult.aidl
-[ 54% 67378/123809] create out/soong/.intermediates/hardware/interfaces/power/stats/aidl/android.hardware.power.stats-V1-java-source/gen/timestamp
-[ 54% 67379/123809] AIDL Java hardware/interfaces/power/stats/aidl/aidl_api/android.hardware.power.stats/1/android/hardware/power/stats/Channel.aidl
-[ 54% 67380/123809] create out/soong/.intermediates/hardware/interfaces/power/stats/aidl/android.hardware.power.stats-V1-ndk_platform-source/gen/timestamp
-[ 54% 67381/123809] AIDL Java hardware/interfaces/power/stats/aidl/aidl_api/android.hardware.power.stats/1/android/hardware/power/stats/EnergyConsumer.aidl
-[ 54% 67382/123809] AIDL Java hardware/interfaces/power/stats/aidl/aidl_api/android.hardware.power.stats/1/android/hardware/power/stats/EnergyConsumerAttribution.aidl
-[ 54% 67383/123809] AIDL Java hardware/interfaces/power/stats/aidl/aidl_api/android.hardware.power.stats/1/android/hardware/power/stats/EnergyConsumerResult.aidl
-[ 54% 67384/123809] AIDL Java hardware/interfaces/power/stats/aidl/aidl_api/android.hardware.power.stats/1/android/hardware/power/stats/EnergyConsumerType.aidl
-[ 54% 67385/123809] AIDL Java hardware/interfaces/power/stats/aidl/aidl_api/android.hardware.power.stats/1/android/hardware/power/stats/EnergyMeasurement.aidl
-[ 54% 67386/123809] AIDL Java hardware/interfaces/power/stats/aidl/aidl_api/android.hardware.power.stats/1/android/hardware/power/stats/IPowerStats.aidl
-[ 54% 67387/123809] AIDL Java hardware/interfaces/power/stats/aidl/aidl_api/android.hardware.power.stats/1/android/hardware/power/stats/PowerEntity.aidl
-[ 54% 67388/123809] AIDL Java hardware/interfaces/power/stats/aidl/aidl_api/android.hardware.power.stats/1/android/hardware/power/stats/StateResidency.aidl
-[ 54% 67389/123809] AIDL Java hardware/interfaces/power/stats/aidl/aidl_api/android.hardware.power.stats/1/android/hardware/power/stats/State.aidl
-[ 54% 67390/123809] AIDL Java hardware/interfaces/power/stats/aidl/aidl_api/android.hardware.power.stats/1/android/hardware/power/stats/StateResidencyResult.aidl
-[ 54% 67391/123809] AIDL ndk hardware/interfaces/power/stats/aidl/aidl_api/android.hardware.power.stats/1/android/hardware/power/stats/Channel.aidl
-[ 54% 67392/123809] AIDL ndk hardware/interfaces/power/stats/aidl/aidl_api/android.hardware.power.stats/1/android/hardware/power/stats/EnergyConsumer.aidl
-[ 54% 67393/123809] AIDL ndk hardware/interfaces/power/stats/aidl/aidl_api/android.hardware.power.stats/1/android/hardware/power/stats/EnergyConsumerAttribution.aidl
-[ 54% 67394/123809] AIDL ndk hardware/interfaces/power/stats/aidl/aidl_api/android.hardware.power.stats/1/android/hardware/power/stats/EnergyConsumerResult.aidl
-[ 54% 67395/123809] AIDL ndk hardware/interfaces/power/stats/aidl/aidl_api/android.hardware.power.stats/1/android/hardware/power/stats/EnergyConsumerType.aidl
-[ 54% 67396/123809] AIDL ndk hardware/interfaces/power/stats/aidl/aidl_api/android.hardware.power.stats/1/android/hardware/power/stats/EnergyMeasurement.aidl
-[ 54% 67397/123809] AIDL ndk hardware/interfaces/power/stats/aidl/aidl_api/android.hardware.power.stats/1/android/hardware/power/stats/IPowerStats.aidl
-[ 54% 67398/123809] AIDL ndk hardware/interfaces/power/stats/aidl/aidl_api/android.hardware.power.stats/1/android/hardware/power/stats/PowerEntity.aidl
-[ 54% 67399/123809] AIDL ndk hardware/interfaces/power/stats/aidl/aidl_api/android.hardware.power.stats/1/android/hardware/power/stats/State.aidl
-[ 54% 67400/123809] AIDL ndk hardware/interfaces/power/stats/aidl/aidl_api/android.hardware.power.stats/1/android/hardware/power/stats/StateResidency.aidl
-[ 54% 67401/123809] AIDL ndk hardware/interfaces/power/stats/aidl/aidl_api/android.hardware.power.stats/1/android/hardware/power/stats/StateResidencyResult.aidl
-[ 54% 67402/123809] AIDL CHECK API: out/soong/.intermediates/hardware/interfaces/rebootescrow/aidl/android.hardware.rebootescrow-api/dump against hardware/interfaces/rebootescrow/aidl/aidl_api/android.hardware.rebootescrow/current
-[ 54% 67403/123809] //hardware/interfaces/power/stats/aidl:android.hardware.power.stats-V1-ndk_platform clang++ android/hardware/power/stats/Channel.cpp
-[ 54% 67404/123809] //hardware/interfaces/power/stats/aidl:android.hardware.power.stats-V1-ndk_platform clang++ android/hardware/power/stats/EnergyConsumer.cpp
-[ 54% 67405/123809] //hardware/interfaces/neuralnetworks/aidl:android.hardware.neuralnetworks-V1-ndk_platform clang-tidy android/hardware/neuralnetworks/Timing.cpp [arm com.android.neuralnetworks]
-[ 54% 67406/123809] //hardware/interfaces/neuralnetworks/aidl:android.hardware.neuralnetworks-V1-ndk_platform static link android.hardware.neuralnetworks-V1-ndk_platform.a [arm com.android.neuralnetworks]
-[ 54% 67407/123809] //hardware/interfaces/power/stats/aidl:android.hardware.power.stats-V1-ndk_platform clang++ android/hardware/power/stats/EnergyConsumerAttribution.cpp
-[ 54% 67408/123809] //hardware/interfaces/power/stats/aidl:android.hardware.power.stats-V1-ndk_platform clang-tidy android/hardware/power/stats/EnergyConsumer.cpp
-[ 54% 67409/123809] //hardware/interfaces/power/stats/aidl:android.hardware.power.stats-V1-ndk_platform clang++ android/hardware/power/stats/EnergyConsumerResult.cpp
-[ 54% 67410/123809] //hardware/interfaces/power/stats/aidl:android.hardware.power.stats-V1-ndk_platform clang-tidy android/hardware/power/stats/Channel.cpp
-[ 54% 67411/123809] //hardware/interfaces/power/stats/aidl:android.hardware.power.stats-V1-ndk_platform clang++ android/hardware/power/stats/EnergyConsumerType.cpp
-[ 54% 67412/123809] //hardware/interfaces/power/stats/aidl:android.hardware.power.stats-V1-ndk_platform clang-tidy android/hardware/power/stats/EnergyConsumerType.cpp
-[ 54% 67413/123809] //hardware/interfaces/power/stats/aidl:android.hardware.power.stats-V1-ndk_platform clang++ android/hardware/power/stats/EnergyMeasurement.cpp
-[ 54% 67414/123809] //hardware/interfaces/power/stats/aidl:android.hardware.power.stats-V1-ndk_platform clang-tidy android/hardware/power/stats/EnergyConsumerResult.cpp
-[ 54% 67415/123809] //hardware/interfaces/power/stats/aidl:android.hardware.power.stats-V1-ndk_platform clang-tidy android/hardware/power/stats/EnergyConsumerAttribution.cpp
-[ 54% 67416/123809] //hardware/interfaces/power/stats/aidl:android.hardware.power.stats-V1-ndk_platform clang++ android/hardware/power/stats/PowerEntity.cpp
-[ 54% 67417/123809] //hardware/interfaces/power/stats/aidl:android.hardware.power.stats-V1-ndk_platform clang-tidy android/hardware/power/stats/EnergyMeasurement.cpp
-[ 54% 67418/123809] //hardware/interfaces/power/stats/aidl:android.hardware.power.stats-V1-ndk_platform clang++ android/hardware/power/stats/State.cpp
-[ 54% 67419/123809] //hardware/interfaces/power/stats/aidl:android.hardware.power.stats-V1-ndk_platform clang++ android/hardware/power/stats/IPowerStats.cpp
-[ 54% 67420/123809] //hardware/interfaces/power/stats/aidl:android.hardware.power.stats-V1-ndk_platform clang-tidy android/hardware/power/stats/State.cpp
-[ 54% 67421/123809] //hardware/interfaces/power/stats/aidl:android.hardware.power.stats-V1-ndk_platform clang++ android/hardware/power/stats/StateResidency.cpp
-[ 54% 67422/123809] //hardware/interfaces/power/stats/aidl:android.hardware.power.stats-V1-ndk_platform clang-tidy android/hardware/power/stats/PowerEntity.cpp
-[ 54% 67423/123809] //hardware/interfaces/power/stats/aidl:android.hardware.power.stats-V1-ndk_platform clang++ android/hardware/power/stats/StateResidencyResult.cpp
-[ 54% 67424/123809] //hardware/interfaces/power/stats/aidl:android.hardware.power.stats-V1-ndk_platform clang-tidy android/hardware/power/stats/IPowerStats.cpp
-[ 54% 67425/123809] //hardware/interfaces/power/stats/aidl:android.hardware.power.stats-V1-ndk_platform clang-tidy android/hardware/power/stats/StateResidency.cpp
-[ 54% 67426/123809] //hardware/interfaces/power/stats/aidl:android.hardware.power.stats-V1-ndk_platform clang++ android/hardware/power/stats/Channel.cpp [arm]
-[ 54% 67427/123809] //hardware/interfaces/power/stats/aidl:android.hardware.power.stats-V1-ndk_platform clang++ android/hardware/power/stats/EnergyConsumer.cpp [arm]
-[ 54% 67428/123809] //hardware/interfaces/power/stats/aidl:android.hardware.power.stats-V1-ndk_platform clang-tidy android/hardware/power/stats/StateResidencyResult.cpp
-[ 54% 67429/123809] //hardware/interfaces/power/stats/aidl:android.hardware.power.stats-V1-ndk_platform clang++ android/hardware/power/stats/EnergyConsumerAttribution.cpp [arm]
-[ 54% 67430/123809] //hardware/interfaces/power/stats/aidl:android.hardware.power.stats-V1-ndk_platform clang-tidy android/hardware/power/stats/Channel.cpp [arm]
-[ 54% 67431/123809] //hardware/interfaces/power/stats/aidl:android.hardware.power.stats-V1-ndk_platform clang++ android/hardware/power/stats/EnergyConsumerResult.cpp [arm]
-[ 54% 67432/123809] //hardware/interfaces/power/stats/aidl:android.hardware.power.stats-V1-ndk_platform clang-tidy android/hardware/power/stats/EnergyConsumer.cpp [arm]
-[ 54% 67433/123809] //hardware/interfaces/power/stats/aidl:android.hardware.power.stats-V1-ndk_platform clang++ android/hardware/power/stats/EnergyConsumerType.cpp [arm]
-[ 54% 67434/123809] //hardware/interfaces/power/stats/aidl:android.hardware.power.stats-V1-ndk_platform clang-tidy android/hardware/power/stats/EnergyConsumerType.cpp [arm]
-[ 54% 67435/123809] //hardware/interfaces/power/stats/aidl:android.hardware.power.stats-V1-ndk_platform clang++ android/hardware/power/stats/EnergyMeasurement.cpp [arm]
-[ 54% 67436/123809] //hardware/interfaces/power/stats/aidl:android.hardware.power.stats-V1-ndk_platform clang-tidy android/hardware/power/stats/EnergyConsumerAttribution.cpp [arm]
-[ 54% 67437/123809] //hardware/interfaces/power/stats/aidl:android.hardware.power.stats-V1-ndk_platform clang++ android/hardware/power/stats/IPowerStats.cpp [arm]
-[ 54% 67438/123809] //hardware/interfaces/power/stats/aidl:android.hardware.power.stats-V1-ndk_platform clang-tidy android/hardware/power/stats/EnergyConsumerResult.cpp [arm]
-[ 54% 67439/123809] //hardware/interfaces/power/stats/aidl:android.hardware.power.stats-V1-ndk_platform clang++ android/hardware/power/stats/PowerEntity.cpp [arm]
-[ 54% 67440/123809] //hardware/interfaces/power/stats/aidl:android.hardware.power.stats-V1-ndk_platform clang-tidy android/hardware/power/stats/EnergyMeasurement.cpp [arm]
-[ 54% 67441/123809] //hardware/interfaces/power/stats/aidl:android.hardware.power.stats-V1-ndk_platform clang++ android/hardware/power/stats/State.cpp [arm]
-[ 54% 67442/123809] //hardware/interfaces/power/stats/aidl:android.hardware.power.stats-V1-ndk_platform clang-tidy android/hardware/power/stats/IPowerStats.cpp [arm]
-[ 54% 67443/123809] //hardware/interfaces/power/stats/aidl:android.hardware.power.stats-V1-ndk_platform clang++ android/hardware/power/stats/StateResidency.cpp [arm]
-[ 54% 67444/123809] //hardware/interfaces/power/stats/aidl:android.hardware.power.stats-V1-ndk_platform clang-tidy android/hardware/power/stats/PowerEntity.cpp [arm]
-[ 54% 67445/123809] //hardware/interfaces/power/stats/aidl:android.hardware.power.stats-V1-ndk_platform clang-tidy android/hardware/power/stats/StateResidency.cpp [arm]
-[ 54% 67446/123809] AIDL CHECK API: hardware/interfaces/rebootescrow/aidl/aidl_api/android.hardware.rebootescrow/current against hardware/interfaces/rebootescrow/aidl/aidl_api/android.hardware.rebootescrow/1
-[ 54% 67447/123809] create out/soong/.intermediates/hardware/interfaces/rebootescrow/aidl/android.hardware.rebootescrow-V1-java-source/gen/timestamp
-[ 54% 67448/123809] AIDL Java hardware/interfaces/rebootescrow/aidl/aidl_api/android.hardware.rebootescrow/1/android/hardware/rebootescrow/IRebootEscrow.aidl
-[ 54% 67449/123809] //hardware/interfaces/power/stats/aidl:android.hardware.power.stats-V1-ndk_platform clang-tidy android/hardware/power/stats/State.cpp [arm]
-[ 54% 67450/123809] rm -rf "out/soong/.intermediates/hardware/interfaces/security/keymint/aidl/android.hardware.security.keymint-api/dump" && mkdir -p "out/soong/.intermediates/hardware/interfaces/security/keymint/aidl/android.hardware.security.keymint-api/dump" && out/soong/host/linux-x86/bin/aidl --dumpapi --structured -Ihardware/interfaces/security/keymint/aidl -Ihardware/interfaces/security/secureclock/aidl -Ihardware/interfaces/security/keymint/aidl --stability vintf --out out/soong/.intermediates/hardware/interfaces/security/keymint/aidl/android.hardware.security.keymint-api/dump hardware/interfaces/security/keymint/aidl/android/hardware/security/keymint/Algorithm.aidl hardware/interfaces/security/keymint/aidl/android/hardware/security/keymint/AttestationKey.aidl hardware/interfaces/security/keymint/aidl/android/hardware/security/keymint/BeginResult.aidl hardware/interfaces/security/keymint/aidl/android/hardware/security/keymint/BlockMode.aidl hardware/interfaces/security/keymint/aidl/android/hardware/security/keymint/Certificate.aidl hardware/interfaces/security/keymint/aidl/android/hardware/security/keymint/DeviceInfo.aidl hardware/interfaces/security/keymint/aidl/android/hardware/security/keymint/Digest.aidl hardware/interfaces/security/keymint/aidl/android/hardware/security/keymint/EcCurve.aidl hardware/interfaces/security/keymint/aidl/android/hardware/security/keymint/ErrorCode.aidl hardware/interfaces/security/keymint/aidl/android/hardware/security/keymint/HardwareAuthToken.aidl hardware/interfaces/security/keymint/aidl/android/hardware/security/keymint/HardwareAuthenticatorType.aidl hardware/interfaces/security/keymint/aidl/android/hardware/security/keymint/IKeyMintDevice.aidl hardware/interfaces/security/keymint/aidl/android/hardware/security/keymint/IKeyMintOperation.aidl hardware/interfaces/security/keymint/aidl/android/hardware/security/keymint/IRemotelyProvisionedComponent.aidl hardware/interfaces/security/keymint/aidl/android/hardware/security/keymint/KeyCharacteristics.aidl hardware/interfaces/security/keymint/aidl/android/hardware/security/keymint/KeyCreationResult.aidl hardware/interfaces/security/keymint/aidl/android/hardware/security/keymint/KeyFormat.aidl hardware/interfaces/security/keymint/aidl/android/hardware/security/keymint/KeyMintHardwareInfo.aidl hardware/interfaces/security/keymint/aidl/android/hardware/security/keymint/KeyOrigin.aidl hardware/interfaces/security/keymint/aidl/android/hardware/security/keymint/KeyParameter.aidl hardware/interfaces/security/keymint/aidl/android/hardware/security/keymint/KeyParameterValue.aidl hardware/interfaces/security/keymint/aidl/android/hardware/security/keymint/KeyPurpose.aidl hardware/interfaces/security/keymint/aidl/android/hardware/security/keymint/MacedPublicKey.aidl hardware/interfaces/security/keymint/aidl/android/hardware/security/keymint/PaddingMode.aidl hardware/interfaces/security/keymint/aidl/android/hardware/security/keymint/ProtectedData.aidl hardware/interfaces/security/keymint/aidl/android/hardware/security/keymint/RpcHardwareInfo.aidl hardware/interfaces/security/keymint/aidl/android/hardware/security/keymint/SecurityLevel.aidl hardware/interfaces/security/keymint/aidl/android/hardware/security/keymint/Tag.aidl hardware/interfaces/security/keymint/aidl/android/hardware/security/keymint/TagType.aidl && (cd out/soong/.intermediates/hardware/interfaces/security/keymint/aidl/android.hardware.security.keymint-api/dump && find ./ -name "*.aidl" -print0 | LC_ALL=C sort -z | xargs -0 sha1sum && echo 1) | sha1sum | cut -d " " -f 1 > out/soong/.intermediates/hardware/interfaces/security/keymint/aidl/android.hardware.security.keymint-api/dump/.hash 
-[ 54% 67451/123809] //hardware/interfaces/power/stats/aidl:android.hardware.power.stats-V1-ndk_platform clang++ android/hardware/power/stats/StateResidencyResult.cpp [arm]
-[ 54% 67452/123809] AIDL CHECK API: hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/current against hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1
-[ 54% 67453/123809] AIDL CHECK API: out/soong/.intermediates/hardware/interfaces/security/keymint/aidl/android.hardware.security.keymint-api/dump against hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/current
-[ 54% 67454/123809] rm -rf "out/soong/.intermediates/hardware/interfaces/security/secureclock/aidl/android.hardware.security.secureclock-api/dump" && mkdir -p "out/soong/.intermediates/hardware/interfaces/security/secureclock/aidl/android.hardware.security.secureclock-api/dump" && out/soong/host/linux-x86/bin/aidl --dumpapi --structured -Ihardware/interfaces/security/secureclock/aidl -Ihardware/interfaces/security/secureclock/aidl --stability vintf --out out/soong/.intermediates/hardware/interfaces/security/secureclock/aidl/android.hardware.security.secureclock-api/dump hardware/interfaces/security/secureclock/aidl/android/hardware/security/secureclock/ISecureClock.aidl hardware/interfaces/security/secureclock/aidl/android/hardware/security/secureclock/TimeStampToken.aidl hardware/interfaces/security/secureclock/aidl/android/hardware/security/secureclock/Timestamp.aidl && (cd out/soong/.intermediates/hardware/interfaces/security/secureclock/aidl/android.hardware.security.secureclock-api/dump && find ./ -name "*.aidl" -print0 | LC_ALL=C sort -z | xargs -0 sha1sum && echo 1) | sha1sum | cut -d " " -f 1 > out/soong/.intermediates/hardware/interfaces/security/secureclock/aidl/android.hardware.security.secureclock-api/dump/.hash 
-[ 54% 67455/123809] create out/soong/.intermediates/hardware/interfaces/security/keymint/aidl/android.hardware.security.keymint-V1-cpp-source/gen/timestamp
-[ 54% 67456/123809] create out/soong/.intermediates/hardware/interfaces/security/keymint/aidl/android.hardware.security.keymint-V1-java-source/gen/timestamp
-[ 54% 67457/123809] AIDL cpp hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/Algorithm.aidl
-[ 54% 67458/123809] AIDL cpp hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/AttestationKey.aidl
-[ 54% 67459/123809] AIDL cpp hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/BeginResult.aidl
-[ 54% 67460/123809] AIDL cpp hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/BlockMode.aidl
-[ 54% 67461/123809] AIDL cpp hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/Certificate.aidl
-[ 54% 67462/123809] AIDL cpp hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/DeviceInfo.aidl
-[ 54% 67463/123809] AIDL cpp hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/Digest.aidl
-[ 54% 67464/123809] AIDL cpp hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/EcCurve.aidl
-[ 54% 67465/123809] AIDL cpp hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/ErrorCode.aidl
-[ 54% 67466/123809] AIDL cpp hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/HardwareAuthToken.aidl
-[ 54% 67467/123809] AIDL cpp hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/HardwareAuthenticatorType.aidl
-[ 54% 67468/123809] AIDL cpp hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/IKeyMintDevice.aidl
-[ 54% 67469/123809] AIDL cpp hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/IKeyMintOperation.aidl
-[ 54% 67470/123809] AIDL cpp hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/IRemotelyProvisionedComponent.aidl
-[ 54% 67471/123809] AIDL cpp hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/KeyCharacteristics.aidl
-[ 54% 67472/123809] AIDL cpp hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/KeyFormat.aidl
-[ 54% 67473/123809] AIDL cpp hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/KeyCreationResult.aidl
-[ 54% 67474/123809] AIDL cpp hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/KeyOrigin.aidl
-[ 54% 67475/123809] AIDL cpp hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/KeyMintHardwareInfo.aidl
-[ 54% 67476/123809] AIDL cpp hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/KeyParameter.aidl
-[ 54% 67477/123809] AIDL cpp hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/KeyParameterValue.aidl
-[ 54% 67478/123809] AIDL cpp hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/KeyPurpose.aidl
-[ 54% 67479/123809] AIDL cpp hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/MacedPublicKey.aidl
-[ 54% 67480/123809] AIDL cpp hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/PaddingMode.aidl
-[ 54% 67481/123809] AIDL cpp hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/ProtectedData.aidl
-[ 54% 67482/123809] AIDL cpp hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/RpcHardwareInfo.aidl
-[ 54% 67483/123809] AIDL cpp hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/SecurityLevel.aidl
-[ 54% 67484/123809] AIDL cpp hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/TagType.aidl
-[ 54% 67485/123809] AIDL cpp hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/Tag.aidl
-[ 54% 67486/123809] AIDL Java hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/Algorithm.aidl
-[ 54% 67487/123809] AIDL Java hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/AttestationKey.aidl
-[ 54% 67488/123809] AIDL Java hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/BeginResult.aidl
-[ 54% 67489/123809] AIDL Java hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/BlockMode.aidl
-[ 54% 67490/123809] AIDL Java hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/Certificate.aidl
-[ 54% 67491/123809] AIDL Java hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/DeviceInfo.aidl
-[ 54% 67492/123809] AIDL Java hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/Digest.aidl
-[ 54% 67493/123809] AIDL Java hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/EcCurve.aidl
-[ 54% 67494/123809] AIDL Java hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/ErrorCode.aidl
-[ 54% 67495/123809] AIDL Java hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/HardwareAuthToken.aidl
-[ 54% 67496/123809] AIDL Java hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/HardwareAuthenticatorType.aidl
-[ 54% 67497/123809] AIDL Java hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/IKeyMintDevice.aidl
-[ 54% 67498/123809] AIDL Java hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/IKeyMintOperation.aidl
-[ 54% 67499/123809] AIDL Java hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/KeyCharacteristics.aidl
-[ 54% 67500/123809] AIDL Java hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/IRemotelyProvisionedComponent.aidl
-[ 54% 67501/123809] AIDL Java hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/KeyCreationResult.aidl
-[ 54% 67502/123809] AIDL Java hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/KeyFormat.aidl
-[ 54% 67503/123809] AIDL Java hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/KeyOrigin.aidl
-[ 54% 67504/123809] AIDL Java hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/KeyMintHardwareInfo.aidl
-[ 54% 67505/123809] AIDL Java hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/KeyParameter.aidl
-[ 54% 67506/123809] AIDL Java hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/KeyPurpose.aidl
-[ 54% 67507/123809] AIDL Java hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/KeyParameterValue.aidl
-[ 54% 67508/123809] AIDL Java hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/MacedPublicKey.aidl
-[ 54% 67509/123809] AIDL Java hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/PaddingMode.aidl
-[ 54% 67510/123809] AIDL Java hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/ProtectedData.aidl
-[ 54% 67511/123809] AIDL Java hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/RpcHardwareInfo.aidl
-[ 54% 67512/123809] AIDL Java hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/SecurityLevel.aidl
-[ 54% 67513/123809] AIDL Java hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/Tag.aidl
-[ 54% 67514/123809] AIDL Java hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/TagType.aidl
-[ 54% 67515/123809] create out/soong/.intermediates/hardware/interfaces/security/keymint/aidl/android.hardware.security.keymint-V1-ndk_platform-source/gen/timestamp
-[ 54% 67516/123809] create out/soong/.intermediates/hardware/interfaces/security/keymint/aidl/android.hardware.security.keymint-V1-rust-source/gen/timestamp
-[ 54% 67517/123809] AIDL ndk hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/Algorithm.aidl
-[ 54% 67518/123809] AIDL ndk hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/AttestationKey.aidl
-[ 54% 67519/123809] AIDL ndk hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/BlockMode.aidl
-[ 54% 67520/123809] AIDL ndk hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/BeginResult.aidl
-[ 54% 67521/123809] AIDL ndk hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/Certificate.aidl
-[ 54% 67522/123809] AIDL ndk hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/DeviceInfo.aidl
-[ 54% 67523/123809] AIDL ndk hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/Digest.aidl
-[ 54% 67524/123809] AIDL ndk hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/EcCurve.aidl
-[ 54% 67525/123809] AIDL ndk hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/HardwareAuthToken.aidl
-[ 54% 67526/123809] AIDL ndk hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/ErrorCode.aidl
-[ 54% 67527/123809] AIDL ndk hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/HardwareAuthenticatorType.aidl
-[ 54% 67528/123809] AIDL ndk hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/IKeyMintOperation.aidl
-[ 54% 67529/123809] AIDL ndk hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/IKeyMintDevice.aidl
-[ 54% 67530/123809] AIDL ndk hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/KeyCharacteristics.aidl
-[ 54% 67531/123809] AIDL ndk hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/IRemotelyProvisionedComponent.aidl
-[ 54% 67532/123809] AIDL ndk hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/KeyCreationResult.aidl
-[ 54% 67533/123809] AIDL ndk hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/KeyFormat.aidl
-[ 54% 67534/123809] AIDL ndk hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/KeyOrigin.aidl
-[ 54% 67535/123809] AIDL ndk hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/KeyMintHardwareInfo.aidl
-[ 54% 67536/123809] AIDL ndk hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/KeyParameter.aidl
-[ 54% 67537/123809] AIDL ndk hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/KeyParameterValue.aidl
-[ 54% 67538/123809] AIDL ndk hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/KeyPurpose.aidl
-[ 54% 67539/123809] AIDL ndk hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/MacedPublicKey.aidl
-[ 54% 67540/123809] AIDL ndk hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/PaddingMode.aidl
-[ 54% 67541/123809] AIDL ndk hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/ProtectedData.aidl
-[ 54% 67542/123809] AIDL ndk hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/RpcHardwareInfo.aidl
-[ 54% 67543/123809] AIDL ndk hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/SecurityLevel.aidl
-[ 54% 67544/123809] AIDL ndk hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/Tag.aidl
-[ 54% 67545/123809] AIDL ndk hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/TagType.aidl
-[ 54% 67546/123809] AIDL Rust hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/Algorithm.aidl
-[ 54% 67547/123809] AIDL Rust hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/AttestationKey.aidl
-[ 54% 67548/123809] AIDL Rust hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/BlockMode.aidl
-[ 54% 67549/123809] AIDL Rust hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/BeginResult.aidl
-[ 54% 67550/123809] AIDL Rust hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/Certificate.aidl
-[ 54% 67551/123809] AIDL Rust hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/DeviceInfo.aidl
-[ 54% 67552/123809] AIDL Rust hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/Digest.aidl
-[ 54% 67553/123809] AIDL Rust hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/EcCurve.aidl
-[ 54% 67554/123809] AIDL Rust hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/HardwareAuthToken.aidl
-[ 54% 67555/123809] AIDL Rust hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/ErrorCode.aidl
-[ 54% 67556/123809] AIDL Rust hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/HardwareAuthenticatorType.aidl
-[ 54% 67557/123809] AIDL Rust hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/IKeyMintOperation.aidl
-[ 54% 67558/123809] AIDL Rust hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/IRemotelyProvisionedComponent.aidl
-[ 54% 67559/123809] AIDL Rust hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/IKeyMintDevice.aidl
-[ 54% 67560/123809] AIDL Rust hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/KeyCharacteristics.aidl
-[ 54% 67561/123809] AIDL Rust hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/KeyCreationResult.aidl
-[ 54% 67562/123809] AIDL Rust hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/KeyFormat.aidl
-[ 54% 67563/123809] AIDL Rust hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/KeyMintHardwareInfo.aidl
-[ 54% 67564/123809] AIDL Rust hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/KeyOrigin.aidl
-[ 54% 67565/123809] AIDL Rust hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/KeyParameter.aidl
-[ 54% 67566/123809] AIDL Rust hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/KeyParameterValue.aidl
-[ 54% 67567/123809] AIDL Rust hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/KeyPurpose.aidl
-[ 54% 67568/123809] AIDL Rust hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/MacedPublicKey.aidl
-[ 54% 67569/123809] AIDL Rust hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/ProtectedData.aidl
-[ 54% 67570/123809] AIDL Rust hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/PaddingMode.aidl
-[ 54% 67571/123809] AIDL Rust hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/SecurityLevel.aidl
-[ 54% 67572/123809] AIDL Rust hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/RpcHardwareInfo.aidl
-[ 54% 67573/123809] AIDL Rust hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/Tag.aidl
-[ 54% 67574/123809] AIDL Rust hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/TagType.aidl
-[ 54% 67575/123809] AIDL CHECK API: out/soong/.intermediates/hardware/interfaces/security/secureclock/aidl/android.hardware.security.secureclock-api/dump against hardware/interfaces/security/secureclock/aidl/aidl_api/android.hardware.security.secureclock/current
-[ 54% 67576/123809] AIDL CHECK API: hardware/interfaces/security/secureclock/aidl/aidl_api/android.hardware.security.secureclock/current against hardware/interfaces/security/secureclock/aidl/aidl_api/android.hardware.security.secureclock/1
-[ 54% 67577/123809] create out/soong/.intermediates/hardware/interfaces/security/secureclock/aidl/android.hardware.security.secureclock-V1-cpp-source/gen/timestamp
-[ 54% 67578/123809] AIDL cpp hardware/interfaces/security/secureclock/aidl/aidl_api/android.hardware.security.secureclock/1/android/hardware/security/secureclock/ISecureClock.aidl
-[ 54% 67579/123809] AIDL cpp hardware/interfaces/security/secureclock/aidl/aidl_api/android.hardware.security.secureclock/1/android/hardware/security/secureclock/TimeStampToken.aidl
-[ 54% 67580/123809] AIDL cpp hardware/interfaces/security/secureclock/aidl/aidl_api/android.hardware.security.secureclock/1/android/hardware/security/secureclock/Timestamp.aidl
-[ 54% 67581/123809] create out/soong/.intermediates/hardware/interfaces/security/secureclock/aidl/android.hardware.security.secureclock-V1-java-source/gen/timestamp
-[ 54% 67582/123809] AIDL Java hardware/interfaces/security/secureclock/aidl/aidl_api/android.hardware.security.secureclock/1/android/hardware/security/secureclock/ISecureClock.aidl
-[ 54% 67583/123809] AIDL Java hardware/interfaces/security/secureclock/aidl/aidl_api/android.hardware.security.secureclock/1/android/hardware/security/secureclock/TimeStampToken.aidl
-[ 54% 67584/123809] AIDL Java hardware/interfaces/security/secureclock/aidl/aidl_api/android.hardware.security.secureclock/1/android/hardware/security/secureclock/Timestamp.aidl
-[ 54% 67585/123809] create out/soong/.intermediates/hardware/interfaces/security/secureclock/aidl/android.hardware.security.secureclock-V1-ndk_platform-source/gen/timestamp
-[ 54% 67586/123809] AIDL ndk hardware/interfaces/security/secureclock/aidl/aidl_api/android.hardware.security.secureclock/1/android/hardware/security/secureclock/ISecureClock.aidl
-[ 54% 67587/123809] AIDL ndk hardware/interfaces/security/secureclock/aidl/aidl_api/android.hardware.security.secureclock/1/android/hardware/security/secureclock/TimeStampToken.aidl
-[ 54% 67588/123809] AIDL ndk hardware/interfaces/security/secureclock/aidl/aidl_api/android.hardware.security.secureclock/1/android/hardware/security/secureclock/Timestamp.aidl
-[ 54% 67589/123809] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk_platform clang++ android/hardware/security/keymint/Algorithm.cpp
-[ 54% 67590/123809] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk_platform clang-tidy android/hardware/security/keymint/Algorithm.cpp
-[ 54% 67591/123809] system/tools/aidl/build/aidl_rust_glue.py out/soong/.intermediates/hardware/interfaces/security/keymint/aidl/android.hardware.security.keymint-V1-rust/android_arm64_armv8-a_cortex-a53_source/android_hardware_security_keymint_V1.rs out/soong/.intermediates/hardware/interfaces/security/keymint/aidl/android.hardware.security.keymint-V1-rust-source/gen out/soong/.intermediates/hardware/interfaces/security/keymint/aidl/android.hardware.security.keymint-V1-rust-source/gen/android/hardware/security/keymint/Algorithm.rs out/soong/.intermediates/hardware/interfaces/security/keymint/aidl/android.hardware.security.keymint-V1-rust-source/gen/android/hardware/security/keymint/AttestationKey.rs out/soong/.intermediates/hardware/interfaces/security/keymint/aidl/android.hardware.security.keymint-V1-rust-source/gen/android/hardware/security/keymint/BeginResult.rs out/soong/.intermediates/hardware/interfaces/security/keymint/aidl/android.hardware.security.keymint-V1-rust-source/gen/android/hardware/security/keymint/BlockMode.rs out/soong/.intermediates/hardware/interfaces/security/keymint/aidl/android.hardware.security.keymint-V1-rust-source/gen/android/hardware/security/keymint/Certificate.rs out/soong/.intermediates/hardware/interfaces/security/keymint/aidl/android.hardware.security.keymint-V1-rust-source/gen/android/hardware/security/keymint/DeviceInfo.rs out/soong/.intermediates/hardware/interfaces/security/keymint/aidl/android.hardware.security.keymint-V1-rust-source/gen/android/hardware/security/keymint/Digest.rs out/soong/.intermediates/hardware/interfaces/security/keymint/aidl/android.hardware.security.keymint-V1-rust-source/gen/android/hardware/security/keymint/EcCurve.rs out/soong/.intermediates/hardware/interfaces/security/keymint/aidl/android.hardware.security.keymint-V1-rust-source/gen/android/hardware/security/keymint/ErrorCode.rs out/soong/.intermediates/hardware/interfaces/security/keymint/aidl/android.hardware.security.keymint-V1-rust-source/gen/android/hardware/security/keymint/HardwareAuthToken.rs out/soong/.intermediates/hardware/interfaces/security/keymint/aidl/android.hardware.security.keymint-V1-rust-source/gen/android/hardware/security/keymint/HardwareAuthenticatorType.rs out/soong/.intermediates/hardware/interfaces/security/keymint/aidl/android.hardware.security.keymint-V1-rust-source/gen/android/hardware/security/keymint/IKeyMintDevice.rs out/soong/.intermediates/hardware/interfaces/security/keymint/aidl/android.hardware.security.keymint-V1-rust-source/gen/android/hardware/security/keymint/IKeyMintOperation.rs out/soong/.intermediates/hardware/interfaces/security/keymint/aidl/android.hardware.security.keymint-V1-rust-source/gen/android/hardware/security/keymint/IRemotelyProvisionedComponent.rs out/soong/.intermediates/hardware/interfaces/security/keymint/aidl/android.hardware.security.keymint-V1-rust-source/gen/android/hardware/security/keymint/KeyCharacteristics.rs out/soong/.intermediates/hardware/interfaces/security/keymint/aidl/android.hardware.security.keymint-V1-rust-source/gen/android/hardware/security/keymint/KeyCreationResult.rs out/soong/.intermediates/hardware/interfaces/security/keymint/aidl/android.hardware.security.keymint-V1-rust-source/gen/android/hardware/security/keymint/KeyFormat.rs out/soong/.intermediates/hardware/interfaces/security/keymint/aidl/android.hardware.security.keymint-V1-rust-source/gen/android/hardware/security/keymint/KeyMintHardwareInfo.rs out/soong/.intermediates/hardware/interfaces/security/keymint/aidl/android.hardware.security.keymint-V1-rust-source/gen/android/hardware/security/keymint/KeyOrigin.rs out/soong/.intermediates/hardware/interfaces/security/keymint/aidl/android.hardware.security.keymint-V1-rust-source/gen/android/hardware/security/keymint/KeyParameter.rs out/soong/.intermediates/hardware/interfaces/security/keymint/aidl/android.hardware.security.keymint-V1-rust-source/gen/android/hardware/security/keymint/KeyParameterValue.rs out/soong/.intermediates/hardware/interfaces/security/keymint/aidl/android.hardware.security.keymint-V1-rust-source/gen/android/hardware/security/keymint/KeyPurpose.rs out/soong/.intermediates/hardware/interfaces/security/keymint/aidl/android.hardware.security.keymint-V1-rust-source/gen/android/hardware/security/keymint/MacedPublicKey.rs out/soong/.intermediates/hardware/interfaces/security/keymint/aidl/android.hardware.security.keymint-V1-rust-source/gen/android/hardware/security/keymint/PaddingMode.rs out/soong/.intermediates/hardware/interfaces/security/keymint/aidl/android.hardware.security.keymint-V1-rust-source/gen/android/hardware/security/keymint/ProtectedData.rs out/soong/.intermediates/hardware/interfaces/security/keymint/aidl/android.hardware.security.keymint-V1-rust-source/gen/android/hardware/security/keymint/RpcHardwareInfo.rs out/soong/.intermediates/hardware/interfaces/security/keymint/aidl/android.hardware.security.keymint-V1-rust-source/gen/android/hardware/security/keymint/SecurityLevel.rs out/soong/.intermediates/hardware/interfaces/security/keymint/aidl/android.hardware.security.keymint-V1-rust-source/gen/android/hardware/security/keymint/Tag.rs out/soong/.intermediates/hardware/interfaces/security/keymint/aidl/android.hardware.security.keymint-V1-rust-source/gen/android/hardware/security/keymint/TagType.rs -Iandroid_hardware_security_secureclock
-[ 54% 67592/123809] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk_platform clang++ android/hardware/security/keymint/AttestationKey.cpp
-[ 54% 67593/123809] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk_platform clang++ android/hardware/security/keymint/BeginResult.cpp
-[ 54% 67594/123809] //hardware/interfaces/power/stats/aidl:android.hardware.power.stats-V1-ndk_platform clang-tidy android/hardware/power/stats/StateResidencyResult.cpp [arm]
-[ 54% 67595/123809] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk_platform clang++ android/hardware/security/keymint/BlockMode.cpp
-[ 54% 67596/123809] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk_platform clang-tidy android/hardware/security/keymint/BlockMode.cpp
-[ 54% 67597/123809] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk_platform clang++ android/hardware/security/keymint/Certificate.cpp
-[ 54% 67598/123809] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk_platform clang-tidy android/hardware/security/keymint/AttestationKey.cpp
-[ 54% 67599/123809] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk_platform clang-tidy android/hardware/security/keymint/Certificate.cpp
-[ 54% 67600/123809] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk_platform clang++ android/hardware/security/keymint/Digest.cpp
-[ 54% 67601/123809] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk_platform clang-tidy android/hardware/security/keymint/Digest.cpp
-[ 54% 67602/123809] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk_platform clang++ android/hardware/security/keymint/EcCurve.cpp
-[ 54% 67603/123809] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk_platform clang-tidy android/hardware/security/keymint/EcCurve.cpp
-[ 54% 67604/123809] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk_platform clang++ android/hardware/security/keymint/ErrorCode.cpp
-[ 54% 67605/123809] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk_platform clang-tidy android/hardware/security/keymint/ErrorCode.cpp
-[ 54% 67606/123809] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk_platform clang++ android/hardware/security/keymint/DeviceInfo.cpp
-[ 54% 67607/123809] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk_platform clang++ android/hardware/security/keymint/HardwareAuthToken.cpp
-[ 54% 67608/123809] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk_platform clang-tidy android/hardware/security/keymint/BeginResult.cpp
-[ 54% 67609/123809] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk_platform clang++ android/hardware/security/keymint/HardwareAuthenticatorType.cpp
-[ 54% 67610/123809] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk_platform clang-tidy android/hardware/security/keymint/HardwareAuthenticatorType.cpp
-[ 54% 67611/123809] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk_platform clang-tidy android/hardware/security/keymint/DeviceInfo.cpp
-[ 54% 67612/123809] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk_platform clang++ android/hardware/security/keymint/IKeyMintOperation.cpp
-[ 54% 67613/123809] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk_platform clang++ android/hardware/security/keymint/IKeyMintDevice.cpp
-[ 54% 67614/123809] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk_platform clang-tidy android/hardware/security/keymint/HardwareAuthToken.cpp
-[ 54% 67615/123809] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk_platform clang-tidy android/hardware/security/keymint/IKeyMintOperation.cpp
-[ 54% 67616/123809] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk_platform clang++ android/hardware/security/keymint/IRemotelyProvisionedComponent.cpp
-[ 54% 67617/123809] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk_platform clang++ android/hardware/security/keymint/KeyCharacteristics.cpp
-[ 54% 67618/123809] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk_platform clang-tidy android/hardware/security/keymint/IRemotelyProvisionedComponent.cpp
-[ 54% 67619/123809] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk_platform clang-tidy android/hardware/security/keymint/IKeyMintDevice.cpp
-[ 54% 67620/123809] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk_platform clang++ android/hardware/security/keymint/KeyFormat.cpp
-[ 54% 67621/123809] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk_platform clang-tidy android/hardware/security/keymint/KeyFormat.cpp
-[ 54% 67622/123809] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk_platform clang++ android/hardware/security/keymint/KeyMintHardwareInfo.cpp
-[ 54% 67623/123809] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk_platform clang-tidy android/hardware/security/keymint/KeyCharacteristics.cpp
-[ 54% 67624/123809] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk_platform clang++ android/hardware/security/keymint/KeyOrigin.cpp
-[ 54% 67625/123809] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk_platform clang-tidy android/hardware/security/keymint/KeyOrigin.cpp
-[ 54% 67626/123809] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk_platform clang++ android/hardware/security/keymint/KeyCreationResult.cpp
-[ 54% 67627/123809] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk_platform clang++ android/hardware/security/keymint/KeyParameter.cpp
-[ 54% 67628/123809] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk_platform clang-tidy android/hardware/security/keymint/KeyMintHardwareInfo.cpp
-[ 54% 67629/123809] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk_platform clang++ android/hardware/security/keymint/KeyParameterValue.cpp
+dware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk_platform clang++ android/hardware/security/keymint/KeyParameterValue.cpp
 [ 54% 67630/123809] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk_platform clang-tidy android/hardware/security/keymint/KeyCreationResult.cpp
 [ 54% 67631/123809] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk_platform clang++ android/hardware/security/keymint/KeyPurpose.cpp
 [ 54% 67632/123809] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk_platform clang-tidy android/hardware/security/keymint/KeyPurpose.cpp
@@ -1934,3 +1652,619 @@ WARNING: system/gsid/aidl/android/gsi/IGsiService.aidl:26.1-10: The interface 'I
 [ 55% 69184/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang-tidy android/media/TrackSecondaryOutputInfo.cpp [arm]
 [ 55% 69185/123809] //frameworks/av/media/libaudioclient:audiopolicy-types-aidl-cpp clang++ android/media/AudioMixMatchCriterionValue.cpp [arm]
 [ 55% 69186/123809] //frameworks/av/media/libaudioclient:audiopolicy-types-aidl-cpp clang++ android/media/AudioMixMatchCriterion.cpp [arm]
+[ 55% 69187/123809] //frameworks/av/media/libaudioclient:audiopolicy-types-aidl-cpp clang-tidy android/media/AudioMixMatchCriterionValue.cpp [arm]
+[ 55% 69188/123809] //frameworks/av/media/libaudioclient:audiopolicy-types-aidl-cpp clang++ android/media/AudioMixRouteFlag.cpp [arm]
+[ 55% 69189/123809] //frameworks/av/media/libaudioclient:audiopolicy-types-aidl-cpp clang-tidy android/media/AudioMixRouteFlag.cpp [arm]
+[ 55% 69190/123809] //frameworks/av/media/libaudioclient:audiopolicy-types-aidl-cpp clang++ android/media/AudioMixType.cpp [arm]
+[ 55% 69191/123809] //frameworks/av/media/libaudioclient:audiopolicy-types-aidl-cpp clang-tidy android/media/AudioMixType.cpp [arm]
+[ 55% 69192/123809] //frameworks/av/media/libaudioclient:audiopolicy-types-aidl-cpp clang++ android/media/AudioOffloadMode.cpp [arm]
+[ 55% 69193/123809] //frameworks/av/media/libaudioclient:audiopolicy-types-aidl-cpp clang-tidy android/media/AudioOffloadMode.cpp [arm]
+[ 55% 69194/123809] //frameworks/av/media/libaudioclient:audiopolicy-types-aidl-cpp clang++ android/media/AudioPolicyDeviceState.cpp [arm]
+[ 55% 69195/123809] //frameworks/av/media/libaudioclient:audiopolicy-types-aidl-cpp clang-tidy android/media/AudioPolicyDeviceState.cpp [arm]
+[ 55% 69196/123809] //frameworks/av/media/libaudioclient:audiopolicy-types-aidl-cpp clang++ android/media/AudioPolicyForceUse.cpp [arm]
+[ 55% 69197/123809] //frameworks/av/media/libaudioclient:audiopolicy-types-aidl-cpp clang-tidy android/media/AudioPolicyForceUse.cpp [arm]
+[ 55% 69198/123809] //frameworks/av/media/libaudioclient:audiopolicy-types-aidl-cpp clang++ android/media/AudioPolicyForcedConfig.cpp [arm]
+[ 55% 69199/123809] //frameworks/av/media/libaudioclient:audiopolicy-types-aidl-cpp clang-tidy android/media/AudioPolicyForcedConfig.cpp [arm]
+[ 55% 69200/123809] //frameworks/av/media/libaudioclient:audiopolicy-types-aidl-cpp clang++ android/media/AudioProductStrategy.cpp [arm]
+[ 55% 69201/123809] //frameworks/av/media/libaudioclient:audiopolicy-types-aidl-cpp clang-tidy android/media/AudioMix.cpp [arm]
+[ 55% 69202/123809] //frameworks/av/media/libaudioclient:audiopolicy-types-aidl-cpp clang-tidy android/media/AudioMixMatchCriterion.cpp [arm]
+[ 55% 69203/123809] //frameworks/av/media/libaudioclient:audiopolicy-types-aidl-cpp clang++ android/media/DeviceRole.cpp [arm]
+[ 55% 69204/123809] //frameworks/av/media/libaudioclient:audiopolicy-types-aidl-cpp clang-tidy android/media/DeviceRole.cpp [arm]
+[ 55% 69205/123809] //frameworks/av/media/libaudioclient:audiopolicy-types-aidl-cpp clang++ android/media/AudioVolumeGroup.cpp [arm]
+[ 55% 69206/123809] //frameworks/av/media/libaudioclient:audiopolicy-types-aidl-cpp clang++ android/media/SoundTriggerSession.cpp [arm]
+[ 55% 69207/123809] //frameworks/av/media/libaudioclient:audiopolicy-types-aidl-cpp clang-tidy android/media/AudioProductStrategy.cpp [arm]
+[ 55% 69208/123809] //frameworks/av/media/libaudioclient:audiopolicy-types-aidl-cpp clang++ android/media/SpatializationLevel.cpp [arm]
+[ 55% 69209/123809] //frameworks/av/media/libaudioclient:audiopolicy-types-aidl-cpp clang-tidy android/media/SpatializationLevel.cpp [arm]
+[ 55% 69210/123809] //frameworks/av/media/libaudioclient:audiopolicy-types-aidl-cpp clang++ android/media/SpatializationMode.cpp [arm]
+[ 55% 69211/123809] //frameworks/av/media/libaudioclient:audiopolicy-types-aidl-cpp clang-tidy android/media/SpatializationMode.cpp [arm]
+[ 55% 69212/123809] //frameworks/av/media/libaudioclient:audiopolicy-types-aidl-cpp clang++ android/media/SpatializerHeadTrackingMode.cpp [arm]
+[ 55% 69213/123809] //frameworks/av/media/libaudioclient:audiopolicy-types-aidl-cpp clang-tidy android/media/SpatializerHeadTrackingMode.cpp [arm]
+[ 55% 69214/123809] //frameworks/av:av-types-aidl-cpp clang++ android/media/InterpolatorConfig.cpp [arm]
+[ 55% 69215/123809] //frameworks/av/media/libaudioclient:audiopolicy-types-aidl-cpp clang-tidy android/media/SoundTriggerSession.cpp [arm]
+[ 55% 69216/123809] //frameworks/av:av-types-aidl-cpp clang++ android/media/InterpolatorType.cpp [arm]
+[ 55% 69217/123809] //frameworks/av:av-types-aidl-cpp clang-tidy android/media/InterpolatorType.cpp [arm]
+[ 55% 69218/123809] //frameworks/av/media/libaudioclient:audiopolicy-types-aidl-cpp clang-tidy android/media/AudioVolumeGroup.cpp [arm]
+[ 55% 69219/123809] //frameworks/av:av-types-aidl-cpp clang++ android/media/VolumeShaperConfiguration.cpp [arm]
+[ 55% 69220/123809] //frameworks/av:av-types-aidl-cpp clang++ android/media/MicrophoneInfoData.cpp [arm]
+[ 55% 69221/123809] //frameworks/av:av-types-aidl-cpp clang-tidy android/media/InterpolatorConfig.cpp [arm]
+[ 55% 69222/123809] //frameworks/av:av-types-aidl-cpp clang++ android/media/VolumeShaperConfigurationOptionFlag.cpp [arm]
+[ 55% 69223/123809] //frameworks/av:av-types-aidl-cpp clang-tidy android/media/VolumeShaperConfigurationOptionFlag.cpp [arm]
+[ 55% 69224/123809] //frameworks/av:av-types-aidl-cpp clang++ android/media/VolumeShaperConfigurationType.cpp [arm]
+[ 55% 69225/123809] //frameworks/av:av-types-aidl-cpp clang-tidy android/media/VolumeShaperConfigurationType.cpp [arm]
+[ 55% 69226/123809] //frameworks/av:av-types-aidl-cpp clang++ android/media/VolumeShaperOperation.cpp [arm]
+[ 55% 69227/123809] //frameworks/av:av-types-aidl-cpp clang-tidy android/media/VolumeShaperConfiguration.cpp [arm]
+[ 55% 69228/123809] //frameworks/av:av-types-aidl-cpp clang++ android/media/VolumeShaperOperationFlag.cpp [arm]
+[ 55% 69229/123809] //frameworks/av:av-types-aidl-cpp clang-tidy android/media/VolumeShaperOperationFlag.cpp [arm]
+[ 55% 69230/123809] //frameworks/av:av-types-aidl-cpp clang-tidy android/media/MicrophoneInfoData.cpp [arm]
+[ 55% 69231/123809] //frameworks/av:av-types-aidl-cpp clang++ android/media/VolumeShaperState.cpp [arm]
+[ 55% 69232/123809] //frameworks/av/media/libaudioclient:capture_state_listener-aidl-cpp clang++ android/media/ICaptureStateListener.cpp [arm]
+[ 55% 69233/123809] //frameworks/av:av-types-aidl-cpp clang-tidy android/media/VolumeShaperOperation.cpp [arm]
+[ 55% 69234/123809] //frameworks/av/drm/drmserver:drmserver clang++ main_drmserver.cpp [arm]
+[ 55% 69235/123809] //frameworks/av/media/libaudioclient:capture_state_listener-aidl-cpp clang-tidy android/media/ICaptureStateListener.cpp [arm]
+[ 55% 69236/123809] //frameworks/av:av-types-aidl-cpp clang-tidy android/media/VolumeShaperState.cpp [arm]
+[ 55% 69237/123809] //frameworks/av/drm/drmserver:drmserver clang++ DrmManagerService.cpp [arm]
+[ 55% 69238/123809] //frameworks/native/libs/permission:framework-permission-aidl-cpp clang++ android/content/AttributionSourceState.cpp [arm]
+[ 55% 69239/123809] //frameworks/av/drm/drmserver:drmserver clang++ DrmManager.cpp [arm]
+[ 55% 69240/123809] //frameworks/native/libs/permission:framework-permission-aidl-cpp clang++ android/permission/IPermissionChecker.cpp [arm]
+[ 55% 69241/123809] //frameworks/native/libs/permission:framework-permission-aidl-cpp clang++ android/content/AttributionSourceState.cpp [arm]
+[ 55% 69242/123809] //frameworks/native/libs/permission:framework-permission-aidl-cpp clang-tidy android/permission/IPermissionChecker.cpp [arm]
+[ 55% 69243/123809] //frameworks/native/libs/permission:framework-permission-aidl-cpp clang-tidy android/content/AttributionSourceState.cpp [arm]
+[ 55% 69244/123809] //frameworks/native/libs/permission:framework-permission-aidl-cpp static link framework-permission-aidl-cpp.a [arm]
+[ 55% 69245/123809] //frameworks/native/libs/permission:framework-permission-aidl-cpp clang++ android/permission/IPermissionChecker.cpp [arm]
+[ 55% 69246/123809] //frameworks/base/native/android:lib-platform-compat-native-api clang++ com/android/internal/compat/IPlatformCompatNative.cpp [arm]
+[ 55% 69247/123809] //frameworks/native/libs/binder:libactivitymanager_aidl clang++ ActivityManager.cpp [arm]
+[ 55% 69248/123809] //frameworks/native/libs/permission:framework-permission-aidl-cpp clang-tidy android/content/AttributionSourceState.cpp [arm]
+[ 55% 69249/123809] //frameworks/native/libs/binder:libactivitymanager_aidl clang++ IActivityManager.cpp [arm]
+[ 55% 69250/123809] //frameworks/native/libs/binder:libactivitymanager_aidl clang++ android/app/ProcessStateEnum.cpp [arm]
+[ 55% 69251/123809] //frameworks/native/libs/binder:libactivitymanager_aidl clang++ IUidObserver.cpp [arm]
+[ 55% 69252/123809] //frameworks/base/media/native/midi:libamidi clang++ amidi.cpp [arm]
+[ 55% 69253/123809] //frameworks/base/media/native/midi:libamidi clang++ MidiDeviceInfo.cpp [arm]
+[ 55% 69254/123809] //frameworks/native/libs/permission:framework-permission-aidl-cpp clang-tidy android/permission/IPermissionChecker.cpp [arm]
+[ 55% 69255/123809] //frameworks/native/libs/permission:framework-permission-aidl-cpp static link framework-permission-aidl-cpp.a [arm]
+[ 55% 69256/123809] //frameworks/base/media/native/midi:libamidi header-abi-dumper MidiDeviceInfo.cpp [arm]
+[ 55% 69257/123809] //frameworks/base/media/native/midi:libamidi header-abi-dumper amidi.cpp [arm]
+[ 55% 69258/123809] //frameworks/base/media/native/midi:libamidi clang++ android/media/midi/IMidiDeviceServer.cpp [arm]
+[ 55% 69259/123809] //frameworks/base/libs/androidfw:libandroidfw clang++ Asset.cpp [arm]
+[ 55% 69260/123809] //frameworks/base/libs/androidfw:libandroidfw clang++ ApkAssets.cpp [arm]
+[ 55% 69261/123809] //frameworks/base/libs/androidfw:libandroidfw clang++ AssetDir.cpp [arm]
+[ 55% 69262/123809] //frameworks/base/media/native/midi:libamidi header-abi-dumper android/media/midi/IMidiDeviceServer.cpp [arm]
+[ 55% 69263/123809] //frameworks/base/libs/androidfw:libandroidfw clang++ AssetManager.cpp [arm]
+[ 55% 69264/123809] //frameworks/base/libs/androidfw:libandroidfw clang++ AssetsProvider.cpp [arm]
+[ 55% 69265/123809] //frameworks/base/libs/androidfw:libandroidfw clang++ AttributeResolution.cpp [arm]
+[ 55% 69266/123809] //frameworks/base/libs/androidfw:libandroidfw clang++ ChunkIterator.cpp [arm]
+[ 55% 69267/123809] //frameworks/base/libs/androidfw:libandroidfw clang++ ConfigDescription.cpp [arm]
+[ 55% 69268/123809] //frameworks/base/libs/androidfw:libandroidfw clang++ Idmap.cpp [arm]
+[ 55% 69269/123809] //frameworks/base/libs/androidfw:libandroidfw clang++ Locale.cpp [arm]
+[ 55% 69270/123809] //frameworks/base/libs/androidfw:libandroidfw clang++ AssetManager2.cpp [arm]
+[ 55% 69271/123809] //frameworks/base/libs/androidfw:libandroidfw clang++ misc.cpp [arm]
+[ 55% 69272/123809] //frameworks/base/libs/androidfw:libandroidfw clang++ ObbFile.cpp [arm]
+[ 55% 69273/123809] //frameworks/base/libs/androidfw:libandroidfw clang++ PosixUtils.cpp [arm]
+[ 55% 69274/123809] //frameworks/base/libs/androidfw:libandroidfw clang++ LocaleData.cpp [arm]
+[ 55% 69275/123809] //frameworks/base/libs/androidfw:libandroidfw clang++ ResourceUtils.cpp [arm]
+[ 55% 69276/123809] //frameworks/base/libs/androidfw:libandroidfw clang++ LoadedArsc.cpp [arm]
+[ 55% 69277/123809] //frameworks/base/libs/androidfw:libandroidfw clang++ StreamingZipInflater.cpp [arm]
+[ 55% 69278/123809] //frameworks/base/libs/androidfw:libandroidfw clang++ TypeWrappers.cpp [arm]
+[ 55% 69279/123809] //frameworks/base/libs/androidfw:libandroidfw clang++ ZipFileRO.cpp [arm]
+[ 55% 69280/123809] //frameworks/base/libs/androidfw:libandroidfw clang++ Util.cpp [arm]
+[ 55% 69281/123809] //frameworks/base/libs/androidfw:libandroidfw clang++ ResourceTypes.cpp [arm]
+[ 55% 69282/123809] //frameworks/base/libs/androidfw:libandroidfw clang++ BackupData.cpp [arm]
+[ 55% 69283/123809] //frameworks/base/libs/androidfw:libandroidfw clang++ ZipUtils.cpp [arm]
+[ 55% 69284/123809] //frameworks/base/libs/androidfw:libandroidfw clang++ CursorWindow.cpp [arm]
+[ 55% 69285/123809] //frameworks/base/libs/androidfw:libandroidfw clang++ BackupHelpers.cpp [arm]
+[ 55% 69286/123809] //frameworks/native/services/audiomanager:libaudiomanager clang++ IAudioManager.cpp [arm]
+[ 55% 69287/123809] //frameworks/native/libs/binder:libbatterystats_aidl clang++ IBatteryStats.cpp [arm]
+[ 55% 69288/123809] //frameworks/native/libs/binder:libbatterystats_aidl static link libbatterystats_aidl.a [arm]
+[ 55% 69289/123809] //frameworks/native/libs/binder:libbinder clang++ Binder.cpp [arm]
+[ 55% 69290/123809] //frameworks/native/libs/binder:libbinder clang++ BufferedTextOutput.cpp [arm]
+[ 55% 69291/123809] //frameworks/native/libs/binder:libbinder clang++ BpBinder.cpp [arm]
+[ 55% 69292/123809] //frameworks/native/libs/binder:libbinder clang-tidy Binder.cpp [arm]
+[ 55% 69293/123809] //frameworks/native/libs/binder:libbinder clang-tidy BufferedTextOutput.cpp [arm]
+[ 55% 69294/123809] //frameworks/native/libs/binder:libbinder clang++ Debug.cpp [arm]
+[ 55% 69295/123809] //frameworks/native/libs/binder:libbinder clang++ IInterface.cpp [arm]
+[ 55% 69296/123809] //frameworks/native/libs/binder:libbinder clang-tidy BpBinder.cpp [arm]
+[ 55% 69297/123809] //frameworks/native/libs/binder:libbinder clang++ IMemory.cpp [arm]
+[ 55% 69298/123809] //frameworks/native/libs/binder:libbinder clang-tidy IInterface.cpp [arm]
+[ 55% 69299/123809] //frameworks/native/libs/binder:libbinder clang-tidy Debug.cpp [arm]
+[ 55% 69300/123809] //frameworks/native/libs/binder:libbinder clang++ IPCThreadState.cpp [arm]
+[ 55% 69301/123809] //frameworks/native/libs/binder:libbinder clang++ IResultReceiver.cpp [arm]
+[ 55% 69302/123809] //frameworks/native/libs/binder:libbinder clang-tidy IMemory.cpp [arm]
+[ 55% 69303/123809] //frameworks/native/libs/binder:libbinder clang++ IServiceManager.cpp [arm]
+[ 55% 69304/123809] //frameworks/native/libs/binder:libbinder clang-tidy IPCThreadState.cpp [arm]
+[ 55% 69305/123809] //frameworks/native/libs/binder:libbinder clang-tidy IResultReceiver.cpp [arm]
+[ 55% 69306/123809] //frameworks/native/libs/binder:libbinder clang++ IShellCallback.cpp [arm]
+[ 55% 69307/123809] //frameworks/native/libs/binder:libbinder clang++ LazyServiceRegistrar.cpp [arm]
+[ 55% 69308/123809] //frameworks/native/libs/binder:libbinder clang-tidy IShellCallback.cpp [arm]
+[ 55% 69309/123809] //frameworks/native/libs/binder:libbinder clang-tidy IServiceManager.cpp [arm]
+[ 55% 69310/123809] //frameworks/native/libs/binder:libbinder clang++ MemoryBase.cpp [arm]
+[ 55% 69311/123809] //frameworks/native/libs/binder:libbinder clang++ MemoryDealer.cpp [arm]
+[ 55% 69312/123809] //frameworks/native/libs/binder:libbinder clang-tidy LazyServiceRegistrar.cpp [arm]
+[ 55% 69313/123809] //frameworks/native/libs/binder:libbinder clang++ MemoryHeapBase.cpp [arm]
+[ 55% 69314/123809] //frameworks/native/libs/binder:libbinder clang-tidy MemoryBase.cpp [arm]
+[ 55% 69315/123809] //frameworks/native/libs/binder:libbinder clang-tidy MemoryDealer.cpp [arm]
+[ 55% 69316/123809] //frameworks/native/libs/binder:libbinder clang++ ParcelableHolder.cpp [arm]
+[ 55% 69317/123809] //frameworks/native/libs/binder:libbinder clang-tidy MemoryHeapBase.cpp [arm]
+[ 55% 69318/123809] //frameworks/native/libs/binder:libbinder clang++ ParcelFileDescriptor.cpp [arm]
+[ 55% 69319/123809] //frameworks/native/libs/binder:libbinder clang-tidy ParcelableHolder.cpp [arm]
+[ 55% 69320/123809] //frameworks/native/libs/binder:libbinder clang++ Parcel.cpp [arm]
+[ 55% 69321/123809] //frameworks/native/libs/binder:libbinder clang-tidy ParcelFileDescriptor.cpp [arm]
+[ 55% 69322/123809] //frameworks/native/libs/binder:libbinder clang++ ProcessState.cpp [arm]
+[ 55% 69323/123809] //frameworks/native/libs/binder:libbinder clang++ PersistableBundle.cpp [arm]
+[ 55% 69324/123809] //frameworks/native/libs/binder:libbinder clang-tidy Parcel.cpp [arm]
+[ 55% 69325/123809] //frameworks/native/libs/binder:libbinder clang++ RpcAddress.cpp [arm]
+[ 55% 69326/123809] //frameworks/native/libs/binder:libbinder clang-tidy ProcessState.cpp [arm]
+[ 55% 69327/123809] //frameworks/native/libs/binder:libbinder clang++ RpcSession.cpp [arm]
+[ 55% 69328/123809] //frameworks/native/libs/binder:libbinder clang-tidy PersistableBundle.cpp [arm]
+[ 55% 69329/123809] //frameworks/native/libs/binder:libbinder clang++ RpcServer.cpp [arm]
+[ 55% 69330/123809] //frameworks/native/libs/binder:libbinder clang-tidy RpcAddress.cpp [arm]
+[ 55% 69331/123809] //frameworks/native/libs/binder:libbinder clang++ RpcState.cpp [arm]
+[ 55% 69332/123809] //frameworks/native/libs/binder:libbinder clang-tidy RpcServer.cpp [arm]
+[ 55% 69333/123809] //frameworks/native/libs/binder:libbinder clang-tidy RpcSession.cpp [arm]
+[ 56% 69334/123809] //frameworks/native/libs/binder:libbinder clang++ Static.cpp [arm]
+[ 56% 69335/123809] //frameworks/native/libs/binder:libbinder clang++ Stability.cpp [arm]
+[ 56% 69336/123809] //frameworks/native/libs/binder:libbinder clang-tidy Static.cpp [arm]
+[ 56% 69337/123809] //frameworks/native/libs/binder:libbinder clang++ Status.cpp [arm]
+[ 56% 69338/123809] //frameworks/native/libs/binder:libbinder clang-tidy RpcState.cpp [arm]
+[ 56% 69339/123809] //frameworks/native/libs/binder:libbinder clang-tidy Stability.cpp [arm]
+[ 56% 69340/123809] //frameworks/native/libs/binder:libbinder clang++ Utils.cpp [arm]
+[ 56% 69341/123809] //frameworks/native/libs/binder:libbinder clang-tidy Utils.cpp [arm]
+[ 56% 69342/123809] //frameworks/native/libs/binder:libbinder clang++ TextOutput.cpp [arm]
+[ 56% 69343/123809] //frameworks/native/libs/binder:libbinder clang++ android/content/pm/IPackageChangeObserver.cpp [arm]
+[ 56% 69344/123809] //frameworks/native/libs/binder:libbinder clang-tidy Status.cpp [arm]
+[ 56% 69345/123809] //frameworks/native/libs/binder:libbinder clang++ android/content/pm/IPackageManagerNative.cpp [arm]
+[ 56% 69346/123809] //frameworks/native/libs/binder:libbinder clang-tidy TextOutput.cpp [arm]
+[ 56% 69347/123809] //frameworks/native/libs/binder:libbinder clang++ android/content/pm/PackageChangeEvent.cpp [arm]
+[ 56% 69348/123809] //frameworks/native/libs/binder:libbinder clang-tidy android/content/pm/IPackageChangeObserver.cpp [arm]
+[ 56% 69349/123809] //frameworks/native/libs/binder:libbinder clang++ android/os/IClientCallback.cpp [arm]
+[ 56% 69350/123809] //frameworks/native/libs/binder:libbinder clang-tidy android/content/pm/IPackageManagerNative.cpp [arm]
+[ 56% 69351/123809] //frameworks/native/libs/binder:libbinder clang++ android/os/IServiceCallback.cpp [arm]
+[ 56% 69352/123809] //frameworks/native/libs/binder:libbinder clang-tidy android/content/pm/PackageChangeEvent.cpp [arm]
+[ 56% 69353/123809] //frameworks/native/libs/binder:libbinder clang-tidy android/os/IClientCallback.cpp [arm]
+[ 56% 69354/123809] //frameworks/native/libs/binder:libbinder clang++ android/os/IServiceManager.cpp [arm]
+[ 56% 69355/123809] //frameworks/native/libs/binder:libbinder clang++ android/os/ServiceDebugInfo.cpp [arm]
+[ 56% 69356/123809] //frameworks/native/libs/binder:libbinder clang-tidy android/os/IServiceCallback.cpp [arm]
+[ 56% 69357/123809] //frameworks/native/libs/binder:libbinder clang++ IPermissionController.cpp [arm]
+[ 56% 69358/123809] //frameworks/native/libs/binder:libbinder clang-tidy android/os/ServiceDebugInfo.cpp [arm]
+[ 56% 69359/123809] //frameworks/native/libs/binder:libbinder clang++ PermissionCache.cpp [arm]
+[ 56% 69360/123809] //frameworks/native/libs/binder:libbinder clang-tidy android/os/IServiceManager.cpp [arm]
+[ 56% 69361/123809] //frameworks/native/libs/binder:libbinder clang++ PermissionController.cpp [arm]
+[ 56% 69362/123809] //frameworks/native/libs/binder:libbinder clang-tidy IPermissionController.cpp [arm]
+[ 56% 69363/123809] //frameworks/native/libs/binder:libbinder gen aidl [linux_glibc]
+[ 56% 69364/123809] //frameworks/native/libs/binder:libbinder clang-tidy PermissionCache.cpp [arm]
+[ 56% 69365/123809] //frameworks/native/libs/binder:libbinder clang++ Binder.cpp [linux_glibc]
+[ 56% 69366/123809] //frameworks/native/libs/binder:libbinder clang-tidy PermissionController.cpp [arm]
+[ 56% 69367/123809] //frameworks/native/libs/binder:libbinder clang++ BpBinder.cpp [linux_glibc]
+[ 56% 69368/123809] //frameworks/native/libs/binder:libbinder clang++ BufferedTextOutput.cpp [linux_glibc]
+[ 56% 69369/123809] //frameworks/native/libs/binder:libbinder clang-tidy Binder.cpp [linux_glibc]
+[ 56% 69370/123809] //frameworks/native/libs/binder:libbinder clang++ Debug.cpp [linux_glibc]
+[ 56% 69371/123809] //frameworks/native/libs/binder:libbinder clang-tidy BufferedTextOutput.cpp [linux_glibc]
+[ 56% 69372/123809] //frameworks/native/libs/binder:libbinder clang++ IInterface.cpp [linux_glibc]
+[ 56% 69373/123809] //frameworks/native/libs/binder:libbinder clang-tidy BpBinder.cpp [linux_glibc]
+[ 56% 69374/123809] //frameworks/native/libs/binder:libbinder clang++ IMemory.cpp [linux_glibc]
+[ 56% 69375/123809] //frameworks/native/libs/binder:libbinder clang-tidy Debug.cpp [linux_glibc]
+[ 56% 69376/123809] //frameworks/native/libs/binder:libbinder clang++ IPCThreadState.cpp [linux_glibc]
+[ 56% 69377/123809] //frameworks/native/libs/binder:libbinder clang-tidy IInterface.cpp [linux_glibc]
+[ 56% 69378/123809] //frameworks/native/libs/binder:libbinder clang++ IResultReceiver.cpp [linux_glibc]
+[ 56% 69379/123809] //frameworks/native/libs/binder:libbinder clang-tidy IMemory.cpp [linux_glibc]
+[ 56% 69380/123809] //frameworks/native/libs/binder:libbinder clang++ IServiceManager.cpp [linux_glibc]
+[ 56% 69381/123809] //frameworks/native/libs/binder:libbinder clang-tidy IPCThreadState.cpp [linux_glibc]
+[ 56% 69382/123809] //frameworks/native/libs/binder:libbinder clang++ IShellCallback.cpp [linux_glibc]
+[ 56% 69383/123809] //frameworks/native/libs/binder:libbinder clang-tidy IResultReceiver.cpp [linux_glibc]
+[ 56% 69384/123809] //frameworks/native/libs/binder:libbinder clang++ LazyServiceRegistrar.cpp [linux_glibc]
+[ 56% 69385/123809] //frameworks/native/libs/binder:libbinder clang-tidy IServiceManager.cpp [linux_glibc]
+[ 56% 69386/123809] //frameworks/native/libs/binder:libbinder clang++ MemoryBase.cpp [linux_glibc]
+[ 56% 69387/123809] //frameworks/native/libs/binder:libbinder clang-tidy IShellCallback.cpp [linux_glibc]
+[ 56% 69388/123809] //frameworks/native/libs/binder:libbinder clang++ MemoryDealer.cpp [linux_glibc]
+[ 56% 69389/123809] //frameworks/native/libs/binder:libbinder clang-tidy LazyServiceRegistrar.cpp [linux_glibc]
+[ 56% 69390/123809] //frameworks/native/libs/binder:libbinder clang-tidy MemoryBase.cpp [linux_glibc]
+[ 56% 69391/123809] //frameworks/native/libs/binder:libbinder clang-tidy MemoryDealer.cpp [linux_glibc]
+[ 56% 69392/123809] //frameworks/native/libs/binder:libbinder clang++ MemoryHeapBase.cpp [linux_glibc]
+[ 56% 69393/123809] //frameworks/native/libs/binder:libbinder clang++ ParcelableHolder.cpp [linux_glibc]
+[ 56% 69394/123809] //frameworks/native/libs/binder:libbinder clang-tidy MemoryHeapBase.cpp [linux_glibc]
+[ 56% 69395/123809] //frameworks/native/libs/binder:libbinder clang++ Parcel.cpp [linux_glibc]
+[ 56% 69396/123809] //frameworks/native/libs/binder:libbinder clang++ ParcelFileDescriptor.cpp [linux_glibc]
+[ 56% 69397/123809] //frameworks/native/libs/binder:libbinder clang-tidy ParcelableHolder.cpp [linux_glibc]
+[ 56% 69398/123809] //frameworks/native/libs/binder:libbinder clang-tidy ParcelFileDescriptor.cpp [linux_glibc]
+[ 56% 69399/123809] //frameworks/native/libs/binder:libbinder clang++ ProcessState.cpp [linux_glibc]
+[ 56% 69400/123809] //frameworks/native/libs/binder:libbinder clang++ PersistableBundle.cpp [linux_glibc]
+[ 56% 69401/123809] //frameworks/native/libs/binder:libbinder clang-tidy ProcessState.cpp [linux_glibc]
+[ 56% 69402/123809] //frameworks/native/libs/binder:libbinder clang-tidy Parcel.cpp [linux_glibc]
+[ 56% 69403/123809] //frameworks/native/libs/binder:libbinder clang++ RpcAddress.cpp [linux_glibc]
+[ 56% 69404/123809] //frameworks/native/libs/binder:libbinder clang++ RpcSession.cpp [linux_glibc]
+[ 56% 69405/123809] //frameworks/native/libs/binder:libbinder clang-tidy RpcSession.cpp [linux_glibc]
+[ 56% 69406/123809] //frameworks/native/libs/binder:libbinder clang-tidy RpcAddress.cpp [linux_glibc]
+[ 56% 69407/123809] //frameworks/native/libs/binder:libbinder clang-tidy PersistableBundle.cpp [linux_glibc]
+[ 56% 69408/123809] //frameworks/native/libs/binder:libbinder clang++ RpcServer.cpp [linux_glibc]
+[ 56% 69409/123809] //frameworks/native/libs/binder:libbinder clang++ Static.cpp [linux_glibc]
+[ 56% 69410/123809] //frameworks/native/libs/binder:libbinder clang++ RpcState.cpp [linux_glibc]
+[ 56% 69411/123809] //frameworks/native/libs/binder:libbinder clang-tidy Static.cpp [linux_glibc]
+[ 56% 69412/123809] //frameworks/native/libs/binder:libbinder clang++ Stability.cpp [linux_glibc]
+[ 56% 69413/123809] //frameworks/native/libs/binder:libbinder clang-tidy RpcServer.cpp [linux_glibc]
+[ 56% 69414/123809] //frameworks/native/libs/binder:libbinder clang++ Status.cpp [linux_glibc]
+[ 56% 69415/123809] //frameworks/native/libs/binder:libbinder clang-tidy Stability.cpp [linux_glibc]
+[ 56% 69416/123809] //frameworks/native/libs/binder:libbinder clang-tidy RpcState.cpp [linux_glibc]
+[ 56% 69417/123809] //frameworks/native/libs/binder:libbinder clang++ Utils.cpp [linux_glibc]
+[ 56% 69418/123809] //frameworks/native/libs/binder:libbinder clang-tidy Utils.cpp [linux_glibc]
+[ 56% 69419/123809] //frameworks/native/libs/binder:libbinder clang++ TextOutput.cpp [linux_glibc]
+[ 56% 69420/123809] //frameworks/native/libs/binder:libbinder clang++ android/content/pm/IPackageChangeObserver.cpp [linux_glibc]
+[ 56% 69421/123809] //frameworks/native/libs/binder:libbinder clang-tidy Status.cpp [linux_glibc]
+[ 56% 69422/123809] //frameworks/native/libs/binder:libbinder clang-tidy TextOutput.cpp [linux_glibc]
+[ 56% 69423/123809] //frameworks/native/libs/binder:libbinder clang++ android/content/pm/IPackageManagerNative.cpp [linux_glibc]
+[ 56% 69424/123809] //frameworks/native/libs/binder:libbinder clang++ android/content/pm/PackageChangeEvent.cpp [linux_glibc]
+[ 56% 69425/123809] //frameworks/native/libs/binder:libbinder clang-tidy android/content/pm/IPackageChangeObserver.cpp [linux_glibc]
+[ 56% 69426/123809] //frameworks/native/libs/binder:libbinder clang++ android/os/IClientCallback.cpp [linux_glibc]
+[ 56% 69427/123809] //frameworks/native/libs/binder:libbinder clang-tidy android/content/pm/IPackageManagerNative.cpp [linux_glibc]
+[ 56% 69428/123809] //frameworks/native/libs/binder:libbinder clang++ android/os/IServiceCallback.cpp [linux_glibc]
+[ 56% 69429/123809] //frameworks/native/libs/binder:libbinder clang-tidy android/content/pm/PackageChangeEvent.cpp [linux_glibc]
+[ 56% 69430/123809] //frameworks/native/libs/binder:libbinder clang-tidy android/os/IClientCallback.cpp [linux_glibc]
+[ 56% 69431/123809] //frameworks/native/libs/binder:libbinder clang++ android/os/IServiceManager.cpp [linux_glibc]
+[ 56% 69432/123809] //frameworks/native/libs/binder:libbinder clang++ android/os/ServiceDebugInfo.cpp [linux_glibc]
+[ 56% 69433/123809] //frameworks/native/libs/binder:libbinder clang-tidy android/os/IServiceCallback.cpp [linux_glibc]
+[ 56% 69434/123809] //frameworks/native/libs/binder/ndk:libbinder_ndk clang++ ibinder.cpp
+[ 56% 69435/123809] //frameworks/native/libs/binder:libbinder clang-tidy android/os/ServiceDebugInfo.cpp [linux_glibc]
+[ 56% 69436/123809] //frameworks/native/libs/binder:libbinder clang-tidy android/os/IServiceManager.cpp [linux_glibc]
+[ 56% 69437/123809] //frameworks/native/libs/binder:libbinder static link libbinder.a [linux_glibc]
+[ 56% 69438/123809] //frameworks/native/libs/binder/ndk:libbinder_ndk clang-tidy ibinder.cpp
+[ 56% 69439/123809] //frameworks/native/libs/binder/ndk:libbinder_ndk clang++ ibinder_jni.cpp
+[ 56% 69440/123809] //frameworks/native/libs/binder/ndk:libbinder_ndk header-abi-dumper ibinder.cpp
+[ 56% 69441/123809] //frameworks/native/libs/binder/ndk:libbinder_ndk clang++ parcel.cpp
+[ 56% 69442/123809] //frameworks/native/libs/binder/ndk:libbinder_ndk header-abi-dumper ibinder_jni.cpp
+[ 56% 69443/123809] //frameworks/native/libs/binder/ndk:libbinder_ndk header-abi-dumper parcel.cpp
+[ 56% 69444/123809] //frameworks/native/libs/binder/ndk:libbinder_ndk clang++ parcel_jni.cpp
+[ 56% 69445/123809] //frameworks/native/libs/binder/ndk:libbinder_ndk clang-tidy ibinder_jni.cpp
+[ 56% 69446/123809] //frameworks/native/libs/binder/ndk:libbinder_ndk clang-tidy parcel.cpp
+[ 56% 69447/123809] //frameworks/native/libs/binder/ndk:libbinder_ndk header-abi-dumper parcel_jni.cpp
+[ 56% 69448/123809] //frameworks/native/libs/binder/ndk:libbinder_ndk clang++ process.cpp
+[ 56% 69449/123809] //frameworks/native/libs/binder/ndk:libbinder_ndk clang++ stability.cpp
+[ 56% 69450/123809] //frameworks/native/libs/binder/ndk:libbinder_ndk header-abi-dumper process.cpp
+[ 56% 69451/123809] //frameworks/native/libs/binder/ndk:libbinder_ndk clang-tidy parcel_jni.cpp
+[ 56% 69452/123809] //frameworks/native/libs/binder/ndk:libbinder_ndk header-abi-dumper stability.cpp
+[ 56% 69453/123809] //frameworks/native/libs/binder/ndk:libbinder_ndk clang-tidy process.cpp
+[ 56% 69454/123809] //frameworks/native/libs/binder/ndk:libbinder_ndk clang++ status.cpp
+[ 56% 69455/123809] //frameworks/native/libs/binder/ndk:libbinder_ndk clang-tidy stability.cpp
+[ 56% 69456/123809] //frameworks/native/libs/binder/ndk:libbinder_ndk clang++ service_manager.cpp
+[ 56% 69457/123809] //frameworks/native/libs/binder/ndk:libbinder_ndk header-abi-dumper status.cpp
+[ 56% 69458/123809] //frameworks/native/libs/binder/ndk:libbinder_ndk header-abi-dumper service_manager.cpp
+[ 56% 69459/123809] //frameworks/native/libs/binder/ndk:libbinder_ndk clang-tidy status.cpp
+[ 56% 69460/123809] //frameworks/native/libs/binder/ndk:libbinder_ndk clang++ ibinder_jni.cpp [arm]
+[ 56% 69461/123809] //frameworks/native/libs/binder/ndk:libbinder_ndk clang++ ibinder.cpp [arm]
+[ 56% 69462/123809] //frameworks/native/libs/binder/ndk:libbinder_ndk clang-tidy service_manager.cpp
+[ 56% 69463/123809] //frameworks/native/libs/binder/ndk:libbinder_ndk header-abi-dumper ibinder.cpp [arm]
+[ 56% 69464/123809] //frameworks/native/libs/binder/ndk:libbinder_ndk clang-tidy ibinder_jni.cpp [arm]
+[ 56% 69465/123809] //frameworks/native/libs/binder/ndk:libbinder_ndk header-abi-dumper ibinder_jni.cpp [arm]
+[ 56% 69466/123809] //frameworks/native/libs/binder/ndk:libbinder_ndk clang++ parcel.cpp [arm]
+[ 56% 69467/123809] //frameworks/native/libs/binder/ndk:libbinder_ndk clang++ parcel_jni.cpp [arm]
+[ 56% 69468/123809] //frameworks/native/libs/binder/ndk:libbinder_ndk header-abi-dumper parcel.cpp [arm]
+[ 56% 69469/123809] //frameworks/native/libs/binder/ndk:libbinder_ndk clang-tidy ibinder.cpp [arm]
+[ 56% 69470/123809] //frameworks/native/libs/binder/ndk:libbinder_ndk header-abi-dumper parcel_jni.cpp [arm]
+[ 56% 69471/123809] //frameworks/native/libs/binder/ndk:libbinder_ndk clang-tidy parcel_jni.cpp [arm]
+[ 56% 69472/123809] //frameworks/native/libs/binder/ndk:libbinder_ndk clang-tidy parcel.cpp [arm]
+[ 56% 69473/123809] //frameworks/native/libs/binder/ndk:libbinder_ndk clang++ process.cpp [arm]
+[ 56% 69474/123809] //frameworks/native/libs/binder/ndk:libbinder_ndk clang++ stability.cpp [arm]
+[ 56% 69475/123809] //frameworks/native/libs/binder/ndk:libbinder_ndk clang++ status.cpp [arm]
+[ 56% 69476/123809] //frameworks/native/libs/binder/ndk:libbinder_ndk header-abi-dumper process.cpp [arm]
+[ 56% 69477/123809] //frameworks/native/libs/binder/ndk:libbinder_ndk header-abi-dumper stability.cpp [arm]
+[ 56% 69478/123809] //frameworks/native/libs/binder/ndk:libbinder_ndk clang-tidy status.cpp [arm]
+[ 56% 69479/123809] //frameworks/native/libs/binder/ndk:libbinder_ndk clang-tidy process.cpp [arm]
+[ 56% 69480/123809] //frameworks/native/libs/binder/ndk:libbinder_ndk clang-tidy stability.cpp [arm]
+[ 56% 69481/123809] //frameworks/native/libs/binder/ndk:libbinder_ndk header-abi-dumper status.cpp [arm]
+[ 56% 69482/123809] //external/rust/crates/bindgen:libbindgen cp out [linux_glibc]
+[ 56% 69483/123809] //system/bt/gd/rust/common:libbt_common_sys_prop_bridge_code generate sys_prop_generated.cc
+[ 56% 69484/123809] //frameworks/native/libs/binder/ndk:libbinder_ndk clang++ service_manager.cpp [arm]
+[ 56% 69485/123809] //system/bt/gd/rust/common:libbt_common_sys_prop_cxx clang++ src/ffi/sys_prop.cc
+[ 56% 69486/123809] //frameworks/native/libs/binder/ndk:libbinder_ndk header-abi-dumper service_manager.cpp [arm]
+[ 56% 69487/123809] //system/bt/gd/rust/common:libbt_common_sys_prop_cxx clang++ sys_prop_generated.cc
+[ 56% 69488/123809] //system/bt/gd/rust/common:libbt_common_sys_prop_cxx static link libbt_common_sys_prop_cxx.a
+[ 56% 69489/123809] //frameworks/native/libs/binderdebug:libbinderdebug clang++ BinderDebug.cpp
+[ 56% 69490/123809] //system/bt/gd/rust/common:libbt_common_sys_prop_cxx clang++ src/ffi/sys_prop.cc [arm]
+[ 56% 69491/123809] //system/bt/gd/rust/hal:libbt_hidl_hal_bridge_code generate hidl_hal_generated.cc
+[ 56% 69492/123809] //system/bt/gd/rust/hal:libbt_hidl_hal_bridge_header generate hidl_hal.rs.h
+[ 56% 69493/123809] //system/bt/gd/rust/shim:libbt_init_flags_bridge_code generate init_flags.cc
+[ 56% 69494/123809] //system/bt/gd/rust/common:libbt_common_sys_prop_cxx clang++ sys_prop_generated.cc [arm]
+[ 56% 69495/123809] //system/bt/gd/rust/common:libbt_common_sys_prop_cxx static link libbt_common_sys_prop_cxx.a [arm]
+[ 56% 69496/123809] //system/bt/gd/rust/shim:libbt_init_flags_bridge_header generate init_flags.rs.h
+[ 56% 69497/123809] //system/bt/gd/rust/shim:libbt_message_loop_thread_bridge_code generate message_loop_thread.cc
+[ 56% 69498/123809] //system/bt/gd:libbt_packets cp out
+[ 56% 69499/123809] //system/bt/gd/rust/shim:libbt_message_loop_thread_bridge_header generate message_loop_thread.rs.h
+[ 56% 69500/123809] //system/bt/gd:libbt_packets cp out [arm]
+[ 56% 69501/123809] //frameworks/native/libs/binder/ndk:libbinder_ndk clang-tidy service_manager.cpp [arm]
+[ 56% 69502/123809] //system/bt/gd/rust/shim:libbt_shim_bridge_code generate bridge.cc
+[ 56% 69503/123809] //system/bt/gd/rust/shim:libbt_shim_bridge_header generate bridge.rs.h
+[ 56% 69504/123809] //bionic/libc:libc.arm.map generate libc.arm.map
+[ 56% 69505/123809] //bionic/libc:libc.arm64.map generate libc.arm64.map
+[ 56% 69506/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/NetdClientDispatch.cpp
+[ 56% 69507/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/__bionic_get_shell_path.cpp
+[ 56% 69508/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/__cmsg_nxthdr.cpp
+[ 56% 69509/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/__errno.cpp
+[ 56% 69510/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/__gnu_basename.cpp
+[ 56% 69511/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/__libc_current_sigrtmax.cpp
+[ 56% 69512/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/__libc_current_sigrtmin.cpp
+[ 56% 69513/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/abort.cpp
+[ 56% 69514/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/accept.cpp
+[ 56% 69515/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/access.cpp
+[ 56% 69516/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/arpa_inet.cpp
+[ 56% 69517/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/assert.cpp
+[ 56% 69518/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/atof.cpp
+[ 56% 69519/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/bionic_allocator.cpp
+[ 56% 69520/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/bionic_arc4random.cpp
+[ 56% 69521/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/bionic_futex.cpp
+[ 56% 69522/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/bionic_netlink.cpp
+[ 56% 69523/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/bionic_time_conversions.cpp
+[ 56% 69524/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/brk.cpp
+[ 56% 69525/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/c16rtomb.cpp
+[ 56% 69526/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/c32rtomb.cpp
+[ 56% 69527/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/chmod.cpp
+[ 56% 69528/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/chown.cpp
+[ 56% 69529/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/clearenv.cpp
+[ 56% 69530/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/clock.cpp
+[ 56% 69531/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/clock_getcpuclockid.cpp
+[ 56% 69532/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/clock_nanosleep.cpp
+[ 56% 69533/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/clone.cpp
+[ 56% 69534/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/ctype.cpp
+[ 56% 69535/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/dirent.cpp
+[ 56% 69536/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/dup.cpp
+[ 56% 69537/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/environ.cpp
+[ 56% 69538/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/error.cpp
+[ 56% 69539/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/eventfd.cpp
+[ 56% 69540/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/exec.cpp
+[ 56% 69541/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/faccessat.cpp
+[ 56% 69542/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/fchmod.cpp
+[ 56% 69543/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/fchmodat.cpp
+[ 56% 69544/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/fcntl.cpp
+[ 56% 69545/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/fdsan.cpp
+[ 56% 69546/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/fdtrack.cpp
+[ 56% 69547/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/ffs.cpp
+[ 56% 69548/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/fgetxattr.cpp
+[ 56% 69549/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/flistxattr.cpp
+[ 56% 69550/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/flockfile.cpp
+[ 56% 69551/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/fpclassify.cpp
+[ 56% 69552/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/fsetxattr.cpp
+[ 56% 69553/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/ftruncate.cpp
+[ 56% 69554/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/ftw.cpp
+[ 56% 69555/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/futimens.cpp
+[ 56% 69556/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/getcwd.cpp
+[ 56% 69557/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/getdomainname.cpp
+[ 56% 69558/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/getentropy.cpp
+[ 56% 69559/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/gethostname.cpp
+[ 56% 69560/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/getloadavg.cpp
+[ 56% 69561/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/getpagesize.cpp
+[ 56% 69562/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/getpgrp.cpp
+[ 56% 69563/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/getpid.cpp
+[ 56% 69564/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/getpriority.cpp
+[ 56% 69565/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/gettid.cpp
+[ 56% 69566/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/get_device_api_level.cpp
+[ 56% 69567/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/grp_pwd.cpp
+[ 56% 69568/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/grp_pwd_file.cpp
+[ 56% 69569/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/heap_zero_init.cpp
+[ 56% 69570/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/iconv.cpp
+[ 56% 69571/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/icu_wrappers.cpp
+[ 56% 69572/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/ifaddrs.cpp
+[ 56% 69573/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/inotify_init.cpp
+[ 56% 69574/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/ioctl.cpp
+[ 56% 69575/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/killpg.cpp
+[ 56% 69576/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/langinfo.cpp
+[ 56% 69577/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/lchown.cpp
+[ 56% 69578/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/lfs64_support.cpp
+[ 56% 69579/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/libc_init_common.cpp
+[ 56% 69580/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/libgen.cpp
+[ 56% 69581/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/link.cpp
+[ 56% 69582/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/locale.cpp
+[ 56% 69583/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/lockf.cpp
+[ 56% 69584/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/lstat.cpp
+[ 56% 69585/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/mblen.cpp
+[ 56% 69586/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/mbrtoc16.cpp
+[ 56% 69587/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/mbrtoc32.cpp
+[ 56% 69588/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/mempcpy.cpp
+[ 56% 69589/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/mkdir.cpp
+[ 56% 69590/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/mkfifo.cpp
+[ 56% 69591/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/mknod.cpp
+[ 56% 69592/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/mntent.cpp
+[ 56% 69593/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/mremap.cpp
+[ 56% 69594/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/net_if.cpp
+[ 56% 69595/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/netdb.cpp
+[ 56% 69596/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/netinet_in.cpp
+[ 56% 69597/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/nl_types.cpp
+[ 56% 69598/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/open.cpp
+[ 56% 69599/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/pathconf.cpp
+[ 56% 69600/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/pause.cpp
+[ 56% 69601/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/pidfd.cpp
+[ 56% 69602/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/pipe.cpp
+[ 56% 69603/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/poll.cpp
+[ 56% 69604/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/posix_fadvise.cpp
+[ 56% 69605/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/posix_fallocate.cpp
+[ 56% 69606/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/posix_madvise.cpp
+[ 56% 69607/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/posix_timers.cpp
+[ 56% 69608/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/ptrace.cpp
+[ 56% 69609/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/pty.cpp
+[ 56% 69610/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/raise.cpp
+[ 56% 69611/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/rand.cpp
+[ 56% 69612/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/readlink.cpp
+[ 56% 69613/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/realpath.cpp
+[ 56% 69614/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/reboot.cpp
+[ 56% 69615/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/recv.cpp
+[ 56% 69616/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/recvmsg.cpp
+[ 56% 69617/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/rename.cpp
+[ 56% 69618/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/rmdir.cpp
+[ 56% 69619/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/scandir.cpp
+[ 56% 69620/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/sched_getaffinity.cpp
+[ 56% 69621/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/sched_getcpu.cpp
+[ 56% 69622/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/semaphore.cpp
+[ 56% 69623/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/send.cpp
+[ 56% 69624/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/setegid.cpp
+[ 56% 69625/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/seteuid.cpp
+[ 56% 69626/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/setpgrp.cpp
+[ 56% 69627/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/sigaction.cpp
+[ 56% 69628/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/signal.cpp
+[ 56% 69629/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/sigprocmask.cpp
+[ 56% 69630/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/sleep.cpp
+[ 56% 69631/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/socketpair.cpp
+[ 56% 69632/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/spawn.cpp
+[ 56% 69633/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/stat.cpp
+[ 56% 69634/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/stdlib_l.cpp
+[ 56% 69635/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/strerror.cpp
+[ 56% 69636/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/string_l.cpp
+[ 56% 69637/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/strings_l.cpp
+[ 56% 69638/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/strsignal.cpp
+[ 56% 69639/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/strtol.cpp
+[ 56% 69640/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/strtold.cpp
+[ 56% 69641/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/swab.cpp
+[ 56% 69642/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/symlink.cpp
+[ 56% 69643/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/sync_file_range.cpp
+[ 56% 69644/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/sys_epoll.cpp
+[ 56% 69645/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/sys_msg.cpp
+[ 56% 69646/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/sys_sem.cpp
+[ 56% 69647/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/sys_shm.cpp
+[ 56% 69648/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/sys_signalfd.cpp
+[ 56% 69649/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/sys_statfs.cpp
+[ 56% 69650/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/sys_statvfs.cpp
+[ 56% 69651/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/sys_time.cpp
+[ 56% 69652/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/sysinfo.cpp
+[ 56% 69653/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/syslog.cpp
+[ 56% 69654/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/system.cpp
+[ 56% 69655/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/system_property_api.cpp
+[ 56% 69656/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/system_property_set.cpp
+[ 56% 69657/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/tdestroy.cpp
+[ 56% 69658/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/termios.cpp
+[ 56% 69659/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/thread_private.cpp
+[ 56% 69660/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/threads.cpp
+[ 56% 69661/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/timespec_get.cpp
+[ 56% 69662/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/tmpfile.cpp
+[ 56% 69663/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/umount.cpp
+[ 56% 69664/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/unlink.cpp
+[ 56% 69665/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/usleep.cpp
+[ 56% 69666/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/utmp.cpp
+[ 56% 69667/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/wait.cpp
+[ 56% 69668/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/wchar.cpp
+[ 56% 69669/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/wchar_l.cpp
+[ 56% 69670/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/wcstod.cpp
+[ 56% 69671/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/wctype.cpp
+[ 56% 69672/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/wcwidth.cpp
+[ 56% 69673/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/wmempcpy.cpp
+[ 56% 69674/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/icu_static.cpp
+[ 56% 69675/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/NetdClientDispatch.cpp [apex10000]
+[ 56% 69676/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/NetdClientDispatch.cpp [apex10000]
+[ 56% 69677/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/__bionic_get_shell_path.cpp [apex10000]
+[ 56% 69678/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/__bionic_get_shell_path.cpp [apex10000]
+[ 56% 69679/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/__cmsg_nxthdr.cpp [apex10000]
+[ 56% 69680/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/__cmsg_nxthdr.cpp [apex10000]
+[ 56% 69681/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/__errno.cpp [apex10000]
+[ 56% 69682/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/__errno.cpp [apex10000]
+[ 56% 69683/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/__gnu_basename.cpp [apex10000]
+[ 56% 69684/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/__gnu_basename.cpp [apex10000]
+[ 56% 69685/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/__libc_current_sigrtmax.cpp [apex10000]
+[ 56% 69686/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/__libc_current_sigrtmax.cpp [apex10000]
+[ 56% 69687/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/__libc_current_sigrtmin.cpp [apex10000]
+[ 56% 69688/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/__libc_current_sigrtmin.cpp [apex10000]
+[ 56% 69689/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/abort.cpp [apex10000]
+[ 56% 69690/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/abort.cpp [apex10000]
+[ 56% 69691/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/accept.cpp [apex10000]
+[ 56% 69692/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/accept.cpp [apex10000]
+[ 56% 69693/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/access.cpp [apex10000]
+[ 56% 69694/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/access.cpp [apex10000]
+[ 56% 69695/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/arpa_inet.cpp [apex10000]
+[ 56% 69696/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/arpa_inet.cpp [apex10000]
+[ 56% 69697/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/assert.cpp [apex10000]
+[ 56% 69698/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/assert.cpp [apex10000]
+[ 56% 69699/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/atof.cpp [apex10000]
+[ 56% 69700/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/atof.cpp [apex10000]
+[ 56% 69701/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/bionic_allocator.cpp [apex10000]
+[ 56% 69702/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/bionic_allocator.cpp [apex10000]
+[ 56% 69703/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/bionic_arc4random.cpp [apex10000]
+[ 56% 69704/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/bionic_arc4random.cpp [apex10000]
+[ 56% 69705/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/bionic_futex.cpp [apex10000]
+[ 56% 69706/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/bionic_futex.cpp [apex10000]
+[ 56% 69707/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/bionic_netlink.cpp [apex10000]
+[ 56% 69708/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/bionic_netlink.cpp [apex10000]
+[ 56% 69709/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/bionic_time_conversions.cpp [apex10000]
+[ 56% 69710/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/bionic_time_conversions.cpp [apex10000]
+[ 56% 69711/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/brk.cpp [apex10000]
+[ 56% 69712/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/brk.cpp [apex10000]
+[ 56% 69713/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/c16rtomb.cpp [apex10000]
+[ 56% 69714/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/c16rtomb.cpp [apex10000]
+[ 56% 69715/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/c32rtomb.cpp [apex10000]
+[ 56% 69716/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/c32rtomb.cpp [apex10000]
+[ 56% 69717/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/chmod.cpp [apex10000]
+[ 56% 69718/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/chmod.cpp [apex10000]
+[ 56% 69719/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/chown.cpp [apex10000]
+[ 56% 69720/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/chown.cpp [apex10000]
+[ 56% 69721/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/clearenv.cpp [apex10000]
+[ 56% 69722/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/clearenv.cpp [apex10000]
+[ 56% 69723/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/clock.cpp [apex10000]
+[ 56% 69724/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/clock.cpp [apex10000]
+[ 56% 69725/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/clock_getcpuclockid.cpp [apex10000]
+[ 56% 69726/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/clock_getcpuclockid.cpp [apex10000]
+[ 56% 69727/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/clock_nanosleep.cpp [apex10000]
+[ 56% 69728/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/clock_nanosleep.cpp [apex10000]
+[ 56% 69729/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/clone.cpp [apex10000]
+[ 56% 69730/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/clone.cpp [apex10000]
+[ 56% 69731/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/ctype.cpp [apex10000]
+[ 56% 69732/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/ctype.cpp [apex10000]
+[ 56% 69733/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/dirent.cpp [apex10000]
+[ 56% 69734/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/dirent.cpp [apex10000]
+[ 56% 69735/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/dup.cpp [apex10000]
+[ 56% 69736/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/dup.cpp [apex10000]
+[ 56% 69737/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/environ.cpp [apex10000]
+[ 56% 69738/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/environ.cpp [apex10000]
+[ 56% 69739/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/error.cpp [apex10000]
+[ 56% 69740/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/error.cpp [apex10000]
+[ 56% 69741/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/eventfd.cpp [apex10000]
+[ 56% 69742/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/eventfd.cpp [apex10000]
+[ 56% 69743/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/exec.cpp [apex10000]
+[ 56% 69744/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/exec.cpp [apex10000]
+[ 56% 69745/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/faccessat.cpp [apex10000]
+[ 56% 69746/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/faccessat.cpp [apex10000]
+[ 56% 69747/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/fchmod.cpp [apex10000]
+[ 56% 69748/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/fchmod.cpp [apex10000]
+[ 56% 69749/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/fchmodat.cpp [apex10000]
+[ 56% 69750/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/fchmodat.cpp [apex10000]
+[ 56% 69751/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/fcntl.cpp [apex10000]
+[ 56% 69752/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/fcntl.cpp [apex10000]
+[ 56% 69753/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/fdsan.cpp [apex10000]
+[ 56% 69754/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/fdsan.cpp [apex10000]
+[ 56% 69755/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/fdtrack.cpp [apex10000]
+[ 56% 69756/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/fdtrack.cpp [apex10000]
+[ 56% 69757/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/ffs.cpp [apex10000]
+[ 56% 69758/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/ffs.cpp [apex10000]
+[ 56% 69759/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/fgetxattr.cpp [apex10000]
+[ 56% 69760/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/fgetxattr.cpp [apex10000]
+[ 56% 69761/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/flistxattr.cpp [apex10000]
+[ 56% 69762/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/flistxattr.cpp [apex10000]
+[ 56% 69763/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/flockfile.cpp [apex10000]
+[ 56% 69764/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/flockfile.cpp [apex10000]
+[ 56% 69765/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/fpclassify.cpp [apex10000]
+[ 56% 69766/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/fpclassify.cpp [apex10000]
+[ 56% 69767/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/fsetxattr.cpp [apex10000]
+[ 56% 69768/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/fsetxattr.cpp [apex10000]
+[ 56% 69769/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/ftruncate.cpp [apex10000]
+[ 56% 69770/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/ftruncate.cpp [apex10000]
+[ 56% 69771/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/ftw.cpp [apex10000]
+[ 56% 69772/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/ftw.cpp [apex10000]
+[ 56% 69773/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/futimens.cpp [apex10000]
+[ 56% 69774/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/futimens.cpp [apex10000]
+[ 56% 69775/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/getcwd.cpp [apex10000]
+[ 56% 69776/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/getcwd.cpp [apex10000]
+[ 56% 69777/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/getdomainname.cpp [apex10000]
+[ 56% 69778/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/getdomainname.cpp [apex10000]
+[ 56% 69779/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/getentropy.cpp [apex10000]
+[ 56% 69780/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/getentropy.cpp [apex10000]
+[ 56% 69781/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/gethostname.cpp [apex10000]
+[ 56% 69782/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/gethostname.cpp [apex10000]
+[ 56% 69783/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/getloadavg.cpp [apex10000]
+[ 56% 69784/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/getloadavg.cpp [apex10000]
+[ 56% 69785/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/getpagesize.cpp [apex10000]
+[ 56% 69786/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/getpagesize.cpp [apex10000]
+[ 56% 69787/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/getpgrp.cpp [apex10000]
+[ 56% 69788/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/getpgrp.cpp [apex10000]
+[ 56% 69789/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/getpid.cpp [apex10000]
+[ 56% 69790/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/getpid.cpp [apex10000]
+[ 56% 69791/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/getpriority.cpp [apex10000]
+[ 56% 69792/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/getpriority.cpp [apex10000]
+[ 56% 69793/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/gettid.cpp [apex10000]
+[ 56% 69794/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/gettid.cpp [apex10000]
+[ 56% 69795/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/get_device_api_level.cpp [apex10000]
+[ 56% 69796/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/get_device_api_level.cpp [apex10000]
+[ 56% 69797/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/grp_pwd.cpp [apex10000]
+[ 56% 69798/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/grp_pwd.cpp [apex10000]
+[ 56% 69799/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/grp_pwd_file.cpp [apex10000]
+[ 56% 69800/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/grp_pwd_file.cpp [apex10000]
+[ 56% 69801/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/heap_zero_init.cpp [apex10000]
+[ 56% 69802/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/heap_zero_init.cpp [apex10000]
