@@ -25,7 +25,7 @@ on fs
     mount ext4 /dev/block/bootdevice/by-name/efs /efs nosuid nodev noatime noauto_da_alloc,discard,journal_async_commit
     chown radio system /efs
     chmod 0771 /efs
-    restorecon -R /efs
+    restorecon_recursive /efs
 
     wait /dev/block/bootdevice/by-name/dsp
     mount ext4 /dev/block/bootdevice/by-name/dsp /dsp ro nosuid nodev barrier=1

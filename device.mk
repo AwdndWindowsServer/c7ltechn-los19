@@ -63,7 +63,7 @@ PRODUCT_DEFAULT_PROPERTY_OVERRIDES += \
     debug.sf.disable_backpressure=1
 
 # Stock radio and modem properties (appended to build.prop).
-TARGET_SYSTEM_PROP += $(LOCAL_PATH)/system.prop
+TARGET_SYSTEM_PROP += device/samsung/c7ltechn/system.prop
 
 # Audio: stock 32-bit audio.primary.msm8953.so blob is loaded by the HIDL
 # audio service (primary audio HAL 7.0).
