@@ -5,13 +5,13 @@ on:
     inputs:
       release_name:
         description: 'release tag suffix'
-        default: 'v1'
+        default: 'v10'
       publish:
         description: 'publish release (1/0)'
         default: '1'
       mka_jobs:
         description: 'parallel jobs for mka'
-        default: '3'
+        default: '4'
 
 permissions:
   contents: write
@@ -346,7 +346,7 @@ jobs:
           PY
 
       - name: Build ROM
-        timeout-minutes: 330
+        timeout-minutes: 345
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -433,14 +433,14 @@ jobs:
                 simg2img $GITHUB_WORKSPACE/out/system.img $GITHUB_WORKSPACE/out/system.raw
                 mv $GITHUB_WORKSPACE/out/system.raw $GITHUB_WORKSPACE/out/system.img
               else
-                echo 'WARN: simg2img missing, leaving sparse image'
+                echo 'ERROR: simg2img required for raw flashing' >&2; exit 1
               fi
             fi
             gzip -1 $GITHUB_WORKSPACE/out/system.img
             ls -lh $GITHUB_WORKSPACE/out/system.img.gz
           fi
           cd $GITHUB_WORKSPACE/out
-          sha256sum * 2>/dev/null | tee SHA256SUMS
+          sha256sum * > SHA256SUMS
           ls -lh
 
       - name: Upload artifact
@@ -470,4 +470,5 @@ jobs:
               gh release upload "$TAG" -R ${{ github.repository }} "$f" --clobber
             fi
           done
-          for f in *.part*; do [ -f "$f" ] && gh release upload "$TAG" -R ${{ github.repository }} "$f" --clobber; done
+          shopt -s nullglob
+          for f in *.part*; do gh release upload "$TAG" -R ${{ github.repository }} "$f" --clobber; done
