@@ -1,512 +1,4 @@
-'path' has public visibility [misc-non-private-member-variables-in-classes]
-  ::std::string path;
-                ^
-out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm64_armv8-a_cortex-a53_static/gen/aidl/android/os/FabricatedOverlayInfo.h:36:17: warning: member variable 'packageName' has public visibility [misc-non-private-member-variables-in-classes]
-  ::std::string packageName;
-                ^
-out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm64_armv8-a_cortex-a53_static/gen/aidl/android/os/FabricatedOverlayInfo.h:37:17: warning: member variable 'overlayName' has public visibility [misc-non-private-member-variables-in-classes]
-  ::std::string overlayName;
-                ^
-out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm64_armv8-a_cortex-a53_static/gen/aidl/android/os/FabricatedOverlayInfo.h:38:17: warning: member variable 'targetPackageName' has public visibility [misc-non-private-member-variables-in-classes]
-  ::std::string targetPackageName;
-                ^
-out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm64_armv8-a_cortex-a53_static/gen/aidl/android/os/FabricatedOverlayInfo.h:39:17: warning: member variable 'targetOverlayable' has public visibility [misc-non-private-member-variables-in-classes]
-  ::std::string targetOverlayable;
-                ^
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm64_armv8-a_cortex-a53_static/gen/aidl/android/os/FabricatedOverlayInfo.h:46:3: warning: function 'toString' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  inline std::string toString() const {
-  ^
-  [[nodiscard]] 
-out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm64_armv8-a_cortex-a53_static/gen/aidl/android/os/FabricatedOverlayInternal.h:37:17: warning: member variable 'packageName' has public visibility [misc-non-private-member-variables-in-classes]
-  ::std::string packageName;
-                ^
-out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm64_armv8-a_cortex-a53_static/gen/aidl/android/os/FabricatedOverlayInternal.h:38:17: warning: member variable 'overlayName' has public visibility [misc-non-private-member-variables-in-classes]
-  ::std::string overlayName;
-                ^
-out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm64_armv8-a_cortex-a53_static/gen/aidl/android/os/FabricatedOverlayInternal.h:39:17: warning: member variable 'targetPackageName' has public visibility [misc-non-private-member-variables-in-classes]
-  ::std::string targetPackageName;
-                ^
-out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm64_armv8-a_cortex-a53_static/gen/aidl/android/os/FabricatedOverlayInternal.h:40:17: warning: member variable 'targetOverlayable' has public visibility [misc-non-private-member-variables-in-classes]
-  ::std::string targetOverlayable;
-                ^
-out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm64_armv8-a_cortex-a53_static/gen/aidl/android/os/FabricatedOverlayInternal.h:41:64: warning: member variable 'entries' has public visibility [misc-non-private-member-variables-in-classes]
-  ::std::vector<::android::os::FabricatedOverlayInternalEntry> entries;
-                                                               ^
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm64_armv8-a_cortex-a53_static/gen/aidl/android/os/FabricatedOverlayInternal.h:48:3: warning: function 'toString' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  inline std::string toString() const {
-  ^
-  [[nodiscard]] 
-out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm64_armv8-a_cortex-a53_static/gen/aidl/android/os/FabricatedOverlayInternalEntry.h:36:17: warning: member variable 'resourceName' has public visibility [misc-non-private-member-variables-in-classes]
-  ::std::string resourceName;
-                ^
-out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm64_armv8-a_cortex-a53_static/gen/aidl/android/os/FabricatedOverlayInternalEntry.h:37:11: warning: member variable 'dataType' has public visibility [misc-non-private-member-variables-in-classes]
-  int32_t dataType = int32_t(0);
-          ^
-out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm64_armv8-a_cortex-a53_static/gen/aidl/android/os/FabricatedOverlayInternalEntry.h:38:11: warning: member variable 'data' has public visibility [misc-non-private-member-variables-in-classes]
-  int32_t data = int32_t(0);
-          ^
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm64_armv8-a_cortex-a53_static/gen/aidl/android/os/FabricatedOverlayInternalEntry.h:45:3: warning: function 'toString' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  inline std::string toString() const {
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm64_armv8-a_cortex-a53_static/gen/aidl/android/os/IIdmap2.h:38:62: warning: all parameters should be named in a function [readability-named-parameter]
-  ::android::binder::Status getIdmapPath(const ::std::string&, int32_t, ::std::string*) override {
-                                                             ^
-                                                              /*overlayApkPath*/  /*userId*/  /*_aidl_return*/
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm64_armv8-a_cortex-a53_static/gen/aidl/android/os/IIdmap2.h:41:61: warning: all parameters should be named in a function [readability-named-parameter]
-  ::android::binder::Status removeIdmap(const ::std::string&, int32_t, bool*) override {
-                                                            ^
-                                                             /*overlayApkPath*/  /*userId*/  /*_aidl_return*/
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm64_armv8-a_cortex-a53_static/gen/aidl/android/os/IIdmap2.h:44:61: warning: all parameters should be named in a function [readability-named-parameter]
-  ::android::binder::Status verifyIdmap(const ::std::string&, const ::std::string&, const ::std::string&, int32_t, bool, int32_t, bool*) override {
-                                                            ^
-                                                             /*targetApkPath*/     /*overlayApkPath*/    /*overlayName*/  /*fulfilledPolicies*/  /*enforceOverlayable*/  /*userId*/  /*_aidl_return*/
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm64_armv8-a_cortex-a53_static/gen/aidl/android/os/IIdmap2.h:47:61: warning: all parameters should be named in a function [readability-named-parameter]
-  ::android::binder::Status createIdmap(const ::std::string&, const ::std::string&, const ::std::string&, int32_t, bool, int32_t, ::std::optional<::std::string>*) override {
-                                                            ^
-                                                             /*targetApkPath*/     /*overlayApkPath*/    /*overlayName*/  /*fulfilledPolicies*/  /*enforceOverlayable*/  /*userId*/  /*_aidl_return*/
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm64_armv8-a_cortex-a53_static/gen/aidl/android/os/IIdmap2.h:50:100: warning: all parameters should be named in a function [readability-named-parameter]
-  ::android::binder::Status createFabricatedOverlay(const ::android::os::FabricatedOverlayInternal&, ::std::optional<::android::os::FabricatedOverlayInfo>*) override {
-                                                                                                   ^
-                                                                                                    /*overlay*/                                             /*_aidl_return*/
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm64_armv8-a_cortex-a53_static/gen/aidl/android/os/IIdmap2.h:53:73: warning: all parameters should be named in a function [readability-named-parameter]
-  ::android::binder::Status deleteFabricatedOverlay(const ::std::string&, bool*) override {
-                                                                        ^
-                                                                         /*path*/  /*_aidl_return*/
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm64_armv8-a_cortex-a53_static/gen/aidl/android/os/IIdmap2.h:62:108: warning: all parameters should be named in a function [readability-named-parameter]
-  ::android::binder::Status nextFabricatedOverlayInfos(::std::vector<::android::os::FabricatedOverlayInfo>*) override {
-                                                                                                           ^
-                                                                                                            /*_aidl_return*/
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm64_armv8-a_cortex-a53_static/gen/aidl/android/os/IIdmap2.h:65:59: warning: all parameters should be named in a function [readability-named-parameter]
-  ::android::binder::Status dumpIdmap(const ::std::string&, ::std::string*) override {
-                                                          ^
-                                                           /*overlayApkPath*/  /*_aidl_return*/
-[ 57% 70994/123809] //system/tools/hidl:libhidl-gen-ast static link libhidl-gen-ast.a [linux_glibc]
-[ 57% 70995/123809] //system/tools/hidl:hidl-gen link hidl-gen [linux_glibc]
-[ 57% 70996/123809] //system/tools/hidl:hidl-gen install hidl-gen [linux_glibc]
-[ 57% 70997/123809] HIDL inheritance hierarchy: android.frameworks.automotive.display@1.0::IAutomotiveDisplayProxyService => 'out/soong/.intermediates/frameworks/hardware/interfaces/automotive/display/1.0/android.frameworks.automotive.display@1.0-inheritance-hierarchy/gen/IAutomotiveDisplayProxyService_inheritance_hierarchy.json'
-[ 57% 70998/123809] HIDL inheritance hierarchy: android.frameworks.bufferhub@1.0::IBufferClient => 'out/soong/.intermediates/frameworks/hardware/interfaces/bufferhub/1.0/android.frameworks.bufferhub@1.0-inheritance-hierarchy/gen/IBufferClient_inheritance_hierarchy.json'
-[ 57% 70999/123809] HIDL inheritance hierarchy: android.frameworks.bufferhub@1.0::IBufferHub => 'out/soong/.intermediates/frameworks/hardware/interfaces/bufferhub/1.0/android.frameworks.bufferhub@1.0-inheritance-hierarchy/gen/IBufferHub_inheritance_hierarchy.json'
-[ 57% 71000/123809] HIDL c++-sources: frameworks/hardware/interfaces/bufferhub/1.0/types.hal frameworks/hardware/interfaces/bufferhub/1.0/IBufferClient.hal frameworks/hardware/interfaces/bufferhub/1.0/IBufferHub.hal frameworks/hardware/interfaces/current.txt => 'out/soong/.intermediates/frameworks/hardware/interfaces/bufferhub/1.0/android.frameworks.bufferhub@1.0_genc++/gen/android/frameworks/bufferhub/1.0/BufferClientAll.cpp'
-[ 57% 71001/123809] HIDL c++-headers: frameworks/hardware/interfaces/bufferhub/1.0/types.hal frameworks/hardware/interfaces/bufferhub/1.0/IBufferClient.hal frameworks/hardware/interfaces/bufferhub/1.0/IBufferHub.hal frameworks/hardware/interfaces/current.txt => 'out/soong/.intermediates/frameworks/hardware/interfaces/bufferhub/1.0/android.frameworks.bufferhub@1.0_genc++_headers/gen/android/frameworks/bufferhub/1.0/IBufferClient.h'
-[ 57% 71002/123809] HIDL c++-sources: frameworks/hardware/interfaces/cameraservice/common/2.0/types.hal frameworks/hardware/interfaces/current.txt => 'out/soong/.intermediates/frameworks/hardware/interfaces/cameraservice/common/2.0/android.frameworks.cameraservice.common@2.0_genc++/gen/android/frameworks/cameraservice/common/2.0/types.cpp'
-[ 57% 71003/123809] HIDL c++-headers: frameworks/hardware/interfaces/cameraservice/common/2.0/types.hal frameworks/hardware/interfaces/current.txt => 'out/soong/.intermediates/frameworks/hardware/interfaces/cameraservice/common/2.0/android.frameworks.cameraservice.common@2.0_genc++_headers/gen/android/frameworks/cameraservice/common/2.0/types.h'
-[ 57% 71004/123809] HIDL inheritance hierarchy: android.frameworks.cameraservice.device@2.0::ICameraDeviceCallback => 'out/soong/.intermediates/frameworks/hardware/interfaces/cameraservice/device/2.0/android.frameworks.cameraservice.device@2.0-inheritance-hierarchy/gen/ICameraDeviceCallback_inheritance_hierarchy.json'
-[ 57% 71005/123809] HIDL inheritance hierarchy: android.frameworks.cameraservice.device@2.0::ICameraDeviceUser => 'out/soong/.intermediates/frameworks/hardware/interfaces/cameraservice/device/2.0/android.frameworks.cameraservice.device@2.0-inheritance-hierarchy/gen/ICameraDeviceUser_inheritance_hierarchy.json'
-[ 57% 71006/123809] HIDL c++-sources: frameworks/hardware/interfaces/cameraservice/device/2.0/types.hal frameworks/hardware/interfaces/cameraservice/device/2.0/ICameraDeviceCallback.hal frameworks/hardware/interfaces/cameraservice/device/2.0/ICameraDeviceUser.hal frameworks/hardware/interfaces/current.txt => 'out/soong/.intermediates/frameworks/hardware/interfaces/cameraservice/device/2.0/android.frameworks.cameraservice.device@2.0_genc++/gen/android/frameworks/cameraservice/device/2.0/CameraDeviceCallbackAll.cpp'
-[ 57% 71007/123809] HIDL c++-headers: frameworks/hardware/interfaces/cameraservice/device/2.0/types.hal frameworks/hardware/interfaces/cameraservice/device/2.0/ICameraDeviceCallback.hal frameworks/hardware/interfaces/cameraservice/device/2.0/ICameraDeviceUser.hal frameworks/hardware/interfaces/current.txt => 'out/soong/.intermediates/frameworks/hardware/interfaces/cameraservice/device/2.0/android.frameworks.cameraservice.device@2.0_genc++_headers/gen/android/frameworks/cameraservice/device/2.0/ICameraDeviceCallback.h'
-[ 57% 71008/123809] HIDL inheritance hierarchy: android.frameworks.cameraservice.device@2.1::ICameraDeviceUser => 'out/soong/.intermediates/frameworks/hardware/interfaces/cameraservice/device/2.1/android.frameworks.cameraservice.device@2.1-inheritance-hierarchy/gen/ICameraDeviceUser_inheritance_hierarchy.json'
-[ 57% 71009/123809] HIDL c++-sources: frameworks/hardware/interfaces/cameraservice/device/2.1/ICameraDeviceUser.hal frameworks/hardware/interfaces/current.txt => 'out/soong/.intermediates/frameworks/hardware/interfaces/cameraservice/device/2.1/android.frameworks.cameraservice.device@2.1_genc++/gen/android/frameworks/cameraservice/device/2.1/CameraDeviceUserAll.cpp'
-[ 57% 71010/123809] HIDL c++-headers: frameworks/hardware/interfaces/cameraservice/device/2.1/ICameraDeviceUser.hal frameworks/hardware/interfaces/current.txt => 'out/soong/.intermediates/frameworks/hardware/interfaces/cameraservice/device/2.1/android.frameworks.cameraservice.device@2.1_genc++_headers/gen/android/frameworks/cameraservice/device/2.1/ICameraDeviceUser.h'
-[ 57% 71011/123809] HIDL inheritance hierarchy: android.frameworks.cameraservice.service@2.0::ICameraService => 'out/soong/.intermediates/frameworks/hardware/interfaces/cameraservice/service/2.0/android.frameworks.cameraservice.service@2.0-inheritance-hierarchy/gen/ICameraService_inheritance_hierarchy.json'
-[ 57% 71012/123809] HIDL inheritance hierarchy: android.frameworks.cameraservice.service@2.0::ICameraServiceListener => 'out/soong/.intermediates/frameworks/hardware/interfaces/cameraservice/service/2.0/android.frameworks.cameraservice.service@2.0-inheritance-hierarchy/gen/ICameraServiceListener_inheritance_hierarchy.json'
-[ 57% 71013/123809] HIDL c++-sources: frameworks/hardware/interfaces/cameraservice/service/2.0/types.hal frameworks/hardware/interfaces/cameraservice/service/2.0/ICameraService.hal frameworks/hardware/interfaces/cameraservice/service/2.0/ICameraServiceListener.hal frameworks/hardware/interfaces/current.txt => 'out/soong/.intermediates/frameworks/hardware/interfaces/cameraservice/service/2.0/android.frameworks.cameraservice.service@2.0_genc++/gen/android/frameworks/cameraservice/service/2.0/CameraServiceAll.cpp'
-[ 57% 71014/123809] HIDL c++-headers: frameworks/hardware/interfaces/cameraservice/service/2.0/types.hal frameworks/hardware/interfaces/cameraservice/service/2.0/ICameraService.hal frameworks/hardware/interfaces/cameraservice/service/2.0/ICameraServiceListener.hal frameworks/hardware/interfaces/current.txt => 'out/soong/.intermediates/frameworks/hardware/interfaces/cameraservice/service/2.0/android.frameworks.cameraservice.service@2.0_genc++_headers/gen/android/frameworks/cameraservice/service/2.0/ICameraService.h'
-[ 57% 71015/123809] HIDL inheritance hierarchy: android.frameworks.cameraservice.service@2.1::ICameraService => 'out/soong/.intermediates/frameworks/hardware/interfaces/cameraservice/service/2.1/android.frameworks.cameraservice.service@2.1-inheritance-hierarchy/gen/ICameraService_inheritance_hierarchy.json'
-[ 57% 71016/123809] HIDL inheritance hierarchy: android.frameworks.cameraservice.service@2.1::ICameraServiceListener => 'out/soong/.intermediates/frameworks/hardware/interfaces/cameraservice/service/2.1/android.frameworks.cameraservice.service@2.1-inheritance-hierarchy/gen/ICameraServiceListener_inheritance_hierarchy.json'
-[ 57% 71017/123809] HIDL c++-sources: frameworks/hardware/interfaces/cameraservice/service/2.1/types.hal frameworks/hardware/interfaces/cameraservice/service/2.1/ICameraService.hal frameworks/hardware/interfaces/cameraservice/service/2.1/ICameraServiceListener.hal frameworks/hardware/interfaces/current.txt => 'out/soong/.intermediates/frameworks/hardware/interfaces/cameraservice/service/2.1/android.frameworks.cameraservice.service@2.1_genc++/gen/android/frameworks/cameraservice/service/2.1/CameraServiceAll.cpp'
-[ 57% 71018/123809] HIDL c++-headers: frameworks/hardware/interfaces/cameraservice/service/2.1/types.hal frameworks/hardware/interfaces/cameraservice/service/2.1/ICameraService.hal frameworks/hardware/interfaces/cameraservice/service/2.1/ICameraServiceListener.hal frameworks/hardware/interfaces/current.txt => 'out/soong/.intermediates/frameworks/hardware/interfaces/cameraservice/service/2.1/android.frameworks.cameraservice.service@2.1_genc++_headers/gen/android/frameworks/cameraservice/service/2.1/ICameraService.h'
-[ 57% 71019/123809] HIDL inheritance hierarchy: android.frameworks.cameraservice.service@2.2::ICameraService => 'out/soong/.intermediates/frameworks/hardware/interfaces/cameraservice/service/2.2/android.frameworks.cameraservice.service@2.2-inheritance-hierarchy/gen/ICameraService_inheritance_hierarchy.json'
-[ 57% 71020/123809] HIDL c++-sources: frameworks/hardware/interfaces/cameraservice/service/2.2/ICameraService.hal frameworks/hardware/interfaces/current.txt => 'out/soong/.intermediates/frameworks/hardware/interfaces/cameraservice/service/2.2/android.frameworks.cameraservice.service@2.2_genc++/gen/android/frameworks/cameraservice/service/2.2/CameraServiceAll.cpp'
-[ 57% 71021/123809] HIDL c++-headers: frameworks/hardware/interfaces/cameraservice/service/2.2/ICameraService.hal frameworks/hardware/interfaces/current.txt => 'out/soong/.intermediates/frameworks/hardware/interfaces/cameraservice/service/2.2/android.frameworks.cameraservice.service@2.2_genc++_headers/gen/android/frameworks/cameraservice/service/2.2/ICameraService.h'
-[ 57% 71022/123809] HIDL inheritance hierarchy: android.frameworks.displayservice@1.0::IDisplayEventReceiver => 'out/soong/.intermediates/frameworks/hardware/interfaces/displayservice/1.0/android.frameworks.displayservice@1.0-inheritance-hierarchy/gen/IDisplayEventReceiver_inheritance_hierarchy.json'
-[ 57% 71023/123809] HIDL inheritance hierarchy: android.frameworks.displayservice@1.0::IDisplayService => 'out/soong/.intermediates/frameworks/hardware/interfaces/displayservice/1.0/android.frameworks.displayservice@1.0-inheritance-hierarchy/gen/IDisplayService_inheritance_hierarchy.json'
-[ 57% 71024/123809] HIDL inheritance hierarchy: android.frameworks.displayservice@1.0::IEventCallback => 'out/soong/.intermediates/frameworks/hardware/interfaces/displayservice/1.0/android.frameworks.displayservice@1.0-inheritance-hierarchy/gen/IEventCallback_inheritance_hierarchy.json'
-[ 57% 71025/123809] HIDL c++-sources: frameworks/hardware/interfaces/displayservice/1.0/types.hal frameworks/hardware/interfaces/displayservice/1.0/IDisplayEventReceiver.hal frameworks/hardware/interfaces/displayservice/1.0/IDisplayService.hal frameworks/hardware/interfaces/displayservice/1.0/IEventCallback.hal frameworks/hardware/interfaces/current.txt => 'out/soong/.intermediates/frameworks/hardware/interfaces/displayservice/1.0/android.frameworks.displayservice@1.0_genc++/gen/android/frameworks/displayservice/1.0/DisplayEventReceiverAll.cpp'
-[ 57% 71026/123809] HIDL c++-headers: frameworks/hardware/interfaces/displayservice/1.0/types.hal frameworks/hardware/interfaces/displayservice/1.0/IDisplayEventReceiver.hal frameworks/hardware/interfaces/displayservice/1.0/IDisplayService.hal frameworks/hardware/interfaces/displayservice/1.0/IEventCallback.hal frameworks/hardware/interfaces/current.txt => 'out/soong/.intermediates/frameworks/hardware/interfaces/displayservice/1.0/android.frameworks.displayservice@1.0_genc++_headers/gen/android/frameworks/displayservice/1.0/IDisplayEventReceiver.h'
-[ 57% 71027/123809] HIDL inheritance hierarchy: android.frameworks.schedulerservice@1.0::ISchedulingPolicyService => 'out/soong/.intermediates/frameworks/hardware/interfaces/schedulerservice/1.0/android.frameworks.schedulerservice@1.0-inheritance-hierarchy/gen/ISchedulingPolicyService_inheritance_hierarchy.json'
-[ 57% 71028/123809] HIDL c++-sources: frameworks/hardware/interfaces/schedulerservice/1.0/ISchedulingPolicyService.hal frameworks/hardware/interfaces/current.txt => 'out/soong/.intermediates/frameworks/hardware/interfaces/schedulerservice/1.0/android.frameworks.schedulerservice@1.0_genc++/gen/android/frameworks/schedulerservice/1.0/SchedulingPolicyServiceAll.cpp'
-[ 57% 71029/123809] HIDL c++-headers: frameworks/hardware/interfaces/schedulerservice/1.0/ISchedulingPolicyService.hal frameworks/hardware/interfaces/current.txt => 'out/soong/.intermediates/frameworks/hardware/interfaces/schedulerservice/1.0/android.frameworks.schedulerservice@1.0_genc++_headers/gen/android/frameworks/schedulerservice/1.0/ISchedulingPolicyService.h'
-[ 57% 71030/123809] HIDL inheritance hierarchy: android.frameworks.sensorservice@1.0::IDirectReportChannel => 'out/soong/.intermediates/frameworks/hardware/interfaces/sensorservice/1.0/android.frameworks.sensorservice@1.0-inheritance-hierarchy/gen/IDirectReportChannel_inheritance_hierarchy.json'
-[ 57% 71031/123809] HIDL inheritance hierarchy: android.frameworks.sensorservice@1.0::IEventQueue => 'out/soong/.intermediates/frameworks/hardware/interfaces/sensorservice/1.0/android.frameworks.sensorservice@1.0-inheritance-hierarchy/gen/IEventQueue_inheritance_hierarchy.json'
-[ 57% 71032/123809] HIDL inheritance hierarchy: android.frameworks.sensorservice@1.0::IEventQueueCallback => 'out/soong/.intermediates/frameworks/hardware/interfaces/sensorservice/1.0/android.frameworks.sensorservice@1.0-inheritance-hierarchy/gen/IEventQueueCallback_inheritance_hierarchy.json'
-[ 57% 71033/123809] HIDL inheritance hierarchy: android.frameworks.sensorservice@1.0::ISensorManager => 'out/soong/.intermediates/frameworks/hardware/interfaces/sensorservice/1.0/android.frameworks.sensorservice@1.0-inheritance-hierarchy/gen/ISensorManager_inheritance_hierarchy.json'
-[ 57% 71034/123809] HIDL c++-sources: frameworks/hardware/interfaces/sensorservice/1.0/types.hal frameworks/hardware/interfaces/sensorservice/1.0/IDirectReportChannel.hal frameworks/hardware/interfaces/sensorservice/1.0/IEventQueue.hal frameworks/hardware/interfaces/sensorservice/1.0/IEventQueueCallback.hal frameworks/hardware/interfaces/sensorservice/1.0/ISensorManager.hal frameworks/hardware/interfaces/current.txt => 'out/soong/.intermediates/frameworks/hardware/interfaces/sensorservice/1.0/android.frameworks.sensorservice@1.0_genc++/gen/android/frameworks/sensorservice/1.0/DirectReportChannelAll.cpp'
-[ 57% 71035/123809] HIDL c++-headers: frameworks/hardware/interfaces/sensorservice/1.0/types.hal frameworks/hardware/interfaces/sensorservice/1.0/IDirectReportChannel.hal frameworks/hardware/interfaces/sensorservice/1.0/IEventQueue.hal frameworks/hardware/interfaces/sensorservice/1.0/IEventQueueCallback.hal frameworks/hardware/interfaces/sensorservice/1.0/ISensorManager.hal frameworks/hardware/interfaces/current.txt => 'out/soong/.intermediates/frameworks/hardware/interfaces/sensorservice/1.0/android.frameworks.sensorservice@1.0_genc++_headers/gen/android/frameworks/sensorservice/1.0/IDirectReportChannel.h'
-[ 57% 71036/123809] HIDL inheritance hierarchy: android.frameworks.stats@1.0::IStats => 'out/soong/.intermediates/frameworks/hardware/interfaces/stats/1.0/android.frameworks.stats@1.0-inheritance-hierarchy/gen/IStats_inheritance_hierarchy.json'
-[ 57% 71037/123809] HIDL c++-sources: frameworks/hardware/interfaces/stats/1.0/types.hal frameworks/hardware/interfaces/stats/1.0/IStats.hal frameworks/hardware/interfaces/current.txt => 'out/soong/.intermediates/frameworks/hardware/interfaces/stats/1.0/android.frameworks.stats@1.0_genc++/gen/android/frameworks/stats/1.0/StatsAll.cpp'
-[ 57% 71038/123809] HIDL c++-headers: frameworks/hardware/interfaces/stats/1.0/types.hal frameworks/hardware/interfaces/stats/1.0/IStats.hal frameworks/hardware/interfaces/current.txt => 'out/soong/.intermediates/frameworks/hardware/interfaces/stats/1.0/android.frameworks.stats@1.0_genc++_headers/gen/android/frameworks/stats/1.0/IStats.h'
-[ 57% 71039/123809] HIDL inheritance hierarchy: android.frameworks.vr.composer@1.0::IVrComposerClient => 'out/soong/.intermediates/frameworks/hardware/interfaces/vr/composer/1.0/android.frameworks.vr.composer@1.0-inheritance-hierarchy/gen/IVrComposerClient_inheritance_hierarchy.json'
-[ 57% 71040/123809] HIDL inheritance hierarchy: android.frameworks.vr.composer@2.0::IVrComposerClient => 'out/soong/.intermediates/frameworks/hardware/interfaces/vr/composer/2.0/android.frameworks.vr.composer@2.0-inheritance-hierarchy/gen/IVrComposerClient_inheritance_hierarchy.json'
-[ 57% 71041/123809] HIDL inheritance hierarchy: android.hardware.atrace@1.0::IAtraceDevice => 'out/soong/.intermediates/hardware/interfaces/atrace/1.0/android.hardware.atrace@1.0-inheritance-hierarchy/gen/IAtraceDevice_inheritance_hierarchy.json'
-[ 57% 71042/123809] HIDL c++-sources: hardware/interfaces/atrace/1.0/types.hal hardware/interfaces/atrace/1.0/IAtraceDevice.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/atrace/1.0/android.hardware.atrace@1.0_genc++/gen/android/hardware/atrace/1.0/AtraceDeviceAll.cpp'
-[ 57% 71043/123809] HIDL c++-headers: hardware/interfaces/atrace/1.0/types.hal hardware/interfaces/atrace/1.0/IAtraceDevice.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/atrace/1.0/android.hardware.atrace@1.0_genc++_headers/gen/android/hardware/atrace/1.0/IAtraceDevice.h'
-[ 57% 71044/123809] HIDL c++-sources: hardware/interfaces/audio/common/2.0/types.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/audio/common/2.0/android.hardware.audio.common@2.0_genc++/gen/android/hardware/audio/common/2.0/types.cpp'
-[ 57% 71045/123809] HIDL c++-headers: hardware/interfaces/audio/common/2.0/types.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/audio/common/2.0/android.hardware.audio.common@2.0_genc++_headers/gen/android/hardware/audio/common/2.0/types.h'
-[ 57% 71046/123809] HIDL c++-sources: hardware/interfaces/audio/common/4.0/types.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/audio/common/4.0/android.hardware.audio.common@4.0_genc++/gen/android/hardware/audio/common/4.0/types.cpp'
-[ 57% 71047/123809] HIDL c++-headers: hardware/interfaces/audio/common/4.0/types.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/audio/common/4.0/android.hardware.audio.common@4.0_genc++_headers/gen/android/hardware/audio/common/4.0/types.h'
-[ 57% 71048/123809] //frameworks/base/cmds/idmap2:idmap2d clang-tidy idmap2d/Idmap2Service.cpp
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:91:3: warning: function 'GetMagic' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  inline uint32_t GetMagic() const {
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:95:3: warning: function 'GetVersion' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  inline uint32_t GetVersion() const {
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:99:3: warning: function 'GetTargetCrc' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  inline uint32_t GetTargetCrc() const {
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:103:3: warning: function 'GetOverlayCrc' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  inline uint32_t GetOverlayCrc() const {
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:107:3: warning: function 'GetFulfilledPolicies' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  inline uint32_t GetFulfilledPolicies() const {
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:111:3: warning: function 'GetEnforceOverlayable' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  bool GetEnforceOverlayable() const {
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:115:3: warning: function 'GetTargetPath' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  const std::string& GetTargetPath() const {
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:119:3: warning: function 'GetOverlayPath' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  const std::string& GetOverlayPath() const {
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:123:3: warning: function 'GetOverlayName' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  const std::string& GetOverlayName() const {
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:127:3: warning: function 'GetDebugInfo' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  const std::string& GetDebugInfo() const {
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:134:3: warning: function 'IsUpToDate' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  Result<Unit> IsUpToDate(const TargetResourceContainer& target,
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:138:3: warning: function 'IsUpToDate' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  Result<Unit> IsUpToDate(const std::string& target_path, const std::string& overlay_path,
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:160:3: warning: prefer deleting copy constructor and assignment operator over using macro 'DISALLOW_COPY_AND_ASSIGN' [modernize-replace-disallow-copy-and-assign-macro]
-  DISALLOW_COPY_AND_ASSIGN(IdmapHeader);
-  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:168:5: warning: function 'GetTargetEntryCount' should be marked [[nodiscard]] [modernize-use-nodiscard]
-    inline uint32_t GetTargetEntryCount() const {
-    ^
-    [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:172:5: warning: function 'GetTargetInlineEntryCount' should be marked [[nodiscard]] [modernize-use-nodiscard]
-    inline uint32_t GetTargetInlineEntryCount() const {
-    ^
-    [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:176:5: warning: function 'GetOverlayEntryCount' should be marked [[nodiscard]] [modernize-use-nodiscard]
-    inline uint32_t GetOverlayEntryCount() const {
-    ^
-    [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:180:5: warning: function 'GetStringPoolIndexOffset' should be marked [[nodiscard]] [modernize-use-nodiscard]
-    inline uint32_t GetStringPoolIndexOffset() const {
-    ^
-    [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:195:5: warning: prefer deleting copy constructor and assignment operator over using macro 'DISALLOW_COPY_AND_ASSIGN' [modernize-replace-disallow-copy-and-assign-macro]
-    DISALLOW_COPY_AND_ASSIGN(Header);
-    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:218:3: warning: function 'GetHeader' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  const std::unique_ptr<const Header>& GetHeader() const {
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:222:3: warning: function 'GetTargetEntries' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  const std::vector<TargetEntry>& GetTargetEntries() const {
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:226:3: warning: function 'GetTargetInlineEntries' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  const std::vector<TargetInlineEntry>& GetTargetInlineEntries() const {
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:230:3: warning: function 'GetOverlayEntries' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  const std::vector<OverlayEntry>& GetOverlayEntries() const {
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:234:3: warning: function 'GetStringPoolData' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  const std::string& GetStringPoolData() const {
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:250:3: warning: prefer deleting copy constructor and assignment operator over using macro 'DISALLOW_COPY_AND_ASSIGN' [modernize-replace-disallow-copy-and-assign-macro]
-  DISALLOW_COPY_AND_ASSIGN(IdmapData);
-  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:269:3: warning: function 'GetHeader' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  const std::unique_ptr<const IdmapHeader>& GetHeader() const {
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:273:3: warning: function 'GetData' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  const std::vector<std::unique_ptr<const IdmapData>>& GetData() const {
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:285:3: warning: prefer deleting copy constructor and assignment operator over using macro 'DISALLOW_COPY_AND_ASSIGN' [modernize-replace-disallow-copy-and-assign-macro]
-  DISALLOW_COPY_AND_ASSIGN(Idmap);
-  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/LogInfo.h:69:3: warning: function 'GetString' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  inline std::string GetString() const {
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Result.h:32:12: warning: copy constructor should not be declared explicit [google-explicit-constructor]
-  explicit Error(const Error& parent) = default;
-  ~~~~~~~~~^
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Result.h:41:3: warning: function 'GetMessage' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  inline std::string GetMessage() const {
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Result.h:52:3: warning: single-argument constructors must be marked explicit to avoid unintentional implicit conversions [google-explicit-constructor]
-  Result(const T& value);      // NOLINT(runtime/explicit)
-  ^
-  explicit 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Result.h:53:3: warning: single-argument constructors must be marked explicit to avoid unintentional implicit conversions [google-explicit-constructor]
-  Result(T&& value) noexcept;  // NOLINT(runtime/explicit)
-  ^
-  explicit 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Result.h:55:3: warning: single-argument constructors must be marked explicit to avoid unintentional implicit conversions [google-explicit-constructor]
-  Result(const Error& error);      // NOLINT(runtime/explicit)
-  ^
-  explicit 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Result.h:56:3: warning: single-argument constructors must be marked explicit to avoid unintentional implicit conversions [google-explicit-constructor]
-  Result(Error&& error) noexcept;  // NOLINT(runtime/explicit)
-  ^
-  explicit 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Result.h:71:3: warning: function 'GetErrorMessage' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  std::string GetErrorMessage() const;
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Result.h:72:3: warning: function 'GetError' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  Error GetError() const;
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Result.h:75:3: warning: function 'is_ok' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  bool is_ok() const;
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/XmlParser.h:39:5: warning: function 'event' should be marked [[nodiscard]] [modernize-use-nodiscard]
-    Event event() const;
-    ^
-    [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/XmlParser.h:40:5: warning: function 'name' should be marked [[nodiscard]] [modernize-use-nodiscard]
-    std::string name() const;
-    ^
-    [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/XmlParser.h:42:5: warning: function 'GetAttributeValue' should be marked [[nodiscard]] [modernize-use-nodiscard]
-    Result<Res_value> GetAttributeValue(const std::string& name) const;
-    ^
-    [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/XmlParser.h:43:5: warning: function 'GetAttributeValue' should be marked [[nodiscard]] [modernize-use-nodiscard]
-    Result<Res_value> GetAttributeValue(ResourceId attr, const std::string& label) const;
-    ^
-    [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/XmlParser.h:45:5: warning: function 'GetAttributeStringValue' should be marked [[nodiscard]] [modernize-use-nodiscard]
-    Result<std::string> GetAttributeStringValue(const std::string& name) const;
-    ^
-    [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/XmlParser.h:46:5: warning: function 'GetAttributeStringValue' should be marked [[nodiscard]] [modernize-use-nodiscard]
-    Result<std::string> GetAttributeStringValue(ResourceId attr, const std::string& label) const;
-    ^
-    [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/XmlParser.h:56:5: warning: function 'get_position' should be marked [[nodiscard]] [modernize-use-nodiscard]
-    ResXMLParser::ResXMLPosition get_position() const;
-    ^
-    [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/XmlParser.h:73:22: warning: operator=() does not handle self-assignment properly [cert-oop54-cpp]
-    inline iterator& operator=(const iterator& rhs) {
-                     ^
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/XmlParser.h:92:5: warning: function 'begin' should be marked [[nodiscard]] [modernize-use-nodiscard]
-    iterator begin() const {
-    ^
-    [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/XmlParser.h:99:5: warning: function 'end' should be marked [[nodiscard]] [modernize-use-nodiscard]
-    iterator end() const {
-    ^
-    [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/XmlParser.h:108:5: warning: return type 'const android::idmap2::XmlParser::Node' is 'const'-qualified at the top level, which may reduce code readability without improving const correctness [readability-const-return-type]
-    inline const Node operator*() {
-    ^      ~~~~~~
-frameworks/base/cmds/idmap2/libidmap2_policies/include/idmap2/Policies.h:29:1: warning: using declarations in the global namespace in headers are prohibited [google-global-names-in-headers]
-using android::base::StringPrintf;
-^
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/android_arm64_armv8-a_cortex-a53_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:92:11: warning: prefer using 'override' or (rarely) 'final' instead of 'virtual' [modernize-use-override]
-  virtual ~FabricatedOverlay();
-  ~~~~~~~~^
-                               override
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/android_arm64_armv8-a_cortex-a53_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:100:29: warning: operator=() does not handle self-assignment properly [cert-oop54-cpp]
-  inline FabricatedOverlay& operator=(const FabricatedOverlay& from) {
-                            ^
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/android_arm64_armv8-a_cortex-a53_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:106:25: warning: statement should be inside braces [readability-braces-around-statements]
-      if (this != &from) InternalSwap(&from);
-                        ^
-                         {
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/android_arm64_armv8-a_cortex-a53_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:127:23: warning: statement should be inside braces [readability-braces-around-statements]
-    if (other == this) return;
-                      ^
-                       {
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/android_arm64_armv8-a_cortex-a53_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:168:3: warning: redundant access specifier has the same accessibility as the previous access specifier [readability-redundant-access-specifiers]
-  private:
-  ^~~~~~~~
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/android_arm64_armv8-a_cortex-a53_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:159:3: note: previously declared here
-  private:
-  ^
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/android_arm64_armv8-a_cortex-a53_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:169:42: warning: method 'GetArenaNoVirtual' can be made static [readability-convert-member-functions-to-static]
-  inline ::PROTOBUF_NAMESPACE_ID::Arena* GetArenaNoVirtual() const {
-                                         ^                   ~~~~~~
-  static 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/android_arm64_armv8-a_cortex-a53_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:172:16: warning: method 'MaybeArenaPtr' can be made static [readability-convert-member-functions-to-static]
-  inline void* MaybeArenaPtr() const {
-               ^               ~~~~~~
-  static 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/android_arm64_armv8-a_cortex-a53_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:264:11: warning: prefer using 'override' or (rarely) 'final' instead of 'virtual' [modernize-use-override]
-  virtual ~ResourcePackage();
-  ~~~~~~~~^
-                             override
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/android_arm64_armv8-a_cortex-a53_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:272:27: warning: operator=() does not handle self-assignment properly [cert-oop54-cpp]
-  inline ResourcePackage& operator=(const ResourcePackage& from) {
-                          ^
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/android_arm64_armv8-a_cortex-a53_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:278:25: warning: statement should be inside braces [readability-braces-around-statements]
-      if (this != &from) InternalSwap(&from);
-                        ^
-                         {
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/android_arm64_armv8-a_cortex-a53_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:299:23: warning: statement should be inside braces [readability-braces-around-statements]
-    if (other == this) return;
-                      ^
-                       {
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/android_arm64_armv8-a_cortex-a53_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:340:3: warning: redundant access specifier has the same accessibility as the previous access specifier [readability-redundant-access-specifiers]
-  private:
-  ^~~~~~~~
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/android_arm64_armv8-a_cortex-a53_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:331:3: note: previously declared here
-  private:
-  ^
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/android_arm64_armv8-a_cortex-a53_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:341:42: warning: method 'GetArenaNoVirtual' can be made static [readability-convert-member-functions-to-static]
-  inline ::PROTOBUF_NAMESPACE_ID::Arena* GetArenaNoVirtual() const {
-                                         ^                   ~~~~~~
-  static 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/android_arm64_armv8-a_cortex-a53_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:344:16: warning: method 'MaybeArenaPtr' can be made static [readability-convert-member-functions-to-static]
-  inline void* MaybeArenaPtr() const {
-               ^               ~~~~~~
-  static 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/android_arm64_armv8-a_cortex-a53_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:397:11: warning: prefer using 'override' or (rarely) 'final' instead of 'virtual' [modernize-use-override]
-  virtual ~ResourceType();
-  ~~~~~~~~^
-                          override
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/android_arm64_armv8-a_cortex-a53_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:405:24: warning: operator=() does not handle self-assignment properly [cert-oop54-cpp]
-  inline ResourceType& operator=(const ResourceType& from) {
-                       ^
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/android_arm64_armv8-a_cortex-a53_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:411:25: warning: statement should be inside braces [readability-braces-around-statements]
-      if (this != &from) InternalSwap(&from);
-                        ^
-                         {
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/android_arm64_armv8-a_cortex-a53_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:432:23: warning: statement should be inside braces [readability-braces-around-statements]
-    if (other == this) return;
-                      ^
-                       {
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/android_arm64_armv8-a_cortex-a53_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:473:3: warning: redundant access specifier has the same accessibility as the previous access specifier [readability-redundant-access-specifiers]
-  private:
-  ^~~~~~~~
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/android_arm64_armv8-a_cortex-a53_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:464:3: note: previously declared here
-  private:
-  ^
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/android_arm64_armv8-a_cortex-a53_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:474:42: warning: method 'GetArenaNoVirtual' can be made static [readability-convert-member-functions-to-static]
-  inline ::PROTOBUF_NAMESPACE_ID::Arena* GetArenaNoVirtual() const {
-                                         ^                   ~~~~~~
-  static 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/android_arm64_armv8-a_cortex-a53_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:477:16: warning: method 'MaybeArenaPtr' can be made static [readability-convert-member-functions-to-static]
-  inline void* MaybeArenaPtr() const {
-               ^               ~~~~~~
-  static 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/android_arm64_armv8-a_cortex-a53_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:530:11: warning: prefer using 'override' or (rarely) 'final' instead of 'virtual' [modernize-use-override]
-  virtual ~ResourceEntry();
-  ~~~~~~~~^
-                           override
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/android_arm64_armv8-a_cortex-a53_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:538:25: warning: operator=() does not handle self-assignment properly [bugprone-unhandled-self-assignment,cert-oop54-cpp]
-  inline ResourceEntry& operator=(const ResourceEntry& from) {
-                        ^
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/android_arm64_armv8-a_cortex-a53_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:544:25: warning: statement should be inside braces [readability-braces-around-statements]
-      if (this != &from) InternalSwap(&from);
-                        ^
-                         {
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/android_arm64_armv8-a_cortex-a53_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:570:23: warning: statement should be inside braces [readability-braces-around-statements]
-    if (other == this) return;
-                      ^
-                       {
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/android_arm64_armv8-a_cortex-a53_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:611:3: warning: redundant access specifier has the same accessibility as the previous access specifier [readability-redundant-access-specifiers]
-  private:
-  ^~~~~~~~
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/android_arm64_armv8-a_cortex-a53_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:602:3: note: previously declared here
-  private:
-  ^
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/android_arm64_armv8-a_cortex-a53_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:612:42: warning: method 'GetArenaNoVirtual' can be made static [readability-convert-member-functions-to-static]
-  inline ::PROTOBUF_NAMESPACE_ID::Arena* GetArenaNoVirtual() const {
-                                         ^                   ~~~~~~
-  static 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/android_arm64_armv8-a_cortex-a53_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:615:16: warning: method 'MaybeArenaPtr' can be made static [readability-convert-member-functions-to-static]
-  inline void* MaybeArenaPtr() const {
-               ^               ~~~~~~
-  static 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/android_arm64_armv8-a_cortex-a53_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:662:5: warning: use '= default' to define a trivial default constructor [modernize-use-equals-default]
-    ValueUnion() {}
-    ^            ~~
-                 = default;
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/android_arm64_armv8-a_cortex-a53_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:676:11: warning: prefer using 'override' or (rarely) 'final' instead of 'virtual' [modernize-use-override]
-  virtual ~ResourceValue();
-  ~~~~~~~~^
-                           override
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/android_arm64_armv8-a_cortex-a53_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:684:25: warning: operator=() does not handle self-assignment properly [cert-oop54-cpp]
-  inline ResourceValue& operator=(const ResourceValue& from) {
-                        ^
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/android_arm64_armv8-a_cortex-a53_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:690:25: warning: statement should be inside braces [readability-braces-around-statements]
-      if (this != &from) InternalSwap(&from);
-                        ^
-                         {
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/android_arm64_armv8-a_cortex-a53_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:711:23: warning: statement should be inside braces [readability-braces-around-statements]
-    if (other == this) return;
-                      ^
-                       {
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/android_arm64_armv8-a_cortex-a53_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:752:3: warning: redundant access specifier has the same accessibility as the previous access specifier [readability-redundant-access-specifiers]
-  private:
-  ^~~~~~~~
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/android_arm64_armv8-a_cortex-a53_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:743:3: note: previously declared here
-  private:
-  ^
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/android_arm64_armv8-a_cortex-a53_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:753:42: warning: method 'GetArenaNoVirtual' can be made static [readability-convert-member-functions-to-static]
-  inline ::PROTOBUF_NAMESPACE_ID::Arena* GetArenaNoVirtual() const {
-                                         ^                   ~~~~~~
-  static 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/android_arm64_armv8-a_cortex-a53_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:756:16: warning: method 'MaybeArenaPtr' can be made static [readability-convert-member-functions-to-static]
-  inline void* MaybeArenaPtr() const {
-               ^               ~~~~~~
-  static 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/android_arm64_armv8-a_cortex-a53_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:1281:5: warning: do not use 'else' after 'return' [readability-else-after-return]
-  } else {
-    ^~~~~~
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/android_arm64_armv8-a_cortex-a53_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:1317:16: warning: integer literal has suffix 'u', which is not uppercase [readability-uppercase-literal-suffix]
-  data_type_ = 0u;
-               ^~
-                U
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/android_arm64_armv8-a_cortex-a53_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:1331:17: warning: integer literal has suffix 'u', which is not uppercase [readability-uppercase-literal-suffix]
-  data_value_ = 0u;
-                ^~
-                 U
-out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm64_armv8-a_cortex-a53_static/gen/aidl/android/os/FabricatedOverlayInfo.h:35:17: warning: member variable 'path' has public visibility [misc-non-private-member-variables-in-classes]
-  ::std::string path;
-                ^
-out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm64_armv8-a_cortex-a53_static/gen/aidl/android/os/FabricatedOverlayInfo.h:36:17: warning: member variable 'packageName' has public visibility [misc-non-private-member-variables-in-classes]
-  ::std::string packageName;
-                ^
-out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm64_armv8-a_cortex-a53_static/gen/aidl/android/os/FabricatedOverlayInfo.h:37:17: warning: member variable 'overlayName' has public visibility [misc-non-private-member-variables-in-classes]
-  ::std::string overlayName;
-                ^
-out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm64_armv8-a_cortex-a53_static/gen/aidl/android/os/FabricatedOverlayInfo.h:38:17: warning: member variable 'targetPackageName' has public visibility [misc-non-private-member-variables-in-classes]
-  ::std::string targetPackageName;
-                ^
-out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm64_armv8-a_cortex-a53_static/gen/aidl/android/os/FabricatedOverlayInfo.h:39:17: warning: member variable 'targetOverlayable' has public visibility [misc-non-private-member-variables-in-classes]
-  ::std::string targetOverlayable;
-                ^
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm64_armv8-a_cortex-a53_static/gen/aidl/android/os/FabricatedOverlayInfo.h:46:3: warning: function 'toString' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  inline std::string toString() const {
-  ^
-  [[nodiscard]] 
-out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm64_armv8-a_cortex-a53_static/gen/aidl/android/os/FabricatedOverlayInternal.h:37:17: warning: member variable 'packageName' has public visibility [misc-non-private-member-variables-in-classes]
-  ::std::string packageName;
-                ^
-out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm64_armv8-a_cortex-a53_static/gen/aidl/android/os/FabricatedOverlayInternal.h:38:17: warning: member variable 'overlayName' has public visibility [misc-non-private-member-variables-in-classes]
+erlayInternal.h:38:17: warning: member variable 'overlayName' has public visibility [misc-non-private-member-variables-in-classes]
   ::std::string overlayName;
                 ^
 out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm64_armv8-a_cortex-a53_static/gen/aidl/android/os/FabricatedOverlayInternal.h:39:17: warning: member variable 'targetPackageName' has public visibility [misc-non-private-member-variables-in-classes]
@@ -1294,3 +786,313 @@ out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm6
 [ 57% 71773/123809] HIDL inheritance hierarchy: android.hardware.tv.tuner@1.1::IFrontend => 'out/soong/.intermediates/hardware/interfaces/tv/tuner/1.1/android.hardware.tv.tuner@1.1-inheritance-hierarchy/gen/IFrontend_inheritance_hierarchy.json'
 [ 57% 71774/123809] HIDL inheritance hierarchy: android.hardware.tv.tuner@1.1::IFilterCallback => 'out/soong/.intermediates/hardware/interfaces/tv/tuner/1.1/android.hardware.tv.tuner@1.1-inheritance-hierarchy/gen/IFilterCallback_inheritance_hierarchy.json'
 [ 57% 71775/123809] HIDL java-constants: hardware/interfaces/usb/1.0/types.hal hardware/interfaces/usb/1.0/IUsb.hal hardware/interfaces/usb/1.0/IUsbCallback.hal hardware/interfaces/current.txt => out/soong/.intermediates/hardware/interfaces/usb/1.0/android.hardware.usb-V1.0-java-constants_gen_java/gen/android/hardware/usb/V1_0/Constants.java
+[ 57% 71776/123809] HIDL inheritance hierarchy: android.hardware.tv.tuner@1.1::ITuner => 'out/soong/.intermediates/hardware/interfaces/tv/tuner/1.1/android.hardware.tv.tuner@1.1-inheritance-hierarchy/gen/ITuner_inheritance_hierarchy.json'
+[ 57% 71777/123809] HIDL inheritance hierarchy: android.hardware.tv.tuner@1.1::IFrontendCallback => 'out/soong/.intermediates/hardware/interfaces/tv/tuner/1.1/android.hardware.tv.tuner@1.1-inheritance-hierarchy/gen/IFrontendCallback_inheritance_hierarchy.json'
+[ 57% 71778/123809] HIDL java-constants: hardware/interfaces/usb/1.1/types.hal hardware/interfaces/usb/1.1/IUsb.hal hardware/interfaces/usb/1.1/IUsbCallback.hal hardware/interfaces/current.txt => out/soong/.intermediates/hardware/interfaces/usb/1.1/android.hardware.usb-V1.1-java-constants_gen_java/gen/android/hardware/usb/V1_1/Constants.java
+[ 57% 71779/123809] HIDL inheritance hierarchy: android.hardware.usb.gadget@1.0::IUsbGadget => 'out/soong/.intermediates/hardware/interfaces/usb/gadget/1.0/android.hardware.usb.gadget@1.0-inheritance-hierarchy/gen/IUsbGadget_inheritance_hierarchy.json'
+[ 57% 71780/123809] HIDL java-constants: hardware/interfaces/usb/1.2/types.hal hardware/interfaces/usb/1.2/IUsb.hal hardware/interfaces/usb/1.2/IUsbCallback.hal hardware/interfaces/current.txt => out/soong/.intermediates/hardware/interfaces/usb/1.2/android.hardware.usb-V1.2-java-constants_gen_java/gen/android/hardware/usb/V1_2/Constants.java
+[ 57% 71781/123809] HIDL c++-headers: hardware/interfaces/usb/gadget/1.0/types.hal hardware/interfaces/usb/gadget/1.0/IUsbGadget.hal hardware/interfaces/usb/gadget/1.0/IUsbGadgetCallback.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/usb/gadget/1.0/android.hardware.usb.gadget@1.0_genc++_headers/gen/android/hardware/usb/gadget/1.0/IUsbGadget.h'
+[ 57% 71782/123809] HIDL inheritance hierarchy: android.hardware.usb.gadget@1.0::IUsbGadgetCallback => 'out/soong/.intermediates/hardware/interfaces/usb/gadget/1.0/android.hardware.usb.gadget@1.0-inheritance-hierarchy/gen/IUsbGadgetCallback_inheritance_hierarchy.json'
+[ 57% 71783/123809] HIDL c++-sources: hardware/interfaces/usb/gadget/1.0/types.hal hardware/interfaces/usb/gadget/1.0/IUsbGadget.hal hardware/interfaces/usb/gadget/1.0/IUsbGadgetCallback.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/usb/gadget/1.0/android.hardware.usb.gadget@1.0_genc++/gen/android/hardware/usb/gadget/1.0/UsbGadgetAll.cpp'
+[ 57% 71784/123809] HIDL inheritance hierarchy: android.hardware.usb.gadget@1.2::IUsbGadgetCallback => 'out/soong/.intermediates/hardware/interfaces/usb/gadget/1.2/android.hardware.usb.gadget@1.2-inheritance-hierarchy/gen/IUsbGadgetCallback_inheritance_hierarchy.json'
+[ 57% 71785/123809] HIDL inheritance hierarchy: android.hardware.usb.gadget@1.1::IUsbGadget => 'out/soong/.intermediates/hardware/interfaces/usb/gadget/1.1/android.hardware.usb.gadget@1.1-inheritance-hierarchy/gen/IUsbGadget_inheritance_hierarchy.json'
+[ 57% 71786/123809] HIDL inheritance hierarchy: android.hardware.usb.gadget@1.2::IUsbGadget => 'out/soong/.intermediates/hardware/interfaces/usb/gadget/1.2/android.hardware.usb.gadget@1.2-inheritance-hierarchy/gen/IUsbGadget_inheritance_hierarchy.json'
+[ 57% 71787/123809] HIDL inheritance hierarchy: android.hardware.usb@1.0::IUsb => 'out/soong/.intermediates/hardware/interfaces/usb/1.0/android.hardware.usb@1.0-inheritance-hierarchy/gen/IUsb_inheritance_hierarchy.json'
+[ 57% 71788/123809] HIDL inheritance hierarchy: android.hardware.usb@1.0::IUsbCallback => 'out/soong/.intermediates/hardware/interfaces/usb/1.0/android.hardware.usb@1.0-inheritance-hierarchy/gen/IUsbCallback_inheritance_hierarchy.json'
+[ 57% 71789/123809] HIDL c++-sources: hardware/interfaces/usb/1.0/types.hal hardware/interfaces/usb/1.0/IUsb.hal hardware/interfaces/usb/1.0/IUsbCallback.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/usb/1.0/android.hardware.usb@1.0_genc++/gen/android/hardware/usb/1.0/UsbAll.cpp'
+[ 57% 71790/123809] HIDL inheritance hierarchy: android.hardware.usb@1.1::IUsb => 'out/soong/.intermediates/hardware/interfaces/usb/1.1/android.hardware.usb@1.1-inheritance-hierarchy/gen/IUsb_inheritance_hierarchy.json'
+[ 57% 71791/123809] HIDL c++-headers: hardware/interfaces/usb/1.0/types.hal hardware/interfaces/usb/1.0/IUsb.hal hardware/interfaces/usb/1.0/IUsbCallback.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/usb/1.0/android.hardware.usb@1.0_genc++_headers/gen/android/hardware/usb/1.0/IUsb.h'
+[ 57% 71792/123809] HIDL inheritance hierarchy: android.hardware.usb@1.1::IUsbCallback => 'out/soong/.intermediates/hardware/interfaces/usb/1.1/android.hardware.usb@1.1-inheritance-hierarchy/gen/IUsbCallback_inheritance_hierarchy.json'
+[ 57% 71793/123809] HIDL inheritance hierarchy: android.hardware.usb@1.2::IUsb => 'out/soong/.intermediates/hardware/interfaces/usb/1.2/android.hardware.usb@1.2-inheritance-hierarchy/gen/IUsb_inheritance_hierarchy.json'
+[ 57% 71794/123809] HIDL inheritance hierarchy: android.hardware.usb@1.3::IUsb => 'out/soong/.intermediates/hardware/interfaces/usb/1.3/android.hardware.usb@1.3-inheritance-hierarchy/gen/IUsb_inheritance_hierarchy.json'
+[ 57% 71795/123809] HIDL inheritance hierarchy: android.hardware.usb@1.2::IUsbCallback => 'out/soong/.intermediates/hardware/interfaces/usb/1.2/android.hardware.usb@1.2-inheritance-hierarchy/gen/IUsbCallback_inheritance_hierarchy.json'
+[ 57% 71796/123809] HIDL c++-headers: hardware/interfaces/vibrator/1.0/types.hal hardware/interfaces/vibrator/1.0/IVibrator.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/vibrator/1.0/android.hardware.vibrator@1.0_genc++_headers/gen/android/hardware/vibrator/1.0/IVibrator.h'
+[ 57% 71797/123809] HIDL inheritance hierarchy: android.hardware.vibrator@1.0::IVibrator => 'out/soong/.intermediates/hardware/interfaces/vibrator/1.0/android.hardware.vibrator@1.0-inheritance-hierarchy/gen/IVibrator_inheritance_hierarchy.json'
+[ 57% 71798/123809] HIDL c++-sources: hardware/interfaces/vibrator/1.0/types.hal hardware/interfaces/vibrator/1.0/IVibrator.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/vibrator/1.0/android.hardware.vibrator@1.0_genc++/gen/android/hardware/vibrator/1.0/VibratorAll.cpp'
+[ 57% 71799/123809] HIDL inheritance hierarchy: android.hardware.vibrator@1.1::IVibrator => 'out/soong/.intermediates/hardware/interfaces/vibrator/1.1/android.hardware.vibrator@1.1-inheritance-hierarchy/gen/IVibrator_inheritance_hierarchy.json'
+[ 57% 71800/123809] HIDL c++-headers: hardware/interfaces/vibrator/1.1/types.hal hardware/interfaces/vibrator/1.1/IVibrator.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/vibrator/1.1/android.hardware.vibrator@1.1_genc++_headers/gen/android/hardware/vibrator/1.1/IVibrator.h'
+[ 57% 71801/123809] HIDL c++-sources: hardware/interfaces/vibrator/1.1/types.hal hardware/interfaces/vibrator/1.1/IVibrator.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/vibrator/1.1/android.hardware.vibrator@1.1_genc++/gen/android/hardware/vibrator/1.1/VibratorAll.cpp'
+[ 57% 71802/123809] HIDL c++-headers: hardware/interfaces/vibrator/1.2/types.hal hardware/interfaces/vibrator/1.2/IVibrator.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/vibrator/1.2/android.hardware.vibrator@1.2_genc++_headers/gen/android/hardware/vibrator/1.2/IVibrator.h'
+[ 57% 71803/123809] HIDL inheritance hierarchy: android.hardware.vibrator@1.2::IVibrator => 'out/soong/.intermediates/hardware/interfaces/vibrator/1.2/android.hardware.vibrator@1.2-inheritance-hierarchy/gen/IVibrator_inheritance_hierarchy.json'
+[ 57% 71804/123809] HIDL c++-sources: hardware/interfaces/vibrator/1.2/types.hal hardware/interfaces/vibrator/1.2/IVibrator.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/vibrator/1.2/android.hardware.vibrator@1.2_genc++/gen/android/hardware/vibrator/1.2/VibratorAll.cpp'
+[ 57% 71805/123809] HIDL inheritance hierarchy: android.hardware.vibrator@1.3::IVibrator => 'out/soong/.intermediates/hardware/interfaces/vibrator/1.3/android.hardware.vibrator@1.3-inheritance-hierarchy/gen/IVibrator_inheritance_hierarchy.json'
+[ 57% 71806/123809] HIDL c++-sources: hardware/interfaces/vibrator/1.3/types.hal hardware/interfaces/vibrator/1.3/IVibrator.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/vibrator/1.3/android.hardware.vibrator@1.3_genc++/gen/android/hardware/vibrator/1.3/VibratorAll.cpp'
+[ 57% 71807/123809] HIDL c++-headers: hardware/interfaces/vibrator/1.3/types.hal hardware/interfaces/vibrator/1.3/IVibrator.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/vibrator/1.3/android.hardware.vibrator@1.3_genc++_headers/gen/android/hardware/vibrator/1.3/IVibrator.h'
+[ 57% 71808/123809] HIDL inheritance hierarchy: android.hardware.vr@1.0::IVr => 'out/soong/.intermediates/hardware/interfaces/vr/1.0/android.hardware.vr@1.0-inheritance-hierarchy/gen/IVr_inheritance_hierarchy.json'
+[ 57% 71809/123809] HIDL c++-headers: hardware/interfaces/vr/1.0/IVr.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/vr/1.0/android.hardware.vr@1.0_genc++_headers/gen/android/hardware/vr/1.0/IVr.h'
+[ 58% 71810/123809] HIDL c++-sources: hardware/interfaces/vr/1.0/IVr.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/vr/1.0/android.hardware.vr@1.0_genc++/gen/android/hardware/vr/1.0/VrAll.cpp'
+[ 58% 71811/123809] HIDL inheritance hierarchy: android.hardware.weaver@1.0::IWeaver => 'out/soong/.intermediates/hardware/interfaces/weaver/1.0/android.hardware.weaver@1.0-inheritance-hierarchy/gen/IWeaver_inheritance_hierarchy.json'
+[ 58% 71812/123809] HIDL java-constants: hardware/interfaces/wifi/1.0/types.hal hardware/interfaces/wifi/1.0/IWifi.hal hardware/interfaces/wifi/1.0/IWifiApIface.hal hardware/interfaces/wifi/1.0/IWifiChip.hal hardware/interfaces/wifi/1.0/IWifiChipEventCallback.hal hardware/interfaces/wifi/1.0/IWifiEventCallback.hal hardware/interfaces/wifi/1.0/IWifiIface.hal hardware/interfaces/wifi/1.0/IWifiNanIface.hal hardware/interfaces/wifi/1.0/IWifiNanIfaceEventCallback.hal hardware/interfaces/wifi/1.0/IWifiP2pIface.hal hardware/interfaces/wifi/1.0/IWifiRttController.hal hardware/interfaces/wifi/1.0/IWifiRttControllerEventCallback.hal hardware/interfaces/wifi/1.0/IWifiStaIface.hal hardware/interfaces/wifi/1.0/IWifiStaIfaceEventCallback.hal hardware/interfaces/current.txt => out/soong/.intermediates/hardware/interfaces/wifi/1.0/android.hardware.wifi-V1.0-java-constants_gen_java/gen/android/hardware/wifi/V1_0/Constants.java
+[ 58% 71813/123809] HIDL inheritance hierarchy: android.hardware.wifi.hostapd@1.1::IHostapd => 'out/soong/.intermediates/hardware/interfaces/wifi/hostapd/1.1/android.hardware.wifi.hostapd@1.1-inheritance-hierarchy/gen/IHostapd_inheritance_hierarchy.json'
+[ 58% 71814/123809] HIDL inheritance hierarchy: android.hardware.wifi.hostapd@1.0::IHostapd => 'out/soong/.intermediates/hardware/interfaces/wifi/hostapd/1.0/android.hardware.wifi.hostapd@1.0-inheritance-hierarchy/gen/IHostapd_inheritance_hierarchy.json'
+[ 58% 71815/123809] HIDL inheritance hierarchy: android.hardware.wifi.hostapd@1.1::IHostapdCallback => 'out/soong/.intermediates/hardware/interfaces/wifi/hostapd/1.1/android.hardware.wifi.hostapd@1.1-inheritance-hierarchy/gen/IHostapdCallback_inheritance_hierarchy.json'
+[ 58% 71816/123809] HIDL inheritance hierarchy: android.hardware.wifi.hostapd@1.2::IHostapd => 'out/soong/.intermediates/hardware/interfaces/wifi/hostapd/1.2/android.hardware.wifi.hostapd@1.2-inheritance-hierarchy/gen/IHostapd_inheritance_hierarchy.json'
+[ 58% 71817/123809] HIDL inheritance hierarchy: android.hardware.wifi.hostapd@1.3::IHostapd => 'out/soong/.intermediates/hardware/interfaces/wifi/hostapd/1.3/android.hardware.wifi.hostapd@1.3-inheritance-hierarchy/gen/IHostapd_inheritance_hierarchy.json'
+[ 58% 71818/123809] HIDL inheritance hierarchy: android.hardware.wifi.hostapd@1.3::IHostapdCallback => 'out/soong/.intermediates/hardware/interfaces/wifi/hostapd/1.3/android.hardware.wifi.hostapd@1.3-inheritance-hierarchy/gen/IHostapdCallback_inheritance_hierarchy.json'
+[ 58% 71819/123809] HIDL inheritance hierarchy: android.hardware.wifi.offload@1.0::IOffloadCallback => 'out/soong/.intermediates/hardware/interfaces/wifi/offload/1.0/android.hardware.wifi.offload@1.0-inheritance-hierarchy/gen/IOffloadCallback_inheritance_hierarchy.json'
+[ 58% 71820/123809] HIDL inheritance hierarchy: android.hardware.wifi.offload@1.0::IOffload => 'out/soong/.intermediates/hardware/interfaces/wifi/offload/1.0/android.hardware.wifi.offload@1.0-inheritance-hierarchy/gen/IOffload_inheritance_hierarchy.json'
+[ 58% 71821/123809] HIDL inheritance hierarchy: android.hardware.wifi.supplicant@1.0::ISupplicant => 'out/soong/.intermediates/hardware/interfaces/wifi/supplicant/1.0/android.hardware.wifi.supplicant@1.0-inheritance-hierarchy/gen/ISupplicant_inheritance_hierarchy.json'
+[ 58% 71822/123809] HIDL inheritance hierarchy: android.hardware.wifi.supplicant@1.0::ISupplicantCallback => 'out/soong/.intermediates/hardware/interfaces/wifi/supplicant/1.0/android.hardware.wifi.supplicant@1.0-inheritance-hierarchy/gen/ISupplicantCallback_inheritance_hierarchy.json'
+[ 58% 71823/123809] HIDL inheritance hierarchy: android.hardware.wifi.supplicant@1.0::ISupplicantIface => 'out/soong/.intermediates/hardware/interfaces/wifi/supplicant/1.0/android.hardware.wifi.supplicant@1.0-inheritance-hierarchy/gen/ISupplicantIface_inheritance_hierarchy.json'
+[ 58% 71824/123809] HIDL inheritance hierarchy: android.hardware.wifi.supplicant@1.0::ISupplicantNetwork => 'out/soong/.intermediates/hardware/interfaces/wifi/supplicant/1.0/android.hardware.wifi.supplicant@1.0-inheritance-hierarchy/gen/ISupplicantNetwork_inheritance_hierarchy.json'
+[ 58% 71825/123809] HIDL inheritance hierarchy: android.hardware.wifi.supplicant@1.0::ISupplicantP2pIface => 'out/soong/.intermediates/hardware/interfaces/wifi/supplicant/1.0/android.hardware.wifi.supplicant@1.0-inheritance-hierarchy/gen/ISupplicantP2pIface_inheritance_hierarchy.json'
+[ 58% 71826/123809] HIDL inheritance hierarchy: android.hardware.wifi.supplicant@1.0::ISupplicantP2pIfaceCallback => 'out/soong/.intermediates/hardware/interfaces/wifi/supplicant/1.0/android.hardware.wifi.supplicant@1.0-inheritance-hierarchy/gen/ISupplicantP2pIfaceCallback_inheritance_hierarchy.json'
+[ 58% 71827/123809] HIDL inheritance hierarchy: android.hardware.wifi.supplicant@1.0::ISupplicantP2pNetwork => 'out/soong/.intermediates/hardware/interfaces/wifi/supplicant/1.0/android.hardware.wifi.supplicant@1.0-inheritance-hierarchy/gen/ISupplicantP2pNetwork_inheritance_hierarchy.json'
+[ 58% 71828/123809] HIDL inheritance hierarchy: android.hardware.wifi.supplicant@1.0::ISupplicantP2pNetworkCallback => 'out/soong/.intermediates/hardware/interfaces/wifi/supplicant/1.0/android.hardware.wifi.supplicant@1.0-inheritance-hierarchy/gen/ISupplicantP2pNetworkCallback_inheritance_hierarchy.json'
+[ 58% 71829/123809] HIDL inheritance hierarchy: android.hardware.wifi.supplicant@1.0::ISupplicantStaIface => 'out/soong/.intermediates/hardware/interfaces/wifi/supplicant/1.0/android.hardware.wifi.supplicant@1.0-inheritance-hierarchy/gen/ISupplicantStaIface_inheritance_hierarchy.json'
+[ 58% 71830/123809] HIDL inheritance hierarchy: android.hardware.wifi.supplicant@1.0::ISupplicantStaNetwork => 'out/soong/.intermediates/hardware/interfaces/wifi/supplicant/1.0/android.hardware.wifi.supplicant@1.0-inheritance-hierarchy/gen/ISupplicantStaNetwork_inheritance_hierarchy.json'
+[ 58% 71831/123809] HIDL inheritance hierarchy: android.hardware.wifi.supplicant@1.0::ISupplicantStaIfaceCallback => 'out/soong/.intermediates/hardware/interfaces/wifi/supplicant/1.0/android.hardware.wifi.supplicant@1.0-inheritance-hierarchy/gen/ISupplicantStaIfaceCallback_inheritance_hierarchy.json'
+[ 58% 71832/123809] HIDL inheritance hierarchy: android.hardware.wifi.supplicant@1.0::ISupplicantStaNetworkCallback => 'out/soong/.intermediates/hardware/interfaces/wifi/supplicant/1.0/android.hardware.wifi.supplicant@1.0-inheritance-hierarchy/gen/ISupplicantStaNetworkCallback_inheritance_hierarchy.json'
+[ 58% 71833/123809] HIDL inheritance hierarchy: android.hardware.wifi.supplicant@1.1::ISupplicant => 'out/soong/.intermediates/hardware/interfaces/wifi/supplicant/1.1/android.hardware.wifi.supplicant@1.1-inheritance-hierarchy/gen/ISupplicant_inheritance_hierarchy.json'
+[ 58% 71834/123809] HIDL inheritance hierarchy: android.hardware.wifi.supplicant@1.1::ISupplicantStaIface => 'out/soong/.intermediates/hardware/interfaces/wifi/supplicant/1.1/android.hardware.wifi.supplicant@1.1-inheritance-hierarchy/gen/ISupplicantStaIface_inheritance_hierarchy.json'
+[ 58% 71835/123809] HIDL inheritance hierarchy: android.hardware.wifi.supplicant@1.1::ISupplicantStaNetwork => 'out/soong/.intermediates/hardware/interfaces/wifi/supplicant/1.1/android.hardware.wifi.supplicant@1.1-inheritance-hierarchy/gen/ISupplicantStaNetwork_inheritance_hierarchy.json'
+[ 58% 71836/123809] HIDL inheritance hierarchy: android.hardware.wifi.supplicant@1.1::ISupplicantStaIfaceCallback => 'out/soong/.intermediates/hardware/interfaces/wifi/supplicant/1.1/android.hardware.wifi.supplicant@1.1-inheritance-hierarchy/gen/ISupplicantStaIfaceCallback_inheritance_hierarchy.json'
+[ 58% 71837/123809] HIDL inheritance hierarchy: android.hardware.wifi.supplicant@1.2::ISupplicant => 'out/soong/.intermediates/hardware/interfaces/wifi/supplicant/1.2/android.hardware.wifi.supplicant@1.2-inheritance-hierarchy/gen/ISupplicant_inheritance_hierarchy.json'
+[ 58% 71838/123809] HIDL inheritance hierarchy: android.hardware.wifi.supplicant@1.2::ISupplicantP2pIface => 'out/soong/.intermediates/hardware/interfaces/wifi/supplicant/1.2/android.hardware.wifi.supplicant@1.2-inheritance-hierarchy/gen/ISupplicantP2pIface_inheritance_hierarchy.json'
+[ 58% 71839/123809] HIDL inheritance hierarchy: android.hardware.wifi.supplicant@1.2::ISupplicantStaIface => 'out/soong/.intermediates/hardware/interfaces/wifi/supplicant/1.2/android.hardware.wifi.supplicant@1.2-inheritance-hierarchy/gen/ISupplicantStaIface_inheritance_hierarchy.json'
+[ 58% 71840/123809] HIDL inheritance hierarchy: android.hardware.wifi.supplicant@1.2::ISupplicantStaIfaceCallback => 'out/soong/.intermediates/hardware/interfaces/wifi/supplicant/1.2/android.hardware.wifi.supplicant@1.2-inheritance-hierarchy/gen/ISupplicantStaIfaceCallback_inheritance_hierarchy.json'
+[ 58% 71841/123809] HIDL inheritance hierarchy: android.hardware.wifi.supplicant@1.2::ISupplicantStaNetwork => 'out/soong/.intermediates/hardware/interfaces/wifi/supplicant/1.2/android.hardware.wifi.supplicant@1.2-inheritance-hierarchy/gen/ISupplicantStaNetwork_inheritance_hierarchy.json'
+[ 58% 71842/123809] HIDL inheritance hierarchy: android.hardware.wifi.supplicant@1.3::ISupplicantStaIface => 'out/soong/.intermediates/hardware/interfaces/wifi/supplicant/1.3/android.hardware.wifi.supplicant@1.3-inheritance-hierarchy/gen/ISupplicantStaIface_inheritance_hierarchy.json'
+[ 58% 71843/123809] HIDL inheritance hierarchy: android.hardware.wifi.supplicant@1.3::ISupplicant => 'out/soong/.intermediates/hardware/interfaces/wifi/supplicant/1.3/android.hardware.wifi.supplicant@1.3-inheritance-hierarchy/gen/ISupplicant_inheritance_hierarchy.json'
+[ 58% 71844/123809] HIDL inheritance hierarchy: android.hardware.wifi.supplicant@1.3::ISupplicantStaIfaceCallback => 'out/soong/.intermediates/hardware/interfaces/wifi/supplicant/1.3/android.hardware.wifi.supplicant@1.3-inheritance-hierarchy/gen/ISupplicantStaIfaceCallback_inheritance_hierarchy.json'
+[ 58% 71845/123809] HIDL inheritance hierarchy: android.hardware.wifi.supplicant@1.3::ISupplicantStaNetwork => 'out/soong/.intermediates/hardware/interfaces/wifi/supplicant/1.3/android.hardware.wifi.supplicant@1.3-inheritance-hierarchy/gen/ISupplicantStaNetwork_inheritance_hierarchy.json'
+[ 58% 71846/123809] HIDL inheritance hierarchy: android.hardware.wifi.supplicant@1.4::ISupplicant => 'out/soong/.intermediates/hardware/interfaces/wifi/supplicant/1.4/android.hardware.wifi.supplicant@1.4-inheritance-hierarchy/gen/ISupplicant_inheritance_hierarchy.json'
+[ 58% 71847/123809] HIDL inheritance hierarchy: android.hardware.wifi.supplicant@1.4::ISupplicantP2pIface => 'out/soong/.intermediates/hardware/interfaces/wifi/supplicant/1.4/android.hardware.wifi.supplicant@1.4-inheritance-hierarchy/gen/ISupplicantP2pIface_inheritance_hierarchy.json'
+[ 58% 71848/123809] HIDL inheritance hierarchy: android.hardware.wifi.supplicant@1.4::ISupplicantStaNetwork => 'out/soong/.intermediates/hardware/interfaces/wifi/supplicant/1.4/android.hardware.wifi.supplicant@1.4-inheritance-hierarchy/gen/ISupplicantStaNetwork_inheritance_hierarchy.json'
+[ 58% 71849/123809] HIDL inheritance hierarchy: android.hardware.wifi.supplicant@1.4::ISupplicantP2pIfaceCallback => 'out/soong/.intermediates/hardware/interfaces/wifi/supplicant/1.4/android.hardware.wifi.supplicant@1.4-inheritance-hierarchy/gen/ISupplicantP2pIfaceCallback_inheritance_hierarchy.json'
+[ 58% 71850/123809] HIDL inheritance hierarchy: android.hardware.wifi.supplicant@1.4::ISupplicantStaIface => 'out/soong/.intermediates/hardware/interfaces/wifi/supplicant/1.4/android.hardware.wifi.supplicant@1.4-inheritance-hierarchy/gen/ISupplicantStaIface_inheritance_hierarchy.json'
+[ 58% 71851/123809] HIDL inheritance hierarchy: android.hardware.wifi@1.0::IWifi => 'out/soong/.intermediates/hardware/interfaces/wifi/1.0/android.hardware.wifi@1.0-inheritance-hierarchy/gen/IWifi_inheritance_hierarchy.json'
+[ 58% 71852/123809] HIDL inheritance hierarchy: android.hardware.wifi.supplicant@1.4::ISupplicantStaIfaceCallback => 'out/soong/.intermediates/hardware/interfaces/wifi/supplicant/1.4/android.hardware.wifi.supplicant@1.4-inheritance-hierarchy/gen/ISupplicantStaIfaceCallback_inheritance_hierarchy.json'
+[ 58% 71853/123809] HIDL inheritance hierarchy: android.hardware.wifi.supplicant@1.4::ISupplicantStaNetworkCallback => 'out/soong/.intermediates/hardware/interfaces/wifi/supplicant/1.4/android.hardware.wifi.supplicant@1.4-inheritance-hierarchy/gen/ISupplicantStaNetworkCallback_inheritance_hierarchy.json'
+[ 58% 71854/123809] HIDL inheritance hierarchy: android.hardware.wifi@1.0::IWifiApIface => 'out/soong/.intermediates/hardware/interfaces/wifi/1.0/android.hardware.wifi@1.0-inheritance-hierarchy/gen/IWifiApIface_inheritance_hierarchy.json'
+[ 58% 71855/123809] HIDL inheritance hierarchy: android.hardware.wifi@1.0::IWifiChipEventCallback => 'out/soong/.intermediates/hardware/interfaces/wifi/1.0/android.hardware.wifi@1.0-inheritance-hierarchy/gen/IWifiChipEventCallback_inheritance_hierarchy.json'
+[ 58% 71856/123809] HIDL inheritance hierarchy: android.hardware.wifi@1.0::IWifiChip => 'out/soong/.intermediates/hardware/interfaces/wifi/1.0/android.hardware.wifi@1.0-inheritance-hierarchy/gen/IWifiChip_inheritance_hierarchy.json'
+[ 58% 71857/123809] HIDL inheritance hierarchy: android.hardware.wifi@1.0::IWifiEventCallback => 'out/soong/.intermediates/hardware/interfaces/wifi/1.0/android.hardware.wifi@1.0-inheritance-hierarchy/gen/IWifiEventCallback_inheritance_hierarchy.json'
+[ 58% 71858/123809] HIDL inheritance hierarchy: android.hardware.wifi@1.0::IWifiIface => 'out/soong/.intermediates/hardware/interfaces/wifi/1.0/android.hardware.wifi@1.0-inheritance-hierarchy/gen/IWifiIface_inheritance_hierarchy.json'
+[ 58% 71859/123809] HIDL inheritance hierarchy: android.hardware.wifi@1.0::IWifiNanIface => 'out/soong/.intermediates/hardware/interfaces/wifi/1.0/android.hardware.wifi@1.0-inheritance-hierarchy/gen/IWifiNanIface_inheritance_hierarchy.json'
+[ 58% 71860/123809] HIDL inheritance hierarchy: android.hardware.wifi@1.0::IWifiNanIfaceEventCallback => 'out/soong/.intermediates/hardware/interfaces/wifi/1.0/android.hardware.wifi@1.0-inheritance-hierarchy/gen/IWifiNanIfaceEventCallback_inheritance_hierarchy.json'
+[ 58% 71861/123809] HIDL inheritance hierarchy: android.hardware.wifi@1.0::IWifiP2pIface => 'out/soong/.intermediates/hardware/interfaces/wifi/1.0/android.hardware.wifi@1.0-inheritance-hierarchy/gen/IWifiP2pIface_inheritance_hierarchy.json'
+[ 58% 71862/123809] HIDL inheritance hierarchy: android.hardware.wifi@1.0::IWifiRttController => 'out/soong/.intermediates/hardware/interfaces/wifi/1.0/android.hardware.wifi@1.0-inheritance-hierarchy/gen/IWifiRttController_inheritance_hierarchy.json'
+[ 58% 71863/123809] HIDL inheritance hierarchy: android.hardware.wifi@1.0::IWifiRttControllerEventCallback => 'out/soong/.intermediates/hardware/interfaces/wifi/1.0/android.hardware.wifi@1.0-inheritance-hierarchy/gen/IWifiRttControllerEventCallback_inheritance_hierarchy.json'
+[ 58% 71864/123809] HIDL inheritance hierarchy: android.hardware.wifi@1.0::IWifiStaIfaceEventCallback => 'out/soong/.intermediates/hardware/interfaces/wifi/1.0/android.hardware.wifi@1.0-inheritance-hierarchy/gen/IWifiStaIfaceEventCallback_inheritance_hierarchy.json'
+[ 58% 71865/123809] HIDL inheritance hierarchy: android.hardware.wifi@1.0::IWifiStaIface => 'out/soong/.intermediates/hardware/interfaces/wifi/1.0/android.hardware.wifi@1.0-inheritance-hierarchy/gen/IWifiStaIface_inheritance_hierarchy.json'
+[ 58% 71866/123809] HIDL inheritance hierarchy: android.hardware.wifi@1.1::IWifi => 'out/soong/.intermediates/hardware/interfaces/wifi/1.1/android.hardware.wifi@1.1-inheritance-hierarchy/gen/IWifi_inheritance_hierarchy.json'
+[ 58% 71867/123809] HIDL inheritance hierarchy: android.hardware.wifi@1.2::IWifi => 'out/soong/.intermediates/hardware/interfaces/wifi/1.2/android.hardware.wifi@1.2-inheritance-hierarchy/gen/IWifi_inheritance_hierarchy.json'
+[ 58% 71868/123809] HIDL inheritance hierarchy: android.hardware.wifi@1.1::IWifiChip => 'out/soong/.intermediates/hardware/interfaces/wifi/1.1/android.hardware.wifi@1.1-inheritance-hierarchy/gen/IWifiChip_inheritance_hierarchy.json'
+[ 58% 71869/123809] HIDL inheritance hierarchy: android.hardware.wifi@1.2::IWifiChipEventCallback => 'out/soong/.intermediates/hardware/interfaces/wifi/1.2/android.hardware.wifi@1.2-inheritance-hierarchy/gen/IWifiChipEventCallback_inheritance_hierarchy.json'
+[ 58% 71870/123809] HIDL inheritance hierarchy: android.hardware.wifi@1.2::IWifiChip => 'out/soong/.intermediates/hardware/interfaces/wifi/1.2/android.hardware.wifi@1.2-inheritance-hierarchy/gen/IWifiChip_inheritance_hierarchy.json'
+[ 58% 71871/123809] HIDL inheritance hierarchy: android.hardware.wifi@1.2::IWifiNanIface => 'out/soong/.intermediates/hardware/interfaces/wifi/1.2/android.hardware.wifi@1.2-inheritance-hierarchy/gen/IWifiNanIface_inheritance_hierarchy.json'
+[ 58% 71872/123809] HIDL inheritance hierarchy: android.hardware.wifi@1.2::IWifiNanIfaceEventCallback => 'out/soong/.intermediates/hardware/interfaces/wifi/1.2/android.hardware.wifi@1.2-inheritance-hierarchy/gen/IWifiNanIfaceEventCallback_inheritance_hierarchy.json'
+[ 58% 71873/123809] HIDL inheritance hierarchy: android.hardware.wifi@1.2::IWifiStaIface => 'out/soong/.intermediates/hardware/interfaces/wifi/1.2/android.hardware.wifi@1.2-inheritance-hierarchy/gen/IWifiStaIface_inheritance_hierarchy.json'
+[ 58% 71874/123809] HIDL inheritance hierarchy: android.hardware.wifi@1.3::IWifi => 'out/soong/.intermediates/hardware/interfaces/wifi/1.3/android.hardware.wifi@1.3-inheritance-hierarchy/gen/IWifi_inheritance_hierarchy.json'
+[ 58% 71875/123809] HIDL inheritance hierarchy: android.hardware.wifi@1.3::IWifiChip => 'out/soong/.intermediates/hardware/interfaces/wifi/1.3/android.hardware.wifi@1.3-inheritance-hierarchy/gen/IWifiChip_inheritance_hierarchy.json'
+[ 58% 71876/123809] HIDL inheritance hierarchy: android.hardware.wifi@1.3::IWifiStaIface => 'out/soong/.intermediates/hardware/interfaces/wifi/1.3/android.hardware.wifi@1.3-inheritance-hierarchy/gen/IWifiStaIface_inheritance_hierarchy.json'
+[ 58% 71877/123809] HIDL inheritance hierarchy: android.hardware.wifi@1.4::IWifiChip => 'out/soong/.intermediates/hardware/interfaces/wifi/1.4/android.hardware.wifi@1.4-inheritance-hierarchy/gen/IWifiChip_inheritance_hierarchy.json'
+[ 58% 71878/123809] HIDL inheritance hierarchy: android.hardware.wifi@1.4::IWifi => 'out/soong/.intermediates/hardware/interfaces/wifi/1.4/android.hardware.wifi@1.4-inheritance-hierarchy/gen/IWifi_inheritance_hierarchy.json'
+[ 58% 71879/123809] HIDL inheritance hierarchy: android.hardware.wifi@1.4::IWifiApIface => 'out/soong/.intermediates/hardware/interfaces/wifi/1.4/android.hardware.wifi@1.4-inheritance-hierarchy/gen/IWifiApIface_inheritance_hierarchy.json'
+[ 58% 71880/123809] HIDL inheritance hierarchy: android.hardware.wifi@1.4::IWifiRttController => 'out/soong/.intermediates/hardware/interfaces/wifi/1.4/android.hardware.wifi@1.4-inheritance-hierarchy/gen/IWifiRttController_inheritance_hierarchy.json'
+[ 58% 71881/123809] HIDL inheritance hierarchy: android.hardware.wifi@1.4::IWifiChipEventCallback => 'out/soong/.intermediates/hardware/interfaces/wifi/1.4/android.hardware.wifi@1.4-inheritance-hierarchy/gen/IWifiChipEventCallback_inheritance_hierarchy.json'
+[ 58% 71882/123809] HIDL inheritance hierarchy: android.hardware.wifi@1.4::IWifiNanIface => 'out/soong/.intermediates/hardware/interfaces/wifi/1.4/android.hardware.wifi@1.4-inheritance-hierarchy/gen/IWifiNanIface_inheritance_hierarchy.json'
+[ 58% 71883/123809] HIDL inheritance hierarchy: android.hardware.wifi@1.4::IWifiRttControllerEventCallback => 'out/soong/.intermediates/hardware/interfaces/wifi/1.4/android.hardware.wifi@1.4-inheritance-hierarchy/gen/IWifiRttControllerEventCallback_inheritance_hierarchy.json'
+[ 58% 71884/123809] HIDL inheritance hierarchy: android.hardware.wifi@1.5::IWifi => 'out/soong/.intermediates/hardware/interfaces/wifi/1.5/android.hardware.wifi@1.5-inheritance-hierarchy/gen/IWifi_inheritance_hierarchy.json'
+[ 58% 71885/123809] HIDL inheritance hierarchy: android.hardware.wifi@1.5::IWifiChip => 'out/soong/.intermediates/hardware/interfaces/wifi/1.5/android.hardware.wifi@1.5-inheritance-hierarchy/gen/IWifiChip_inheritance_hierarchy.json'
+[ 58% 71886/123809] HIDL inheritance hierarchy: android.hardware.wifi@1.5::IWifiApIface => 'out/soong/.intermediates/hardware/interfaces/wifi/1.5/android.hardware.wifi@1.5-inheritance-hierarchy/gen/IWifiApIface_inheritance_hierarchy.json'
+[ 58% 71887/123809] HIDL inheritance hierarchy: android.hardware.wifi@1.5::IWifiNanIfaceEventCallback => 'out/soong/.intermediates/hardware/interfaces/wifi/1.5/android.hardware.wifi@1.5-inheritance-hierarchy/gen/IWifiNanIfaceEventCallback_inheritance_hierarchy.json'
+[ 58% 71888/123809] HIDL inheritance hierarchy: android.hardware.wifi@1.5::IWifiNanIface => 'out/soong/.intermediates/hardware/interfaces/wifi/1.5/android.hardware.wifi@1.5-inheritance-hierarchy/gen/IWifiNanIface_inheritance_hierarchy.json'
+[ 58% 71889/123809] HIDL inheritance hierarchy: android.hidl.allocator@1.0::IAllocator => 'out/soong/.intermediates/system/libhidl/transport/allocator/1.0/android.hidl.allocator@1.0-inheritance-hierarchy/gen/IAllocator_inheritance_hierarchy.json'
+[ 58% 71890/123809] HIDL c++-sources: system/libhidl/transport/allocator/1.0/IAllocator.hal system/libhidl/transport/current.txt => 'out/soong/.intermediates/system/libhidl/transport/allocator/1.0/android.hidl.allocator@1.0_genc++/gen/android/hidl/allocator/1.0/AllocatorAll.cpp'
+[ 58% 71891/123809] HIDL c++-headers: system/libhidl/transport/allocator/1.0/IAllocator.hal system/libhidl/transport/current.txt => 'out/soong/.intermediates/system/libhidl/transport/allocator/1.0/android.hidl.allocator@1.0_genc++_headers/gen/android/hidl/allocator/1.0/IAllocator.h'
+[ 58% 71892/123809] HIDL inheritance hierarchy: android.hidl.base@1.0::IBase => 'out/soong/.intermediates/system/libhidl/transport/base/1.0/android.hidl.base@1.0-inheritance-hierarchy/gen/IBase_inheritance_hierarchy.json'
+[ 58% 71893/123809] HIDL c++-sources: system/libhidl/transport/base/1.0/types.hal system/libhidl/transport/base/1.0/IBase.hal system/libhidl/transport/current.txt => 'out/soong/.intermediates/system/libhidl/transport/base/1.0/android.hidl.base@1.0_genc++/gen/android/hidl/base/1.0/BaseAll.cpp'
+[ 58% 71894/123809] HIDL c++-headers: system/libhidl/transport/base/1.0/types.hal system/libhidl/transport/base/1.0/IBase.hal system/libhidl/transport/current.txt => 'out/soong/.intermediates/system/libhidl/transport/base/1.0/android.hidl.base@1.0_genc++_headers/gen/android/hidl/base/1.0/IBase.h'
+[ 58% 71895/123809] HIDL inheritance hierarchy: android.hidl.manager@1.0::IServiceManager => 'out/soong/.intermediates/system/libhidl/transport/manager/1.0/android.hidl.manager@1.0-inheritance-hierarchy/gen/IServiceManager_inheritance_hierarchy.json'
+[ 58% 71896/123809] HIDL inheritance hierarchy: android.hidl.manager@1.0::IServiceNotification => 'out/soong/.intermediates/system/libhidl/transport/manager/1.0/android.hidl.manager@1.0-inheritance-hierarchy/gen/IServiceNotification_inheritance_hierarchy.json'
+[ 58% 71897/123809] HIDL c++-sources: system/libhidl/transport/manager/1.0/IServiceManager.hal system/libhidl/transport/manager/1.0/IServiceNotification.hal system/libhidl/transport/current.txt => 'out/soong/.intermediates/system/libhidl/transport/manager/1.0/android.hidl.manager@1.0_genc++/gen/android/hidl/manager/1.0/ServiceManagerAll.cpp'
+[ 58% 71898/123809] HIDL c++-headers: system/libhidl/transport/manager/1.0/IServiceManager.hal system/libhidl/transport/manager/1.0/IServiceNotification.hal system/libhidl/transport/current.txt => 'out/soong/.intermediates/system/libhidl/transport/manager/1.0/android.hidl.manager@1.0_genc++_headers/gen/android/hidl/manager/1.0/IServiceManager.h'
+[ 58% 71899/123809] HIDL inheritance hierarchy: android.hardware.wifi@1.5::IWifiEventCallback => 'out/soong/.intermediates/hardware/interfaces/wifi/1.5/android.hardware.wifi@1.5-inheritance-hierarchy/gen/IWifiEventCallback_inheritance_hierarchy.json'
+[ 58% 71900/123809] HIDL inheritance hierarchy: android.hidl.manager@1.1::IServiceManager => 'out/soong/.intermediates/system/libhidl/transport/manager/1.1/android.hidl.manager@1.1-inheritance-hierarchy/gen/IServiceManager_inheritance_hierarchy.json'
+[ 58% 71901/123809] HIDL inheritance hierarchy: android.hardware.wifi@1.5::IWifiStaIface => 'out/soong/.intermediates/hardware/interfaces/wifi/1.5/android.hardware.wifi@1.5-inheritance-hierarchy/gen/IWifiStaIface_inheritance_hierarchy.json'
+[ 58% 71902/123809] HIDL c++-sources: system/libhidl/transport/manager/1.1/IServiceManager.hal system/libhidl/transport/current.txt => 'out/soong/.intermediates/system/libhidl/transport/manager/1.1/android.hidl.manager@1.1_genc++/gen/android/hidl/manager/1.1/ServiceManagerAll.cpp'
+[ 58% 71903/123809] HIDL c++-headers: system/libhidl/transport/manager/1.1/IServiceManager.hal system/libhidl/transport/current.txt => 'out/soong/.intermediates/system/libhidl/transport/manager/1.1/android.hidl.manager@1.1_genc++_headers/gen/android/hidl/manager/1.1/IServiceManager.h'
+[ 58% 71904/123809] HIDL inheritance hierarchy: android.hidl.manager@1.2::IClientCallback => 'out/soong/.intermediates/system/libhidl/transport/manager/1.2/android.hidl.manager@1.2-inheritance-hierarchy/gen/IClientCallback_inheritance_hierarchy.json'
+[ 58% 71905/123809] HIDL inheritance hierarchy: android.hidl.manager@1.2::IServiceManager => 'out/soong/.intermediates/system/libhidl/transport/manager/1.2/android.hidl.manager@1.2-inheritance-hierarchy/gen/IServiceManager_inheritance_hierarchy.json'
+[ 58% 71906/123809] HIDL inheritance hierarchy: android.hidl.memory.token@1.0::IMemoryToken => 'out/soong/.intermediates/system/libhidl/transport/memory/token/1.0/android.hidl.memory.token@1.0-inheritance-hierarchy/gen/IMemoryToken_inheritance_hierarchy.json'
+[ 58% 71907/123809] HIDL c++-sources: system/libhidl/transport/manager/1.2/IClientCallback.hal system/libhidl/transport/manager/1.2/IServiceManager.hal system/libhidl/transport/current.txt => 'out/soong/.intermediates/system/libhidl/transport/manager/1.2/android.hidl.manager@1.2_genc++/gen/android/hidl/manager/1.2/ClientCallbackAll.cpp'
+[ 58% 71908/123809] HIDL c++-headers: system/libhidl/transport/manager/1.2/IClientCallback.hal system/libhidl/transport/manager/1.2/IServiceManager.hal system/libhidl/transport/current.txt => 'out/soong/.intermediates/system/libhidl/transport/manager/1.2/android.hidl.manager@1.2_genc++_headers/gen/android/hidl/manager/1.2/IClientCallback.h'
+[ 58% 71909/123809] HIDL c++-sources: system/libhidl/transport/memory/token/1.0/IMemoryToken.hal system/libhidl/transport/current.txt => 'out/soong/.intermediates/system/libhidl/transport/memory/token/1.0/android.hidl.memory.token@1.0_genc++/gen/android/hidl/memory/token/1.0/MemoryTokenAll.cpp'
+[ 58% 71910/123809] HIDL c++-headers: system/libhidl/transport/memory/token/1.0/IMemoryToken.hal system/libhidl/transport/current.txt => 'out/soong/.intermediates/system/libhidl/transport/memory/token/1.0/android.hidl.memory.token@1.0_genc++_headers/gen/android/hidl/memory/token/1.0/IMemoryToken.h'
+[ 58% 71911/123809] target  C++: android.hardware.configstore@1.1-service <= hardware/interfaces/configstore/1.1/default/SurfaceFlingerConfigs.cpp
+[ 58% 71912/123809] target  C++: android.hardware.configstore@1.1-service <= hardware/interfaces/configstore/1.1/default/service.cpp
+[ 58% 71913/123809] target  C++: android.hardware.keymaster@3.0-impl <= hardware/interfaces/keymaster/3.0/default/KeymasterDevice.cpp
+[ 58% 71914/123809] target  C++: android.hardware.keymaster@3.0-service <= hardware/interfaces/keymaster/3.0/default/service.cpp
+[ 58% 71915/123809] target  C++: libgrallocutils <= hardware/qcom-caf/msm8996/display/gralloc/gr_utils.cpp
+[ 58% 71916/123809] target  C++: libgpu_tonemapper <= hardware/qcom-caf/msm8996/display/gpu_tonemapper/glengine.cpp
+[ 58% 71917/123809] target  C++: libgrallocutils <= hardware/qcom-caf/msm8996/display/gralloc/gr_adreno_info.cpp
+[ 58% 71918/123809] target  C++: libgpu_tonemapper <= hardware/qcom-caf/msm8996/display/gpu_tonemapper/TonemapFactory.cpp
+[ 58% 71919/123809] target  C++: libgpu_tonemapper <= hardware/qcom-caf/msm8996/display/gpu_tonemapper/EGLImageBuffer.cpp
+[ 58% 71920/123809] target  C++: gralloc.msm8953 <= hardware/qcom-caf/msm8996/display/gralloc/gr_ion_alloc.cpp
+[ 58% 71921/123809] target  C++: libgpu_tonemapper <= hardware/qcom-caf/msm8996/display/gpu_tonemapper/EGLImageWrapper.cpp
+[ 58% 71922/123809] target  C++: gralloc.msm8953 <= hardware/qcom-caf/msm8996/display/gralloc/gr_allocator.cpp
+[ 58% 71923/123809] target  C++: libgpu_tonemapper <= hardware/qcom-caf/msm8996/display/gpu_tonemapper/Tonemapper.cpp
+[ 58% 71924/123809] target thumb C++: android.hardware.keymaster@3.0-impl_32 <= hardware/interfaces/keymaster/3.0/default/KeymasterDevice.cpp
+[ 58% 71925/123809] target  C++: gralloc.msm8953 <= hardware/qcom-caf/msm8996/display/gralloc/gr_device_impl.cpp
+[ 58% 71926/123809] target arm C: audio.primary.msm8953_32 <= hardware/qcom-caf/msm8996/audio/hal/voice.c
+[ 58% 71927/123809] target arm C: audio.primary.msm8953_32 <= hardware/qcom-caf/msm8996/audio/hal/platform_info.c
+[ 58% 71928/123809] target  C++: gralloc.msm8953 <= hardware/qcom-caf/msm8996/display/gralloc/gr_buf_mgr.cpp
+[ 58% 71929/123809] target arm C: audio.primary.msm8953_32 <= hardware/qcom-caf/msm8996/audio/hal/acdb.c
+[ 58% 71930/123809] target arm C: audio.primary.msm8953_32 <= hardware/qcom-caf/msm8996/audio/hal/audio_extn/audio_extn.c
+[ 58% 71931/123809] target arm C: audio.primary.msm8953_32 <= hardware/qcom-caf/msm8996/audio/hal/audio_hw.c
+[ 58% 71932/123809] target arm C: audio.primary.msm8953_32 <= hardware/qcom-caf/msm8996/audio/hal/msm8916/platform.c
+[ 58% 71933/123809] target arm C: audio.primary.msm8953_32 <= hardware/qcom-caf/msm8996/audio/hal/audio_extn/audio_amplifier.c
+[ 58% 71934/123809] target arm C: audio.primary.msm8953_32 <= hardware/qcom-caf/msm8996/audio/hal/msm8916/hw_info.c
+[ 58% 71935/123809] target arm C: audio.primary.msm8953_32 <= hardware/qcom-caf/msm8996/audio/hal/audio_extn/utils.c
+hardware/qcom-caf/msm8996/audio/hal/audio_extn/utils.c:2523:55: warning: unused parameter 'snd_device' [-Wunused-parameter]
+void audio_extn_utils_release_snd_device(snd_device_t snd_device)
+                                                      ^
+1 warning generated.
+[ 58% 71936/123809] target thumb C++: gralloc.msm8953_32 <= hardware/qcom-caf/msm8996/display/gralloc/gr_allocator.cpp
+[ 58% 71937/123809] target thumb C++: gralloc.msm8953_32 <= hardware/qcom-caf/msm8996/display/gralloc/gr_ion_alloc.cpp
+[ 58% 71938/123809] target thumb C++: gralloc.msm8953_32 <= hardware/qcom-caf/msm8996/display/gralloc/gr_device_impl.cpp
+[ 58% 71939/123809] target thumb C++: libgrallocutils_32 <= hardware/qcom-caf/msm8996/display/gralloc/gr_utils.cpp
+[ 58% 71940/123809] target thumb C++: gralloc.msm8953_32 <= hardware/qcom-caf/msm8996/display/gralloc/gr_buf_mgr.cpp
+[ 58% 71941/123809] target thumb C++: libgpu_tonemapper_32 <= hardware/qcom-caf/msm8996/display/gpu_tonemapper/glengine.cpp
+[ 58% 71942/123809] target thumb C++: libgrallocutils_32 <= hardware/qcom-caf/msm8996/display/gralloc/gr_adreno_info.cpp
+[ 58% 71943/123809] target thumb C++: libgpu_tonemapper_32 <= hardware/qcom-caf/msm8996/display/gpu_tonemapper/EGLImageBuffer.cpp
+[ 58% 71944/123809] target thumb C++: libgpu_tonemapper_32 <= hardware/qcom-caf/msm8996/display/gpu_tonemapper/TonemapFactory.cpp
+[ 58% 71945/123809] target thumb C++: libgpu_tonemapper_32 <= hardware/qcom-caf/msm8996/display/gpu_tonemapper/Tonemapper.cpp
+[ 58% 71946/123809] target thumb C++: libgpu_tonemapper_32 <= hardware/qcom-caf/msm8996/display/gpu_tonemapper/EGLImageWrapper.cpp
+[ 58% 71947/123809] //frameworks/hardware/interfaces/bufferhub/1.0:android.frameworks.bufferhub@1.0 clang++ android/frameworks/bufferhub/1.0/types.cpp
+[ 58% 71948/123809] //frameworks/hardware/interfaces/bufferhub/1.0:android.frameworks.bufferhub@1.0 clang++ android/frameworks/bufferhub/1.0/BufferHubAll.cpp
+[ 58% 71949/123809] //frameworks/hardware/interfaces/bufferhub/1.0:android.frameworks.bufferhub@1.0 clang++ android/frameworks/bufferhub/1.0/BufferClientAll.cpp
+[ 58% 71950/123809] //frameworks/hardware/interfaces/bufferhub/1.0:android.frameworks.bufferhub@1.0 clang++ android/frameworks/bufferhub/1.0/types.cpp [arm]
+[ 58% 71951/123809] //frameworks/hardware/interfaces/bufferhub/1.0:android.frameworks.bufferhub@1.0 clang++ android/frameworks/bufferhub/1.0/BufferClientAll.cpp [arm]
+[ 58% 71952/123809] //frameworks/hardware/interfaces/cameraservice/common/2.0:android.frameworks.cameraservice.common@2.0 clang++ android/frameworks/cameraservice/common/2.0/types.cpp
+[ 58% 71953/123809] //frameworks/hardware/interfaces/bufferhub/1.0:android.frameworks.bufferhub@1.0 clang++ android/frameworks/bufferhub/1.0/BufferHubAll.cpp [arm]
+[ 58% 71954/123809] //frameworks/hardware/interfaces/cameraservice/device/2.0:android.frameworks.cameraservice.device@2.0 clang++ android/frameworks/cameraservice/device/2.0/types.cpp
+[ 58% 71955/123809] //frameworks/hardware/interfaces/cameraservice/device/2.0:android.frameworks.cameraservice.device@2.0 clang++ android/frameworks/cameraservice/device/2.0/CameraDeviceCallbackAll.cpp
+[ 58% 71956/123809] //frameworks/hardware/interfaces/cameraservice/device/2.0:android.frameworks.cameraservice.device@2.0 clang++ android/frameworks/cameraservice/device/2.0/CameraDeviceUserAll.cpp
+[ 58% 71957/123809] //frameworks/hardware/interfaces/cameraservice/service/2.0:android.frameworks.cameraservice.service@2.0 clang++ android/frameworks/cameraservice/service/2.0/CameraServiceListenerAll.cpp
+[ 58% 71958/123809] //frameworks/hardware/interfaces/cameraservice/device/2.1:android.frameworks.cameraservice.device@2.1 clang++ android/frameworks/cameraservice/device/2.1/CameraDeviceUserAll.cpp
+[ 58% 71959/123809] //frameworks/hardware/interfaces/cameraservice/service/2.0:android.frameworks.cameraservice.service@2.0 clang++ android/frameworks/cameraservice/service/2.0/types.cpp
+[ 58% 71960/123809] //frameworks/hardware/interfaces/cameraservice/service/2.0:android.frameworks.cameraservice.service@2.0 clang++ android/frameworks/cameraservice/service/2.0/CameraServiceAll.cpp
+[ 58% 71961/123809] //frameworks/hardware/interfaces/cameraservice/service/2.1:android.frameworks.cameraservice.service@2.1 clang++ android/frameworks/cameraservice/service/2.1/types.cpp
+[ 58% 71962/123809] //frameworks/hardware/interfaces/cameraservice/service/2.1:android.frameworks.cameraservice.service@2.1 clang++ android/frameworks/cameraservice/service/2.1/CameraServiceAll.cpp
+[ 58% 71963/123809] //frameworks/hardware/interfaces/cameraservice/service/2.1:android.frameworks.cameraservice.service@2.1 clang++ android/frameworks/cameraservice/service/2.1/CameraServiceListenerAll.cpp
+[ 58% 71964/123809] //frameworks/hardware/interfaces/displayservice/1.0:android.frameworks.displayservice@1.0 clang++ android/frameworks/displayservice/1.0/DisplayEventReceiverAll.cpp
+[ 58% 71965/123809] //frameworks/hardware/interfaces/cameraservice/service/2.2:android.frameworks.cameraservice.service@2.2 clang++ android/frameworks/cameraservice/service/2.2/CameraServiceAll.cpp
+[ 58% 71966/123809] //frameworks/hardware/interfaces/displayservice/1.0:android.frameworks.displayservice@1.0 clang++ android/frameworks/displayservice/1.0/types.cpp
+[ 58% 71967/123809] //frameworks/hardware/interfaces/displayservice/1.0:android.frameworks.displayservice@1.0 clang++ android/frameworks/displayservice/1.0/DisplayServiceAll.cpp
+[ 58% 71968/123809] //frameworks/hardware/interfaces/displayservice/1.0:android.frameworks.displayservice@1.0 clang++ android/frameworks/displayservice/1.0/EventCallbackAll.cpp
+[ 58% 71969/123809] //frameworks/hardware/interfaces/schedulerservice/1.0:android.frameworks.schedulerservice@1.0 clang++ android/frameworks/schedulerservice/1.0/SchedulingPolicyServiceAll.cpp
+[ 58% 71970/123809] //frameworks/hardware/interfaces/sensorservice/1.0:android.frameworks.sensorservice@1.0 clang++ android/frameworks/sensorservice/1.0/DirectReportChannelAll.cpp
+[ 58% 71971/123809] //frameworks/hardware/interfaces/schedulerservice/1.0:android.frameworks.schedulerservice@1.0 clang++ android/frameworks/schedulerservice/1.0/SchedulingPolicyServiceAll.cpp [arm]
+[ 58% 71972/123809] //frameworks/hardware/interfaces/sensorservice/1.0:android.frameworks.sensorservice@1.0 clang++ android/frameworks/sensorservice/1.0/EventQueueCallbackAll.cpp
+[ 58% 71973/123809] //frameworks/hardware/interfaces/sensorservice/1.0:android.frameworks.sensorservice@1.0 clang++ android/frameworks/sensorservice/1.0/types.cpp
+[ 58% 71974/123809] //frameworks/hardware/interfaces/sensorservice/1.0:android.frameworks.sensorservice@1.0 clang++ android/frameworks/sensorservice/1.0/EventQueueAll.cpp
+[ 58% 71975/123809] //frameworks/hardware/interfaces/sensorservice/1.0:android.frameworks.sensorservice@1.0 clang++ android/frameworks/sensorservice/1.0/DirectReportChannelAll.cpp [arm]
+[ 58% 71976/123809] //frameworks/hardware/interfaces/sensorservice/1.0:android.frameworks.sensorservice@1.0 clang++ android/frameworks/sensorservice/1.0/EventQueueAll.cpp [arm]
+[ 58% 71977/123809] //frameworks/hardware/interfaces/sensorservice/1.0:android.frameworks.sensorservice@1.0 clang++ android/frameworks/sensorservice/1.0/SensorManagerAll.cpp
+[ 58% 71978/123809] //frameworks/hardware/interfaces/sensorservice/1.0:android.frameworks.sensorservice@1.0 clang++ android/frameworks/sensorservice/1.0/types.cpp [arm]
+[ 58% 71979/123809] //frameworks/hardware/interfaces/sensorservice/1.0:android.frameworks.sensorservice@1.0 clang++ android/frameworks/sensorservice/1.0/EventQueueCallbackAll.cpp [arm]
+[ 58% 71980/123809] //frameworks/hardware/interfaces/stats/1.0:android.frameworks.stats@1.0 clang++ android/frameworks/stats/1.0/types.cpp
+[ 58% 71981/123809] //frameworks/hardware/interfaces/stats/1.0:android.frameworks.stats@1.0 clang++ android/frameworks/stats/1.0/StatsAll.cpp
+[ 58% 71982/123809] //frameworks/hardware/interfaces/sensorservice/1.0:android.frameworks.sensorservice@1.0 clang++ android/frameworks/sensorservice/1.0/SensorManagerAll.cpp [arm]
+[ 58% 71983/123809] //frameworks/hardware/interfaces/stats/1.0:android.frameworks.stats@1.0 clang++ android/frameworks/stats/1.0/types.cpp [arm]
+[ 58% 71984/123809] //hardware/interfaces/atrace/1.0:android.hardware.atrace@1.0 clang++ android/hardware/atrace/1.0/types.cpp
+[ 58% 71985/123809] //hardware/interfaces/audio/common/all-versions/default:android.hardware.audio.common-util clang++ EffectMap.cpp
+[ 58% 71986/123809] //frameworks/hardware/interfaces/stats/1.0:android.frameworks.stats@1.0 clang++ android/frameworks/stats/1.0/StatsAll.cpp [arm]
+[ 58% 71987/123809] //hardware/interfaces/audio/common/all-versions/default:android.hardware.audio.common-util clang++ EffectMap.cpp [arm]
+[ 58% 71988/123809] //hardware/interfaces/audio/common/2.0:android.hardware.audio.common@2.0 clang++ android/hardware/audio/common/2.0/types.cpp
+[ 58% 71989/123809] //hardware/interfaces/atrace/1.0:android.hardware.atrace@1.0 clang++ android/hardware/atrace/1.0/AtraceDeviceAll.cpp
+[ 58% 71990/123809] //hardware/interfaces/audio/common/2.0:android.hardware.audio.common@2.0 clang++ android/hardware/audio/common/2.0/types.cpp [arm]
+[ 58% 71991/123809] //hardware/interfaces/audio/common/4.0:android.hardware.audio.common@4.0 clang++ android/hardware/audio/common/4.0/types.cpp
+[ 58% 71992/123809] //hardware/interfaces/audio/common/all-versions/default:android.hardware.audio.common@4.0-util clang++ HidlUtilsCommon.cpp
+[ 58% 71993/123809] //hardware/interfaces/audio/common/all-versions/default:android.hardware.audio.common@4.0-util clang++ HidlUtils.cpp
+[ 58% 71994/123809] //hardware/interfaces/audio/common/all-versions/default:android.hardware.audio.common@4.0-util clang++ UuidUtils.cpp
+[ 58% 71995/123809] //hardware/interfaces/audio/effect/4.0:android.hardware.audio.effect@4.0 clang++ android/hardware/audio/effect/4.0/AutomaticGainControlEffectAll.cpp
+[ 58% 71996/123809] //hardware/interfaces/audio/effect/4.0:android.hardware.audio.effect@4.0 clang++ android/hardware/audio/effect/4.0/AcousticEchoCancelerEffectAll.cpp
+[ 58% 71997/123809] //hardware/interfaces/audio/effect/4.0:android.hardware.audio.effect@4.0 clang++ android/hardware/audio/effect/4.0/BassBoostEffectAll.cpp
+[ 58% 71998/123809] //hardware/interfaces/audio/effect/4.0:android.hardware.audio.effect@4.0 clang++ android/hardware/audio/effect/4.0/DownmixEffectAll.cpp
+[ 58% 71999/123809] //hardware/interfaces/audio/effect/4.0:android.hardware.audio.effect@4.0 clang++ android/hardware/audio/effect/4.0/EffectBufferProviderCallbackAll.cpp
+[ 58% 72000/123809] //hardware/interfaces/audio/effect/4.0:android.hardware.audio.effect@4.0 clang++ android/hardware/audio/effect/4.0/EffectsFactoryAll.cpp
+[ 58% 72001/123809] //hardware/interfaces/audio/effect/4.0:android.hardware.audio.effect@4.0 clang++ android/hardware/audio/effect/4.0/EffectAll.cpp
+[ 58% 72002/123809] //hardware/interfaces/audio/effect/4.0:android.hardware.audio.effect@4.0 clang++ android/hardware/audio/effect/4.0/EnvironmentalReverbEffectAll.cpp
+[ 58% 72003/123809] //hardware/interfaces/audio/effect/4.0:android.hardware.audio.effect@4.0 clang++ android/hardware/audio/effect/4.0/LoudnessEnhancerEffectAll.cpp
+[ 58% 72004/123809] //hardware/interfaces/audio/effect/4.0:android.hardware.audio.effect@4.0 clang++ android/hardware/audio/effect/4.0/EqualizerEffectAll.cpp
+[ 58% 72005/123809] //hardware/interfaces/audio/effect/4.0:android.hardware.audio.effect@4.0 clang++ android/hardware/audio/effect/4.0/NoiseSuppressionEffectAll.cpp
+[ 58% 72006/123809] //hardware/interfaces/audio/effect/4.0:android.hardware.audio.effect@4.0 clang++ android/hardware/audio/effect/4.0/PresetReverbEffectAll.cpp
+[ 58% 72007/123809] //hardware/interfaces/audio/effect/4.0:android.hardware.audio.effect@4.0 clang++ android/hardware/audio/effect/4.0/types.cpp
+[ 58% 72008/123809] //hardware/interfaces/audio/effect/all-versions/default/util:android.hardware.audio.effect@4.0-util clang++ EffectUtils.cpp
+[ 58% 72009/123809] //hardware/interfaces/audio/effect/4.0:android.hardware.audio.effect@4.0 clang++ android/hardware/audio/effect/4.0/VisualizerEffectAll.cpp
+[ 58% 72010/123809] //hardware/interfaces/audio/common/all-versions/default/service:android.hardware.audio.service clang++ service.cpp [arm]
+[ 58% 72011/123809] //hardware/interfaces/audio/effect/4.0:android.hardware.audio.effect@4.0 clang++ android/hardware/audio/effect/4.0/VirtualizerEffectAll.cpp
+[ 58% 72012/123809] //hardware/interfaces/audio/4.0:android.hardware.audio@4.0 clang++ android/hardware/audio/4.0/DevicesFactoryAll.cpp
+[ 58% 72013/123809] //hardware/interfaces/audio/4.0:android.hardware.audio@4.0 clang++ android/hardware/audio/4.0/PrimaryDeviceAll.cpp
+[ 58% 72014/123809] //hardware/interfaces/audio/4.0:android.hardware.audio@4.0 clang++ android/hardware/audio/4.0/StreamAll.cpp
+[ 58% 72015/123809] //hardware/interfaces/audio/4.0:android.hardware.audio@4.0 clang++ android/hardware/audio/4.0/DeviceAll.cpp
+[ 58% 72016/123809] //hardware/interfaces/audio/4.0:android.hardware.audio@4.0 clang++ android/hardware/audio/4.0/StreamOutCallbackAll.cpp
+[ 58% 72017/123809] //hardware/interfaces/audio/4.0:android.hardware.audio@4.0 clang++ android/hardware/audio/4.0/types.cpp
+[ 58% 72018/123809] //hardware/interfaces/audio/4.0:android.hardware.audio@4.0 clang++ android/hardware/audio/4.0/StreamOutAll.cpp
+[ 58% 72019/123809] //hardware/interfaces/audio/4.0:android.hardware.audio@4.0 clang++ android/hardware/audio/4.0/StreamInAll.cpp
+[ 58% 72020/123809] //hardware/interfaces/audio/core/all-versions/default/util:android.hardware.audio@4.0-util clang++ CoreUtils.cpp
+[ 58% 72021/123809] //hardware/interfaces/bluetooth/a2dp/1.0:android.hardware.bluetooth.a2dp@1.0 clang++ android/hardware/bluetooth/a2dp/1.0/types.cpp
+[ 58% 72022/123809] //hardware/interfaces/bluetooth/a2dp/1.0:android.hardware.bluetooth.a2dp@1.0 clang++ android/hardware/bluetooth/a2dp/1.0/BluetoothAudioHostAll.cpp
+[ 58% 72023/123809] //hardware/interfaces/bluetooth/a2dp/1.0:android.hardware.bluetooth.a2dp@1.0 clang++ android/hardware/bluetooth/a2dp/1.0/BluetoothAudioOffloadAll.cpp
+[ 58% 72024/123809] //hardware/interfaces/bluetooth/a2dp/1.0:android.hardware.bluetooth.a2dp@1.0 clang++ android/hardware/bluetooth/a2dp/1.0/types.cpp [arm]
+[ 58% 72025/123809] //hardware/interfaces/bluetooth/a2dp/1.0:android.hardware.bluetooth.a2dp@1.0 clang++ android/hardware/bluetooth/a2dp/1.0/BluetoothAudioHostAll.cpp [arm]
+[ 58% 72026/123809] //hardware/interfaces/bluetooth/a2dp/1.0:android.hardware.bluetooth.a2dp@1.0 clang++ android/hardware/bluetooth/a2dp/1.0/BluetoothAudioOffloadAll.cpp [arm]
+[ 58% 72027/123809] //hardware/interfaces/bluetooth/1.0:android.hardware.bluetooth@1.0 clang++ android/hardware/bluetooth/1.0/types.cpp
+[ 58% 72028/123809] //hardware/interfaces/bluetooth/1.0:android.hardware.bluetooth@1.0 clang++ android/hardware/bluetooth/1.0/BluetoothHciCallbacksAll.cpp
+[ 58% 72029/123809] //hardware/interfaces/bluetooth/1.0:android.hardware.bluetooth@1.0 clang++ android/hardware/bluetooth/1.0/BluetoothHciAll.cpp
+[ 58% 72030/123809] //hardware/interfaces/bluetooth/1.0:android.hardware.bluetooth@1.0 clang++ android/hardware/bluetooth/1.0/types.cpp [arm]
+[ 58% 72031/123809] //hardware/interfaces/bluetooth/1.0:android.hardware.bluetooth@1.0 clang++ android/hardware/bluetooth/1.0/BluetoothHciAll.cpp [arm]
+[ 58% 72032/123809] //hardware/interfaces/bluetooth/1.0:android.hardware.bluetooth@1.0 clang++ android/hardware/bluetooth/1.0/BluetoothHciCallbacksAll.cpp [arm]
+[ 58% 72033/123809] //hardware/interfaces/bluetooth/1.1:android.hardware.bluetooth@1.1 clang++ android/hardware/bluetooth/1.1/BluetoothHciAll.cpp
+[ 58% 72034/123809] //hardware/interfaces/bluetooth/1.1:android.hardware.bluetooth@1.1 clang++ android/hardware/bluetooth/1.1/BluetoothHciCallbacksAll.cpp
+[ 58% 72035/123809] //hardware/interfaces/bluetooth/1.1:android.hardware.bluetooth@1.1 clang++ android/hardware/bluetooth/1.1/BluetoothHciAll.cpp [arm]
+[ 58% 72036/123809] //hardware/interfaces/bluetooth/1.1:android.hardware.bluetooth@1.1 clang++ android/hardware/bluetooth/1.1/BluetoothHciCallbacksAll.cpp [arm]
+[ 58% 72037/123809] //hardware/interfaces/boot/1.0:android.hardware.boot@1.0 clang++ android/hardware/boot/1.0/types.cpp
+[ 58% 72038/123809] //hardware/interfaces/boot/1.0:android.hardware.boot@1.0 clang++ android/hardware/boot/1.0/types.cpp
+[ 58% 72039/123809] //hardware/interfaces/boot/1.0:android.hardware.boot@1.0 clang++ android/hardware/boot/1.0/BootControlAll.cpp
+[ 58% 72040/123809] //hardware/interfaces/boot/1.0:android.hardware.boot@1.0 clang++ android/hardware/boot/1.0/BootControlAll.cpp
+[ 58% 72041/123809] //hardware/interfaces/boot/1.1:android.hardware.boot@1.1 clang++ android/hardware/boot/1.1/BootControlAll.cpp
+[ 58% 72042/123809] //hardware/interfaces/boot/1.1:android.hardware.boot@1.1 clang++ android/hardware/boot/1.1/types.cpp
+[ 58% 72043/123809] //hardware/interfaces/boot/1.1:android.hardware.boot@1.1 clang++ android/hardware/boot/1.1/types.cpp
+[ 58% 72044/123809] //hardware/interfaces/broadcastradio/1.0:android.hardware.broadcastradio@1.0 clang++ android/hardware/broadcastradio/1.0/BroadcastRadioFactoryAll.cpp
+[ 58% 72045/123809] //hardware/interfaces/boot/1.1:android.hardware.boot@1.1 clang++ android/hardware/boot/1.1/BootControlAll.cpp
+[ 58% 72046/123809] //hardware/interfaces/broadcastradio/1.0:android.hardware.broadcastradio@1.0 clang++ android/hardware/broadcastradio/1.0/BroadcastRadioAll.cpp
+[ 58% 72047/123809] //hardware/interfaces/broadcastradio/1.0:android.hardware.broadcastradio@1.0 clang++ android/hardware/broadcastradio/1.0/types.cpp
+[ 58% 72048/123809] //hardware/interfaces/broadcastradio/1.0:android.hardware.broadcastradio@1.0 clang++ android/hardware/broadcastradio/1.0/TunerAll.cpp
+[ 58% 72049/123809] //hardware/interfaces/broadcastradio/1.0:android.hardware.broadcastradio@1.0 clang++ android/hardware/broadcastradio/1.0/BroadcastRadioFactoryAll.cpp [arm]
+[ 58% 72050/123809] //hardware/interfaces/broadcastradio/1.0:android.hardware.broadcastradio@1.0 clang++ android/hardware/broadcastradio/1.0/TunerCallbackAll.cpp
+[ 58% 72051/123809] //hardware/interfaces/broadcastradio/1.0:android.hardware.broadcastradio@1.0 clang++ android/hardware/broadcastradio/1.0/BroadcastRadioAll.cpp [arm]
+[ 58% 72052/123809] //hardware/interfaces/broadcastradio/1.0:android.hardware.broadcastradio@1.0 clang++ android/hardware/broadcastradio/1.0/types.cpp [arm]
+[ 58% 72053/123809] //hardware/interfaces/broadcastradio/1.0:android.hardware.broadcastradio@1.0 clang++ android/hardware/broadcastradio/1.0/TunerCallbackAll.cpp [arm]
+[ 58% 72054/123809] //hardware/interfaces/broadcastradio/1.0:android.hardware.broadcastradio@1.0 clang++ android/hardware/broadcastradio/1.0/TunerAll.cpp [arm]
+[ 58% 72055/123809] //hardware/interfaces/broadcastradio/1.1:android.hardware.broadcastradio@1.1 clang++ android/hardware/broadcastradio/1.1/BroadcastRadioAll.cpp
+[ 58% 72056/123809] //hardware/interfaces/broadcastradio/1.1:android.hardware.broadcastradio@1.1 clang++ android/hardware/broadcastradio/1.1/BroadcastRadioFactoryAll.cpp
+[ 58% 72057/123809] //hardware/interfaces/broadcastradio/1.1:android.hardware.broadcastradio@1.1 clang++ android/hardware/broadcastradio/1.1/types.cpp
+[ 58% 72058/123809] //hardware/interfaces/broadcastradio/1.1:android.hardware.broadcastradio@1.1 clang++ android/hardware/broadcastradio/1.1/TunerAll.cpp
+[ 58% 72059/123809] //hardware/interfaces/broadcastradio/1.1:android.hardware.broadcastradio@1.1 clang++ android/hardware/broadcastradio/1.1/BroadcastRadioFactoryAll.cpp [arm]
+[ 58% 72060/123809] //hardware/interfaces/broadcastradio/1.1:android.hardware.broadcastradio@1.1 clang++ android/hardware/broadcastradio/1.1/TunerCallbackAll.cpp
+[ 58% 72061/123809] //hardware/interfaces/broadcastradio/1.1:android.hardware.broadcastradio@1.1 clang++ android/hardware/broadcastradio/1.1/BroadcastRadioAll.cpp [arm]
+[ 58% 72062/123809] //hardware/interfaces/broadcastradio/1.1:android.hardware.broadcastradio@1.1 clang++ android/hardware/broadcastradio/1.1/types.cpp [arm]
+[ 58% 72063/123809] //hardware/interfaces/broadcastradio/common/utils1x:android.hardware.broadcastradio@common-utils-1x-lib clang++ Utils.cpp
+[ 58% 72064/123809] //hardware/interfaces/broadcastradio/common/utils1x:android.hardware.broadcastradio@common-utils-1x-lib static link android.hardware.broadcastradio@common-utils-1x-lib.a
+[ 58% 72065/123809] //hardware/interfaces/broadcastradio/common/utils1x:android.hardware.broadcastradio@common-utils-1x-lib clang++ Utils.cpp [arm]
+[ 58% 72066/123809] //hardware/interfaces/broadcastradio/common/utils1x:android.hardware.broadcastradio@common-utils-1x-lib static link android.hardware.broadcastradio@common-utils-1x-lib.a [arm]
+[ 58% 72067/123809] //hardware/interfaces/camera/common/1.0:android.hardware.camera.common@1.0 clang++ android/hardware/camera/common/1.0/types.cpp
+[ 58% 72068/123809] //hardware/interfaces/broadcastradio/1.1:android.hardware.broadcastradio@1.1 clang++ android/hardware/broadcastradio/1.1/TunerAll.cpp [arm]
+[ 58% 72069/123809] //hardware/interfaces/camera/common/1.0:android.hardware.camera.common@1.0 clang++ android/hardware/camera/common/1.0/types.cpp [arm]
+[ 58% 72070/123809] //hardware/interfaces/broadcastradio/1.1:android.hardware.broadcastradio@1.1 clang++ android/hardware/broadcastradio/1.1/TunerCallbackAll.cpp [arm]
+[ 58% 72071/123809] //hardware/interfaces/camera/device/1.0:android.hardware.camera.device@1.0 clang++ android/hardware/camera/device/1.0/CameraDeviceCallbackAll.cpp
+[ 58% 72072/123809] //hardware/interfaces/camera/device/1.0:android.hardware.camera.device@1.0 clang++ android/hardware/camera/device/1.0/CameraDevicePreviewCallbackAll.cpp
+[ 58% 72073/123809] //hardware/interfaces/camera/device/1.0:android.hardware.camera.device@1.0 clang++ android/hardware/camera/device/1.0/types.cpp
+[ 58% 72074/123809] //hardware/interfaces/camera/device/1.0:android.hardware.camera.device@1.0 clang++ android/hardware/camera/device/1.0/CameraDeviceAll.cpp
+[ 58% 72075/123809] //hardware/interfaces/camera/device/3.2:android.hardware.camera.device@3.2 clang++ android/hardware/camera/device/3.2/CameraDeviceAll.cpp
+[ 58% 72076/123809] //hardware/interfaces/camera/device/3.2:android.hardware.camera.device@3.2 clang++ android/hardware/camera/device/3.2/CameraDeviceCallbackAll.cpp
+[ 58% 72077/123809] //hardware/interfaces/camera/device/3.2:android.hardware.camera.device@3.2 clang++ android/hardware/camera/device/3.2/types.cpp
+[ 58% 72078/123809] //hardware/interfaces/camera/device/3.2:android.hardware.camera.device@3.2 clang++ android/hardware/camera/device/3.2/CameraDeviceCallbackAll.cpp [arm]
+[ 58% 72079/123809] //hardware/interfaces/camera/device/3.2:android.hardware.camera.device@3.2 clang++ android/hardware/camera/device/3.2/CameraDeviceAll.cpp [arm]
+[ 58% 72080/123809] //hardware/interfaces/camera/device/3.2:android.hardware.camera.device@3.2 clang++ android/hardware/camera/device/3.2/CameraDeviceSessionAll.cpp
+[ 58% 72081/123809] //hardware/interfaces/camera/device/3.2:android.hardware.camera.device@3.2 clang++ android/hardware/camera/device/3.2/types.cpp [arm]
