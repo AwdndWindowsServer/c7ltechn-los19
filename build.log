@@ -1,454 +1,4 @@
-eymaster:libkeymint clang-tidy legacy_support/keymaster_passthrough_engine.cpp
-[ 59% 73723/123809] //system/keymaster:libkeymint clang-tidy legacy_support/keymaster_passthrough_key.cpp
-[ 59% 73724/123809] //system/keymaster:libkeymint clang++ legacy_support/keymaster_passthrough_operation.cpp
-[ 59% 73725/123809] //system/keymaster:libkeymint clang-tidy legacy_support/keymaster_passthrough_operation.cpp
-[ 59% 73726/123809] //system/keymaster:libkeymint clang-tidy android_keymaster/keymaster_configuration.cpp
-[ 59% 73727/123809] //system/keymaster:libkeymint clang++ ng/AndroidKeyMintOperation.cpp
-[ 59% 73728/123809] //system/keymaster:libkeymint clang++ ng/AndroidKeyMintDevice.cpp
-[ 59% 73729/123809] //system/keymaster:libkeymint clang++ ng/AndroidRemotelyProvisionedComponentDevice.cpp
-[ 59% 73730/123809] //system/keymaster:libkeymint clang-tidy ng/AndroidKeyMintOperation.cpp
-[ 59% 73731/123809] //system/keymaster:libkeymint clang++ ng/AndroidSharedSecret.cpp
-[ 59% 73732/123809] //system/keymaster:libkeymint clang-tidy ng/AndroidKeyMintDevice.cpp
-[ 59% 73733/123809] //system/keymaster:libkeymint clang-tidy ng/AndroidRemotelyProvisionedComponentDevice.cpp
-[ 59% 73734/123809] //system/keymaster:libkeymint clang++ ng/AndroidSecureClock.cpp
-[ 59% 73735/123809] //hardware/interfaces/security/keymint/support:libkeymint_support clang++ attestation_record.cpp
-[ 59% 73736/123809] //system/keymaster:libkeymint clang-tidy ng/AndroidSharedSecret.cpp
-[ 59% 73737/123809] //hardware/interfaces/security/keymint/support:libkeymint_support clang++ authorization_set.cpp
-[ 59% 73738/123809] //hardware/interfaces/security/keymint/support:libkeymint_support clang++ keymint_utils.cpp
-[ 59% 73739/123809] //system/security/keystore:libkeystore-attestation-application-id gen aidl
-[ 59% 73740/123809] //system/security/keystore:libkeystore-attestation-application-id clang++ android/security/keymaster/IKeyAttestationApplicationIdProvider.cpp
-[ 59% 73741/123809] //hardware/interfaces/security/keymint/support:libkeymint_support clang++ key_param_output.cpp
-[ 59% 73742/123809] //system/security/keystore:libkeystore-attestation-application-id clang++ KeyAttestationApplicationId.cpp
-[ 59% 73743/123809] //system/security/keystore:libkeystore-attestation-application-id clang++ keystore_attestation_id.cpp
-[ 59% 73744/123809] //system/keymaster:libkeymint clang-tidy ng/AndroidSecureClock.cpp
-[ 59% 73745/123809] //system/security/keystore-engine:libkeystore-engine clang++ android_engine.cpp
-[ 59% 73746/123809] //system/security/keystore:libkeystore-attestation-application-id clang++ Signature.cpp
-[ 59% 73747/123809] //system/security/keystore:libkeystore-attestation-application-id clang++ KeyAttestationPackageInfo.cpp
-[ 59% 73748/123809] //system/security/keystore-engine:libkeystore-engine-wifi-hidl clang++ android_engine.cpp
-[ 59% 73749/123809] //system/security/keystore:libkeystore-wifi-hidl clang++ keystore_get_wifi_hidl.cpp
-[ 59% 73750/123809] //system/security/keystore2/aaid:libkeystore2_aaid_bindgen bindgen aaid.hpp
-system/security/keystore2/aaid/aaid.hpp:16:9: warning: #pragma once in main file [-Wpragma-once-outside-header], err: false
-[ 59% 73751/123809] //system/security/keystore-engine:libkeystore-engine clang++ keystore2_engine.cpp
-[ 59% 73752/123809] //system/security/keystore2/apc_compat:libkeystore2_apc_compat_bindgen bindgen apc_compat.hpp
-system/security/keystore2/apc_compat/apc_compat.hpp:16:9: warning: #pragma once in main file [-Wpragma-once-outside-header], err: false
-[ 59% 73753/123809] //system/security/keystore2/src/crypto:libkeystore2_crypto_bindgen bindgen crypto.hpp
-[ 59% 73754/123809] //system/security/keystore2/system_property:libkeystore2_system_property_bindgen bindgen system_property_bindgen.hpp
-system/security/keystore2/system_property/system_property_bindgen.hpp:16:9: warning: #pragma once in main file [-Wpragma-once-outside-header], err: false
-[ 59% 73755/123809] //system/security/keystore2/src/vintf:libkeystore2_vintf_bindgen bindgen vintf.hpp
-[ 59% 73756/123809] //system/security/keystore2/apc_compat:libkeystore2_apc_compat clang++ apc_compat.cpp
-[ 59% 73757/123809] //system/security/keystore-engine:libkeystore-engine-wifi-hidl clang++ keystore2_engine.cpp
-[ 59% 73758/123809] //system/logging/liblog:liblog_event_list_bindgen bindgen rust/liblog_wrapper.h
-system/logging/liblog/rust/liblog_wrapper.h:1:9: warning: #pragma once in main file [-Wpragma-once-outside-header], err: false
-[ 59% 73759/123809] AIDL cpp system/extras/partition_tools/aidl/android/lpdump/ILpdump.aidl
-[ 59% 73760/123809] //system/extras/partition_tools/aidl:liblpdump_interface-cpp clang++ android/lpdump/ILpdump.cpp
-[ 59% 73761/123809] //system/security/keystore2/src/km_compat:libkm_compat_service clang++ km_compat_service.cpp
-[ 59% 73762/123809] //frameworks/native/cmds/lshal:liblshal clang++ DebugCommand.cpp
-[ 59% 73763/123809] //frameworks/native/cmds/lshal:liblshal clang++ HelpCommand.cpp
-[ 59% 73764/123809] //system/extras/partition_tools/aidl:liblpdump_interface-cpp clang-tidy android/lpdump/ILpdump.cpp
-[ 59% 73765/123809] //frameworks/native/cmds/lshal:liblshal clang++ Lshal.cpp
-[ 59% 73766/123809] //frameworks/native/cmds/lshal:liblshal clang++ PipeRelay.cpp
-[ 59% 73767/123809] //frameworks/native/cmds/lshal:liblshal clang++ TableEntry.cpp
-[ 59% 73768/123809] //frameworks/native/cmds/lshal:liblshal clang++ TextTable.cpp
-[ 59% 73769/123809] //frameworks/native/cmds/lshal:liblshal clang++ utils.cpp
-[ 59% 73770/123809] //frameworks/native/cmds/lshal:liblshal clang++ WaitCommand.cpp
-[ 59% 73771/123809] //bionic/libm:libm.arm.map generate libm.arm.map
-[ 59% 73772/123809] //bionic/libm:libm.arm64.map generate libm.arm64.map
-[ 59% 73773/123809] //frameworks/compile/mclinker/lib/Script:libmcldScript gen yacc
-[ 59% 73774/123809] //frameworks/compile/mclinker/lib/Script:libmcldScript clang++ AssertCmd.cpp
-[ 59% 73775/123809] //system/security/keystore2/src/km_compat:libkm_compat clang++ km_compat.cpp
-[ 59% 73776/123809] //frameworks/compile/mclinker/lib/Script:libmcldScript clang++ Assignment.cpp
-[ 59% 73777/123809] //frameworks/compile/mclinker/lib/Script:libmcldScript clang++ BinaryOp.cpp
-[ 59% 73778/123809] //frameworks/compile/mclinker/lib/Script:libmcldScript clang++ FileToken.cpp
-[ 59% 73779/123809] //frameworks/compile/mclinker/lib/Script:libmcldScript clang++ EntryCmd.cpp
-[ 59% 73780/123809] //frameworks/compile/mclinker/lib/Script:libmcldScript clang++ GroupCmd.cpp
-[ 59% 73781/123809] //frameworks/compile/mclinker/lib/Script:libmcldScript clang++ InputSectDesc.cpp
-[ 59% 73782/123809] //frameworks/compile/mclinker/lib/Script:libmcldScript clang++ InputCmd.cpp
-[ 59% 73783/123809] //frameworks/compile/mclinker/lib/Script:libmcldScript clang++ InputToken.cpp
-[ 59% 73784/123809] //frameworks/compile/mclinker/lib/Script:libmcldScript clang++ NameSpec.cpp
-[ 59% 73785/123809] //frameworks/native/cmds/lshal:liblshal clang++ ListCommand.cpp
-[ 59% 73786/123809] //frameworks/native/cmds/lshal:liblshal static link liblshal.a
-[ 59% 73787/123809] //frameworks/compile/mclinker/lib/Script:libmcldScript clang++ NullaryOp.cpp
-[ 59% 73788/123809] //frameworks/compile/mclinker/lib/Script:libmcldScript clang++ Operand.cpp
-[ 59% 73789/123809] //frameworks/compile/mclinker/lib/Script:libmcldScript clang++ Operator.cpp
-[ 59% 73790/123809] //frameworks/compile/mclinker/lib/Script:libmcldScript clang++ OutputArchCmd.cpp
-[ 59% 73791/123809] //frameworks/compile/mclinker/lib/Script:libmcldScript clang++ OutputFormatCmd.cpp
-[ 59% 73792/123809] //frameworks/compile/mclinker/lib/Script:libmcldScript clang++ OutputCmd.cpp
-[ 59% 73793/123809] //frameworks/compile/mclinker/lib/Script:libmcldScript clang++ OutputSectDesc.cpp
-[ 59% 73794/123809] //frameworks/compile/mclinker/lib/Script:libmcldScript clang++ ScriptCommand.cpp
-[ 59% 73795/123809] //frameworks/compile/mclinker/lib/Script:libmcldScript clang++ RpnEvaluator.cpp
-[ 59% 73796/123809] //frameworks/compile/mclinker/lib/Script:libmcldScript clang++ RpnExpr.cpp
-[ 59% 73797/123809] //frameworks/compile/mclinker/lib/Script:libmcldScript clang++ ScriptFile.cpp
-[ 59% 73798/123809] //frameworks/compile/mclinker/lib/Script:libmcldScript clang++ ScriptReader.cpp
-[ 59% 73799/123809] //frameworks/compile/mclinker/lib/Script:libmcldScript clang++ SectionsCmd.cpp
-[ 59% 73800/123809] //frameworks/compile/mclinker/lib/Script:libmcldScript clang++ SearchDirCmd.cpp
-[ 59% 73801/123809] //frameworks/compile/mclinker/lib/Script:libmcldScript clang++ StrToken.cpp
-[ 59% 73802/123809] //frameworks/compile/mclinker/lib/Script:libmcldScript clang++ lex/frameworks/compile/mclinker/lib/Script/ScriptScanner.cpp
-[ 59% 73803/123809] //frameworks/compile/mclinker/lib/Script:libmcldScript clang++ StringList.cpp
-[ 59% 73804/123809] //frameworks/compile/mclinker/lib/Script:libmcldScript clang++ yacc/frameworks/compile/mclinker/lib/Script/ScriptParser.cpp
-[ 59% 73805/123809] //frameworks/compile/mclinker/lib/Script:libmcldScript clang++ TernaryOp.cpp
-[ 59% 73806/123809] //frameworks/compile/mclinker/lib/Script:libmcldScript clang++ WildcardPattern.cpp
-[ 59% 73807/123809] //frameworks/compile/mclinker/lib/Script:libmcldScript gen yacc [linux_glibc]
-[ 59% 73808/123809] //frameworks/av/media/libmedia:libmedia gen aidl
-[ 59% 73809/123809] //frameworks/compile/mclinker/lib/Script:libmcldScript clang++ UnaryOp.cpp
-[ 59% 73810/123809] //frameworks/compile/mclinker/lib/Script:libmcldScript static link libmcldScript.a
-[ 59% 73811/123809] //frameworks/compile/mclinker/lib/Script:libmcldScript clang++ AssertCmd.cpp [linux_glibc]
-[ 59% 73812/123809] //frameworks/compile/mclinker/lib/Script:libmcldScript clang++ Assignment.cpp [linux_glibc]
-[ 59% 73813/123809] //frameworks/compile/mclinker/lib/Script:libmcldScript clang++ BinaryOp.cpp [linux_glibc]
-[ 59% 73814/123809] //frameworks/compile/mclinker/lib/Script:libmcldScript clang++ EntryCmd.cpp [linux_glibc]
-[ 59% 73815/123809] //frameworks/compile/mclinker/lib/Script:libmcldScript clang++ FileToken.cpp [linux_glibc]
-[ 59% 73816/123809] //frameworks/compile/mclinker/lib/Script:libmcldScript clang++ InputSectDesc.cpp [linux_glibc]
-[ 59% 73817/123809] //frameworks/compile/mclinker/lib/Script:libmcldScript clang++ GroupCmd.cpp [linux_glibc]
-[ 59% 73818/123809] //frameworks/compile/mclinker/lib/Script:libmcldScript clang++ InputToken.cpp [linux_glibc]
-[ 59% 73819/123809] //frameworks/compile/mclinker/lib/Script:libmcldScript clang++ InputCmd.cpp [linux_glibc]
-[ 59% 73820/123809] //frameworks/compile/mclinker/lib/Script:libmcldScript clang++ NameSpec.cpp [linux_glibc]
-[ 59% 73821/123809] //frameworks/compile/mclinker/lib/Script:libmcldScript clang++ NullaryOp.cpp [linux_glibc]
-[ 59% 73822/123809] //frameworks/compile/mclinker/lib/Script:libmcldScript clang++ OutputArchCmd.cpp [linux_glibc]
-[ 59% 73823/123809] //frameworks/compile/mclinker/lib/Script:libmcldScript clang++ Operand.cpp [linux_glibc]
-[ 59% 73824/123809] //frameworks/compile/mclinker/lib/Script:libmcldScript clang++ Operator.cpp [linux_glibc]
-[ 59% 73825/123809] //frameworks/compile/mclinker/lib/Script:libmcldScript clang++ OutputCmd.cpp [linux_glibc]
-[ 59% 73826/123809] //frameworks/compile/mclinker/lib/Script:libmcldScript clang++ OutputFormatCmd.cpp [linux_glibc]
-[ 59% 73827/123809] //frameworks/compile/mclinker/lib/Script:libmcldScript clang++ OutputSectDesc.cpp [linux_glibc]
-[ 59% 73828/123809] //frameworks/compile/mclinker/lib/Script:libmcldScript clang++ ScriptCommand.cpp [linux_glibc]
-[ 59% 73829/123809] //frameworks/compile/mclinker/lib/Script:libmcldScript clang++ RpnExpr.cpp [linux_glibc]
-[ 59% 73830/123809] //frameworks/compile/mclinker/lib/Script:libmcldScript clang++ RpnEvaluator.cpp [linux_glibc]
-[ 59% 73831/123809] //frameworks/compile/mclinker/lib/Script:libmcldScript clang++ ScriptReader.cpp [linux_glibc]
-[ 59% 73832/123809] //frameworks/compile/mclinker/lib/Script:libmcldScript clang++ SectionsCmd.cpp [linux_glibc]
-[ 59% 73833/123809] //frameworks/compile/mclinker/lib/Script:libmcldScript clang++ ScriptFile.cpp [linux_glibc]
-[ 59% 73834/123809] //frameworks/compile/mclinker/lib/Script:libmcldScript clang++ SearchDirCmd.cpp [linux_glibc]
-[ 59% 73835/123809] //frameworks/compile/mclinker/lib/Script:libmcldScript clang++ StrToken.cpp [linux_glibc]
-[ 59% 73836/123809] //frameworks/compile/mclinker/lib/Script:libmcldScript clang++ StringList.cpp [linux_glibc]
-[ 59% 73837/123809] //frameworks/compile/mclinker/lib/Script:libmcldScript clang++ TernaryOp.cpp [linux_glibc]
-[ 59% 73838/123809] //frameworks/compile/mclinker/lib/Script:libmcldScript clang++ lex/frameworks/compile/mclinker/lib/Script/ScriptScanner.cpp [linux_glibc]
-[ 59% 73839/123809] //frameworks/compile/mclinker/lib/Script:libmcldScript clang++ UnaryOp.cpp [linux_glibc]
-[ 59% 73840/123809] //frameworks/av/media/libmedia:libmedia gen aidl [arm]
-[ 59% 73841/123809] //frameworks/compile/mclinker/lib/Script:libmcldScript clang++ yacc/frameworks/compile/mclinker/lib/Script/ScriptParser.cpp [linux_glibc]
-[ 59% 73842/123809] //frameworks/compile/mclinker/lib/Script:libmcldScript clang++ WildcardPattern.cpp [linux_glibc]
-[ 59% 73843/123809] //frameworks/compile/mclinker/lib/Script:libmcldScript static link libmcldScript.a [linux_glibc]
-[ 59% 73844/123809] //frameworks/compile/mclinker/tools/mcld:ld.mc link ld.mc [linux_glibc]
-[ 59% 73845/123809] //frameworks/compile/mclinker/tools/mcld:ld.mc install ld.mc [linux_glibc]
-[ 59% 73846/123809] host Prebuilt: ld.mc (out/host/linux-x86/obj/EXECUTABLES/ld.mc_intermediates/ld.mc)
-[ 59% 73847/123809] Install: out/host/linux-x86/bin/ld.mc
-[ 59% 73848/123809] //frameworks/av/media/libmedia:libmedia_codeclist clang++ IMediaCodecList.cpp
-[ 59% 73849/123809] //frameworks/av/media/libmedia:libmedia_codeclist clang++ IMediaCodecList.cpp [arm]
-[ 59% 73850/123809] //frameworks/av/media/libmedia:libmedia_codeclist clang++ MediaCodecInfo.cpp
-[ 59% 73851/123809] //frameworks/av/media/libmedia:libmedia_codeclist clang++ MediaCodecInfo.cpp [arm]
-[ 59% 73852/123809] //frameworks/base/media/jni:libmedia_jni_utils clang++ android_media_Utils.cpp
-[ 59% 73853/123809] //frameworks/av/services/mediacodec/registrant:libmedia_codecserviceregistrant clang++ CodecServiceRegistrant.cpp
-[ 59% 73854/123809] //frameworks/av/media/libmedia:libmedia_omx gen aidl
-[ 59% 73855/123809] //frameworks/av/services/mediacodec/registrant:libmedia_codecserviceregistrant clang++ CodecServiceRegistrant.cpp [com.android.media.swcodec]
-[ 59% 73856/123809] //frameworks/av/media/libmedia:libmedia_omx clang++ android/IOMXBufferSource.cpp
-[ 59% 73857/123809] //frameworks/base/media/jni:libmedia_jni_utils clang++ android_media_Utils.cpp [arm]
-[ 59% 73858/123809] //frameworks/av/media/libmedia:libmedia_omx clang++ MediaCodecBuffer.cpp
-[ 59% 73859/123809] //frameworks/av/media/libmedia:libmedia_omx clang++ IOMX.cpp
-[ 59% 73860/123809] //frameworks/av/media/libmedia:libmedia_omx clang++ omx/1.0/WOmxBufferSource.cpp
-[ 59% 73861/123809] //frameworks/av/media/libmedia:libmedia_omx clang++ OMXBuffer.cpp
-[ 59% 73862/123809] //frameworks/av/media/libmedia:libmedia_omx gen aidl [arm]
-[ 59% 73863/123809] //frameworks/av/media/libmedia:libmedia_omx clang++ android/IOMXBufferSource.cpp [arm]
-[ 59% 73864/123809] //frameworks/av/media/libmedia:libmedia_omx clang++ omx/1.0/WOmxObserver.cpp
-[ 59% 73865/123809] //frameworks/av/media/libmedia:libmedia_omx clang++ MediaCodecBuffer.cpp [arm]
-[ 59% 73866/123809] //frameworks/av/media/libmedia:libmedia_omx clang++ omx/1.0/WOmxNode.cpp
-[ 59% 73867/123809] //frameworks/av/media/libmedia:libmedia_omx clang++ IOMX.cpp [arm]
-[ 59% 73868/123809] //frameworks/av/media/libmedia:libmedia_omx clang++ OMXBuffer.cpp [arm]
-[ 59% 73869/123809] //frameworks/av/media/libmedia:libmedia_omx clang++ omx/1.0/WOmxBufferSource.cpp [arm]
-[ 59% 73870/123809] //frameworks/av/media/libmedia:libmedia_omx clang++ omx/1.0/WOmxNode.cpp [arm]
-[ 59% 73871/123809] //frameworks/av/media/libmedia:libmedia_omx clang++ omx/1.0/WOmxObserver.cpp [arm]
-[ 59% 73872/123809] //frameworks/av/drm/libmediadrm:libmediadrmmetrics_consumer clang++ DrmMetricsConsumer.cpp
-[ 59% 73873/123809] //frameworks/av/drm/libmediadrm:libmediadrmmetrics_full clang++ PluginMetricsReporting.cpp
-[ 59% 73874/123809] //frameworks/av/drm/libmediadrm:libmediadrmmetrics_consumer clang++ DrmMetricsConsumer.cpp [arm]
-[ 59% 73875/123809] //frameworks/av/drm/libmediadrm:libmediadrmmetrics_full clang++ DrmMetrics.cpp
-[ 59% 73876/123809] //frameworks/av/drm/libmediadrm:libmediadrmmetrics_full clang++ PluginMetricsReporting.cpp [arm]
-[ 59% 73877/123809] //frameworks/av/drm/libmediadrm:libmediadrmmetrics_full clang++ proto/frameworks/av/drm/libmediadrm/protos/metrics.pb.cc
-[ 59% 73878/123809] //frameworks/av/drm/libmediadrm:libmediadrmmetrics_full clang++ DrmMetrics.cpp [arm]
-[ 59% 73879/123809] //frameworks/av/drm/libmediadrm:libmediadrmmetrics_lite clang++ PluginMetricsReporting.cpp
-[ 59% 73880/123809] //frameworks/av/drm/libmediadrm:libmediadrmmetrics_full clang++ proto/frameworks/av/drm/libmediadrm/protos/metrics.pb.cc [arm]
-[ 59% 73881/123809] //frameworks/av/drm/libmediadrm:libmediadrmmetrics_lite clang++ proto/frameworks/av/drm/libmediadrm/protos/metrics.pb.cc
-[ 59% 73882/123809] //frameworks/av/drm/libmediadrm:libmediadrmmetrics_lite clang++ PluginMetricsReporting.cpp [arm]
-[ 59% 73883/123809] //frameworks/av/drm/libmediadrm:libmediadrmmetrics_lite clang++ DrmMetrics.cpp
-[ 59% 73884/123809] //frameworks/av/services/medialog:libmedialogservice clang++ IMediaLogService.cpp
-[ 59% 73885/123809] //frameworks/av/drm/libmediadrm:libmediadrmmetrics_lite clang++ proto/frameworks/av/drm/libmediadrm/protos/metrics.pb.cc [arm]
-[ 59% 73886/123809] //frameworks/av/media/ndk:libmediandk_utils clang++ NdkMediaDataSourceCallbacks.cpp
-[ 59% 73887/123809] //frameworks/av/media/ndk:libmediandk_utils clang++ NdkMediaDataSourceCallbacks.cpp [arm]
-[ 59% 73888/123809] //frameworks/av/drm/libmediadrm:libmediadrmmetrics_lite clang++ DrmMetrics.cpp [arm]
-[ 59% 73889/123809] //frameworks/av/services/medialog:libmedialogservice clang++ MediaLogService.cpp
-[ 59% 73890/123809] //system/memory/libmemtrack:libmemtrack clang++ memtrack.cpp [arm]
-[ 59% 73891/123809] //system/memory/libmemtrack:libmemtrack clang++ memtrack.cpp
-[ 59% 73892/123809] //frameworks/native/services/memtrackproxy:libmemtrackproxy clang++ MemtrackProxy.cpp
-[ 59% 73893/123809] //frameworks/native/services/memtrackproxy:libmemtrackproxy clang++ MemtrackProxy.cpp [arm]
-[ 59% 73894/123809] //bootable/recovery/minadbd:libminadbd_services clang++ fuse_adb_provider.cpp
-[ 59% 73895/123809] //external/minijail:libminijail_gen_constants generate libconstants.c
-[ 59% 73896/123809] //external/minijail:libminijail_gen_constants generate libconstants.c [apex10000]
-[ 59% 73897/123809] //external/minijail:libminijail_gen_constants generate libconstants.c [arm]
-[ 59% 73898/123809] //external/minijail:libminijail_gen_constants generate libconstants.c [apex29]
-[ 59% 73899/123809] //external/minijail:libminijail_gen_syscall generate libsyscalls.c
-[ 59% 73900/123809] //external/minijail:libminijail_gen_constants generate libconstants.c
-[ 59% 73901/123809] //external/minijail:libminijail_gen_syscall generate libsyscalls.c [apex10000]
-[ 59% 73902/123809] //external/minijail:libminijail_gen_syscall generate libsyscalls.c [apex29]
-[ 59% 73903/123809] //external/minijail:libminijail_gen_syscall generate libsyscalls.c [arm]
-[ 59% 73904/123809] //external/minijail:libminijail_gen_syscall generate libsyscalls.c
-[ 59% 73905/123809] //external/minijail:libminijail_generated clang libsyscalls.c
-[ 59% 73906/123809] //external/minijail:libminijail_generated clang libsyscalls.c [apex10000]
-[ 59% 73907/123809] //external/minijail:libminijail_generated clang libconstants.c
-[ 59% 73908/123809] //external/minijail:libminijail_generated static link libminijail_generated.a
-[ 59% 73909/123809] //external/minijail:libminijail_generated clang libconstants.c [apex10000]
-[ 59% 73910/123809] //external/minijail:libminijail static link libminijail.a [apex10000]
-[ 59% 73911/123809] //external/minijail:libminijail_generated clang libsyscalls.c [apex29]
-[ 59% 73912/123809] //external/minijail:libminijail_generated clang libsyscalls.c [arm]
-[ 59% 73913/123809] //external/minijail:libminijail_generated clang libconstants.c [apex29]
-[ 59% 73914/123809] //external/minijail:libminijail_generated static link libminijail_generated.a [apex29]
-[ 59% 73915/123809] //external/minijail:libminijail_generated clang libsyscalls.c
-[ 59% 73916/123809] //external/minijail:libminijail_generated clang libconstants.c [arm]
-[ 59% 73917/123809] //external/minijail:libminijail_generated clang libconstants.c
-[ 59% 73918/123809] //external/minijail:libminijail_generated static link libminijail_generated.a [arm]
-[ 59% 73919/123809] //external/minijail:libminijail static link libminijail.a
-[ 59% 73920/123809] //bootable/recovery/minadbd:libminadbd_services clang++ minadbd_services.cpp
-[ 59% 73921/123809] //bootable/recovery/minadbd:libminadbd_services static link libminadbd_services.a
-[ 59% 73922/123809] //frameworks/native/libs/nativewindow:libnativewindow clang++ AHardwareBuffer.cpp
-[ 59% 73923/123809] //frameworks/native/libs/nativewindow:libnativewindow clang++ ANativeWindow.cpp
-[ 59% 73924/123809] //frameworks/native/libs/nativewindow:libnativewindow header-abi-dumper AHardwareBuffer.cpp
-[ 59% 73925/123809] //frameworks/native/libs/nativewindow:libnativewindow static link libnativewindow.a
-[ 59% 73926/123809] //frameworks/native/libs/nativewindow:libnativewindow clang++ AHardwareBuffer.cpp [arm]
-[ 59% 73927/123809] //frameworks/native/libs/nativewindow:libnativewindow header-abi-dumper ANativeWindow.cpp
-[ 59% 73928/123809] //frameworks/native/libs/nativewindow:libnativewindow clang++ ANativeWindow.cpp [arm]
-[ 59% 73929/123809] //frameworks/av/media/libnblog:libnblog clang++ Entry.cpp
-[ 59% 73930/123809] //frameworks/native/libs/nativewindow:libnativewindow static link libnativewindow.a [arm]
-[ 59% 73931/123809] //frameworks/native/libs/nativewindow:libnativewindow header-abi-dumper AHardwareBuffer.cpp [arm]
-[ 59% 73932/123809] //frameworks/native/libs/nativewindow:libnativewindow header-abi-dumper ANativeWindow.cpp [arm]
-[ 59% 73933/123809] //frameworks/av/media/libnblog:libnblog clang++ Reader.cpp
-[ 59% 73934/123809] //frameworks/av/media/libnblog:libnblog clang++ PerformanceAnalysis.cpp
-[ 59% 73935/123809] //frameworks/av/media/libnblog:libnblog clang++ Timeline.cpp
-[ 59% 73936/123809] //frameworks/av/media/libnblog:libnblog clang++ Merger.cpp
-[ 59% 73937/123809] //frameworks/av/media/libnblog:libnblog clang++ Writer.cpp
-[ 59% 73938/123809] //frameworks/av/media/libnblog:libnblog clang++ Entry.cpp [arm]
-[ 59% 73939/123809] //frameworks/av/media/libnblog:libnblog clang++ ReportPerformance.cpp
-[ 59% 73940/123809] //frameworks/av/media/libnblog:libnblog clang++ Merger.cpp [arm]
-[ 59% 73941/123809] //frameworks/av/media/libnblog:libnblog clang++ Reader.cpp [arm]
-[ 59% 73942/123809] //frameworks/av/media/libnblog:libnblog clang++ Timeline.cpp [arm]
-[ 59% 73943/123809] //frameworks/av/media/libnblog:libnblog clang++ PerformanceAnalysis.cpp [arm]
-[ 59% 73944/123809] //frameworks/av/media/libnblog:libnblog clang++ ReportPerformance.cpp [arm]
-[ 59% 73945/123809] //frameworks/av/media/libnblog:libnblog clang++ Writer.cpp [arm]
-[ 59% 73946/123809] //packages/modules/NeuralNetworks/runtime:libneuralnetworks clang++ AppInfoFetcher.cpp [com.android.neuralnetworks]
-[ 59% 73947/123809] //packages/modules/NeuralNetworks/runtime:libneuralnetworks header-abi-dumper AppInfoFetcher.cpp [com.android.neuralnetworks]
-[ 59% 73948/123809] //packages/modules/NeuralNetworks/runtime:libneuralnetworks clang++ BurstBuilder.cpp [com.android.neuralnetworks]
-[ 59% 73949/123809] //packages/modules/NeuralNetworks/runtime:libneuralnetworks clang++ CompilationBuilder.cpp [com.android.neuralnetworks]
-[ 59% 73950/123809] //packages/modules/NeuralNetworks/runtime:libneuralnetworks header-abi-dumper BurstBuilder.cpp [com.android.neuralnetworks]
-[ 59% 73951/123809] //packages/modules/NeuralNetworks/runtime:libneuralnetworks header-abi-dumper CompilationBuilder.cpp [com.android.neuralnetworks]
-[ 59% 73952/123809] //packages/modules/NeuralNetworks/runtime:libneuralnetworks clang++ ExecutionCallback.cpp [com.android.neuralnetworks]
-[ 59% 73953/123809] //packages/modules/NeuralNetworks/runtime:libneuralnetworks header-abi-dumper ExecutionCallback.cpp [com.android.neuralnetworks]
-[ 59% 73954/123809] //packages/modules/NeuralNetworks/runtime:libneuralnetworks clang++ ExecutionBuilder.cpp [com.android.neuralnetworks]
-[ 59% 73955/123809] //packages/modules/NeuralNetworks/runtime:libneuralnetworks header-abi-dumper ExecutionBuilder.cpp [com.android.neuralnetworks]
-[ 59% 73956/123809] //packages/modules/NeuralNetworks/runtime:libneuralnetworks clang++ Manager.cpp [com.android.neuralnetworks]
-[ 59% 73957/123809] //packages/modules/NeuralNetworks/runtime:libneuralnetworks clang++ Memory.cpp [com.android.neuralnetworks]
-[ 59% 73958/123809] //packages/modules/NeuralNetworks/runtime:libneuralnetworks header-abi-dumper Manager.cpp [com.android.neuralnetworks]
-[ 59% 73959/123809] //packages/modules/NeuralNetworks/runtime:libneuralnetworks clang++ ExecutionPlan.cpp [com.android.neuralnetworks]
-[ 59% 73960/123809] //packages/modules/NeuralNetworks/runtime:libneuralnetworks header-abi-dumper Memory.cpp [com.android.neuralnetworks]
-[ 59% 73961/123809] //packages/modules/NeuralNetworks/runtime:libneuralnetworks clang++ ModelArgumentInfo.cpp [com.android.neuralnetworks]
-[ 59% 73962/123809] //packages/modules/NeuralNetworks/runtime:libneuralnetworks header-abi-dumper ModelArgumentInfo.cpp [com.android.neuralnetworks]
-[ 59% 73963/123809] //packages/modules/NeuralNetworks/runtime:libneuralnetworks clang++ ModelBuilder.cpp [com.android.neuralnetworks]
-[ 59% 73964/123809] //packages/modules/NeuralNetworks/runtime:libneuralnetworks header-abi-dumper ExecutionPlan.cpp [com.android.neuralnetworks]
-[ 59% 73965/123809] //packages/modules/NeuralNetworks/runtime:libneuralnetworks header-abi-dumper ModelBuilder.cpp [com.android.neuralnetworks]
-[ 59% 73966/123809] //packages/modules/NeuralNetworks/runtime:libneuralnetworks clang++ TypeManager.cpp [com.android.neuralnetworks]
-[ 59% 73967/123809] //packages/modules/NeuralNetworks/runtime:libneuralnetworks clang++ NeuralNetworks.cpp [com.android.neuralnetworks]
-[ 59% 73968/123809] //packages/modules/NeuralNetworks/runtime:libneuralnetworks clang++ AppInfoFetcher.cpp [arm com.android.neuralnetworks]
-[ 59% 73969/123809] //packages/modules/NeuralNetworks/runtime:libneuralnetworks header-abi-dumper TypeManager.cpp [com.android.neuralnetworks]
-[ 59% 73970/123809] //packages/modules/NeuralNetworks/runtime:libneuralnetworks header-abi-dumper AppInfoFetcher.cpp [arm com.android.neuralnetworks]
-[ 59% 73971/123809] //packages/modules/NeuralNetworks/runtime:libneuralnetworks clang++ BurstBuilder.cpp [arm com.android.neuralnetworks]
-[ 59% 73972/123809] //packages/modules/NeuralNetworks/runtime:libneuralnetworks header-abi-dumper NeuralNetworks.cpp [com.android.neuralnetworks]
-[ 59% 73973/123809] //packages/modules/NeuralNetworks/runtime:libneuralnetworks header-abi-dumper BurstBuilder.cpp [arm com.android.neuralnetworks]
-[ 59% 73974/123809] //packages/modules/NeuralNetworks/runtime:libneuralnetworks clang++ ExecutionCallback.cpp [arm com.android.neuralnetworks]
-[ 59% 73975/123809] //packages/modules/NeuralNetworks/runtime:libneuralnetworks clang++ CompilationBuilder.cpp [arm com.android.neuralnetworks]
-[ 59% 73976/123809] //packages/modules/NeuralNetworks/runtime:libneuralnetworks header-abi-dumper ExecutionCallback.cpp [arm com.android.neuralnetworks]
-[ 59% 73977/123809] //packages/modules/NeuralNetworks/runtime:libneuralnetworks clang++ ExecutionBuilder.cpp [arm com.android.neuralnetworks]
-[ 59% 73978/123809] //packages/modules/NeuralNetworks/runtime:libneuralnetworks header-abi-dumper CompilationBuilder.cpp [arm com.android.neuralnetworks]
-[ 59% 73979/123809] //packages/modules/NeuralNetworks/runtime:libneuralnetworks header-abi-dumper ExecutionBuilder.cpp [arm com.android.neuralnetworks]
-[ 59% 73980/123809] //packages/modules/NeuralNetworks/runtime:libneuralnetworks clang++ Memory.cpp [arm com.android.neuralnetworks]
-[ 59% 73981/123809] //packages/modules/NeuralNetworks/runtime:libneuralnetworks header-abi-dumper Memory.cpp [arm com.android.neuralnetworks]
-[ 59% 73982/123809] //packages/modules/NeuralNetworks/runtime:libneuralnetworks clang++ ModelArgumentInfo.cpp [arm com.android.neuralnetworks]
-[ 59% 73983/123809] //packages/modules/NeuralNetworks/runtime:libneuralnetworks clang++ Manager.cpp [arm com.android.neuralnetworks]
-[ 59% 73984/123809] //packages/modules/NeuralNetworks/runtime:libneuralnetworks header-abi-dumper ModelArgumentInfo.cpp [arm com.android.neuralnetworks]
-[ 59% 73985/123809] //packages/modules/NeuralNetworks/runtime:libneuralnetworks clang++ ExecutionPlan.cpp [arm com.android.neuralnetworks]
-[ 59% 73986/123809] //packages/modules/NeuralNetworks/runtime:libneuralnetworks header-abi-dumper Manager.cpp [arm com.android.neuralnetworks]
-[ 59% 73987/123809] //packages/modules/NeuralNetworks/runtime:libneuralnetworks header-abi-dumper ExecutionPlan.cpp [arm com.android.neuralnetworks]
-[ 59% 73988/123809] //packages/modules/NeuralNetworks/runtime:libneuralnetworks clang++ ModelBuilder.cpp [arm com.android.neuralnetworks]
-[ 59% 73989/123809] //packages/modules/NeuralNetworks/runtime:libneuralnetworks clang++ NeuralNetworks.cpp [arm com.android.neuralnetworks]
-[ 59% 73990/123809] //packages/modules/NeuralNetworks/runtime:libneuralnetworks clang++ TypeManager.cpp [arm com.android.neuralnetworks]
-[ 59% 73991/123809] //packages/modules/NeuralNetworks/runtime:libneuralnetworks header-abi-dumper ModelBuilder.cpp [arm com.android.neuralnetworks]
-[ 59% 73992/123809] //packages/modules/NeuralNetworks/runtime:libneuralnetworks header-abi-dumper NeuralNetworks.cpp [arm com.android.neuralnetworks]
-[ 59% 73993/123809] //packages/modules/NeuralNetworks/runtime:libneuralnetworks header-abi-dumper TypeManager.cpp [arm com.android.neuralnetworks]
-[ 59% 73994/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common clang++ OperationResolver.cpp [com.android.neuralnetworks]
-[ 59% 73995/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common header-abi-dumper OperationResolver.cpp [com.android.neuralnetworks]
-[ 59% 73996/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common clang++ operations/BidirectionalSequenceRNN.cpp [com.android.neuralnetworks]
-[ 59% 73997/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common header-abi-dumper operations/BidirectionalSequenceRNN.cpp [com.android.neuralnetworks]
-[ 59% 73998/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common clang++ operations/ChannelShuffle.cpp [com.android.neuralnetworks]
-[ 59% 73999/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common clang++ operations/Activation.cpp [com.android.neuralnetworks]
-[ 59% 74000/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common header-abi-dumper operations/ChannelShuffle.cpp [com.android.neuralnetworks]
-[ 59% 74001/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common clang++ operations/Broadcast.cpp [com.android.neuralnetworks]
-[ 59% 74002/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common header-abi-dumper operations/Activation.cpp [com.android.neuralnetworks]
-[ 59% 74003/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common clang++ operations/Comparisons.cpp [com.android.neuralnetworks]
-[ 59% 74004/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common header-abi-dumper operations/Comparisons.cpp [com.android.neuralnetworks]
-[ 59% 74005/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common header-abi-dumper operations/Broadcast.cpp [com.android.neuralnetworks]
-[ 59% 74006/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common clang++ operations/Concatenation.cpp [com.android.neuralnetworks]
-[ 59% 74007/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common clang++ operations/DepthwiseConv2D.cpp [com.android.neuralnetworks]
-[ 59% 74008/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common header-abi-dumper operations/DepthwiseConv2D.cpp [com.android.neuralnetworks]
-[ 59% 74009/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common clang++ operations/Conv2D.cpp [com.android.neuralnetworks]
-[ 59% 74010/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common header-abi-dumper operations/Concatenation.cpp [com.android.neuralnetworks]
-[ 59% 74011/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common clang++ operations/Dequantize.cpp [com.android.neuralnetworks]
-[ 59% 74012/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common header-abi-dumper operations/Dequantize.cpp [com.android.neuralnetworks]
-[ 59% 74013/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common clang++ operations/Elementwise.cpp [com.android.neuralnetworks]
-[ 59% 74014/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common header-abi-dumper operations/Elementwise.cpp [com.android.neuralnetworks]
-[ 59% 74015/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common clang++ operations/Elu.cpp [com.android.neuralnetworks]
-[ 59% 74016/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common header-abi-dumper operations/Conv2D.cpp [com.android.neuralnetworks]
-[ 59% 74017/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common clang++ operations/Fill.cpp [com.android.neuralnetworks]
-[ 59% 74018/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common header-abi-dumper operations/Elu.cpp [com.android.neuralnetworks]
-[ 59% 74019/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common header-abi-dumper operations/Fill.cpp [com.android.neuralnetworks]
-[ 59% 74020/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common clang++ operations/Gather.cpp [com.android.neuralnetworks]
-[ 59% 74021/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common header-abi-dumper operations/Gather.cpp [com.android.neuralnetworks]
-[ 59% 74022/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common clang++ operations/HeatmapMaxKeypoint.cpp [com.android.neuralnetworks]
-[ 59% 74023/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common header-abi-dumper operations/HeatmapMaxKeypoint.cpp [com.android.neuralnetworks]
-[ 59% 74024/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common clang++ operations/InstanceNormalization.cpp [com.android.neuralnetworks]
-[ 59% 74025/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common header-abi-dumper operations/InstanceNormalization.cpp [com.android.neuralnetworks]
-[ 59% 74026/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common clang++ operations/GenerateProposals.cpp [com.android.neuralnetworks]
-[ 59% 74027/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common clang++ operations/FullyConnected.cpp [com.android.neuralnetworks]
-[ 59% 74028/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common header-abi-dumper operations/GenerateProposals.cpp [com.android.neuralnetworks]
-[ 59% 74029/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common clang++ operations/L2Normalization.cpp [com.android.neuralnetworks]
-[ 59% 74030/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common header-abi-dumper operations/L2Normalization.cpp [com.android.neuralnetworks]
-[ 59% 74031/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common header-abi-dumper operations/FullyConnected.cpp [com.android.neuralnetworks]
-[ 59% 74032/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common clang++ operations/LogSoftmax.cpp [com.android.neuralnetworks]
-[ 59% 74033/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common clang++ operations/LocalResponseNormalization.cpp [com.android.neuralnetworks]
-[ 59% 74034/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common clang++ operations/LogicalAndOr.cpp [com.android.neuralnetworks]
-[ 59% 74035/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common header-abi-dumper operations/LogSoftmax.cpp [com.android.neuralnetworks]
-[ 59% 74036/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common header-abi-dumper operations/LogicalAndOr.cpp [com.android.neuralnetworks]
-[ 59% 74037/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common clang++ operations/LogicalNot.cpp [com.android.neuralnetworks]
-[ 59% 74038/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common header-abi-dumper operations/LogicalNot.cpp [com.android.neuralnetworks]
-[ 59% 74039/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common clang++ operations/Neg.cpp [com.android.neuralnetworks]
-[ 59% 74040/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common header-abi-dumper operations/LocalResponseNormalization.cpp [com.android.neuralnetworks]
-[ 59% 74041/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common header-abi-dumper operations/Neg.cpp [com.android.neuralnetworks]
-[ 59% 74042/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common clang++ operations/QLSTM.cpp [com.android.neuralnetworks]
-[ 59% 74043/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common header-abi-dumper operations/QLSTM.cpp [com.android.neuralnetworks]
-[ 59% 74044/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common clang++ operations/Quantize.cpp [com.android.neuralnetworks]
-[ 59% 74045/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common clang++ operations/PRelu.cpp [com.android.neuralnetworks]
-[ 59% 74046/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common header-abi-dumper operations/Quantize.cpp [com.android.neuralnetworks]
-[ 59% 74047/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common clang++ operations/Rank.cpp [com.android.neuralnetworks]
-[ 59% 74048/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common header-abi-dumper operations/Rank.cpp [com.android.neuralnetworks]
-[ 59% 74049/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common clang++ operations/Pooling.cpp [com.android.neuralnetworks]
-[ 59% 74050/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common clang++ operations/Reduce.cpp [com.android.neuralnetworks]
-[ 59% 74051/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common header-abi-dumper operations/PRelu.cpp [com.android.neuralnetworks]
-[ 59% 74052/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common header-abi-dumper operations/Pooling.cpp [com.android.neuralnetworks]
-[ 59% 74053/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common header-abi-dumper operations/Reduce.cpp [com.android.neuralnetworks]
-[ 59% 74054/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common clang++ operations/ResizeImageOps.cpp [com.android.neuralnetworks]
-[ 59% 74055/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common clang++ operations/RoiPooling.cpp [com.android.neuralnetworks]
-[ 59% 74056/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common header-abi-dumper operations/RoiPooling.cpp [com.android.neuralnetworks]
-[ 59% 74057/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common clang++ operations/RoiAlign.cpp [com.android.neuralnetworks]
-[ 59% 74058/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common header-abi-dumper operations/ResizeImageOps.cpp [com.android.neuralnetworks]
-[ 59% 74059/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common clang++ operations/Select.cpp [com.android.neuralnetworks]
-[ 59% 74060/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common clang++ operations/Slice.cpp [com.android.neuralnetworks]
-[ 59% 74061/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common header-abi-dumper operations/RoiAlign.cpp [com.android.neuralnetworks]
-[ 59% 74062/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common header-abi-dumper operations/Slice.cpp [com.android.neuralnetworks]
-[ 59% 74063/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common header-abi-dumper operations/Select.cpp [com.android.neuralnetworks]
-[ 59% 74064/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common clang++ operations/Squeeze.cpp [com.android.neuralnetworks]
-[ 59% 74065/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common header-abi-dumper operations/Squeeze.cpp [com.android.neuralnetworks]
-[ 59% 74066/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common clang++ operations/StridedSlice.cpp [com.android.neuralnetworks]
-[ 59% 74067/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common header-abi-dumper operations/StridedSlice.cpp [com.android.neuralnetworks]
-[ 59% 74068/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common clang++ operations/TopK_V2.cpp [com.android.neuralnetworks]
-[ 59% 74069/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common header-abi-dumper operations/TopK_V2.cpp [com.android.neuralnetworks]
-[ 59% 74070/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common clang++ operations/Softmax.cpp [com.android.neuralnetworks]
-[ 59% 74071/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common clang++ operations/TransposeConv2D.cpp [com.android.neuralnetworks]
-[ 59% 74072/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common header-abi-dumper operations/TransposeConv2D.cpp [com.android.neuralnetworks]
-[ 59% 74073/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common header-abi-dumper operations/Softmax.cpp [com.android.neuralnetworks]
-[ 59% 74074/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common clang++ operations/Transpose.cpp [com.android.neuralnetworks]
-[ 59% 74075/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common clang++ operations/UnidirectionalSequenceRNN.cpp [com.android.neuralnetworks]
-[ 59% 74076/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common header-abi-dumper operations/UnidirectionalSequenceRNN.cpp [com.android.neuralnetworks]
-[ 59% 74077/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common clang++ operations/UnidirectionalSequenceLSTM.cpp [com.android.neuralnetworks]
-[ 59% 74078/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common header-abi-dumper operations/Transpose.cpp [com.android.neuralnetworks]
-[ 59% 74079/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common header-abi-dumper operations/UnidirectionalSequenceLSTM.cpp [com.android.neuralnetworks]
-[ 59% 74080/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common clang++ AidlBufferTracker.cpp [com.android.neuralnetworks]
-[ 59% 74081/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common clang++ AidlHalUtils.cpp [com.android.neuralnetworks]
-[ 59% 74082/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common header-abi-dumper AidlBufferTracker.cpp [com.android.neuralnetworks]
-[ 59% 74083/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common header-abi-dumper AidlHalUtils.cpp [com.android.neuralnetworks]
-[ 59% 74084/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common clang++ AidlValidateHal.cpp [com.android.neuralnetworks]
-[ 59% 74085/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common clang++ BufferTracker.cpp [com.android.neuralnetworks]
-[ 59% 74086/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common header-abi-dumper BufferTracker.cpp [com.android.neuralnetworks]
-[ 59% 74087/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common header-abi-dumper AidlValidateHal.cpp [com.android.neuralnetworks]
-[ 59% 74088/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common clang++ CpuExecutor.cpp [com.android.neuralnetworks]
-[ 59% 74089/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common header-abi-dumper CpuExecutor.cpp [com.android.neuralnetworks]
-[ 59% 74090/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common clang++ ExecutionBurstController.cpp [com.android.neuralnetworks]
-[ 59% 74091/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common clang++ ExecutionBurstServer.cpp [com.android.neuralnetworks]
-[ 59% 74092/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common clang++ GraphDump.cpp [com.android.neuralnetworks]
-[ 59% 74093/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common header-abi-dumper ExecutionBurstServer.cpp [com.android.neuralnetworks]
-[ 59% 74094/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common header-abi-dumper ExecutionBurstController.cpp [com.android.neuralnetworks]
-[ 59% 74095/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common header-abi-dumper GraphDump.cpp [com.android.neuralnetworks]
-[ 59% 74096/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common clang++ IndexedShapeWrapper.cpp [com.android.neuralnetworks]
-[ 59% 74097/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common clang++ HalBufferTracker.cpp [com.android.neuralnetworks]
-[ 59% 74098/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common header-abi-dumper IndexedShapeWrapper.cpp [com.android.neuralnetworks]
-[ 59% 74099/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common header-abi-dumper HalBufferTracker.cpp [com.android.neuralnetworks]
-[ 59% 74100/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common clang++ MemoryUtils.cpp [com.android.neuralnetworks]
-[ 59% 74101/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common header-abi-dumper MemoryUtils.cpp [com.android.neuralnetworks]
-[ 59% 74102/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common clang++ LegacyUtils.cpp [com.android.neuralnetworks]
-[ 59% 74103/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common clang++ MetaModel.cpp [com.android.neuralnetworks]
-[ 59% 74104/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common header-abi-dumper MetaModel.cpp [com.android.neuralnetworks]
-[ 59% 74105/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common header-abi-dumper LegacyUtils.cpp [com.android.neuralnetworks]
-[ 59% 74106/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common clang++ OperationsUtils.cpp [com.android.neuralnetworks]
-[ 59% 74107/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common clang++ QuantUtils.cpp [com.android.neuralnetworks]
-[ 59% 74108/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common header-abi-dumper OperationsUtils.cpp [com.android.neuralnetworks]
-[ 59% 74109/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common header-abi-dumper QuantUtils.cpp [com.android.neuralnetworks]
-[ 59% 74110/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common clang++ TokenHasher.cpp [com.android.neuralnetworks]
-[ 59% 74111/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common clang++ LegacyHalUtils.cpp [com.android.neuralnetworks]
-[ 59% 74112/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common header-abi-dumper TokenHasher.cpp [com.android.neuralnetworks]
-[ 59% 74113/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common clang++ operations/ArgMinMax.cpp [com.android.neuralnetworks]
-[ 59% 74114/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common header-abi-dumper LegacyHalUtils.cpp [com.android.neuralnetworks]
-[ 59% 74115/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common header-abi-dumper operations/ArgMinMax.cpp [com.android.neuralnetworks]
-[ 59% 74116/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common clang++ operations/Cast.cpp [com.android.neuralnetworks]
-[ 59% 74117/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common clang++ ValidateHal.cpp [com.android.neuralnetworks]
-[ 59% 74118/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common clang++ operations/BidirectionalSequenceLSTM.cpp [com.android.neuralnetworks]
-[ 59% 74119/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common header-abi-dumper operations/Cast.cpp [com.android.neuralnetworks]
-[ 59% 74120/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common header-abi-dumper operations/BidirectionalSequenceLSTM.cpp [com.android.neuralnetworks]
-[ 59% 74121/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common clang++ operations/EmbeddingLookup.cpp [com.android.neuralnetworks]
-[ 59% 74122/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common clang++ operations/ExpandDims.cpp [com.android.neuralnetworks]
-[ 59% 74123/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common header-abi-dumper ValidateHal.cpp [com.android.neuralnetworks]
-[ 59% 74124/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common header-abi-dumper operations/ExpandDims.cpp [com.android.neuralnetworks]
-[ 59% 74125/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common header-abi-dumper operations/EmbeddingLookup.cpp [com.android.neuralnetworks]
-[ 59% 74126/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common clang++ operations/HashtableLookup.cpp [com.android.neuralnetworks]
-[ 59% 74127/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common clang++ operations/GroupedConv2D.cpp [com.android.neuralnetworks]
-[ 59% 74128/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common clang++ operations/LSHProjection.cpp [com.android.neuralnetworks]
-[ 59% 74129/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common header-abi-dumper operations/GroupedConv2D.cpp [com.android.neuralnetworks]
-[ 59% 74130/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common header-abi-dumper operations/HashtableLookup.cpp [com.android.neuralnetworks]
-[ 59% 74131/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common header-abi-dumper operations/LSHProjection.cpp [com.android.neuralnetworks]
-[ 59% 74132/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common clang++ operations/MaximumMinimum.cpp [com.android.neuralnetworks]
-[ 59% 74133/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common clang++ operations/LSTM.cpp [com.android.neuralnetworks]
-[ 59% 74134/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common header-abi-dumper operations/MaximumMinimum.cpp [com.android.neuralnetworks]
-[ 59% 74135/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common clang++ operations/Multinomial.cpp [com.android.neuralnetworks]
-[ 59% 74136/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common clang++ operations/Pow.cpp [com.android.neuralnetworks]
-[ 59% 74137/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common header-abi-dumper operations/Pow.cpp [com.android.neuralnetworks]
-[ 59% 74138/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common header-abi-dumper operations/LSTM.cpp [com.android.neuralnetworks]
-[ 59% 74139/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common header-abi-dumper operations/Multinomial.cpp [com.android.neuralnetworks]
-[ 59% 74140/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common clang++ operations/RNN.cpp [com.android.neuralnetworks]
-[ 59% 74141/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common header-abi-dumper operations/RNN.cpp [com.android.neuralnetworks]
-[ 59% 74142/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common clang++ operations/QuantizedLSTM.cpp [com.android.neuralnetworks]
-[ 59% 74143/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common clang++ operations/SVDF.cpp [com.android.neuralnetworks]
-[ 59% 74144/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common header-abi-dumper operations/SVDF.cpp [com.android.neuralnetworks]
-[ 59% 74145/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common header-abi-dumper operations/QuantizedLSTM.cpp [com.android.neuralnetworks]
-[ 59% 74146/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common clang++ operations/Reshape.cpp [com.android.neuralnetworks]
-[ 59% 74147/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common clang++ operations/Split.cpp [com.android.neuralnetworks]
-[ 59% 74148/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common header-abi-dumper operations/Split.cpp [com.android.neuralnetworks]
-[ 59% 74149/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common clang++ operations/SimpleMath.cpp [com.android.neuralnetworks]
-[ 59% 74150/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common clang++ operations/Tile.cpp [com.android.neuralnetworks]
-[ 59% 74151/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common header-abi-dumper operations/Reshape.cpp [com.android.neuralnetworks]
-[ 59% 74152/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common header-abi-dumper operations/Tile.cpp [com.android.neuralnetworks]
-[ 59% 74153/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common clang++ OperationResolver.cpp [arm com.android.neuralnetworks]
-[ 59% 74154/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common header-abi-dumper OperationResolver.cpp [arm com.android.neuralnetworks]
-[ 59% 74155/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common header-abi-dumper operations/SimpleMath.cpp [com.android.neuralnetworks]
-[ 59% 74156/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common clang++ operations/BidirectionalSequenceRNN.cpp [arm com.android.neuralnetworks]
-[ 59% 74157/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common header-abi-dumper operations/BidirectionalSequenceRNN.cpp [arm com.android.neuralnetworks]
-[ 59% 74158/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common clang++ operations/Activation.cpp [arm com.android.neuralnetworks]
-[ 59% 74159/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common clang++ operations/ChannelShuffle.cpp [arm com.android.neuralnetworks]
-[ 59% 74160/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common header-abi-dumper operations/ChannelShuffle.cpp [arm com.android.neuralnetworks]
-[ 59% 74161/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common clang++ operations/Broadcast.cpp [arm com.android.neuralnetworks]
-[ 59% 74162/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common header-abi-dumper operations/Activation.cpp [arm com.android.neuralnetworks]
-[ 59% 74163/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common header-abi-dumper operations/Broadcast.cpp [arm com.android.neuralnetworks]
-[ 59% 74164/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common clang++ operations/Comparisons.cpp [arm com.android.neuralnetworks]
-[ 59% 74165/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common header-abi-dumper operations/Comparisons.cpp [arm com.android.neuralnetworks]
-[ 59% 74166/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common clang++ operations/Concatenation.cpp [arm com.android.neuralnetworks]
-[ 59% 74167/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common clang++ operations/DepthwiseConv2D.cpp [arm com.android.neuralnetworks]
-[ 59% 74168/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common header-abi-dumper operations/Concatenation.cpp [arm com.android.neuralnetworks]
+euralNetworks/common:libneuralnetworks_common header-abi-dumper operations/Concatenation.cpp [arm com.android.neuralnetworks]
 [ 59% 74169/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common header-abi-dumper operations/DepthwiseConv2D.cpp [arm com.android.neuralnetworks]
 [ 59% 74170/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common clang++ operations/Conv2D.cpp [arm com.android.neuralnetworks]
 [ 59% 74171/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common clang++ operations/Dequantize.cpp [arm com.android.neuralnetworks]
@@ -2411,3 +1961,403 @@ WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingR
 [ 61% 76060/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/mm_event.pb.cc
 [ 61% 76061/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/oom.pb.cc
 [ 61% 76062/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/mdss.pb.cc
+[ 61% 76063/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/kmem.pb.cc
+[ 61% 76064/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/power.pb.cc
+[ 61% 76065/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/raw_syscalls.pb.cc
+[ 61% 76066/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/regulator.pb.cc
+[ 61% 76067/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/scm.pb.cc
+[ 61% 76068/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/sched.pb.cc
+[ 61% 76069/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/sde.pb.cc
+[ 61% 76070/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/signal.pb.cc
+[ 61% 76071/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/systrace.pb.cc
+[ 61% 76072/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/sync.pb.cc
+[ 61% 76073/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/task.pb.cc
+[ 61% 76074/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/test_bundle_wrapper.pb.cc
+[ 61% 76075/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/thermal.pb.cc
+[ 61% 76076/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/vmscan.pb.cc
+[ 61% 76077/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/gpu/gpu_counter_event.pb.cc
+[ 61% 76078/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/workqueue.pb.cc
+[ 61% 76079/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/gpu/vulkan_api_event.pb.cc
+[ 61% 76080/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/gpu/gpu_log.pb.cc
+[ 61% 76081/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/gpu/gpu_render_stage_event.pb.cc
+[ 61% 76082/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/gpu/vulkan_memory_event.pb.cc
+[ 61% 76083/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/interned_data/interned_data.pb.cc
+[ 61% 76084/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/clock_snapshot.pb.cc
+[ 61% 76085/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/system_info.pb.cc
+[ 61% 76086/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/trigger.pb.cc
+[ 61% 76087/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/extension_descriptor.pb.cc
+[ 61% 76088/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/test_event.pb.cc
+[ 61% 76089/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/memory_graph.pb.cc
+[ 61% 76090/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/test_extensions.pb.cc
+[ 61% 76091/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/trace_packet_defaults.pb.cc
+[ 61% 76092/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/trace.pb.cc
+[ 61% 76093/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/perfetto/perfetto_metatrace.pb.cc
+[ 61% 76094/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ui_state.pb.cc
+[ 61% 76095/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/perfetto/tracing_service_event.pb.cc
+[ 61% 76096/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/power/battery_counters.pb.cc
+[ 61% 76097/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/trace_packet.pb.cc
+[ 61% 76098/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/power/android_energy_estimation_breakdown.pb.cc
+[ 61% 76099/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/profiling/deobfuscation.pb.cc
+[ 61% 76100/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/power/power_rails.pb.cc
+[ 61% 76101/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/profiling/heap_graph.pb.cc
+[ 61% 76102/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/profiling/profile_common.pb.cc
+[ 61% 76103/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/profiling/smaps.pb.cc
+[ 61% 76104/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ps/process_stats.pb.cc
+[ 61% 76105/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/profiling/profile_packet.pb.cc
+[ 61% 76106/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ps/process_tree.pb.cc
+[ 61% 76107/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_application_state_info.pb.cc
+[ 61% 76108/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/system_info/cpu_info.pb.cc
+[ 61% 76109/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/sys_stats/sys_stats.pb.cc
+[ 61% 76110/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_frame_reporter.pb.cc
+[ 61% 76111/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_content_settings_event_info.pb.cc
+[ 61% 76112/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_compositor_scheduler_state.pb.cc
+[ 61% 76113/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_histogram_sample.pb.cc
+[ 61% 76114/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_keyed_service.pb.cc
+[ 61% 76115/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_latency_info.pb.cc
+[ 61% 76116/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_legacy_ipc.pb.cc
+[ 61% 76117/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_message_pump.pb.cc
+[ 61% 76118/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_mojo_event_info.pb.cc
+[ 61% 76119/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_process_descriptor.pb.cc
+[ 61% 76120/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_renderer_scheduler_state.pb.cc
+[ 61% 76121/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_user_event.pb.cc
+[ 61% 76122/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_thread_descriptor.pb.cc
+[ 61% 76123/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/counter_descriptor.pb.cc
+[ 61% 76124/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_window_handle_event_info.pb.cc
+[ 61% 76125/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/log_message.pb.cc
+[ 61% 76126/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/debug_annotation.pb.cc
+[ 61% 76127/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/process_descriptor.pb.cc
+[ 61% 76128/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/source_location.pb.cc
+[ 61% 76129/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/thread_descriptor.pb.cc
+[ 61% 76130/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/task_execution.pb.cc
+[ 61% 76131/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/track_descriptor.pb.cc
+[ 61% 76132/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/common/android_energy_consumer_descriptor.pb.cc [apex31]
+[ 61% 76133/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/common/android_log_constants.pb.cc [apex31]
+[ 61% 76134/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/common/builtin_clock.pb.cc [apex31]
+[ 61% 76135/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/track_event.pb.cc
+[ 61% 76136/123809] //external/perfetto:perfetto_trace_protos static link perfetto_trace_protos.a
+[ 61% 76137/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/common/data_source_descriptor.pb.cc [apex31]
+[ 61% 76138/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/common/commit_data_request.pb.cc [apex31]
+[ 61% 76139/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/common/gpu_counter_descriptor.pb.cc [apex31]
+[ 61% 76140/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/common/interceptor_descriptor.pb.cc [apex31]
+[ 61% 76141/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/common/observable_events.pb.cc [apex31]
+[ 61% 76142/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/common/descriptor.pb.cc [apex31]
+[ 61% 76143/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/common/perf_events.pb.cc [apex31]
+[ 61% 76144/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/common/sys_stats_counters.pb.cc [apex31]
+[ 61% 76145/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/common/trace_stats.pb.cc [apex31]
+[ 61% 76146/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/common/tracing_service_capabilities.pb.cc [apex31]
+[ 61% 76147/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/config/android/android_log_config.pb.cc [apex31]
+[ 61% 76148/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/common/track_event_descriptor.pb.cc [apex31]
+[ 61% 76149/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/common/tracing_service_state.pb.cc [apex31]
+[ 61% 76150/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/config/android/android_polled_state_config.pb.cc [apex31]
+[ 61% 76151/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/config/android/packages_list_config.pb.cc [apex31]
+[ 61% 76152/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/config/gpu/gpu_counter_config.pb.cc [apex31]
+[ 61% 76153/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/config/ftrace/ftrace_config.pb.cc [apex31]
+[ 61% 76154/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/config/gpu/vulkan_memory_config.pb.cc [apex31]
+[ 61% 76155/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/config/interceptors/console_config.pb.cc [apex31]
+[ 61% 76156/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/config/inode_file/inode_file_config.pb.cc [apex31]
+[ 61% 76157/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/config/chrome/chrome_config.pb.cc [apex31]
+[ 61% 76158/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/config/data_source_config.pb.cc [apex31]
+[ 61% 76159/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/config/interceptor_config.pb.cc [apex31]
+[ 61% 76160/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/config/test_config.pb.cc [apex31]
+[ 61% 76161/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/config/stress_test_config.pb.cc [apex31]
+[ 61% 76162/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/config/power/android_power_config.pb.cc [apex31]
+[ 61% 76163/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/config/process_stats/process_stats_config.pb.cc [apex31]
+[ 61% 76164/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/config/trace_config.pb.cc [apex31]
+[ 61% 76165/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/config/profiling/heapprofd_config.pb.cc [apex31]
+[ 61% 76166/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/config/profiling/perf_event_config.pb.cc [apex31]
+[ 61% 76167/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/config/profiling/java_hprof_config.pb.cc [apex31]
+[ 61% 76168/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/config/sys_stats/sys_stats_config.pb.cc [apex31]
+[ 61% 76169/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/config/track_event/track_event_config.pb.cc [apex31]
+[ 61% 76170/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/android/gpu_mem_event.pb.cc [apex31]
+[ 61% 76171/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/android/android_log.pb.cc [apex31]
+[ 61% 76172/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/android/frame_timeline_event.pb.cc [apex31]
+[ 61% 76173/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/android/graphics_frame_event.pb.cc [apex31]
+[ 61% 76174/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/android/initial_display_state.pb.cc [apex31]
+[ 61% 76175/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/android/packages_list.pb.cc [apex31]
+[ 61% 76176/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/chrome/chrome_benchmark_metadata.pb.cc [apex31]
+[ 61% 76177/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/chrome/chrome_metadata.pb.cc [apex31]
+[ 61% 76178/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/chrome/chrome_trace_event.pb.cc [apex31]
+[ 61% 76179/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/filesystem/inode_file_map.pb.cc [apex31]
+[ 61% 76180/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/binder.pb.cc [apex31]
+[ 61% 76181/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/cgroup.pb.cc [apex31]
+[ 61% 76182/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/clk.pb.cc [apex31]
+[ 61% 76183/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/block.pb.cc [apex31]
+[ 61% 76184/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/compaction.pb.cc [apex31]
+[ 61% 76185/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/cpuhp.pb.cc [apex31]
+[ 61% 76186/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/dmabuf_heap.pb.cc [apex31]
+[ 61% 76187/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/dpu.pb.cc [apex31]
+[ 61% 76188/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/fastrpc.pb.cc [apex31]
+[ 61% 76189/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/f2fs.pb.cc [apex31]
+[ 61% 76190/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/filemap.pb.cc [apex31]
+[ 61% 76191/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/fence.pb.cc [apex31]
+[ 61% 76192/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/ftrace.pb.cc [apex31]
+[ 61% 76193/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/ftrace_event_bundle.pb.cc [apex31]
+[ 61% 76194/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/ftrace_stats.pb.cc [apex31]
+[ 61% 76195/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/g2d.pb.cc [apex31]
+[ 61% 76196/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/ext4.pb.cc [apex31]
+[ 61% 76197/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/generic.pb.cc [apex31]
+[ 61% 76198/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/gpu_mem.pb.cc [apex31]
+[ 61% 76199/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/ion.pb.cc [apex31]
+[ 61% 76200/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/ftrace_event.pb.cc [apex31]
+[ 61% 76201/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/i2c.pb.cc [apex31]
+[ 61% 76202/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/ipi.pb.cc [apex31]
+[ 61% 76203/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/irq.pb.cc [apex31]
+[ 61% 76204/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/lowmemorykiller.pb.cc [apex31]
+[ 61% 76205/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/mali.pb.cc [apex31]
+[ 61% 76206/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/mdss.pb.cc [apex31]
+[ 61% 76207/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/kmem.pb.cc [apex31]
+[ 61% 76208/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/mm_event.pb.cc [apex31]
+[ 61% 76209/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/raw_syscalls.pb.cc [apex31]
+[ 61% 76210/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/oom.pb.cc [apex31]
+[ 61% 76211/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/power.pb.cc [apex31]
+[ 61% 76212/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/regulator.pb.cc [apex31]
+[ 61% 76213/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/scm.pb.cc [apex31]
+[ 61% 76214/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/sched.pb.cc [apex31]
+[ 61% 76215/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/sde.pb.cc [apex31]
+[ 61% 76216/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/signal.pb.cc [apex31]
+[ 61% 76217/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/sync.pb.cc [apex31]
+[ 61% 76218/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/task.pb.cc [apex31]
+[ 61% 76219/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/systrace.pb.cc [apex31]
+[ 61% 76220/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/thermal.pb.cc [apex31]
+[ 61% 76221/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/test_bundle_wrapper.pb.cc [apex31]
+[ 61% 76222/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/vmscan.pb.cc [apex31]
+[ 61% 76223/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/workqueue.pb.cc [apex31]
+[ 61% 76224/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/gpu/gpu_counter_event.pb.cc [apex31]
+[ 61% 76225/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/gpu/gpu_log.pb.cc [apex31]
+[ 61% 76226/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/gpu/vulkan_api_event.pb.cc [apex31]
+[ 61% 76227/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/gpu/gpu_render_stage_event.pb.cc [apex31]
+[ 61% 76228/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/gpu/vulkan_memory_event.pb.cc [apex31]
+[ 61% 76229/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/interned_data/interned_data.pb.cc [apex31]
+[ 61% 76230/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/clock_snapshot.pb.cc [apex31]
+[ 61% 76231/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/system_info.pb.cc [apex31]
+[ 61% 76232/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/trigger.pb.cc [apex31]
+[ 61% 76233/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/extension_descriptor.pb.cc [apex31]
+[ 61% 76234/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/test_event.pb.cc [apex31]
+[ 61% 76235/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/memory_graph.pb.cc [apex31]
+[ 61% 76236/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/test_extensions.pb.cc [apex31]
+[ 61% 76237/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/trace_packet_defaults.pb.cc [apex31]
+[ 61% 76238/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/trace.pb.cc [apex31]
+[ 61% 76239/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ui_state.pb.cc [apex31]
+[ 61% 76240/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/perfetto/perfetto_metatrace.pb.cc [apex31]
+[ 61% 76241/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/trace_packet.pb.cc [apex31]
+[ 61% 76242/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/perfetto/tracing_service_event.pb.cc [apex31]
+[ 61% 76243/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/power/battery_counters.pb.cc [apex31]
+[ 61% 76244/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/power/android_energy_estimation_breakdown.pb.cc [apex31]
+[ 61% 76245/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/power/power_rails.pb.cc [apex31]
+[ 61% 76246/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/profiling/deobfuscation.pb.cc [apex31]
+[ 61% 76247/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/profiling/heap_graph.pb.cc [apex31]
+[ 61% 76248/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/profiling/profile_common.pb.cc [apex31]
+[ 61% 76249/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/profiling/smaps.pb.cc [apex31]
+[ 61% 76250/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ps/process_stats.pb.cc [apex31]
+[ 61% 76251/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/profiling/profile_packet.pb.cc [apex31]
+[ 61% 76252/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ps/process_tree.pb.cc [apex31]
+[ 61% 76253/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/sys_stats/sys_stats.pb.cc [apex31]
+[ 61% 76254/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/system_info/cpu_info.pb.cc [apex31]
+[ 61% 76255/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_application_state_info.pb.cc [apex31]
+[ 61% 76256/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_compositor_scheduler_state.pb.cc [apex31]
+[ 61% 76257/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_content_settings_event_info.pb.cc [apex31]
+[ 61% 76258/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_frame_reporter.pb.cc [apex31]
+[ 61% 76259/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_histogram_sample.pb.cc [apex31]
+[ 61% 76260/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_keyed_service.pb.cc [apex31]
+[ 61% 76261/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_legacy_ipc.pb.cc [apex31]
+[ 61% 76262/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_latency_info.pb.cc [apex31]
+[ 61% 76263/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_mojo_event_info.pb.cc [apex31]
+[ 61% 76264/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_message_pump.pb.cc [apex31]
+[ 61% 76265/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_process_descriptor.pb.cc [apex31]
+[ 61% 76266/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_renderer_scheduler_state.pb.cc [apex31]
+[ 61% 76267/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_thread_descriptor.pb.cc [apex31]
+[ 61% 76268/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_user_event.pb.cc [apex31]
+[ 61% 76269/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/counter_descriptor.pb.cc [apex31]
+[ 61% 76270/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_window_handle_event_info.pb.cc [apex31]
+[ 61% 76271/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/debug_annotation.pb.cc [apex31]
+[ 61% 76272/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/log_message.pb.cc [apex31]
+[ 61% 76273/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/source_location.pb.cc [apex31]
+[ 61% 76274/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/process_descriptor.pb.cc [apex31]
+[ 61% 76275/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/thread_descriptor.pb.cc [apex31]
+[ 61% 76276/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/task_execution.pb.cc [apex31]
+[ 61% 76277/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/track_descriptor.pb.cc [apex31]
+[ 61% 76278/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/track_event.pb.cc [apex31]
+[ 61% 76279/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/common/android_energy_consumer_descriptor.pb.cc [arm apex31]
+[ 61% 76280/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/common/android_log_constants.pb.cc [arm apex31]
+[ 61% 76281/123809] //external/perfetto:perfetto_trace_protos static link perfetto_trace_protos.a [apex31]
+[ 61% 76282/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/common/builtin_clock.pb.cc [arm apex31]
+[ 61% 76283/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/common/commit_data_request.pb.cc [arm apex31]
+[ 61% 76284/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/common/data_source_descriptor.pb.cc [arm apex31]
+[ 61% 76285/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/common/interceptor_descriptor.pb.cc [arm apex31]
+[ 61% 76286/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/common/gpu_counter_descriptor.pb.cc [arm apex31]
+[ 61% 76287/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/common/observable_events.pb.cc [arm apex31]
+[ 61% 76288/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/common/descriptor.pb.cc [arm apex31]
+[ 61% 76289/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/common/perf_events.pb.cc [arm apex31]
+[ 61% 76290/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/common/sys_stats_counters.pb.cc [arm apex31]
+[ 61% 76291/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/common/trace_stats.pb.cc [arm apex31]
+[ 61% 76292/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/common/tracing_service_capabilities.pb.cc [arm apex31]
+[ 61% 76293/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/common/tracing_service_state.pb.cc [arm apex31]
+[ 61% 76294/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/common/track_event_descriptor.pb.cc [arm apex31]
+[ 61% 76295/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/config/android/android_polled_state_config.pb.cc [arm apex31]
+[ 61% 76296/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/config/android/android_log_config.pb.cc [arm apex31]
+[ 61% 76297/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/config/android/packages_list_config.pb.cc [arm apex31]
+[ 61% 76298/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/config/ftrace/ftrace_config.pb.cc [arm apex31]
+[ 61% 76299/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/config/gpu/gpu_counter_config.pb.cc [arm apex31]
+[ 61% 76300/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/config/gpu/vulkan_memory_config.pb.cc [arm apex31]
+[ 61% 76301/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/config/interceptors/console_config.pb.cc [arm apex31]
+[ 61% 76302/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/config/inode_file/inode_file_config.pb.cc [arm apex31]
+[ 61% 76303/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/config/chrome/chrome_config.pb.cc [arm apex31]
+[ 61% 76304/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/config/data_source_config.pb.cc [arm apex31]
+[ 61% 76305/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/config/interceptor_config.pb.cc [arm apex31]
+[ 61% 76306/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/config/stress_test_config.pb.cc [arm apex31]
+[ 61% 76307/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/config/test_config.pb.cc [arm apex31]
+[ 61% 76308/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/config/process_stats/process_stats_config.pb.cc [arm apex31]
+[ 61% 76309/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/config/trace_config.pb.cc [arm apex31]
+[ 61% 76310/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/config/power/android_power_config.pb.cc [arm apex31]
+[ 61% 76311/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/config/profiling/java_hprof_config.pb.cc [arm apex31]
+[ 61% 76312/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/config/profiling/heapprofd_config.pb.cc [arm apex31]
+[ 61% 76313/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/config/profiling/perf_event_config.pb.cc [arm apex31]
+[ 61% 76314/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/config/track_event/track_event_config.pb.cc [arm apex31]
+[ 61% 76315/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/config/sys_stats/sys_stats_config.pb.cc [arm apex31]
+[ 61% 76316/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/android/android_log.pb.cc [arm apex31]
+[ 61% 76317/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/android/gpu_mem_event.pb.cc [arm apex31]
+[ 61% 76318/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/android/graphics_frame_event.pb.cc [arm apex31]
+[ 61% 76319/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/android/frame_timeline_event.pb.cc [arm apex31]
+[ 61% 76320/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/android/packages_list.pb.cc [arm apex31]
+[ 61% 76321/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/android/initial_display_state.pb.cc [arm apex31]
+[ 61% 76322/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/chrome/chrome_benchmark_metadata.pb.cc [arm apex31]
+[ 61% 76323/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/chrome/chrome_metadata.pb.cc [arm apex31]
+[ 61% 76324/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/filesystem/inode_file_map.pb.cc [arm apex31]
+[ 61% 76325/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/chrome/chrome_trace_event.pb.cc [arm apex31]
+[ 61% 76326/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/binder.pb.cc [arm apex31]
+[ 61% 76327/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/cgroup.pb.cc [arm apex31]
+[ 61% 76328/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/clk.pb.cc [arm apex31]
+[ 61% 76329/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/block.pb.cc [arm apex31]
+[ 61% 76330/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/cpuhp.pb.cc [arm apex31]
+[ 61% 76331/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/compaction.pb.cc [arm apex31]
+[ 61% 76332/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/dmabuf_heap.pb.cc [arm apex31]
+[ 61% 76333/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/dpu.pb.cc [arm apex31]
+[ 61% 76334/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/fastrpc.pb.cc [arm apex31]
+[ 61% 76335/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/fence.pb.cc [arm apex31]
+[ 61% 76336/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/f2fs.pb.cc [arm apex31]
+[ 61% 76337/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/filemap.pb.cc [arm apex31]
+[ 61% 76338/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/ftrace.pb.cc [arm apex31]
+[ 61% 76339/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/ext4.pb.cc [arm apex31]
+[ 61% 76340/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/ftrace_event_bundle.pb.cc [arm apex31]
+[ 61% 76341/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/ftrace_stats.pb.cc [arm apex31]
+[ 61% 76342/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/generic.pb.cc [arm apex31]
+[ 61% 76343/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/g2d.pb.cc [arm apex31]
+[ 61% 76344/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/ftrace_event.pb.cc [arm apex31]
+[ 61% 76345/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/gpu_mem.pb.cc [arm apex31]
+[ 61% 76346/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/ion.pb.cc [arm apex31]
+[ 61% 76347/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/i2c.pb.cc [arm apex31]
+[ 61% 76348/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/ipi.pb.cc [arm apex31]
+[ 61% 76349/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/irq.pb.cc [arm apex31]
+[ 61% 76350/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/mali.pb.cc [arm apex31]
+[ 61% 76351/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/lowmemorykiller.pb.cc [arm apex31]
+[ 61% 76352/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/mm_event.pb.cc [arm apex31]
+[ 61% 76353/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/kmem.pb.cc [arm apex31]
+[ 61% 76354/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/mdss.pb.cc [arm apex31]
+[ 61% 76355/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/oom.pb.cc [arm apex31]
+[ 61% 76356/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/raw_syscalls.pb.cc [arm apex31]
+[ 61% 76357/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/power.pb.cc [arm apex31]
+[ 61% 76358/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/sched.pb.cc [arm apex31]
+[ 61% 76359/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/regulator.pb.cc [arm apex31]
+[ 61% 76360/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/scm.pb.cc [arm apex31]
+[ 61% 76361/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/sync.pb.cc [arm apex31]
+[ 61% 76362/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/signal.pb.cc [arm apex31]
+[ 61% 76363/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/sde.pb.cc [arm apex31]
+[ 61% 76364/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/systrace.pb.cc [arm apex31]
+[ 61% 76365/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/task.pb.cc [arm apex31]
+[ 61% 76366/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/thermal.pb.cc [arm apex31]
+[ 61% 76367/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/workqueue.pb.cc [arm apex31]
+[ 61% 76368/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/test_bundle_wrapper.pb.cc [arm apex31]
+[ 61% 76369/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/vmscan.pb.cc [arm apex31]
+[ 61% 76370/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/gpu/gpu_counter_event.pb.cc [arm apex31]
+[ 61% 76371/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/gpu/gpu_log.pb.cc [arm apex31]
+[ 61% 76372/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/gpu/gpu_render_stage_event.pb.cc [arm apex31]
+[ 61% 76373/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/gpu/vulkan_memory_event.pb.cc [arm apex31]
+[ 61% 76374/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/gpu/vulkan_api_event.pb.cc [arm apex31]
+[ 61% 76375/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/clock_snapshot.pb.cc [arm apex31]
+[ 61% 76376/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/interned_data/interned_data.pb.cc [arm apex31]
+[ 61% 76377/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/trigger.pb.cc [arm apex31]
+[ 61% 76378/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/system_info.pb.cc [arm apex31]
+[ 61% 76379/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/extension_descriptor.pb.cc [arm apex31]
+[ 61% 76380/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/test_event.pb.cc [arm apex31]
+[ 61% 76381/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/memory_graph.pb.cc [arm apex31]
+[ 61% 76382/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/test_extensions.pb.cc [arm apex31]
+[ 61% 76383/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/trace_packet_defaults.pb.cc [arm apex31]
+[ 61% 76384/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/trace.pb.cc [arm apex31]
+[ 61% 76385/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ui_state.pb.cc [arm apex31]
+[ 61% 76386/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/perfetto/perfetto_metatrace.pb.cc [arm apex31]
+[ 61% 76387/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/power/android_energy_estimation_breakdown.pb.cc [arm apex31]
+[ 61% 76388/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/perfetto/tracing_service_event.pb.cc [arm apex31]
+[ 61% 76389/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/trace_packet.pb.cc [arm apex31]
+[ 61% 76390/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/power/battery_counters.pb.cc [arm apex31]
+[ 61% 76391/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/power/power_rails.pb.cc [arm apex31]
+[ 61% 76392/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/profiling/deobfuscation.pb.cc [arm apex31]
+[ 61% 76393/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/profiling/heap_graph.pb.cc [arm apex31]
+[ 61% 76394/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/profiling/smaps.pb.cc [arm apex31]
+[ 61% 76395/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/profiling/profile_common.pb.cc [arm apex31]
+[ 61% 76396/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ps/process_stats.pb.cc [arm apex31]
+[ 61% 76397/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/profiling/profile_packet.pb.cc [arm apex31]
+[ 61% 76398/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ps/process_tree.pb.cc [arm apex31]
+[ 61% 76399/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/sys_stats/sys_stats.pb.cc [arm apex31]
+[ 61% 76400/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/system_info/cpu_info.pb.cc [arm apex31]
+[ 61% 76401/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_application_state_info.pb.cc [arm apex31]
+[ 61% 76402/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_frame_reporter.pb.cc [arm apex31]
+[ 61% 76403/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_content_settings_event_info.pb.cc [arm apex31]
+[ 61% 76404/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_compositor_scheduler_state.pb.cc [arm apex31]
+[ 61% 76405/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_histogram_sample.pb.cc [arm apex31]
+[ 61% 76406/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_keyed_service.pb.cc [arm apex31]
+[ 61% 76407/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_latency_info.pb.cc [arm apex31]
+[ 61% 76408/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_legacy_ipc.pb.cc [arm apex31]
+[ 61% 76409/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_message_pump.pb.cc [arm apex31]
+[ 61% 76410/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_process_descriptor.pb.cc [arm apex31]
+[ 61% 76411/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_mojo_event_info.pb.cc [arm apex31]
+[ 61% 76412/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_thread_descriptor.pb.cc [arm apex31]
+[ 61% 76413/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_renderer_scheduler_state.pb.cc [arm apex31]
+[ 61% 76414/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_user_event.pb.cc [arm apex31]
+[ 61% 76415/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_window_handle_event_info.pb.cc [arm apex31]
+[ 61% 76416/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/counter_descriptor.pb.cc [arm apex31]
+[ 61% 76417/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/log_message.pb.cc [arm apex31]
+[ 61% 76418/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/debug_annotation.pb.cc [arm apex31]
+[ 61% 76419/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/source_location.pb.cc [arm apex31]
+[ 61% 76420/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/process_descriptor.pb.cc [arm apex31]
+[ 61% 76421/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/task_execution.pb.cc [arm apex31]
+[ 61% 76422/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/thread_descriptor.pb.cc [arm apex31]
+[ 61% 76423/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/track_descriptor.pb.cc [arm apex31]
+[ 61% 76424/123809] //development/sdk:platform_tools_version generate platform_tools_version.h
+[ 61% 76425/123809] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/track_event.pb.cc [arm apex31]
+[ 61% 76426/123809] //packages/modules/adb:libadb_host clang++ adb_io.cpp [linux_glibc]
+[ 61% 76427/123809] //packages/modules/adb:libadb_host clang++ adb.cpp [linux_glibc]
+[ 61% 76428/123809] //packages/modules/adb:libadb_host clang-tidy adb_io.cpp [linux_glibc]
+[ 61% 76429/123809] //packages/modules/adb:libadb_host clang++ adb_listeners.cpp [linux_glibc]
+[ 61% 76430/123809] //packages/modules/adb:libadb_host clang-tidy adb.cpp [linux_glibc]
+[ 61% 76431/123809] //packages/modules/adb:libadb_host clang-tidy adb_listeners.cpp [linux_glibc]
+[ 61% 76432/123809] //packages/modules/adb:libadb_host clang++ adb_mdns.cpp [linux_glibc]
+[ 61% 76433/123809] //packages/modules/adb:libadb_host clang-tidy adb_mdns.cpp [linux_glibc]
+[ 61% 76434/123809] //packages/modules/adb:libadb_host clang++ adb_unique_fd.cpp [linux_glibc]
+[ 61% 76435/123809] //packages/modules/adb:libadb_host clang++ adb_trace.cpp [linux_glibc]
+[ 61% 76436/123809] //packages/modules/adb:libadb_host clang-tidy adb_unique_fd.cpp [linux_glibc]
+[ 61% 76437/123809] //packages/modules/adb:libadb_host clang++ adb_utils.cpp [linux_glibc]
+[ 61% 76438/123809] //packages/modules/adb:libadb_host clang-tidy adb_trace.cpp [linux_glibc]
+[ 61% 76439/123809] //packages/modules/adb:libadb_host clang-tidy adb_utils.cpp [linux_glibc]
+[ 61% 76440/123809] //packages/modules/adb:libadb_host clang++ fdevent/fdevent.cpp [linux_glibc]
+[ 61% 76441/123809] //packages/modules/adb:libadb_host clang++ services.cpp [linux_glibc]
+[ 61% 76442/123809] //system/sepolicy:plat_sepolicy.cil Building cil for plat_sepolicy.cil [common]
+[ 61% 76443/123809] target Prebuilt: plat_sepolicy.cil (out/target/product/c7ltechn/obj/ETC/plat_sepolicy.cil_intermediates/plat_sepolicy.cil)
+[ 61% 76444/123809] Install: out/target/product/c7ltechn/system/etc/selinux/plat_sepolicy.cil
+[ 61% 76445/123809] //packages/modules/adb:libadb_host clang-tidy fdevent/fdevent.cpp [linux_glibc]
+[ 61% 76446/123809] //packages/modules/adb:libadb_host clang-tidy services.cpp [linux_glibc]
+[ 61% 76447/123809] //packages/modules/adb:libadb_host clang++ sysdeps/env.cpp [linux_glibc]
+[ 61% 76448/123809] //packages/modules/adb:libadb_host clang++ sockets.cpp [linux_glibc]
+[ 61% 76449/123809] //packages/modules/adb:libadb_host clang-tidy sysdeps/env.cpp [linux_glibc]
+[ 61% 76450/123809] //packages/modules/adb:libadb_host clang++ socket_spec.cpp [linux_glibc]
+[ 61% 76451/123809] //packages/modules/adb:libadb_host clang++ sysdeps/errno.cpp [linux_glibc]
+[ 61% 76452/123809] //packages/modules/adb:libadb_host clang-tidy socket_spec.cpp [linux_glibc]
+[ 61% 76453/123809] //packages/modules/adb:libadb_host clang-tidy sockets.cpp [linux_glibc]
+[ 61% 76454/123809] //packages/modules/adb:libadb_host clang-tidy sysdeps/errno.cpp [linux_glibc]
+[ 61% 76455/123809] //packages/modules/adb:libadb_host clang++ transport_fd.cpp [linux_glibc]
+[ 61% 76456/123809] //packages/modules/adb:libadb_host clang++ types.cpp [linux_glibc]
+[ 61% 76457/123809] //packages/modules/adb:libadb_host clang++ transport.cpp [linux_glibc]
+[ 61% 76458/123809] //packages/modules/adb:libadb_host clang-tidy transport_fd.cpp [linux_glibc]
+[ 61% 76459/123809] //packages/modules/adb:libadb_host clang-tidy types.cpp [linux_glibc]
+[ 61% 76460/123809] //packages/modules/adb:libadb_host clang++ client/openscreen/mdns_service_info.cpp [linux_glibc]
+[ 61% 76461/123809] //packages/modules/adb:libadb_host clang++ client/openscreen/mdns_service_watcher.cpp [linux_glibc]
+[ 61% 76462/123809] //packages/modules/adb:libadb_host clang-tidy client/openscreen/mdns_service_info.cpp [linux_glibc]
