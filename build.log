@@ -1,186 +1,4 @@
-ng++ modules/audio_processing/aec3/alignment_mixer.cc [arm]
-[ 79% 98933/123809] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/api_call_jitter_metrics.cc [arm]
-[ 79% 98934/123809] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/aec_state.cc [arm]
-[ 79% 98935/123809] build out/target/product/c7ltechn/obj/FAKE/sepolicy_tests_intermediates/sepolicy_tests
-[ 79% 98936/123809] Install: out/target/product/c7ltechn/fake_packages/sepolicy_tests
-[ 79% 98937/123809] Install: out/target/product/c7ltechn/fake_packages/selinux_policy_system-timestamp
-[ 79% 98938/123809] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/block_buffer.cc [arm]
-[ 79% 98939/123809] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/block_delay_buffer.cc [arm]
-[ 79% 98940/123809] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/block_framer.cc [arm]
-[ 79% 98941/123809] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/clockdrift_detector.cc [arm]
-[ 79% 98942/123809] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/block_processor_metrics.cc [arm]
-[ 79% 98943/123809] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/block_processor.cc [arm]
-[ 79% 98944/123809] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/coarse_filter_update_gain.cc [arm]
-[ 79% 98945/123809] //system/vold:vold_prepare_subdirs clang-tidy Utils.cpp
-[ 79% 98946/123809] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/decimator.cc [arm]
-[ 79% 98947/123809] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/comfort_noise_generator.cc [arm]
-[ 79% 98948/123809] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/dominant_nearend_detector.cc [arm]
-[ 79% 98949/123809] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/downsampled_render_buffer.cc [arm]
-[ 79% 98950/123809] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/echo_path_variability.cc [arm]
-[ 79% 98951/123809] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/echo_audibility.cc [arm]
-[ 79% 98952/123809] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/echo_path_delay_estimator.cc [arm]
-[ 79% 98953/123809] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/erl_estimator.cc [arm]
-[ 79% 98954/123809] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/echo_remover_metrics.cc [arm]
-[ 79% 98955/123809] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/echo_remover.cc [arm]
-[ 79% 98956/123809] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/echo_canceller3.cc [arm]
-[ 79% 98957/123809] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/erle_estimator.cc [arm]
-[ 79% 98958/123809] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/fft_buffer.cc [arm]
-[ 79% 98959/123809] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/frame_blocker.cc [arm]
-[ 79% 98960/123809] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/filter_analyzer.cc [arm]
-[ 79% 98961/123809] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/fullband_erle_estimator.cc [arm]
-[ 79% 98962/123809] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/moving_average.cc [arm]
-[ 79% 98963/123809] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/matched_filter.cc [arm]
-[ 79% 98964/123809] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/matched_filter_lag_aggregator.cc [arm]
-[ 79% 98965/123809] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/refined_filter_update_gain.cc [arm]
-[ 79% 98966/123809] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/render_buffer.cc [arm]
-[ 79% 98967/123809] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/render_delay_controller_metrics.cc [arm]
-[ 79% 98968/123809] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/render_delay_controller.cc [arm]
-[ 79% 98969/123809] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/render_delay_buffer.cc [arm]
-[ 79% 98970/123809] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/render_signal_analyzer.cc [arm]
-[ 79% 98971/123809] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/reverb_decay_estimator.cc [arm]
-[ 79% 98972/123809] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/reverb_model.cc [arm]
-[ 79% 98973/123809] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/residual_echo_estimator.cc [arm]
-[ 79% 98974/123809] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/reverb_frequency_response.cc [arm]
-[ 79% 98975/123809] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/spectrum_buffer.cc [arm]
-[ 79% 98976/123809] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/reverb_model_estimator.cc [arm]
-[ 79% 98977/123809] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/stationarity_estimator.cc [arm]
-[ 79% 98978/123809] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/subband_nearend_detector.cc [arm]
-[ 79% 98979/123809] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/signal_dependent_erle_estimator.cc [arm]
-[ 79% 98980/123809] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/subband_erle_estimator.cc [arm]
-[ 79% 98981/123809] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/subtractor_output.cc [arm]
-[ 79% 98982/123809] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/subtractor_output_analyzer.cc [arm]
-[ 79% 98983/123809] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/suppression_filter.cc [arm]
-[ 79% 98984/123809] //external/webrtc:webrtc_aec_dump__null_aec_dump_factory clang++ modules/audio_processing/aec_dump/null_aec_dump_factory.cc
-[ 79% 98985/123809] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/subtractor.cc [arm]
-[ 79% 98986/123809] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/suppression_gain.cc [arm]
-[ 79% 98987/123809] //external/webrtc:webrtc_aec_dump__null_aec_dump_factory clang++ modules/audio_processing/include/aec_dump.cc
-[ 79% 98988/123809] //external/webrtc:webrtc_aec_dump__null_aec_dump_factory clang++ modules/audio_processing/aec_dump/null_aec_dump_factory.cc [arm]
-[ 79% 98989/123809] //external/webrtc:webrtc_aec_dump__null_aec_dump_factory clang++ modules/audio_processing/include/aec_dump.cc [arm]
-[ 79% 98990/123809] //external/webrtc:webrtc_aecm__aecm_core clang++ modules/audio_processing/aecm/echo_control_mobile.cc
-[ 79% 98991/123809] //external/webrtc:webrtc_aecm__aecm_core clang++ modules/audio_processing/aecm/aecm_core_c.cc
-[ 79% 98992/123809] //external/webrtc:webrtc_aecm__aecm_core clang++ modules/audio_processing/aecm/aecm_core.cc
-[ 79% 98993/123809] //external/webrtc:webrtc_aecm__aecm_core clang++ modules/audio_processing/aecm/aecm_core_neon.cc
-[ 79% 98994/123809] //external/webrtc:webrtc_aecm__aecm_core clang++ modules/audio_processing/aecm/echo_control_mobile.cc [arm]
-[ 79% 98995/123809] //external/webrtc:webrtc_aecm__aecm_core clang++ modules/audio_processing/aecm/aecm_core.cc [arm]
-[ 79% 98996/123809] //external/webrtc:webrtc_aecm__aecm_core clang++ modules/audio_processing/aecm/aecm_core_neon.cc [arm]
-[ 79% 98997/123809] //external/webrtc:webrtc_aecm__aecm_core clang++ modules/audio_processing/aecm/aecm_core_c.cc [arm]
-[ 79% 98998/123809] //external/webrtc:webrtc_agc2__adaptive_digital clang++ modules/audio_processing/agc2/adaptive_digital_gain_applier.cc
-[ 79% 98999/123809] //external/webrtc:webrtc_agc2__adaptive_digital clang++ modules/audio_processing/agc2/adaptive_agc.cc
-[ 79% 99000/123809] //external/webrtc:webrtc_agc2__adaptive_digital clang++ modules/audio_processing/agc2/adaptive_mode_level_estimator.cc
-[ 79% 99001/123809] //external/webrtc:webrtc_agc2__adaptive_digital clang++ modules/audio_processing/agc2/saturation_protector.cc
-[ 79% 99002/123809] //external/webrtc:webrtc_agc2__adaptive_digital clang++ modules/audio_processing/agc2/adaptive_agc.cc [arm]
-[ 79% 99003/123809] //external/webrtc:webrtc_agc2__adaptive_digital clang++ modules/audio_processing/agc2/adaptive_digital_gain_applier.cc [arm]
-[ 79% 99004/123809] //external/webrtc:webrtc_agc2__adaptive_digital clang++ modules/audio_processing/agc2/saturation_protector.cc [arm]
-[ 79% 99005/123809] //external/webrtc:webrtc_agc2__adaptive_digital clang++ modules/audio_processing/agc2/adaptive_mode_level_estimator.cc [arm]
-[ 79% 99006/123809] //external/webrtc:webrtc_agc2__biquad_filter clang++ modules/audio_processing/agc2/biquad_filter.cc
-[ 79% 99007/123809] //external/webrtc:webrtc_agc2__biquad_filter clang++ modules/audio_processing/agc2/biquad_filter.cc [arm]
-[ 79% 99008/123809] //external/webrtc:webrtc_agc2__common clang++ modules/audio_processing/agc2/agc2_common.cc
-[ 79% 99009/123809] //external/webrtc:webrtc_agc2__common clang++ modules/audio_processing/agc2/agc2_common.cc [arm]
-[ 79% 99010/123809] //external/webrtc:webrtc_agc2__fixed_digital clang++ modules/audio_processing/agc2/interpolated_gain_curve.cc
-[ 79% 99011/123809] //external/webrtc:webrtc_agc2__fixed_digital clang++ modules/audio_processing/agc2/fixed_digital_level_estimator.cc
-[ 79% 99012/123809] //external/webrtc:webrtc_agc2__fixed_digital clang++ modules/audio_processing/agc2/limiter.cc
-[ 79% 99013/123809] //external/webrtc:webrtc_agc2__fixed_digital clang++ modules/audio_processing/agc2/fixed_digital_level_estimator.cc [arm]
-[ 79% 99014/123809] //external/webrtc:webrtc_agc2__fixed_digital clang++ modules/audio_processing/agc2/interpolated_gain_curve.cc [arm]
-[ 79% 99015/123809] //external/webrtc:webrtc_agc2__fixed_digital clang++ modules/audio_processing/agc2/limiter.cc [arm]
-[ 79% 99016/123809] //external/webrtc:webrtc_agc2__gain_applier clang++ modules/audio_processing/agc2/gain_applier.cc
-[ 79% 99017/123809] //external/webrtc:webrtc_agc2__gain_applier clang++ modules/audio_processing/agc2/gain_applier.cc [arm]
-[ 79% 99018/123809] //external/webrtc:webrtc_agc2__noise_level_estimator clang++ modules/audio_processing/agc2/down_sampler.cc
-[ 79% 99019/123809] //external/webrtc:webrtc_agc2__noise_level_estimator clang++ modules/audio_processing/agc2/noise_level_estimator.cc
-[ 79% 99020/123809] //external/webrtc:webrtc_agc2__level_estimation_agc clang++ modules/audio_processing/agc2/adaptive_mode_level_estimator_agc.cc
-[ 79% 99021/123809] //external/webrtc:webrtc_agc2__level_estimation_agc clang++ modules/audio_processing/agc2/adaptive_mode_level_estimator_agc.cc [arm]
-[ 79% 99022/123809] //external/webrtc:webrtc_agc2__noise_level_estimator clang++ modules/audio_processing/agc2/noise_spectrum_estimator.cc
-[ 79% 99023/123809] //external/webrtc:webrtc_agc2__noise_level_estimator clang++ modules/audio_processing/agc2/down_sampler.cc [arm]
-[ 79% 99024/123809] //external/webrtc:webrtc_agc2__noise_level_estimator clang++ modules/audio_processing/agc2/signal_classifier.cc
-[ 79% 99025/123809] //external/webrtc:webrtc_agc2__noise_level_estimator clang++ modules/audio_processing/agc2/noise_level_estimator.cc [arm]
-[ 79% 99026/123809] //external/webrtc:webrtc_agc2__noise_level_estimator clang++ modules/audio_processing/agc2/noise_spectrum_estimator.cc [arm]
-[ 79% 99027/123809] //external/webrtc:webrtc_agc2__noise_level_estimator clang++ modules/audio_processing/agc2/signal_classifier.cc [arm]
-[ 79% 99028/123809] //external/webrtc:webrtc_agc2__rnn_vad_with_level clang++ modules/audio_processing/agc2/vad_with_level.cc
-[ 79% 99029/123809] //external/webrtc:webrtc_agc2__rnn_vad_with_level clang++ modules/audio_processing/agc2/vad_with_level.cc [arm]
-[ 79% 99030/123809] //external/webrtc:webrtc_agc__legacy_agc clang++ modules/audio_processing/agc/legacy/analog_agc.cc
-[ 79% 99031/123809] //external/webrtc:webrtc_agc__legacy_agc clang++ modules/audio_processing/agc/legacy/digital_agc.cc
-[ 79% 99032/123809] //external/webrtc:webrtc_agc__legacy_agc clang++ modules/audio_processing/agc/legacy/digital_agc.cc [arm]
-[ 79% 99033/123809] //external/webrtc:webrtc_agc__legacy_agc clang++ modules/audio_processing/agc/legacy/analog_agc.cc [arm]
-[ 79% 99034/123809] //external/webrtc:webrtc_agc__agc clang++ modules/audio_processing/agc/agc_manager_direct.cc
-[ 79% 99035/123809] //external/webrtc:webrtc_agc__level_estimation clang++ modules/audio_processing/agc/utility.cc
-[ 79% 99036/123809] //external/webrtc:webrtc_agc__agc clang++ modules/audio_processing/agc/agc_manager_direct.cc [arm]
-[ 79% 99037/123809] //external/webrtc:webrtc_agc__level_estimation clang++ modules/audio_processing/agc/loudness_histogram.cc
-[ 79% 99038/123809] //external/webrtc:webrtc_agc__level_estimation clang++ modules/audio_processing/agc/agc.cc
-[ 79% 99039/123809] //external/webrtc:webrtc_agc__level_estimation clang++ modules/audio_processing/agc/utility.cc [arm]
-[ 79% 99040/123809] //external/webrtc:webrtc_agc__level_estimation clang++ modules/audio_processing/agc/loudness_histogram.cc [arm]
-[ 79% 99041/123809] //external/webrtc:webrtc_agc__level_estimation clang++ modules/audio_processing/agc/agc.cc [arm]
-[ 79% 99042/123809] //external/webrtc:webrtc_api__rtc_error clang++ api/rtc_error.cc
-[ 79% 99043/123809] //external/webrtc:webrtc_api__rtc_error clang++ api/rtc_error.cc [arm]
-[ 79% 99044/123809] //external/webrtc:webrtc_audio__aec3_config clang++ api/audio/echo_canceller3_config.cc
-[ 79% 99045/123809] //external/webrtc:webrtc_audio__aec3_config clang++ api/audio/echo_canceller3_config.cc [arm]
-[ 79% 99046/123809] //external/webrtc:webrtc_audio__audio_frame_api clang++ api/audio/audio_frame.cc
-[ 79% 99047/123809] //external/webrtc:webrtc_audio__audio_frame_api clang++ api/audio/channel_layout.cc
-[ 80% 99048/123809] //external/webrtc:webrtc_audio__audio_frame_api clang++ api/audio/audio_frame.cc [arm]
-[ 80% 99049/123809] //external/webrtc:webrtc_audio_coding__isac_vad clang modules/audio_coding/codecs/isac/main/source/filter_functions.c
-[ 80% 99050/123809] //external/webrtc:webrtc_audio_coding__isac_vad clang modules/audio_coding/codecs/isac/main/source/isac_vad.c
-[ 80% 99051/123809] //external/webrtc:webrtc_audio__audio_frame_api clang++ api/audio/channel_layout.cc [arm]
-[ 80% 99052/123809] //external/webrtc:webrtc_audio_coding__isac_vad clang modules/audio_coding/codecs/isac/main/source/pitch_filter.c
-[ 80% 99053/123809] //external/webrtc:webrtc_audio_coding__isac_vad clang modules/audio_coding/codecs/isac/main/source/filter_functions.c [arm]
-[ 80% 99054/123809] //external/webrtc:webrtc_audio_coding__isac_vad clang modules/audio_coding/codecs/isac/main/source/isac_vad.c [arm]
-[ 80% 99055/123809] //external/webrtc:webrtc_audio_coding__isac_vad clang modules/audio_coding/codecs/isac/main/source/pitch_estimator.c
-[ 80% 99056/123809] //external/webrtc:webrtc_audio_coding__isac_vad clang modules/audio_coding/codecs/isac/main/source/pitch_filter.c [arm]
-[ 80% 99057/123809] //external/webrtc:webrtc_audio_coding__isac_vad clang modules/audio_coding/codecs/isac/main/source/pitch_estimator.c [arm]
-[ 80% 99058/123809] //external/webrtc:webrtc_audio_processing__apm_logging clang++ modules/audio_processing/logging/apm_data_dumper.cc
-[ 80% 99059/123809] //external/webrtc:webrtc_audio_processing__api clang++ modules/audio_processing/include/audio_processing.cc
-[ 80% 99060/123809] //external/webrtc:webrtc_audio_processing__api clang++ modules/audio_processing/include/audio_processing.cc [arm]
-[ 80% 99061/123809] //external/webrtc:webrtc_audio_processing__apm_logging clang++ modules/audio_processing/logging/apm_data_dumper.cc [arm]
-[ 80% 99062/123809] //external/webrtc:webrtc_audio_processing__audio_buffer clang++ modules/audio_processing/three_band_filter_bank.cc
-[ 80% 99063/123809] //external/webrtc:webrtc_audio_processing__audio_buffer clang++ modules/audio_processing/splitting_filter.cc
-[ 80% 99064/123809] //external/webrtc:webrtc_audio_processing__audio_buffer clang++ modules/audio_processing/audio_buffer.cc
-[ 80% 99065/123809] //external/webrtc:webrtc_audio_processing__audio_buffer clang++ modules/audio_processing/audio_buffer.cc [arm]
-[ 80% 99066/123809] //external/webrtc:webrtc_audio_processing__audio_buffer clang++ modules/audio_processing/splitting_filter.cc [arm]
-[ 80% 99067/123809] //external/webrtc:webrtc_audio_processing__audio_buffer clang++ modules/audio_processing/three_band_filter_bank.cc [arm]
-[ 80% 99068/123809] //external/webrtc:webrtc_audio_processing__audio_frame_proxies clang++ modules/audio_processing/include/audio_frame_proxies.cc
-[ 80% 99069/123809] //external/webrtc:webrtc_audio_processing__audio_frame_proxies clang++ modules/audio_processing/include/audio_frame_proxies.cc [arm]
-[ 80% 99070/123809] //external/webrtc:webrtc_audio_processing__audio_processing clang++ modules/audio_processing/echo_detector/circular_buffer.cc
-[ 80% 99071/123809] //external/webrtc:webrtc_audio_processing__audio_processing clang++ modules/audio_processing/echo_detector/mean_variance_estimator.cc
-[ 80% 99072/123809] //external/webrtc:webrtc_audio_processing__audio_processing clang++ modules/audio_processing/echo_control_mobile_impl.cc
-[ 80% 99073/123809] //external/webrtc:webrtc_audio_processing__audio_processing clang++ modules/audio_processing/echo_detector/moving_max.cc
-[ 80% 99074/123809] //external/webrtc:webrtc_audio_processing__audio_processing clang++ modules/audio_processing/echo_detector/normalized_covariance_estimator.cc
-[ 80% 99075/123809] //external/webrtc:webrtc_audio_processing__audio_processing clang++ modules/audio_processing/audio_processing_builder_impl.cc
-[ 80% 99076/123809] //external/webrtc:webrtc_audio_processing__audio_processing clang++ modules/audio_processing/level_estimator.cc
-[ 80% 99077/123809] //external/webrtc:webrtc_audio_processing__audio_processing clang++ modules/audio_processing/gain_controller2.cc
-[ 80% 99078/123809] //external/webrtc:webrtc_audio_processing__audio_processing clang++ modules/audio_processing/typing_detection.cc
-[ 80% 99079/123809] //external/webrtc:webrtc_audio_processing__audio_processing clang++ modules/audio_processing/gain_control_impl.cc
-[ 80% 99080/123809] //external/webrtc:webrtc_audio_processing__audio_processing clang++ modules/audio_processing/rms_level.cc
-[ 80% 99081/123809] //external/webrtc:webrtc_audio_processing__audio_processing clang++ modules/audio_processing/audio_processing_impl.cc
-[ 80% 99082/123809] //external/webrtc:webrtc_audio_processing__audio_processing clang++ modules/audio_processing/residual_echo_detector.cc
-[ 80% 99083/123809] //external/webrtc:webrtc_audio_processing__audio_processing clang++ modules/audio_processing/echo_detector/circular_buffer.cc [arm]
-[ 80% 99084/123809] //external/webrtc:webrtc_audio_processing__audio_processing clang++ modules/audio_processing/audio_processing_builder_impl.cc [arm]
-[ 80% 99085/123809] //external/webrtc:webrtc_audio_processing__audio_processing clang++ modules/audio_processing/echo_detector/mean_variance_estimator.cc [arm]
-[ 80% 99086/123809] //external/webrtc:webrtc_audio_processing__audio_processing clang++ modules/audio_processing/echo_detector/moving_max.cc [arm]
-[ 80% 99087/123809] //external/webrtc:webrtc_audio_processing__audio_processing clang++ modules/audio_processing/echo_control_mobile_impl.cc [arm]
-[ 80% 99088/123809] //external/webrtc:webrtc_audio_processing__audio_processing clang++ modules/audio_processing/echo_detector/normalized_covariance_estimator.cc [arm]
-[ 80% 99089/123809] //external/webrtc:webrtc_audio_processing__audio_processing clang++ modules/audio_processing/level_estimator.cc [arm]
-[ 80% 99090/123809] //external/webrtc:webrtc_audio_processing__audio_processing clang++ modules/audio_processing/gain_controller2.cc [arm]
-[ 80% 99091/123809] //external/webrtc:webrtc_audio_processing__audio_processing clang++ modules/audio_processing/typing_detection.cc [arm]
-[ 80% 99092/123809] //external/webrtc:webrtc_audio_processing__audio_processing clang++ modules/audio_processing/gain_control_impl.cc [arm]
-[ 80% 99093/123809] //external/webrtc:webrtc_audio_processing__audio_processing clang++ modules/audio_processing/rms_level.cc [arm]
-[ 80% 99094/123809] //external/webrtc:webrtc_audio_processing__audio_processing_statistics clang++ modules/audio_processing/include/audio_processing_statistics.cc
-[ 80% 99095/123809] //external/webrtc:webrtc_audio_processing__audio_processing_statistics clang++ modules/audio_processing/include/audio_processing_statistics.cc [arm]
-[ 80% 99096/123809] //external/webrtc:webrtc_audio_processing__config clang++ modules/audio_processing/include/config.cc
-[ 80% 99097/123809] //external/webrtc:webrtc_audio_processing__audio_processing clang++ modules/audio_processing/residual_echo_detector.cc [arm]
-[ 80% 99098/123809] //external/webrtc:webrtc_audio_processing__config clang++ modules/audio_processing/include/config.cc [arm]
-[ 80% 99099/123809] //external/webrtc:webrtc_audio_processing__audio_processing clang++ modules/audio_processing/audio_processing_impl.cc [arm]
-[ 80% 99100/123809] //external/webrtc:webrtc_audio_processing__optionally_built_submodule_creators clang++ modules/audio_processing/optionally_built_submodule_creators.cc
-[ 80% 99101/123809] //external/webrtc:webrtc_audio_processing__optionally_built_submodule_creators clang++ modules/audio_processing/optionally_built_submodule_creators.cc [arm]
-[ 80% 99102/123809] //external/webrtc:webrtc_audio_processing__high_pass_filter clang++ modules/audio_processing/high_pass_filter.cc
-[ 80% 99103/123809] //external/webrtc:webrtc_audio_processing__voice_detection clang++ modules/audio_processing/voice_detection.cc
-[ 80% 99104/123809] //external/webrtc:webrtc_audio_processing__voice_detection clang++ modules/audio_processing/voice_detection.cc [arm]
-[ 80% 99105/123809] //external/webrtc:webrtc_audio_processing__high_pass_filter clang++ modules/audio_processing/high_pass_filter.cc [arm]
-[ 80% 99106/123809] //external/webrtc:webrtc_common_audio__common_audio clang++ common_audio/audio_util.cc
-[ 80% 99107/123809] //external/webrtc:webrtc_common_audio__common_audio clang++ common_audio/real_fourier.cc
-[ 80% 99108/123809] //external/webrtc:webrtc_common_audio__common_audio clang++ common_audio/channel_buffer.cc
-[ 80% 99109/123809] //external/webrtc:webrtc_common_audio__common_audio clang++ common_audio/audio_converter.cc
-[ 80% 99110/123809] //external/webrtc:webrtc_common_audio__common_audio clang++ common_audio/real_fourier_ooura.cc
-[ 80% 99111/123809] //external/webrtc:webrtc_common_audio__common_audio clang++ common_audio/resampler/push_sinc_resampler.cc
-[ 80% 99112/123809] //external/webrtc:webrtc_common_audio__common_audio clang++ common_audio/resampler/sinc_resampler.cc
-[ 80% 99113/123809] //external/webrtc:webrtc_common_audio__common_audio clang++ common_audio/smoothing_filter.cc
-[ 80% 99114/123809] //external/webrtc:webrtc_common_audio__common_audio clang++ common_audio/resampler/push_resampler.cc
+r.cc
 [ 80% 99115/123809] //external/webrtc:webrtc_common_audio__common_audio clang++ common_audio/resampler/resampler.cc
 [ 80% 99116/123809] //external/webrtc:webrtc_common_audio__common_audio clang++ common_audio/vad/vad.cc
 [ 80% 99117/123809] //external/webrtc:webrtc_common_audio__common_audio clang++ common_audio/wav_file.cc
@@ -2831,3 +2649,297 @@ Round 2:
 [ 81% 101381/123809] //system/bt/stack:libbt-stack clang++ l2cap/l2c_api.cc
 [ 81% 101382/123809] //system/bt/stack:libbt-stack clang++ hid/hidd_conn.cc
 [ 81% 101383/123809] //system/bt/stack:libbt-stack clang++ l2cap/l2c_ble.cc
+[ 81% 101384/123809] //system/bt/stack:libbt-stack clang++ l2cap/l2c_fcr.cc
+[ 81% 101385/123809] //system/bt/stack:libbt-stack clang++ l2cap/l2c_csm.cc
+[ 81% 101386/123809] //system/bt/stack:libbt-stack clang++ l2cap/l2c_link.cc
+[ 81% 101387/123809] //system/bt/stack:libbt-stack clang++ l2cap/l2c_main.cc
+[ 81% 101388/123809] //system/bt/stack:libbt-stack clang++ pan/pan_api.cc
+[ 81% 101389/123809] //system/bt/stack:libbt-stack clang++ metrics/stack_metrics_logging.cc
+[ 81% 101390/123809] //system/bt/stack:libbt-stack clang++ pan/pan_main.cc
+[ 81% 101391/123809] //system/bt/stack:libbt-stack clang++ l2cap/l2c_utils.cc
+[ 81% 101392/123809] //system/bt/stack:libbt-stack clang++ pan/pan_utils.cc
+[ 81% 101393/123809] //system/bt/stack:libbt-stack clang++ rfcomm/port_rfc.cc
+[ 81% 101394/123809] //system/bt/stack:libbt-stack clang++ rfcomm/port_api.cc
+[ 81% 101395/123809] //system/bt/stack:libbt-stack clang++ rfcomm/port_utils.cc
+[ 81% 101396/123809] //system/bt/stack:libbt-stack clang++ rfcomm/rfc_l2cap_if.cc
+[ 81% 101397/123809] //system/bt/stack:libbt-stack clang++ rfcomm/rfc_mx_fsm.cc
+[ 81% 101398/123809] //system/bt/stack:libbt-stack clang++ rfcomm/rfc_port_if.cc
+[ 81% 101399/123809] //system/bt/stack:libbt-stack clang++ rfcomm/rfc_port_fsm.cc
+[ 81% 101400/123809] //system/bt/stack:libbt-stack clang++ rfcomm/rfc_ts_frames.cc
+[ 81% 101401/123809] //system/bt/stack:libbt-stack clang++ sdp/sdp_api.cc
+[ 81% 101402/123809] //system/bt/stack:libbt-stack clang++ rfcomm/rfc_utils.cc
+[ 81% 101403/123809] //system/bt/stack:libbt-stack clang++ sdp/sdp_db.cc
+[ 81% 101404/123809] //system/bt/stack:libbt-stack clang++ sdp/sdp_main.cc
+[ 81% 101405/123809] //system/bt/stack:libbt-stack clang++ sdp/sdp_discovery.cc
+[ 81% 101406/123809] //system/bt/stack:libbt-stack clang++ sdp/sdp_server.cc
+[ 81% 101407/123809] //system/bt/stack:libbt-stack clang++ smp/p_256_curvepara.cc
+[ 81% 101408/123809] //system/bt/stack:libbt-stack clang++ smp/p_256_ecc_pp.cc
+[ 81% 101409/123809] //system/bt/stack:libbt-stack clang++ sdp/sdp_utils.cc
+[ 81% 101410/123809] //system/bt/stack:libbt-stack clang++ smp/p_256_multprecision.cc
+[ 81% 101411/123809] //system/bt/stack:libbt-stack clang++ smp/smp_br_main.cc
+[ 81% 101412/123809] //system/bt/stack:libbt-stack clang++ smp/smp_api.cc
+[ 81% 101413/123809] //system/bt/stack:libbt-stack clang++ smp/smp_act.cc
+[ 81% 101414/123809] //system/bt/stack:libbt-stack clang++ smp/smp_keys.cc
+[ 81% 101415/123809] //system/bt/stack:libbt-stack clang++ smp/smp_main.cc
+[ 81% 101416/123809] //system/bt/stack:libbt-stack clang++ smp/smp_l2c.cc
+[ 81% 101417/123809] //system/bt/stack:libbt-stack clang++ crypto_toolbox/aes.cc [arm]
+[ 81% 101418/123809] //system/bt/stack:libbt-stack clang++ srvc/srvc_dis.cc
+[ 81% 101419/123809] //system/bt/stack:libbt-stack clang++ smp/smp_utils.cc
+[ 81% 101420/123809] //system/bt/stack:libbt-stack clang++ srvc/srvc_eng.cc
+[ 81% 101421/123809] //system/bt/stack:libbt-stack clang++ crypto_toolbox/crypto_toolbox.cc [arm]
+[ 81% 101422/123809] //system/bt/stack:libbt-stack static link libbt-stack.a
+[ 81% 101423/123809] //system/bt/stack:libbt-stack clang++ crypto_toolbox/aes_cmac.cc [arm]
+[ 81% 101424/123809] //system/bt/stack:libbt-stack clang++ a2dp/a2dp_aac_decoder.cc [arm]
+[ 81% 101425/123809] //system/bt/stack:libbt-stack clang++ a2dp/a2dp_api.cc [arm]
+[ 81% 101426/123809] //system/bt/stack:libbt-stack clang++ a2dp/a2dp_aac_encoder.cc [arm]
+[ 81% 101427/123809] //system/bt/stack:libbt-stack clang++ a2dp/a2dp_aac.cc [arm]
+[ 81% 101428/123809] //system/bt/stack:libbt-stack clang++ a2dp/a2dp_sbc_decoder.cc [arm]
+[ 81% 101429/123809] //system/bt/stack:libbt-stack clang++ a2dp/a2dp_sbc_up_sample.cc [arm]
+[ 81% 101430/123809] //system/bt/stack:libbt-stack clang++ a2dp/a2dp_sbc_encoder.cc [arm]
+[ 81% 101431/123809] //system/bt/stack:libbt-stack clang++ a2dp/a2dp_sbc.cc [arm]
+[ 81% 101432/123809] //system/bt/stack:libbt-stack clang++ a2dp/a2dp_vendor.cc [arm]
+[ 81% 101433/123809] //system/bt/stack:libbt-stack clang++ a2dp/a2dp_codec_config.cc [arm]
+[ 81% 101434/123809] //system/bt/stack:libbt-stack clang++ a2dp/a2dp_vendor_aptx.cc [arm]
+[ 81% 101435/123809] //system/bt/stack:libbt-stack clang++ a2dp/a2dp_vendor_aptx_hd.cc [arm]
+[ 81% 101436/123809] //system/bt/stack:libbt-stack clang++ a2dp/a2dp_vendor_aptx_encoder.cc [arm]
+[ 81% 101437/123809] //system/bt/stack:libbt-stack clang++ a2dp/a2dp_vendor_ldac_abr.cc [arm]
+[ 81% 101438/123809] //system/bt/stack:libbt-stack clang++ a2dp/a2dp_vendor_aptx_hd_encoder.cc [arm]
+[ 81% 101439/123809] //system/bt/stack:libbt-stack clang++ avct/avct_api.cc [arm]
+[ 81% 101440/123809] //system/bt/stack:libbt-stack clang++ a2dp/a2dp_vendor_ldac_decoder.cc [arm]
+[ 81% 101441/123809] //system/bt/stack:libbt-stack clang++ a2dp/a2dp_vendor_ldac.cc [arm]
+[ 81% 101442/123809] //system/bt/stack:libbt-stack clang++ a2dp/a2dp_vendor_ldac_encoder.cc [arm]
+[ 81% 101443/123809] //system/bt/stack:libbt-stack clang++ avct/avct_ccb.cc [arm]
+[ 81% 101444/123809] //system/bt/stack:libbt-stack clang++ avct/avct_l2c.cc [arm]
+[ 81% 101445/123809] //system/bt/stack:libbt-stack clang++ avct/avct_bcb_act.cc [arm]
+[ 81% 101446/123809] //system/bt/stack:libbt-stack clang++ avct/avct_l2c_br.cc [arm]
+[ 81% 101447/123809] //system/bt/stack:libbt-stack clang++ avct/avct_lcb.cc [arm]
+[ 81% 101448/123809] //system/bt/stack:libbt-stack clang++ avct/avct_lcb_act.cc [arm]
+[ 81% 101449/123809] //system/bt/stack:libbt-stack clang++ avdt/avdt_ad.cc [arm]
+[ 81% 101450/123809] //system/bt/stack:libbt-stack clang++ avdt/avdt_api.cc [arm]
+[ 81% 101451/123809] //system/bt/stack:libbt-stack clang++ avdt/avdt_ccb.cc [arm]
+[ 81% 101452/123809] //system/bt/stack:libbt-stack clang++ avdt/avdt_ccb_act.cc [arm]
+[ 81% 101453/123809] //system/bt/stack:libbt-stack clang++ avdt/avdt_l2c.cc [arm]
+[ 81% 101454/123809] //system/bt/stack:libbt-stack clang++ avdt/avdt_scb.cc [arm]
+[ 81% 101455/123809] //system/bt/stack:libbt-stack clang++ avdt/avdt_msg.cc [arm]
+[ 81% 101456/123809] //system/bt/stack:libbt-stack clang++ avdt/avdt_scb_act.cc [arm]
+[ 81% 101457/123809] //system/bt/stack:libbt-stack clang++ avrc/avrc_api.cc [arm]
+[ 81% 101458/123809] //system/bt/stack:libbt-stack clang++ avrc/avrc_bld_ct.cc [arm]
+[ 81% 101459/123809] //system/bt/stack:libbt-stack clang++ avrc/avrc_bld_tg.cc [arm]
+[ 81% 101460/123809] //system/bt/stack:libbt-stack clang++ avrc/avrc_opt.cc [arm]
+[ 81% 101461/123809] //system/bt/stack:libbt-stack clang++ avrc/avrc_pars_ct.cc [arm]
+[ 81% 101462/123809] //system/bt/stack:libbt-stack clang++ avrc/avrc_pars_tg.cc [arm]
+[ 81% 101463/123809] //system/bt/stack:libbt-stack clang++ avrc/avrc_utils.cc [arm]
+[ 81% 101464/123809] //system/bt/stack:libbt-stack clang++ avrc/avrc_sdp.cc [arm]
+[ 81% 101465/123809] //system/bt/stack:libbt-stack clang++ bnep/bnep_api.cc [arm]
+[ 81% 101466/123809] //system/bt/stack:libbt-stack clang++ bnep/bnep_main.cc [arm]
+[ 81% 101467/123809] //system/bt/stack:libbt-stack clang++ bnep/bnep_utils.cc [arm]
+[ 81% 101468/123809] //system/bt/stack:libbt-stack clang++ btm/ble_advertiser_hci_interface.cc [arm]
+[ 81% 101469/123809] //system/bt/stack:libbt-stack clang++ acl/acl.cc [arm]
+[ 81% 101470/123809] //system/bt/stack:libbt-stack clang++ acl/ble_acl.cc [arm]
+[ 81% 101471/123809] //system/bt/stack:libbt-stack clang++ btm/ble_scanner_hci_interface.cc [arm]
+[ 81% 101472/123809] //system/bt/stack:libbt-stack clang++ btm/btm_ble_addr.cc [arm]
+[ 81% 101473/123809] //system/bt/stack:libbt-stack clang++ acl/btm_acl.cc [arm]
+[ 81% 101474/123809] //system/bt/stack:libbt-stack clang++ btm/btm_ble.cc [arm]
+[ 81% 101475/123809] //system/bt/stack:libbt-stack clang++ btm/btm_ble_adv_filter.cc [arm]
+[ 81% 101476/123809] //system/bt/stack:libbt-stack clang++ btm/btm_ble_batchscan.cc [arm]
+[ 81% 101477/123809] //system/bt/stack:libbt-stack clang++ btm/btm_ble_bgconn.cc [arm]
+[ 81% 101478/123809] //system/bt/stack:libbt-stack clang++ acl/btm_ble_connection_establishment.cc [arm]
+[ 81% 101479/123809] //system/bt/stack:libbt-stack clang++ btm/btm_ble_cont_energy.cc [arm]
+[ 81% 101480/123809] //system/bt/stack:libbt-stack clang++ btm/btm_client_interface.cc [arm]
+[ 81% 101481/123809] //system/bt/stack:libbt-stack clang++ btm/btm_ble_privacy.cc [arm]
+[ 81% 101482/123809] //system/bt/stack:libbt-stack clang++ btm/btm_ble_gap.cc [arm]
+[ 81% 101483/123809] //system/bt/stack:libbt-stack clang++ btm/btm_dev.cc [arm]
+[ 81% 101484/123809] //system/bt/stack:libbt-stack clang++ btm/btm_devctl.cc [arm]
+[ 81% 101485/123809] //system/bt/stack:libbt-stack clang++ btm/btm_ble_multi_adv.cc [arm]
+[ 81% 101486/123809] //system/bt/stack:libbt-stack clang++ btm/btm_inq.cc [arm]
+[ 81% 101487/123809] //system/bt/stack:libbt-stack clang++ btm/btm_main.cc [arm]
+[ 81% 101488/123809] //system/bt/stack:libbt-stack clang++ btm/btm_sco.cc [arm]
+[ 81% 101489/123809] //system/bt/stack:libbt-stack clang++ acl/btm_pm.cc [arm]
+[ 81% 101490/123809] //system/bt/stack:libbt-stack clang++ btm/btm_iso.cc [arm]
+[ 81% 101491/123809] //system/bt/stack:libbt-stack clang++ btm/btm_scn.cc [arm]
+[ 81% 101492/123809] //system/bt/stack:libbt-stack clang++ btu/btu_task.cc [arm]
+[ 81% 101493/123809] //system/bt/stack:libbt-stack clang++ btu/btu_hcif.cc [arm]
+[ 81% 101494/123809] //system/bt/stack:libbt-stack clang++ btm/btm_sec.cc [arm]
+[ 81% 101495/123809] //system/bt/stack:libbt-stack clang++ gap/gap_conn.cc [arm]
+[ 81% 101496/123809] //system/bt/stack:libbt-stack clang++ eatt/eatt.cc [arm]
+[ 81% 101497/123809] //system/bt/stack:libbt-stack clang++ gap/gap_ble.cc [arm]
+[ 81% 101498/123809] //system/bt/stack:libbt-stack clang++ gatt/att_protocol.cc [arm]
+[ 81% 101499/123809] //system/bt/stack:libbt-stack clang++ gatt/connection_manager.cc [arm]
+[ 81% 101500/123809] //system/bt/stack:libbt-stack clang++ gatt/gatt_attr.cc [arm]
+[ 81% 101501/123809] //system/bt/stack:libbt-stack clang++ gatt/gatt_auth.cc [arm]
+[ 81% 101502/123809] //system/bt/stack:libbt-stack clang++ gatt/gatt_api.cc [arm]
+[ 81% 101503/123809] //system/bt/stack:libbt-stack clang++ gatt/gatt_cl.cc [arm]
+[ 81% 101504/123809] //system/bt/stack:libbt-stack clang++ gatt/gatt_db.cc [arm]
+[ 81% 101505/123809] //system/bt/stack:libbt-stack clang++ gatt/gatt_sr.cc [arm]
+[ 81% 101506/123809] //system/bt/stack:libbt-stack clang++ gatt/gatt_main.cc [arm]
+[ 81% 101507/123809] //system/bt/stack:libbt-stack clang++ gatt/gatt_sr_hash.cc [arm]
+[ 81% 101508/123809] //system/bt/stack:libbt-stack clang++ hcic/hciblecmds.cc [arm]
+[ 81% 101509/123809] //system/bt/stack:libbt-stack clang++ hcic/hcicmds.cc [arm]
+[ 81% 101510/123809] //system/bt/stack:libbt-stack clang++ hid/hidh_api.cc [arm]
+[ 81% 101511/123809] //system/bt/stack:libbt-stack clang++ gatt/gatt_utils.cc [arm]
+[ 81% 101512/123809] //system/bt/stack:libbt-stack clang++ hid/hidd_conn.cc [arm]
+[ 81% 101513/123809] //system/bt/stack:libbt-stack clang++ hid/hidd_api.cc [arm]
+[ 81% 101514/123809] //system/bt/stack:libbt-stack clang++ hid/hidh_conn.cc [arm]
+[ 81% 101515/123809] //system/bt/stack:libbt-stack clang++ l2cap/l2c_api.cc [arm]
+[ 81% 101516/123809] //system/bt/stack:libbt-stack clang++ l2cap/l2c_fcr.cc [arm]
+[ 81% 101517/123809] //system/bt/stack:libbt-stack clang++ l2cap/l2c_ble.cc [arm]
+[ 81% 101518/123809] //system/bt/stack:libbt-stack clang++ l2cap/l2c_csm.cc [arm]
+[ 81% 101519/123809] //system/bt/stack:libbt-stack clang++ l2cap/l2c_main.cc [arm]
+[ 81% 101520/123809] //system/bt/stack:libbt-stack clang++ metrics/stack_metrics_logging.cc [arm]
+[ 81% 101521/123809] //system/bt/stack:libbt-stack clang++ l2cap/l2c_link.cc [arm]
+[ 81% 101522/123809] //system/bt/stack:libbt-stack clang++ l2cap/l2c_utils.cc [arm]
+[ 81% 101523/123809] //system/bt/stack:libbt-stack clang++ pan/pan_api.cc [arm]
+[ 82% 101524/123809] //system/bt/stack:libbt-stack clang++ pan/pan_main.cc [arm]
+[ 82% 101525/123809] //system/bt/stack:libbt-stack clang++ pan/pan_utils.cc [arm]
+[ 82% 101526/123809] //system/bt/stack:libbt-stack clang++ rfcomm/port_rfc.cc [arm]
+[ 82% 101527/123809] //system/bt/stack:libbt-stack clang++ rfcomm/port_utils.cc [arm]
+[ 82% 101528/123809] //system/bt/stack:libbt-stack clang++ rfcomm/rfc_l2cap_if.cc [arm]
+[ 82% 101529/123809] //system/bt/stack:libbt-stack clang++ rfcomm/port_api.cc [arm]
+[ 82% 101530/123809] //system/bt/stack:libbt-stack clang++ rfcomm/rfc_mx_fsm.cc [arm]
+[ 82% 101531/123809] //system/bt/stack:libbt-stack clang++ rfcomm/rfc_port_if.cc [arm]
+[ 82% 101532/123809] //system/bt/stack:libbt-stack clang++ rfcomm/rfc_ts_frames.cc [arm]
+[ 82% 101533/123809] //system/bt/stack:libbt-stack clang++ rfcomm/rfc_port_fsm.cc [arm]
+[ 82% 101534/123809] //system/bt/stack:libbt-stack clang++ rfcomm/rfc_utils.cc [arm]
+[ 82% 101535/123809] //system/bt/stack:libbt-stack clang++ sdp/sdp_api.cc [arm]
+[ 82% 101536/123809] //system/bt/stack:libbt-stack clang++ sdp/sdp_db.cc [arm]
+[ 82% 101537/123809] //system/bt/stack:libbt-stack clang++ sdp/sdp_main.cc [arm]
+[ 82% 101538/123809] //system/bt/stack:libbt-stack clang++ sdp/sdp_discovery.cc [arm]
+[ 82% 101539/123809] //system/bt/stack:libbt-stack clang++ sdp/sdp_server.cc [arm]
+[ 82% 101540/123809] //system/bt/stack:libbt-stack clang++ smp/p_256_curvepara.cc [arm]
+[ 82% 101541/123809] //system/bt/stack:libbt-stack clang++ smp/p_256_ecc_pp.cc [arm]
+[ 82% 101542/123809] //system/bt/stack:libbt-stack clang++ sdp/sdp_utils.cc [arm]
+[ 82% 101543/123809] //system/bt/stack:libbt-stack clang++ smp/p_256_multprecision.cc [arm]
+[ 82% 101544/123809] //system/bt/stack:libbt-stack clang++ smp/smp_br_main.cc [arm]
+[ 82% 101545/123809] //system/bt/stack:libbt-stack clang++ smp/smp_api.cc [arm]
+[ 82% 101546/123809] //system/bt/stack:libbt-stack clang++ smp/smp_act.cc [arm]
+[ 82% 101547/123809] //system/bt/stack:libbt-stack clang++ smp/smp_keys.cc [arm]
+[ 82% 101548/123809] //system/bt/stack:libbt-stack clang++ smp/smp_main.cc [arm]
+[ 82% 101549/123809] //system/bt/stack:libbt-stack clang++ smp/smp_l2c.cc [arm]
+[ 82% 101550/123809] //system/bt/stack:libbt-stack clang++ srvc/srvc_dis.cc [arm]
+[ 82% 101551/123809] //system/bt/stack:libbt-stack clang++ smp/smp_utils.cc [arm]
+[ 82% 101552/123809] //system/bt/stack:libbt-stack clang++ srvc/srvc_eng.cc [arm]
+[ 82% 101553/123809] //system/bt/stack:libbt-stack static link libbt-stack.a [arm]
+[ 82% 101554/123809] //system/bt/utils:libbt-utils clang++ src/bt_utils.cc
+[ 82% 101555/123809] //system/bt/utils:libbt-utils static link libbt-utils.a
+[ 82% 101556/123809] //system/bt/gd/rust/shim:libbt_callbacks_cxx clang++ callbacks/callbacks.cc
+[ 82% 101557/123809] //system/bt/gd/rust/shim:libbt_callbacks_cxx static link libbt_callbacks_cxx.a
+[ 82% 101558/123809] //system/bt/utils:libbt-utils clang++ src/bt_utils.cc [arm]
+[ 82% 101559/123809] //system/bt/utils:libbt-utils static link libbt-utils.a [arm]
+[ 82% 101560/123809] //system/bt/gd/rust/shim:libbt_callbacks_cxx clang++ callbacks/callbacks.cc [arm]
+[ 82% 101561/123809] //system/bt/gd/rust/shim:libbt_callbacks_cxx static link libbt_callbacks_cxx.a [arm]
+[ 82% 101562/123809] //system/bt/btcore:libbtcore clang++ src/device_class.cc
+[ 82% 101563/123809] //system/bt/btcore:libbtcore clang++ src/hal_util.cc
+[ 82% 101564/123809] //system/bt/btcore:libbtcore clang++ src/property.cc
+[ 82% 101565/123809] //system/bt/btcore:libbtcore clang++ src/device_class.cc [arm]
+[ 82% 101566/123809] //system/bt/btcore:libbtcore clang++ src/osi_module.cc
+[ 82% 101567/123809] //system/bt/btcore:libbtcore clang++ src/module.cc
+[ 82% 101568/123809] //system/bt/btcore:libbtcore static link libbtcore.a
+[ 82% 101569/123809] //system/bt/btcore:libbtcore clang++ src/hal_util.cc [arm]
+[ 82% 101570/123809] //system/bt/btcore:libbtcore clang++ src/property.cc [arm]
+[ 82% 101571/123809] //system/bt/btcore:libbtcore clang++ src/osi_module.cc [arm]
+[ 82% 101572/123809] //system/bt/btcore:libbtcore clang++ src/module.cc [arm]
+[ 82% 101573/123809] //system/bt/btcore:libbtcore static link libbtcore.a [arm]
+[ 82% 101574/123809] //system/bt/device:libbtdevice clang++ src/esco_parameters.cc
+[ 82% 101575/123809] //system/bt/device:libbtdevice clang++ src/controller.cc
+[ 82% 101576/123809] //system/bt/device:libbtdevice clang++ src/esco_parameters.cc [arm]
+[ 82% 101577/123809] //system/bt/device:libbtdevice clang++ src/interop.cc
+[ 82% 101578/123809] //system/bt/device:libbtdevice static link libbtdevice.a
+[ 82% 101579/123809] //system/bt/device:libbtdevice clang++ src/controller.cc [arm]
+[ 82% 101580/123809] //system/bt/device:libbtdevice clang++ src/interop.cc [arm]
+[ 82% 101581/123809] //system/bt/device:libbtdevice static link libbtdevice.a [arm]
+[ 82% 101582/123809] //system/bt/main:libbte clang++ bte_init_cpp_logging.cc
+[ 82% 101583/123809] //system/bt/main:libbte clang++ bte_conf.cc
+[ 82% 101584/123809] //system/bt/main:libbte clang++ bte_logmsg.cc
+[ 82% 101585/123809] //system/bt/main:libbte clang++ bte_main.cc
+[ 82% 101586/123809] //system/bt/main:libbte clang++ stack_config.cc
+[ 82% 101587/123809] //system/bt/main:libbte clang++ acl_legacy_interface.cc
+[ 82% 101588/123809] //system/bt/main:libbte clang++ acl_api.cc
+[ 82% 101589/123809] //system/bt/main:libbte clang++ activity_attribution.cc
+[ 82% 101590/123809] //system/bt/main:libbte clang++ acl.cc
+[ 82% 101591/123809] //system/bt/main:libbte clang++ btm.cc
+[ 82% 101592/123809] //system/bt/main:libbte clang++ dumpsys.cc
+[ 82% 101593/123809] //system/bt/main:libbte clang++ config.cc
+[ 82% 101594/123809] //system/bt/main:libbte clang++ btm_api.cc
+[ 82% 101595/123809] //system/bt/main:libbte clang++ controller.cc
+[ 82% 101596/123809] //system/bt/main:libbte clang++ entry.cc
+[ 82% 101597/123809] //system/bt/main:libbte clang++ hci_layer.cc
+[ 82% 101598/123809] //system/bt/main:libbte clang++ le_advertising_manager.cc
+[ 82% 101599/123809] //system/bt/main:libbte clang++ l2c_api.cc
+[ 82% 101600/123809] //system/bt/main:libbte clang++ le_scanning_manager.cc
+[ 82% 101601/123809] //system/bt/main:libbte clang++ link_policy.cc
+[ 82% 101602/123809] //system/bt/main:libbte clang++ metric_id_api.cc
+[ 82% 101603/123809] //system/bt/main:libbte clang++ metrics_api.cc
+[ 82% 101604/123809] //system/bt/main:libbte clang++ shim.cc
+[ 82% 101605/123809] //system/bt/main:libbte clang++ bte_init_cpp_logging.cc [arm]
+[ 82% 101606/123809] //system/bt/main:libbte clang++ bte_conf.cc [arm]
+[ 82% 101607/123809] //system/bt/main:libbte clang++ bte_logmsg.cc [arm]
+[ 82% 101608/123809] //system/bt/main:libbte clang++ bte_main.cc [arm]
+[ 82% 101609/123809] //system/bt/main:libbte clang++ stack_config.cc [arm]
+[ 82% 101610/123809] //system/bt/main:libbte clang++ stack.cc
+[ 82% 101611/123809] //system/bt/main:libbte clang++ utils.cc
+[ 82% 101612/123809] //system/bt/main:libbte static link libbte.a
+[ 82% 101613/123809] //system/bt/main:libbte clang++ acl_legacy_interface.cc [arm]
+[ 82% 101614/123809] //system/bt/main:libbte clang++ acl_api.cc [arm]
+[ 82% 101615/123809] //system/bt/main:libbte clang++ activity_attribution.cc [arm]
+[ 82% 101616/123809] //system/bt/main:libbte clang++ acl.cc [arm]
+[ 82% 101617/123809] //system/bt/main:libbte clang++ btm.cc [arm]
+[ 82% 101618/123809] //system/bt/main:libbte clang++ dumpsys.cc [arm]
+[ 82% 101619/123809] //system/bt/main:libbte clang++ config.cc [arm]
+[ 82% 101620/123809] //system/bt/main:libbte clang++ btm_api.cc [arm]
+[ 82% 101621/123809] //system/bt/main:libbte clang++ controller.cc [arm]
+[ 82% 101622/123809] //system/bt/main:libbte clang++ entry.cc [arm]
+[ 82% 101623/123809] //system/bt/main:libbte clang++ hci_layer.cc [arm]
+[ 82% 101624/123809] //system/bt/main:libbte clang++ le_advertising_manager.cc [arm]
+[ 82% 101625/123809] //system/bt/main:libbte clang++ l2c_api.cc [arm]
+[ 82% 101626/123809] //system/bt/main:libbte clang++ le_scanning_manager.cc [arm]
+[ 82% 101627/123809] //system/bt/main:libbte clang++ link_policy.cc [arm]
+[ 82% 101628/123809] //system/bt/main:libbte clang++ metric_id_api.cc [arm]
+[ 82% 101629/123809] //system/bt/main:libbte clang++ metrics_api.cc [arm]
+[ 82% 101630/123809] //system/bt/main:libbte clang++ shim.cc [arm]
+[ 82% 101631/123809] //system/bt/btif:libbtif clang++ co/bta_dm_co.cc
+[ 82% 101632/123809] //system/bt/main:libbte clang++ utils.cc [arm]
+[ 82% 101633/123809] //system/bt/btif:libbtif clang++ avrcp/avrcp_service.cc
+[ 82% 101634/123809] //system/bt/btif:libbtif clang++ co/bta_av_co.cc
+[ 82% 101635/123809] //system/bt/btif:libbtif clang++ co/bta_hh_co.cc
+[ 82% 101636/123809] //system/bt/btif:libbtif clang++ co/bta_pan_co.cc
+[ 82% 101637/123809] //system/bt/btif:libbtif clang++ co/bta_gatts_co.cc
+[ 82% 101638/123809] //system/bt/main:libbte clang++ stack.cc [arm]
+[ 82% 101639/123809] //system/bt/main:libbte static link libbte.a [arm]
+[ 82% 101640/123809] //system/bt/btif:libbtif clang++ src/btif_a2dp.cc
+[ 82% 101641/123809] //system/bt/btif:libbtif clang++ src/btif_a2dp_control.cc
+[ 82% 101642/123809] //system/bt/btif:libbtif clang++ src/btif_a2dp_audio_interface.cc
+[ 82% 101643/123809] //system/bt/btif:libbtif clang++ src/bluetooth.cc
+[ 82% 101644/123809] //system/bt/btif:libbtif clang++ src/btif_a2dp_sink.cc
+[ 82% 101645/123809] //system/bt/btif:libbtif clang++ src/btif_activity_attribution.cc
+[ 82% 101646/123809] //system/bt/btif:libbtif clang++ src/btif_a2dp_source.cc
+[ 82% 101647/123809] //system/bt/btif:libbtif clang++ src/btif_ble_advertiser.cc
+[ 82% 101648/123809] //system/bt/btif:libbtif clang++ src/btif_ble_scanner.cc
+[ 82% 101649/123809] //system/bt/btif:libbtif clang++ src/btif_bqr.cc
+[ 82% 101650/123809] //system/bt/btif:libbtif clang++ src/btif_config_transcode.cc
+[ 82% 101651/123809] //system/bt/btif:libbtif clang++ src/btif_av.cc
+[ 82% 101652/123809] //system/bt/btif:libbtif clang++ src/btif_debug.cc
+[ 82% 101653/123809] //system/bt/btif:libbtif clang++ src/btif_config.cc
+[ 82% 101654/123809] //system/bt/btif:libbtif clang++ src/btif_config_cache.cc
+[ 82% 101655/123809] //system/bt/btif:libbtif clang++ src/btif_core.cc
+[ 82% 101656/123809] //system/bt/btif:libbtif clang++ src/btif_debug_btsnoop.cc
+[ 82% 101657/123809] //system/bt/btif:libbtif clang++ src/btif_debug_conn.cc
+[ 82% 101658/123809] //system/bt/btif:libbtif clang++ src/btif_gatt.cc
+[ 82% 101659/123809] //system/bt/btif:libbtif clang++ src/btif_gatt_server.cc
+[ 82% 101660/123809] //system/bt/btif:libbtif clang++ src/btif_gatt_test.cc
+[ 82% 101661/123809] //system/bt/btif:libbtif clang++ src/btif_dm.cc
+[ 82% 101662/123809] //system/bt/btif:libbtif clang++ src/btif_gatt_client.cc
+[ 82% 101663/123809] //system/bt/btif:libbtif clang++ src/btif_gatt_util.cc
+[ 82% 101664/123809] //system/bt/btif:libbtif clang++ src/btif_vc.cc
+[ 82% 101665/123809] //system/bt/btif:libbtif clang++ src/btif_hearing_aid.cc
+[ 82% 101666/123809] //system/bt/btif:libbtif clang++ src/btif_hf_client.cc
+[ 82% 101667/123809] //system/bt/btif:libbtif clang++ src/btif_hd.cc
+[ 82% 101668/123809] //system/bt/btif:libbtif clang++ src/btif_hf.cc
+[ 82% 101669/123809] //system/bt/btif:libbtif clang++ src/btif_hh.cc
+[ 82% 101670/123809] //system/bt/btif:libbtif clang++ src/btif_le_audio.cc
+[ 82% 101671/123809] //system/bt/btif:libbtif clang++ src/btif_metrics_logging.cc
+[ 82% 101672/123809] //system/bt/btif:libbtif clang++ src/btif_pan.cc
+[ 82% 101673/123809] //system/bt/btif:libbtif clang++ src/btif_profile_queue.cc
+[ 82% 101674/123809] //system/bt/btif:libbtif clang++ src/btif_sdp.cc
+[ 82% 101675/123809] //system/bt/btif:libbtif clang++ src/btif_sdp_server.cc
+[ 82% 101676/123809] //system/bt/btif:libbtif clang++ src/btif_sock.cc
+[ 82% 101677/123809] //system/bt/btif:libbtif clang++ src/btif_sock_rfc.cc
