@@ -1,276 +1,4 @@
-e_flags/libflags:server_configurable_flags link server_configurable_flags.so
-[ 94% 117394/123798] Copy: out/target/product/c7ltechn/symbols/system/lib64/server_configurable_flags.so
-[ 94% 117395/123798] //system/server_configurable_flags/libflags:server_configurable_flags strip server_configurable_flags.so
-[ 94% 117396/123798] target Prebuilt: server_configurable_flags (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/server_configurable_flags_intermediates/server_configurable_flags.so)
-[ 94% 117397/123798] Install: out/target/product/c7ltechn/system/lib64/server_configurable_flags.so
-[ 94% 117398/123798] //system/server_configurable_flags/libflags:server_configurable_flags generate toc server_configurable_flags.so
-[ 94% 117399/123798] //system/server_configurable_flags/disaster_recovery:flags_health_check link flags_health_check
-[ 94% 117400/123798] Copy: out/target/product/c7ltechn/symbols/system/bin/flags_health_check
-[ 94% 117401/123798] //system/server_configurable_flags/disaster_recovery:flags_health_check strip flags_health_check
-[ 94% 117402/123798] target Prebuilt: flags_health_check (out/target/product/c7ltechn/obj/EXECUTABLES/flags_health_check_intermediates/flags_health_check)
-[ 94% 117403/123798] Install: out/target/product/c7ltechn/system/bin/flags_health_check
-[ 94% 117404/123798] //frameworks/native/cmds/installd:installd link installd
-[ 94% 117405/123798] Copy: out/target/product/c7ltechn/symbols/system/bin/installd
-[ 94% 117406/123798] //frameworks/native/cmds/installd:installd strip installd
-[ 94% 117407/123798] target Prebuilt: installd (out/target/product/c7ltechn/obj/EXECUTABLES/installd_intermediates/installd)
-[ 94% 117408/123798] Install: out/target/product/c7ltechn/system/bin/installd
-[ 94% 117409/123798] //system/iorap:iorap.cmd.compiler link iorap.cmd.compiler
-[ 94% 117410/123798] Copy: out/target/product/c7ltechn/symbols/system/bin/iorap.cmd.compiler
-[ 94% 117411/123798] //system/iorap:iorap.cmd.compiler strip iorap.cmd.compiler
-[ 94% 117412/123798] target Prebuilt: iorap.cmd.compiler (out/target/product/c7ltechn/obj/EXECUTABLES/iorap.cmd.compiler_intermediates/iorap.cmd.compiler)
-[ 94% 117413/123798] //system/iorap:iorap.cmd.maintenance link iorap.cmd.maintenance
-[ 94% 117414/123798] Copy: out/target/product/c7ltechn/symbols/system/bin/iorap.cmd.maintenance
-[ 94% 117415/123798] //system/iorap:iorap.cmd.maintenance strip iorap.cmd.maintenance
-[ 94% 117416/123798] target Prebuilt: iorap.cmd.maintenance (out/target/product/c7ltechn/obj/EXECUTABLES/iorap.cmd.maintenance_intermediates/iorap.cmd.maintenance)
-[ 94% 117417/123798] Install: out/target/product/c7ltechn/system/bin/iorap.cmd.maintenance
-[ 94% 117418/123798] //system/iorap:iorap.inode2filename link iorap.inode2filename
-[ 94% 117419/123798] Copy: out/target/product/c7ltechn/symbols/system/bin/iorap.inode2filename
-[ 94% 117420/123798] //system/iorap:iorap.inode2filename strip iorap.inode2filename
-[ 94% 117421/123798] target Prebuilt: iorap.inode2filename (out/target/product/c7ltechn/obj/EXECUTABLES/iorap.inode2filename_intermediates/iorap.inode2filename)
-[ 94% 117422/123798] Install: out/target/product/c7ltechn/system/bin/iorap.inode2filename
-[ 94% 117423/123798] Install: out/target/product/c7ltechn/system/bin/iorap.cmd.compiler
-[ 94% 117424/123798] //system/iorap:iorap.prefetcherd link iorap.prefetcherd
-[ 94% 117425/123798] Copy: out/target/product/c7ltechn/symbols/system/bin/iorap.prefetcherd
-[ 94% 117426/123798] //system/iorap:iorap.prefetcherd strip iorap.prefetcherd
-[ 94% 117427/123798] target Prebuilt: iorap.prefetcherd (out/target/product/c7ltechn/obj/EXECUTABLES/iorap.prefetcherd_intermediates/iorap.prefetcherd)
-[ 94% 117428/123798] Install: out/target/product/c7ltechn/system/bin/iorap.prefetcherd
-[ 94% 117429/123798] Copy init script: out/target/product/c7ltechn/system/etc/init/iorapd.rc
-[ 94% 117430/123798] //system/iorap:iorapd link iorapd
-[ 94% 117431/123798] Copy: out/target/product/c7ltechn/symbols/system/bin/iorapd
-[ 94% 117432/123798] //system/iorap:iorapd strip iorapd
-[ 94% 117433/123798] target Prebuilt: iorapd (out/target/product/c7ltechn/obj/EXECUTABLES/iorapd_intermediates/iorapd)
-[ 94% 117434/123798] Install: out/target/product/c7ltechn/system/bin/iorapd
-[ 94% 117435/123798] //frameworks/native/services/inputflinger:libinputflinger link libinputflinger.so
-[ 94% 117436/123798] Copy: out/target/product/c7ltechn/symbols/system/lib64/libinputflinger.so
-[ 94% 117437/123798] //frameworks/native/services/inputflinger:libinputflinger strip libinputflinger.so
-[ 94% 117438/123798] target Prebuilt: libinputflinger (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libinputflinger_intermediates/libinputflinger.so)
-[ 94% 117439/123798] Install: out/target/product/c7ltechn/system/lib64/libinputflinger.so
-[ 94% 117440/123798] //frameworks/native/services/inputflinger:libinputflinger generate toc libinputflinger.so
-[ 94% 117441/123798] //system/extras/profcollectd/libprofcollectd/bindings/libflags:libprofcollect_libflags_rust clippy lib.rs
-[ 94% 117442/123798] //system/extras/profcollectd/libprofcollectd/bindings/libflags:libprofcollect_libflags_rust rustc lib.rs
-[ 94% 117443/123798] //system/extras/profcollectd/libprofcollectd:libprofcollectd clippy lib.rs
-[ 94% 117444/123798] //system/extras/profcollectd/libprofcollectd:libprofcollectd rustc lib.rs
-[ 94% 117445/123798] Copy: out/target/product/c7ltechn/symbols/system/lib64/liblibprofcollectd.dylib.so
-[ 94% 117446/123798] //system/extras/profcollectd/libprofcollectd:libprofcollectd strip liblibprofcollectd.dylib.so
-[ 94% 117447/123798] target Prebuilt: libprofcollectd (out/target/product/c7ltechn/obj/DYLIB_LIBRARIES/libprofcollectd_intermediates/liblibprofcollectd.dylib.so)
-[ 94% 117448/123798] Install: out/target/product/c7ltechn/system/lib64/liblibprofcollectd.dylib.so
-[ 94% 117449/123798] //system/extras/profcollectd:profcollectctl clippy profcollectctl.rs
-[ 94% 117450/123798] //system/extras/profcollectd:profcollectctl rustc profcollectctl.rs
-[ 94% 117451/123798] Copy: out/target/product/c7ltechn/symbols/system/bin/profcollectctl
-[ 94% 117452/123798] //system/extras/profcollectd:profcollectctl strip profcollectctl
-[ 94% 117453/123798] target Prebuilt: profcollectctl (out/target/product/c7ltechn/obj/EXECUTABLES/profcollectctl_intermediates/profcollectctl)
-[ 94% 117454/123798] Install: out/target/product/c7ltechn/system/bin/profcollectctl
-[ 94% 117455/123798] //system/extras/profcollectd:profcollectd clippy profcollectd.rs
-[ 94% 117456/123798] //system/extras/profcollectd:profcollectd rustc profcollectd.rs
-[ 94% 117457/123798] Copy: out/target/product/c7ltechn/symbols/system/bin/profcollectd
-[ 94% 117458/123798] //system/extras/profcollectd:profcollectd strip profcollectd
-[ 94% 117459/123798] target Prebuilt: profcollectd (out/target/product/c7ltechn/obj/EXECUTABLES/profcollectd_intermediates/profcollectd)
-[ 94% 117460/123798] Install: out/target/product/c7ltechn/system/bin/profcollectd
-[ 94% 117461/123798] //system/server_configurable_flags/libflags:server_configurable_flags link server_configurable_flags.so [arm]
-[ 94% 117462/123798] Copy: out/target/product/c7ltechn/symbols/system/lib/server_configurable_flags.so
-[ 94% 117463/123798] //system/server_configurable_flags/libflags:server_configurable_flags strip server_configurable_flags.so [arm]
-[ 94% 117464/123798] target Prebuilt: server_configurable_flags_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/server_configurable_flags_intermediates/server_configurable_flags.so)
-[ 94% 117465/123798] Install: out/target/product/c7ltechn/system/lib/server_configurable_flags.so
-[ 94% 117466/123798] //system/server_configurable_flags/libflags:server_configurable_flags generate toc server_configurable_flags.so [arm]
-[ 94% 117467/123798] //frameworks/native/services/inputflinger:libinputflinger link libinputflinger.so [arm]
-[ 94% 117468/123798] Copy: out/target/product/c7ltechn/symbols/system/lib/libinputflinger.so
-[ 94% 117469/123798] //frameworks/native/services/inputflinger:libinputflinger strip libinputflinger.so [arm]
-[ 94% 117470/123798] target Prebuilt: libinputflinger_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libinputflinger_intermediates/libinputflinger.so)
-[ 94% 117471/123798] Install: out/target/product/c7ltechn/system/lib/libinputflinger.so
-[ 94% 117472/123798] //frameworks/native/services/inputflinger:libinputflinger generate toc libinputflinger.so [arm]
-[ 94% 117473/123798] //frameworks/native/cmds/service:service link service
-[ 94% 117474/123798] Copy: out/target/product/c7ltechn/symbols/system/bin/service
-[ 94% 117475/123798] //frameworks/native/cmds/service:service strip service
-[ 94% 117476/123798] target Prebuilt: service (out/target/product/c7ltechn/obj/EXECUTABLES/service_intermediates/service)
-[ 94% 117477/123798] Install: out/target/product/c7ltechn/system/bin/service
-[ 94% 117478/123798] //frameworks/base/services/incremental:service.incremental link service.incremental.so
-[ 94% 117479/123798] Copy: out/target/product/c7ltechn/symbols/system/lib64/service.incremental.so
-[ 94% 117480/123798] //frameworks/base/services/incremental:service.incremental strip service.incremental.so
-[ 94% 117481/123798] target Prebuilt: service.incremental (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/service.incremental_intermediates/service.incremental.so)
-[ 94% 117482/123798] Install: out/target/product/c7ltechn/system/lib64/service.incremental.so
-[ 94% 117483/123798] //frameworks/base/services/incremental:service.incremental generate toc service.incremental.so
-[ 94% 117484/123798] //frameworks/base/services/incremental:service.incremental link service.incremental.so [arm]
-[ 94% 117485/123798] Copy: out/target/product/c7ltechn/symbols/system/lib/service.incremental.so
-[ 94% 117486/123798] //frameworks/base/services/incremental:service.incremental strip service.incremental.so [arm]
-[ 94% 117487/123798] target Prebuilt: service.incremental_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/service.incremental_intermediates/service.incremental.so)
-[ 94% 117488/123798] Install: out/target/product/c7ltechn/system/lib/service.incremental.so
-[ 94% 117489/123798] //frameworks/base/services/incremental:service.incremental generate toc service.incremental.so [arm]
-[ 94% 117490/123798] //frameworks/native/cmds/servicemanager:servicemanager link servicemanager
-[ 94% 117491/123798] Copy: out/target/product/c7ltechn/symbols/system/bin/servicemanager
-[ 94% 117492/123798] //frameworks/native/cmds/servicemanager:servicemanager strip servicemanager
-[ 94% 117493/123798] target Prebuilt: servicemanager (out/target/product/c7ltechn/obj/EXECUTABLES/servicemanager_intermediates/servicemanager)
-[ 94% 117494/123798] Install: out/target/product/c7ltechn/system/bin/servicemanager
-[ 94% 117495/123798] //system/core/set-verity-state:set-verity-state link set-verity-state
-[ 94% 117496/123798] Copy: out/target/product/c7ltechn/symbols/system/bin/set-verity-state
-[ 94% 117497/123798] //system/core/set-verity-state:set-verity-state strip set-verity-state
-[ 94% 117498/123798] target Prebuilt: set-verity-state (out/target/product/c7ltechn/obj/EXECUTABLES/set-verity-state_intermediates/set-verity-state)
-[ 94% 117499/123798] Install: out/target/product/c7ltechn/system/bin/set-verity-state
-[ 94% 117500/123798] Symlink: out/target/product/c7ltechn/system/bin/disable-verity -> set-verity-state
-[ 94% 117501/123798] Symlink: out/target/product/c7ltechn/system/bin/enable-verity -> set-verity-state
-[ 94% 117502/123798] Install: out/target/product/c7ltechn/fake_packages/adbd_system_api-timestamp
-[ 94% 117503/123798] //external/libcap:setcap link setcap
-[ 94% 117504/123798] Copy: out/target/product/c7ltechn/symbols/system/bin/setcap
-[ 94% 117505/123798] //external/libcap:setcap strip setcap
-[ 94% 117506/123798] target Prebuilt: setcap (out/target/product/c7ltechn/obj/EXECUTABLES/setcap_intermediates/setcap)
-[ 94% 117507/123798] Install: out/target/product/c7ltechn/system/bin/setcap
-[ 94% 117508/123798] //external/openssh:sftp link sftp
-[ 94% 117509/123798] Copy: out/target/product/c7ltechn/symbols/system/product/bin/sftp
-[ 94% 117510/123798] //external/openssh:sftp strip sftp
-[ 94% 117511/123798] target Prebuilt: sftp (out/target/product/c7ltechn/obj/EXECUTABLES/sftp_intermediates/sftp)
-[ 94% 117512/123798] Install: out/target/product/c7ltechn/system/product/bin/sftp
-[ 94% 117513/123798] //external/gptfdisk:sgdisk link sgdisk
-[ 94% 117514/123798] Copy: out/target/product/c7ltechn/symbols/system/bin/sgdisk
-[ 94% 117515/123798] //external/gptfdisk:sgdisk strip sgdisk
-[ 94% 117516/123798] target Prebuilt: sgdisk (out/target/product/c7ltechn/obj/EXECUTABLES/sgdisk_intermediates/sgdisk)
-[ 94% 117517/123798] Install: out/target/product/c7ltechn/system/bin/sgdisk
-[ 94% 117518/123798] //external/mksh:sh link sh
-[ 94% 117519/123798] Copy: out/target/product/c7ltechn/symbols/system/bin/sh
-[ 94% 117520/123798] //external/mksh:sh strip sh
-[ 94% 117521/123798] target Prebuilt: sh (out/target/product/c7ltechn/obj/EXECUTABLES/sh_intermediates/sh)
-[ 94% 117522/123798] Install: out/target/product/c7ltechn/system/bin/sh
-[ 94% 117523/123798] //external/mksh:sh link sh
-[ 94% 117524/123798] Copy: out/target/product/c7ltechn/symbols/recovery/root/system/bin/sh
-[ 94% 117525/123798] //external/mksh:sh strip sh
-[ 94% 117526/123798] target Prebuilt: sh.recovery (out/target/product/c7ltechn/obj/EXECUTABLES/sh.recovery_intermediates/sh)
-[ 94% 117527/123798] Install: out/target/product/c7ltechn/recovery/root/system/bin/sh
-[ 94% 117528/123798] //external/mksh:sh_vendor link sh
-[ 94% 117529/123798] Copy: out/target/product/c7ltechn/symbols/system/vendor/bin/sh
-[ 94% 117530/123798] //external/mksh:sh_vendor strip sh
-[ 94% 117531/123798] target Prebuilt: sh_vendor (out/target/product/c7ltechn/obj/EXECUTABLES/sh_vendor_intermediates/sh)
-[ 94% 117532/123798] Install: out/target/product/c7ltechn/system/vendor/bin/sh
-[ 94% 117533/123798] //frameworks/av/media/libshmem:shared-file-region-aidl-cpp link shared-file-region-aidl-cpp.so
-[ 94% 117534/123798] Copy: out/target/product/c7ltechn/symbols/system/lib64/shared-file-region-aidl-cpp.so
-[ 94% 117535/123798] //frameworks/av/media/libshmem:shared-file-region-aidl-cpp strip shared-file-region-aidl-cpp.so
-[ 94% 117536/123798] target Prebuilt: shared-file-region-aidl-cpp (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/shared-file-region-aidl-cpp_intermediates/shared-file-region-aidl-cpp.so)
-[ 94% 117537/123798] Install: out/target/product/c7ltechn/system/lib64/shared-file-region-aidl-cpp.so
-[ 94% 117538/123798] //frameworks/av/media/libshmem:shared-file-region-aidl-cpp generate toc shared-file-region-aidl-cpp.so
-[ 94% 117539/123798] //frameworks/av/media/libaaudio/src:aaudio-aidl-cpp link aaudio-aidl-cpp.so
-[ 94% 117540/123798] Copy: out/target/product/c7ltechn/symbols/system/lib64/aaudio-aidl-cpp.so
-[ 94% 117541/123798] //frameworks/av/media/libaaudio/src:aaudio-aidl-cpp strip aaudio-aidl-cpp.so
-[ 94% 117542/123798] target Prebuilt: aaudio-aidl-cpp (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/aaudio-aidl-cpp_intermediates/aaudio-aidl-cpp.so)
-[ 94% 117543/123798] Install: out/target/product/c7ltechn/system/lib64/aaudio-aidl-cpp.so
-[ 94% 117544/123798] //frameworks/av/media/libaaudio/src:aaudio-aidl-cpp generate toc aaudio-aidl-cpp.so
-[ 94% 117545/123798] //frameworks/av/media/libaudioclient:effect-aidl-cpp link effect-aidl-cpp.so
-[ 94% 117546/123798] Copy: out/target/product/c7ltechn/symbols/system/lib64/effect-aidl-cpp.so
-[ 94% 117547/123798] //frameworks/av/media/libaudioclient:effect-aidl-cpp strip effect-aidl-cpp.so
-[ 94% 117548/123798] target Prebuilt: effect-aidl-cpp (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/effect-aidl-cpp_intermediates/effect-aidl-cpp.so)
-[ 94% 117549/123798] Install: out/target/product/c7ltechn/system/lib64/effect-aidl-cpp.so
-[ 94% 117550/123798] //frameworks/av/media/libaudioclient:effect-aidl-cpp generate toc effect-aidl-cpp.so
-[ 94% 117551/123798] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp link audioflinger-aidl-cpp.so
-[ 94% 117552/123798] Copy: out/target/product/c7ltechn/symbols/system/lib64/audioflinger-aidl-cpp.so
-[ 94% 117553/123798] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp strip audioflinger-aidl-cpp.so
-[ 94% 117554/123798] target Prebuilt: audioflinger-aidl-cpp (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/audioflinger-aidl-cpp_intermediates/audioflinger-aidl-cpp.so)
-[ 94% 117555/123798] Install: out/target/product/c7ltechn/system/lib64/audioflinger-aidl-cpp.so
-[ 94% 117556/123798] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp generate toc audioflinger-aidl-cpp.so
-[ 94% 117557/123798] //frameworks/av/media/libshmem:libshmemutil link libshmemutil.so
-[ 94% 117558/123798] Copy: out/target/product/c7ltechn/symbols/system/lib64/libshmemutil.so
-[ 94% 117559/123798] //frameworks/av/media/libshmem:libshmemutil strip libshmemutil.so
-[ 94% 117560/123798] target Prebuilt: libshmemutil (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libshmemutil_intermediates/libshmemutil.so)
-[ 94% 117561/123798] Install: out/target/product/c7ltechn/system/lib64/libshmemutil.so
-[ 94% 117562/123798] //frameworks/av/media/libshmem:libshmemutil generate toc libshmemutil.so
-[ 94% 117563/123798] //frameworks/av/media/libshmem:libshmemcompat link libshmemcompat.so
-[ 94% 117564/123798] Copy: out/target/product/c7ltechn/symbols/system/lib64/libshmemcompat.so
-[ 94% 117565/123798] //frameworks/av/media/libshmem:libshmemcompat strip libshmemcompat.so
-[ 94% 117566/123798] target Prebuilt: libshmemcompat (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libshmemcompat_intermediates/libshmemcompat.so)
-[ 94% 117567/123798] Install: out/target/product/c7ltechn/system/lib64/libshmemcompat.so
-[ 94% 117568/123798] //frameworks/av/media/libshmem:libshmemcompat generate toc libshmemcompat.so
-[ 94% 117569/123798] //frameworks/av/media/libaudioclient:libaudioclient_aidl_conversion link libaudioclient_aidl_conversion.so
-[ 94% 117570/123798] Copy: out/target/product/c7ltechn/symbols/system/lib64/libaudioclient_aidl_conversion.so
-[ 94% 117571/123798] //frameworks/av/media/libaudioclient:libaudioclient_aidl_conversion strip libaudioclient_aidl_conversion.so
-[ 94% 117572/123798] target Prebuilt: libaudioclient_aidl_conversion (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libaudioclient_aidl_conversion_intermediates/libaudioclient_aidl_conversion.so)
-[ 94% 117573/123798] Install: out/target/product/c7ltechn/system/lib64/libaudioclient_aidl_conversion.so
-[ 94% 117574/123798] //frameworks/av/media/libaudioclient:libaudioclient_aidl_conversion generate toc libaudioclient_aidl_conversion.so
-[ 94% 117575/123798] //frameworks/av/media/libaudiofoundation:libaudiofoundation link libaudiofoundation.so
-[ 94% 117576/123798] Copy: out/target/product/c7ltechn/symbols/system/lib64/libaudiofoundation.so
-[ 94% 117577/123798] //frameworks/av/media/libaudiofoundation:libaudiofoundation strip libaudiofoundation.so
-[ 94% 117578/123798] target Prebuilt: libaudiofoundation (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libaudiofoundation_intermediates/libaudiofoundation.so)
-[ 94% 117579/123798] Install: out/target/product/c7ltechn/system/lib64/libaudiofoundation.so
-[ 94% 117580/123798] //frameworks/av/media/libaudiofoundation:libaudiofoundation generate toc libaudiofoundation.so
-[ 94% 117581/123798] //art/runtime:libart link libart.so [apex31]
-[ 94% 117582/123798] Copy: out/target/product/c7ltechn/symbols/apex/com.android.art/lib64/libart.so
-[ 94% 117583/123798] //art/runtime:libart strip libart.so [apex31]
-[ 94% 117584/123798] //frameworks/av/media/utils:libmediautils link libmediautils.so
-[ 94% 117585/123798] Copy: out/target/product/c7ltechn/symbols/system/lib64/libmediautils.so
-[ 94% 117586/123798] target Prebuilt: libart.com.android.art (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libart.com.android.art_intermediates/libart.so)
-[ 94% 117587/123798] Install: out/target/product/c7ltechn/system/apex/com.android.art/lib64/libart.so
-[ 94% 117588/123798] //art/runtime:libart generate toc libart.so [apex31]
-[ 94% 117589/123798] //frameworks/av/media/utils:libmediautils strip libmediautils.so
-[ 94% 117590/123798] target Prebuilt: libmediautils (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libmediautils_intermediates/libmediautils.so)
-[ 94% 117591/123798] //art/dexoptanalyzer:dexoptanalyzer link dexoptanalyzer [apex31]
-[ 94% 117592/123798] Install: out/target/product/c7ltechn/system/lib64/libmediautils.so
-[ 94% 117593/123798] Copy: out/target/product/c7ltechn/symbols/apex/com.android.art/bin/dexoptanalyzer
-[ 94% 117594/123798] //art/dexoptanalyzer:dexoptanalyzer strip dexoptanalyzer [apex31]
-[ 94% 117595/123798] target Prebuilt: dexoptanalyzer.com.android.art (out/target/product/c7ltechn/obj/EXECUTABLES/dexoptanalyzer.com.android.art_intermediates/dexoptanalyzer)
-[ 94% 117596/123798] Install: out/target/product/c7ltechn/system/apex/com.android.art/bin/dexoptanalyzer
-[ 94% 117597/123798] //art/adbconnection:libadbconnection link libadbconnection.so [apex31]
-[ 94% 117598/123798] Copy: out/target/product/c7ltechn/symbols/apex/com.android.art/lib64/libadbconnection.so
-[ 94% 117599/123798] //art/adbconnection:libadbconnection strip libadbconnection.so [apex31]
-[ 94% 117600/123798] target Prebuilt: libadbconnection.com.android.art (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libadbconnection.com.android.art_intermediates/libadbconnection.so)
-[ 94% 117601/123798] Install: out/target/product/c7ltechn/system/apex/com.android.art/lib64/libadbconnection.so
-[ 94% 117602/123798] //frameworks/av/media/utils:libmediautils generate toc libmediautils.so
-[ 94% 117603/123798] //frameworks/av/media/libaudiohal/impl:libaudiohal@4.0 link libaudiohal@4.0.so
-[ 94% 117604/123798] Copy: out/target/product/c7ltechn/symbols/system/lib64/libaudiohal@4.0.so
-[ 94% 117605/123798] //frameworks/av/media/libaudiohal/impl:libaudiohal@4.0 strip libaudiohal@4.0.so
-[ 94% 117606/123798] target Prebuilt: libaudiohal@4.0 (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libaudiohal@4.0_intermediates/libaudiohal@4.0.so)
-[ 94% 117607/123798] Install: out/target/product/c7ltechn/system/lib64/libaudiohal@4.0.so
-[ 94% 117608/123798] //frameworks/av/media/libaudiohal/impl:libaudiohal@5.0 link libaudiohal@5.0.so
-[ 95% 117609/123798] Copy: out/target/product/c7ltechn/symbols/system/lib64/libaudiohal@5.0.so
-[ 95% 117610/123798] //frameworks/av/media/libaudiohal/impl:libaudiohal@5.0 strip libaudiohal@5.0.so
-[ 95% 117611/123798] target Prebuilt: libaudiohal@5.0 (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libaudiohal@5.0_intermediates/libaudiohal@5.0.so)
-[ 95% 117612/123798] Install: out/target/product/c7ltechn/system/lib64/libaudiohal@5.0.so
-[ 95% 117613/123798] //frameworks/av/media/libaudiohal/impl:libaudiohal@6.0 link libaudiohal@6.0.so
-[ 95% 117614/123798] Copy: out/target/product/c7ltechn/symbols/system/lib64/libaudiohal@6.0.so
-[ 95% 117615/123798] //frameworks/av/media/libaudiohal/impl:libaudiohal@6.0 strip libaudiohal@6.0.so
-[ 95% 117616/123798] target Prebuilt: libaudiohal@6.0 (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libaudiohal@6.0_intermediates/libaudiohal@6.0.so)
-[ 95% 117617/123798] Install: out/target/product/c7ltechn/system/lib64/libaudiohal@6.0.so
-[ 95% 117618/123798] //frameworks/av/media/libaudiohal/impl:libaudiohal@7.0 link libaudiohal@7.0.so
-[ 95% 117619/123798] Copy: out/target/product/c7ltechn/symbols/system/lib64/libaudiohal@7.0.so
-[ 95% 117620/123798] //frameworks/av/media/libaudiohal/impl:libaudiohal@7.0 strip libaudiohal@7.0.so
-[ 95% 117621/123798] target Prebuilt: libaudiohal@7.0 (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libaudiohal@7.0_intermediates/libaudiohal@7.0.so)
-[ 95% 117622/123798] Install: out/target/product/c7ltechn/system/lib64/libaudiohal@7.0.so
-[ 95% 117623/123798] Install: out/target/product/c7ltechn/system/lib64/libaudiohal.so
-[ 95% 117624/123798] Install: out/target/product/c7ltechn/system/lib64/libaudioprocessing.so
-[ 95% 117625/123798] //frameworks/av/services/medialog:libmedialogservice link libmedialogservice.so
-[ 95% 117626/123798] Copy: out/target/product/c7ltechn/symbols/system/lib64/libmedialogservice.so
-[ 95% 117627/123798] //frameworks/av/services/medialog:libmedialogservice strip libmedialogservice.so
-[ 95% 117628/123798] target Prebuilt: libmedialogservice (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libmedialogservice_intermediates/libmedialogservice.so)
-[ 95% 117629/123798] Install: out/target/product/c7ltechn/system/lib64/libmedialogservice.so
-[ 95% 117630/123798] //frameworks/av/services/medialog:libmedialogservice generate toc libmedialogservice.so
-[ 95% 117631/123798] //frameworks/av/services/mediametrics:libmediametricsservice link libmediametricsservice.so
-[ 95% 117632/123798] Copy: out/target/product/c7ltechn/symbols/system/lib64/libmediametricsservice.so
-[ 95% 117633/123798] //frameworks/av/services/mediametrics:libmediametricsservice strip libmediametricsservice.so
-[ 95% 117634/123798] target Prebuilt: libmediametricsservice (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libmediametricsservice_intermediates/libmediametricsservice.so)
-[ 95% 117635/123798] Install: out/target/product/c7ltechn/system/lib64/libmediametricsservice.so
-[ 95% 117636/123798] //frameworks/av/services/mediametrics:libmediametricsservice generate toc libmediametricsservice.so
-[ 95% 117637/123798] //art/openjdkjvm:libopenjdkjvm link libopenjdkjvm.so [apex31]
-[ 95% 117638/123798] Copy: out/target/product/c7ltechn/symbols/apex/com.android.art/lib64/libopenjdkjvm.so
-[ 95% 117639/123798] //art/openjdkjvm:libopenjdkjvm strip libopenjdkjvm.so [apex31]
-[ 95% 117640/123798] target Prebuilt: libopenjdkjvm.com.android.art (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libopenjdkjvm.com.android.art_intermediates/libopenjdkjvm.so)
-[ 95% 117641/123798] Install: out/target/product/c7ltechn/system/apex/com.android.art/lib64/libopenjdkjvm.so
-[ 95% 117642/123798] //art/openjdkjvm:libopenjdkjvm generate toc libopenjdkjvm.so [apex31]
-[ 95% 117643/123798] //libcore:libopenjdk link libopenjdk.so [apex31]
-[ 95% 117644/123798] Copy: out/target/product/c7ltechn/symbols/apex/com.android.art/lib64/libopenjdk.so
-[ 95% 117645/123798] //libcore:libopenjdk strip libopenjdk.so [apex31]
-[ 95% 117646/123798] target Prebuilt: libopenjdk.com.android.art (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libopenjdk.com.android.art_intermediates/libopenjdk.so)
-[ 95% 117647/123798] Install: out/target/product/c7ltechn/system/apex/com.android.art/lib64/libopenjdk.so
-[ 95% 117648/123798] //art/perfetto_hprof:libperfetto_hprof link libperfetto_hprof.so [apex31]
-[ 95% 117649/123798] Copy: out/target/product/c7ltechn/symbols/apex/com.android.art/lib64/libperfetto_hprof.so
-[ 95% 117650/123798] //art/perfetto_hprof:libperfetto_hprof strip libperfetto_hprof.so [apex31]
-[ 95% 117651/123798] target Prebuilt: libperfetto_hprof.com.android.art (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libperfetto_hprof.com.android.art_intermediates/libperfetto_hprof.so)
-[ 95% 117652/123798] Install: out/target/product/c7ltechn/system/apex/com.android.art/lib64/libperfetto_hprof.so
-[ 95% 117653/123798] //frameworks/native/services/schedulerservice:libschedulerservicehidl link libschedulerservicehidl.so
-[ 95% 117654/123798] Copy: out/target/product/c7ltechn/symbols/system/lib64/libschedulerservicehidl.so
-[ 95% 117655/123798] //frameworks/native/services/schedulerservice:libschedulerservicehidl strip libschedulerservicehidl.so
-[ 95% 117656/123798] target Prebuilt: libschedulerservicehidl (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libschedulerservicehidl_intermediates/libschedulerservicehidl.so)
-[ 95% 117657/123798] Install: out/target/product/c7ltechn/system/lib64/libschedulerservicehidl.so
-[ 95% 117658/123798] //frameworks/native/services/schedulerservice:libschedulerservicehidl generate toc libschedulerservicehidl.so
-[ 95% 117659/123798] //frameworks/av/services/mediametrics:mediametrics link mediametrics
-[ 95% 117660/123798] Copy: out/target/product/c7ltechn/symbols/system/bin/mediametrics
-[ 95% 117661/123798] //frameworks/av/services/mediametrics:mediametrics strip mediametrics
-[ 95% 117662/123798] target Prebuilt: mediametrics (out/target/product/c7ltechn/obj/EXECUTABLES/mediametrics_intermediates/mediametrics)
-[ 95% 117663/123798] Install: out/target/product/c7ltechn/system/bin/mediametrics
-[ 95% 117664/123798] //art/odrefresh:odrefresh link odrefresh [apex31]
-[ 95% 117665/123798] Copy: out/target/product/c7ltechn/symbols/apex/com.android.art/bin/odrefresh
+fresh
 [ 95% 117666/123798] //art/odrefresh:odrefresh strip odrefresh [apex31]
 [ 95% 117667/123798] target Prebuilt: odrefresh.com.android.art (out/target/product/c7ltechn/obj/EXECUTABLES/odrefresh.com.android.art_intermediates/odrefresh)
 [ 95% 117668/123798] Install: out/target/product/c7ltechn/system/apex/com.android.art/bin/odrefresh
@@ -2829,3 +2557,262 @@ packages/providers/MediaProvider/jni/node-inl.h:159:16: warning: integer to poin
 [ 97% 120129/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/non_max_suppression.cc [apex30]
 [ 97% 120130/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/mirror_pad.cc [apex30]
 [ 97% 120131/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/one_hot.cc [apex30]
+[ 97% 120132/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/mul.cc [apex30]
+[ 97% 120133/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/neg.cc [apex30]
+[ 97% 120134/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/pack.cc [apex30]
+[ 97% 120135/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/numeric_verify.cc [apex30]
+[ 97% 120136/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/pad.cc [apex30]
+[ 97% 120137/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/random_uniform.cc [apex30]
+[ 97% 120138/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/pow.cc [apex30]
+[ 97% 120139/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/rank.cc [apex30]
+[ 97% 120140/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/pooling.cc [apex30]
+[ 97% 120141/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/range.cc [apex30]
+[ 97% 120142/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/quantize.cc [apex30]
+[ 97% 120143/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/reshape.cc [apex30]
+[ 97% 120144/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/register.cc [apex30]
+[ 97% 120145/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/register_ref.cc [apex30]
+[ 97% 120146/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/reverse.cc [apex30]
+[ 97% 120147/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/reverse_sequence.cc [apex30]
+[ 97% 120148/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/resize_bilinear.cc [apex30]
+[ 97% 120149/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/resize_nearest_neighbor.cc [apex30]
+[ 97% 120150/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/reduce.cc [apex30]
+[ 97% 120151/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/segment_sum.cc [apex30]
+[ 97% 120152/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/shape.cc [apex30]
+[ 97% 120153/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/skip_gram.cc [apex30]
+[ 97% 120154/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/select.cc [apex30]
+[ 97% 120155/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/round.cc [apex30]
+[ 97% 120156/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/scatter_nd.cc [apex30]
+[ 97% 120157/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/sparse_to_dense.cc [apex30]
+[ 97% 120158/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/space_to_batch_nd.cc [apex30]
+[ 97% 120159/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/slice.cc [apex30]
+[ 97% 120160/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/space_to_depth.cc [apex30]
+[ 97% 120161/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/squeeze.cc [apex30]
+[ 97% 120162/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/split.cc [apex30]
+[ 97% 120163/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/squared_difference.cc [apex30]
+[ 97% 120164/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/split_v.cc [apex30]
+[ 97% 120165/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/test_delegate_providers.cc [apex30]
+[ 97% 120166/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/svdf.cc [apex30]
+[ 97% 120167/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/strided_slice.cc [apex30]
+[ 97% 120168/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/tile.cc [apex30]
+[ 97% 120169/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/topk_v2.cc [apex30]
+[ 97% 120170/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/unidirectional_sequence_lstm.cc [apex30]
+[ 97% 120171/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/sub.cc [apex30]
+[ 97% 120172/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/unidirectional_sequence_rnn.cc [apex30]
+[ 97% 120173/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/transpose.cc [apex30]
+[ 97% 120174/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/unpack.cc [apex30]
+[ 97% 120175/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/where.cc [apex30]
+[ 97% 120176/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/unique.cc [apex30]
+[ 97% 120177/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ minimal_logging.cc [apex30]
+[ 97% 120178/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ minimal_logging_android.cc [apex30]
+[ 97% 120179/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/while.cc [apex30]
+[ 97% 120180/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/zeros_like.cc [apex30]
+[ 97% 120181/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ mmap_allocation.cc [apex30]
+[ 97% 120182/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ nnapi/nnapi_implementation.cc [apex30]
+[ 97% 120183/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/transpose_conv.cc [apex30]
+[ 97% 120184/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ nnapi/nnapi_util.cc [apex30]
+[ 97% 120185/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ profiling/atrace_profiler.cc [apex30]
+[ 97% 120186/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ profiling/platform_profiler.cc [apex30]
+[ 97% 120187/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ mutable_op_resolver.cc [apex30]
+[ 97% 120188/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ model_builder.cc [apex30]
+[ 97% 120189/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ optional_debug_tools.cc [apex30]
+[ 97% 120190/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ stderr_reporter.cc [apex30]
+[ 97% 120191/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ simple_memory_arena.cc [apex30]
+[ 97% 120192/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ tflite_with_xnnpack_optional.cc [apex30]
+[ 97% 120193/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ string_util.cc [apex30]
+[ 97% 120194/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ schema/schema_utils.cc [apex30]
+[ 97% 120195/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ schema/schema_conversion_utils.cc [apex30]
+[ 97% 120196/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ tools/tool_params.cc [apex30]
+[ 97% 120197/123798] //external/libutf:libutf clang rune.c [apex30]
+[ 97% 120198/123798] //external/libutf:libutf clang runestrcat.c [apex30]
+[ 97% 120199/123798] //external/libutf:libutf clang runestrchr.c [apex30]
+[ 97% 120200/123798] //external/libutf:libutf clang runestrcmp.c [apex30]
+[ 97% 120201/123798] //external/libutf:libutf clang runestrcpy.c [apex30]
+[ 97% 120202/123798] //external/libutf:libutf clang runestrdup.c [apex30]
+[ 97% 120203/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ util.cc [apex30]
+[ 97% 120204/123798] //external/libutf:libutf clang runestrlen.c [apex30]
+[ 97% 120205/123798] //external/libutf:libutf clang runestrecpy.c [apex30]
+[ 97% 120206/123798] //external/libutf:libutf clang runestrncat.c [apex30]
+[ 97% 120207/123798] //external/libutf:libutf clang runestrncmp.c [apex30]
+[ 97% 120208/123798] //external/libutf:libutf clang runestrncpy.c [apex30]
+[ 97% 120209/123798] //external/libutf:libutf clang runestrrchr.c [apex30]
+[ 97% 120210/123798] //external/libutf:libutf clang runestrstr.c [apex30]
+[ 97% 120211/123798] //external/libutf:libutf clang utfecpy.c [apex30]
+[ 97% 120212/123798] //external/libutf:libutf clang runetype.c [apex30]
+[ 97% 120213/123798] //external/libutf:libutf clang utflen.c [apex30]
+[ 97% 120214/123798] //external/libutf:libutf clang utfrrune.c [apex30]
+[ 97% 120215/123798] //external/libutf:libutf clang utfnlen.c [apex30]
+[ 97% 120216/123798] //external/libutf:libutf clang utfrune.c [apex30]
+[ 97% 120217/123798] //external/libutf:libutf clang utfutf.c [apex30]
+[ 97% 120218/123798] //external/libutf:libutf static link libutf.a [apex30]
+[ 97% 120219/123798] //frameworks/base/native/webview/plat_support:libwebviewchromium_plat_support link libwebviewchromium_plat_support.so [arm]
+[ 97% 120220/123798] Copy: out/target/product/c7ltechn/symbols/system/lib/libwebviewchromium_plat_support.so
+[ 97% 120221/123798] //frameworks/base/native/webview/plat_support:libwebviewchromium_plat_support strip libwebviewchromium_plat_support.so [arm]
+[ 97% 120222/123798] target Prebuilt: libwebviewchromium_plat_support_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libwebviewchromium_plat_support_intermediates/libwebviewchromium_plat_support.so)
+[ 97% 120223/123798] Install: out/target/product/c7ltechn/system/lib/libwebviewchromium_plat_support.so
+[ 97% 120224/123798] //frameworks/wilhelm/src:libwilhelm link libwilhelm.so [arm]
+[ 97% 120225/123798] Copy: out/target/product/c7ltechn/symbols/system/lib/libwilhelm.so
+[ 97% 120226/123798] //frameworks/wilhelm/src:libwilhelm strip libwilhelm.so [arm]
+[ 97% 120227/123798] target Prebuilt: libwilhelm_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libwilhelm_intermediates/libwilhelm.so)
+[ 97% 120228/123798] Install: out/target/product/c7ltechn/system/lib/libwilhelm.so
+[ 97% 120229/123798] //frameworks/wilhelm/src:libwilhelm generate toc libwilhelm.so [arm]
+[ 97% 120230/123798] //frameworks/base/cmds/app_process:app_process link app_process32 [arm]
+[ 97% 120231/123798] Copy: out/target/product/c7ltechn/symbols/system/bin/app_process32
+[ 97% 120232/123798] //frameworks/base/cmds/app_process:app_process strip app_process32 [arm]
+[ 97% 120233/123798] target Prebuilt: app_process_32 (out/target/product/c7ltechn/obj_arm/EXECUTABLES/app_process_intermediates/app_process32)
+[ 97% 120234/123798] Install: out/target/product/c7ltechn/system/bin/app_process32
+[ 97% 120235/123798] //frameworks/wilhelm/src:libOpenMAXAL link libOpenMAXAL.so [arm]
+[ 97% 120236/123798] Copy: out/target/product/c7ltechn/symbols/system/lib/libOpenMAXAL.so
+[ 97% 120237/123798] //frameworks/wilhelm/src:libOpenMAXAL strip libOpenMAXAL.so [arm]
+[ 97% 120238/123798] //external/marisa-trie:marisa-trie clang++ lib/marisa/agent.cc [apex30]
+[ 97% 120239/123798] //frameworks/wilhelm/src:libOpenSLES link libOpenSLES.so [arm]
+[ 97% 120240/123798] Copy: out/target/product/c7ltechn/symbols/system/lib/libOpenSLES.so
+[ 97% 120241/123798] //frameworks/wilhelm/src:libOpenSLES strip libOpenSLES.so [arm]
+[ 97% 120242/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ tools/optimize/sparsity/format_converter.cc [apex30]
+[ 97% 120243/123798] //external/marisa-trie:marisa-trie clang++ lib/marisa/keyset.cc [apex30]
+[ 97% 120244/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ tools/versioning/op_version.cc [apex30]
+[ 97% 120245/123798] //external/tensorflow/tensorflow/lite:libtflite_static static link libtflite_static.a [apex30]
+[ 97% 120246/123798] //external/marisa-trie:marisa-trie clang++ lib/marisa/grimoire/io/mapper.cc [apex30]
+[ 97% 120247/123798] //frameworks/wilhelm/src:libOpenMAXAL header-abi-linker libOpenMAXAL.so.lsdump [arm]
+[ 97% 120248/123798] //external/marisa-trie:marisa-trie clang++ lib/marisa/trie.cc [apex30]
+[ 97% 120249/123798] //external/marisa-trie:marisa-trie clang++ lib/marisa/grimoire/io/reader.cc [apex30]
+[ 97% 120250/123798] //frameworks/wilhelm/src:libOpenSLES header-abi-linker libOpenSLES.so.lsdump [arm]
+[ 97% 120251/123798] //frameworks/wilhelm/src:libOpenMAXAL header-abi-diff libOpenMAXAL.so.abidiff [arm]
+[ 97% 120252/123798] target Prebuilt: libOpenMAXAL_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libOpenMAXAL_intermediates/libOpenMAXAL.so)
+[ 97% 120253/123798] Install: out/target/product/c7ltechn/system/lib/libOpenMAXAL.so
+[ 97% 120254/123798] //external/marisa-trie:marisa-trie clang++ lib/marisa/grimoire/io/writer.cc [apex30]
+[ 97% 120255/123798] //frameworks/wilhelm/src:libOpenSLES header-abi-diff libOpenSLES.so.abidiff [arm]
+[ 97% 120256/123798] target Prebuilt: libOpenSLES_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libOpenSLES_intermediates/libOpenSLES.so)
+[ 97% 120257/123798] Install: out/target/product/c7ltechn/system/lib/libOpenSLES.so
+[ 97% 120258/123798] //external/marisa-trie:marisa-trie clang++ lib/marisa/grimoire/vector/bit-vector.cc [apex30]
+[ 97% 120259/123798] //external/marisa-trie:marisa-trie clang++ lib/marisa/grimoire/trie/tail.cc [apex30]
+[ 97% 120260/123798] //external/marisa-trie:marisa-trie clang++ lib/marisa/grimoire/trie/louds-trie.cc [apex30]
+[ 97% 120261/123798] //external/marisa-trie:marisa-trie static link marisa-trie.a [apex30]
+[ 97% 120262/123798] //external/tflite-support:tflite_support clang++ tensorflow_lite_support/cc/utils/common_utils.cc [apex30]
+[ 97% 120263/123798] //external/tflite-support:tflite_support clang++ tensorflow_lite_support/custom_ops/kernel/sentencepiece/sentencepiece_tokenizer_tflite.cc [apex30]
+[ 97% 120264/123798] //external/tflite-support:tflite_support clang++ tensorflow_lite_support/custom_ops/kernel/sentencepiece/optimized_encoder.cc [apex30]
+[ 97% 120265/123798] generate framework_non_updatable.aidl
+[ 97% 120266/123798] //frameworks/base/apex/appsearch/framework:framework-appsearch aidl [common apex10000]
+[ 97% 120267/123798] //external/tflite-support:tflite_support clang++ tensorflow_lite_support/custom_ops/kernel/ragged/ragged_range_tflite.cc [apex30]
+[ 97% 120268/123798] //external/tflite-support:tflite_support clang++ tensorflow_lite_support/custom_ops/kernel/ragged/ragged_tensor_to_tensor_tflite.cc [apex30]
+[ 97% 120269/123798] //frameworks/base/apex/appsearch/framework:framework-appsearch.impl aidl [common]
+[ 97% 120270/123798] //frameworks/base/apex/appsearch/framework:framework-appsearch turbine [common apex10000]
+[ 97% 120271/123798] //frameworks/base/apex/appsearch/framework:framework-appsearch for turbine [common apex10000]
+[ 97% 120272/123798] //frameworks/base/apex/appsearch/framework:framework-appsearch jarjar [common apex10000]
+[ 97% 120273/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/framework-appsearch.com.android.appsearch_intermediates/classes-header.jar
+[ 97% 120274/123798] //frameworks/base/apex/appsearch/framework:framework-appsearch.stubs.source aidl [common]
+[ 97% 120275/123798] //frameworks/base/apex/appsearch/framework:framework-appsearch.impl turbine [common]
+[ 97% 120276/123798] //frameworks/base/apex/appsearch/framework:framework-appsearch.impl for turbine [common]
+[ 97% 120277/123798] //frameworks/base/apex/appsearch/framework:framework-appsearch.impl jarjar [common]
+[ 97% 120278/123798] //frameworks/base/apex/appsearch/framework:framework-appsearch.stubs.source.module_lib aidl [common]
+[ 97% 120279/123798] //frameworks/base/apex/appsearch/framework:framework-appsearch javac [common apex10000]
+[ 97% 120280/123798] //frameworks/base/apex/appsearch/framework:framework-appsearch for javac [common apex10000]
+[ 97% 120281/123798] //frameworks/base/apex/appsearch/framework:framework-appsearch jarjar [common apex10000]
+[ 97% 120282/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/framework-appsearch.com.android.appsearch_intermediates/classes.jar
+[ 97% 120283/123798] //frameworks/base/apex/appsearch/framework:framework-appsearch d8 [common apex10000]
+[ 97% 120284/123798] //frameworks/base/apex/appsearch/framework:framework-appsearch align [common apex10000]
+[ 97% 120285/123798] //frameworks/base/apex/appsearch/framework:framework-appsearch.stubs.source.system aidl [common]
+[ 97% 120286/123798] //frameworks/base/apex/appsearch/framework:framework-appsearch.stubs.source metalava merged [common]
+[ 97% 120287/123798] //frameworks/base/apex/appsearch/framework:framework-appsearch.stubs turbine [common]
+[ 97% 120288/123798] //frameworks/base/apex/appsearch/framework:framework-appsearch.stubs for turbine [common]
+[ 97% 120289/123798] //frameworks/base/apex/appsearch/framework:framework-appsearch.stubs.source.module_lib metalava merged [common]
+[ 97% 120290/123798] //frameworks/base/apex/appsearch/framework:framework-appsearch.stubs.module_lib turbine [common]
+[ 97% 120291/123798] //frameworks/base/apex/appsearch/framework:framework-appsearch.stubs.module_lib for turbine [common]
+[ 97% 120292/123798] //frameworks/base/apex/appsearch/framework:framework-appsearch.stubs javac [common]
+[ 97% 120293/123798] //packages/modules/Connectivity/framework:framework-connectivity aidl [common apex30]
+[ 97% 120294/123798] //packages/modules/Connectivity/framework:framework-connectivity.impl aidl [common]
+[ 97% 120295/123798] //frameworks/base/apex/appsearch/framework:framework-appsearch.stubs d8 [common]
+[ 97% 120296/123798] //packages/modules/Connectivity/framework:framework-connectivity.stubs.source aidl [common]
+[ 97% 120297/123798] //frameworks/base/apex/appsearch/framework:framework-appsearch.stubs.source.system metalava merged [common]
+[ 97% 120298/123798] //packages/modules/Connectivity/framework:framework-connectivity.stubs.source.module_lib aidl [common]
+[ 97% 120299/123798] //frameworks/base/apex/appsearch:com.android.appsearch-bootclasspath-fragment modular hiddenapi removed dex signatures [common apex10000]
+WARNING: An illegal reflective access operation has occurred
+WARNING: Illegal reflective access by com.intellij.util.ReflectionUtil (file:/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/host/linux-x86/framework/metalava.jar) to method java.util.ResourceBundle.setParent(java.util.ResourceBundle)
+WARNING: Please consider reporting this to the maintainers of com.intellij.util.ReflectionUtil
+WARNING: Use --illegal-access=warn to enable warnings of further illegal reflective access operations
+WARNING: All illegal access operations will be denied in a future release
+[ 97% 120300/123798] //frameworks/base/apex/appsearch/framework:framework-appsearch.stubs.system turbine [common]
+[ 97% 120301/123798] //frameworks/base/apex/appsearch/framework:framework-appsearch.stubs.system for turbine [common]
+[ 97% 120302/123798] //frameworks/base/apex/appsearch/framework:framework-appsearch.stubs.system javac [common]
+[ 97% 120303/123798] //frameworks/base/apex/appsearch/framework:framework-appsearch.stubs.system d8 [common]
+[ 97% 120304/123798] //packages/modules/Connectivity/framework:framework-connectivity.stubs.source.system aidl [common]
+[ 97% 120305/123798] //packages/modules/Connectivity/framework:framework-connectivity.stubs.source metalava merged [common]
+[ 97% 120306/123798] //packages/modules/Connectivity/framework:framework-connectivity.stubs turbine [common]
+[ 97% 120307/123798] //packages/modules/Connectivity/framework:framework-connectivity.stubs for turbine [common]
+[ 97% 120308/123798] //packages/modules/Connectivity/framework:framework-connectivity.stubs.source.module_lib metalava merged [common]
+[ 97% 120309/123798] //packages/modules/Connectivity/framework:framework-connectivity.stubs.module_lib turbine [common]
+[ 97% 120310/123798] //packages/modules/Connectivity/framework:framework-connectivity.stubs.module_lib for turbine [common]
+[ 97% 120311/123798] //packages/modules/Connectivity/framework:framework-connectivity.stubs javac [common]
+[ 97% 120312/123798] //packages/modules/IPsec:android.net.ipsec.ike turbine [common com.android.ipsec]
+[ 97% 120313/123798] //packages/modules/IPsec:android.net.ipsec.ike for turbine [common com.android.ipsec]
+[ 97% 120314/123798] //packages/modules/IPsec:android.net.ipsec.ike jarjar [common com.android.ipsec]
+[ 97% 120315/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/android.net.ipsec.ike.com.android.ipsec_intermediates/classes-header.jar
+[ 97% 120316/123798] //packages/modules/Connectivity/framework:framework-connectivity.stubs.source.system metalava merged [common]
+[ 97% 120317/123798] //packages/modules/IPsec:android.net.ipsec.ike javac [common com.android.ipsec]
+[ 97% 120318/123798] //packages/modules/IPsec:android.net.ipsec.ike for javac [common com.android.ipsec]
+[ 97% 120319/123798] //packages/modules/IPsec:android.net.ipsec.ike jarjar [common com.android.ipsec]
+[ 97% 120320/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/android.net.ipsec.ike.com.android.ipsec_intermediates/classes.jar
+[ 97% 120321/123798] //packages/modules/IPsec:android.net.ipsec.ike d8 [common com.android.ipsec]
+[ 97% 120322/123798] //packages/modules/IPsec:android.net.ipsec.ike align [common com.android.ipsec]
+[ 97% 120323/123798] //packages/modules/IPsec:android.net.ipsec.ike.stubs.source metalava merged [common]
+[ 97% 120324/123798] //packages/modules/IPsec:android.net.ipsec.ike.stubs.source.module_lib metalava merged [common]
+[ 97% 120325/123798] //packages/modules/IPsec:android.net.ipsec.ike.stubs turbine [common]
+[ 97% 120326/123798] //packages/modules/IPsec:android.net.ipsec.ike.stubs for turbine [common]
+[ 97% 120327/123798] //packages/modules/IPsec:android.net.ipsec.ike.stubs.module_lib turbine [common]
+[ 97% 120328/123798] //packages/modules/IPsec:android.net.ipsec.ike.stubs.module_lib for turbine [common]
+[ 97% 120329/123798] //packages/modules/IPsec:android.net.ipsec.ike.stubs javac [common]
+[ 97% 120330/123798] //packages/modules/IPsec:android.net.ipsec.ike.stubs d8 [common]
+[ 97% 120331/123798] //packages/modules/Connectivity/framework:framework-connectivity.stubs d8 [common]
+[ 97% 120332/123798] //packages/modules/Connectivity/framework:framework-connectivity.stubs.system turbine [common]
+[ 97% 120333/123798] //packages/modules/Connectivity/framework:framework-connectivity.stubs.system for turbine [common]
+[ 97% 120334/123798] //packages/modules/Connectivity/framework:framework-connectivity.stubs.module_lib javac [common]
+[ 97% 120335/123798] //packages/modules/Connectivity/framework:framework-connectivity.stubs.system javac [common]
+[ 97% 120336/123798] //packages/modules/Connectivity/framework:framework-connectivity.stubs.module_lib d8 [common]
+[ 97% 120337/123798] //frameworks/base/apex/media/framework:framework-media.stubs.source aidl [common]
+[ 97% 120338/123798] //packages/modules/Connectivity/framework:framework-connectivity.stubs.system d8 [common]
+[ 97% 120339/123798] //frameworks/base/apex/media/framework:framework-media.stubs.source.module_lib aidl [common]
+[ 97% 120340/123798] //packages/modules/IPsec:android.net.ipsec.ike.stubs.source.system metalava merged [common]
+[ 97% 120341/123798] //packages/modules/IPsec:android.net.ipsec.ike.stubs.system turbine [common]
+[ 97% 120342/123798] //packages/modules/IPsec:android.net.ipsec.ike.stubs.system for turbine [common]
+[ 97% 120343/123798] //packages/modules/IPsec:android.net.ipsec.ike.stubs.system javac [common]
+[ 97% 120344/123798] //packages/modules/IPsec:android.net.ipsec.ike.stubs.system d8 [common]
+[ 97% 120345/123798] //packages/modules/IPsec/apex:com.android.ipsec-bootclasspath-fragment modular hiddenapi removed dex signatures [common com.android.ipsec]
+WARNING: An illegal reflective access operation has occurred
+WARNING: Illegal reflective access by com.intellij.util.ReflectionUtil (file:/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/host/linux-x86/framework/metalava.jar) to method java.util.ResourceBundle.setParent(java.util.ResourceBundle)
+WARNING: Please consider reporting this to the maintainers of com.intellij.util.ReflectionUtil
+WARNING: Use --illegal-access=warn to enable warnings of further illegal reflective access operations
+WARNING: All illegal access operations will be denied in a future release
+[ 97% 120346/123798] //frameworks/base/apex/media/framework:framework-media.stubs.source.system aidl [common]
+[ 97% 120347/123798] //frameworks/base/apex/media/framework:framework-media.stubs.source metalava merged [common]
+[ 97% 120348/123798] //frameworks/base/apex/media/framework:framework-media.stubs turbine [common]
+[ 97% 120349/123798] //frameworks/base/apex/media/framework:framework-media.stubs for turbine [common]
+[ 97% 120350/123798] //frameworks/base/apex/media/framework:framework-media.stubs.source.module_lib metalava merged [common]
+[ 97% 120351/123798] //frameworks/base/apex/media/framework:framework-media.stubs javac [common]
+[ 97% 120352/123798] //frameworks/base/apex/media/framework:framework-media.stubs.module_lib turbine [common]
+[ 97% 120353/123798] //frameworks/base/apex/media/framework:framework-media.stubs.module_lib for turbine [common]
+[ 97% 120354/123798] //packages/providers/MediaProvider/apex/framework:framework-mediaprovider turbine [common apex30]
+[ 97% 120355/123798] //packages/providers/MediaProvider/apex/framework:framework-mediaprovider for turbine [common apex30]
+[ 97% 120356/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/framework-mediaprovider.com.android.mediaprovider_intermediates/classes-header.jar
+[ 97% 120357/123798] //frameworks/base/apex/media/framework:framework-media.stubs d8 [common]
+[ 97% 120358/123798] //packages/providers/MediaProvider/apex/framework:framework-mediaprovider.impl turbine [common]
+[ 97% 120359/123798] //packages/providers/MediaProvider/apex/framework:framework-mediaprovider.impl for turbine [common]
+[ 97% 120360/123798] //packages/providers/MediaProvider/apex/framework:framework-mediaprovider javac [common apex30]
+[ 97% 120361/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/framework-mediaprovider.com.android.mediaprovider_intermediates/classes.jar
+[ 97% 120362/123798] //frameworks/base/apex/media/framework:framework-media.stubs.source.system metalava merged [common]
+[ 97% 120363/123798] //frameworks/av/apex:com.android.media-bootclasspath-fragment modular hiddenapi removed dex signatures [common apex29]
+WARNING: An illegal reflective access operation has occurred
+WARNING: Illegal reflective access by com.intellij.util.ReflectionUtil (file:/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/host/linux-x86/framework/metalava.jar) to method java.util.ResourceBundle.setParent(java.util.ResourceBundle)
+WARNING: Please consider reporting this to the maintainers of com.intellij.util.ReflectionUtil
+WARNING: Use --illegal-access=warn to enable warnings of further illegal reflective access operations
+WARNING: All illegal access operations will be denied in a future release
+[ 97% 120364/123798] //packages/providers/MediaProvider/apex/framework:framework-mediaprovider d8 [common apex30]
+[ 97% 120365/123798] //frameworks/base/apex/media/framework:framework-media.stubs.system turbine [common]
+[ 97% 120366/123798] //frameworks/base/apex/media/framework:framework-media.stubs.system for turbine [common]
+[ 97% 120367/123798] //packages/providers/MediaProvider/apex/framework:framework-mediaprovider align [common apex30]
+[ 97% 120368/123798] //frameworks/base/apex/media/framework:framework-media.stubs.system javac [common]
+[ 97% 120369/123798] //frameworks/base/apex/media/framework:framework-media.stubs.system d8 [common]
+[ 97% 120370/123798] //packages/providers/MediaProvider/apex/framework:framework-mediaprovider.stubs.source metalava merged [common]
+[ 97% 120371/123798] //packages/providers/MediaProvider/apex/framework:framework-mediaprovider.stubs turbine [common]
+[ 97% 120372/123798] //packages/providers/MediaProvider/apex/framework:framework-mediaprovider.stubs for turbine [common]
+[ 97% 120373/123798] //packages/providers/MediaProvider/apex/framework:framework-mediaprovider.stubs javac [common]
+[ 97% 120374/123798] //packages/providers/MediaProvider/apex/framework:framework-mediaprovider.stubs.source.module_lib metalava merged [common]
+[ 97% 120375/123798] //packages/providers/MediaProvider/apex/framework:framework-mediaprovider.stubs.module_lib turbine [common]
