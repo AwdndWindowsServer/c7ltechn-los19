@@ -285,18 +285,22 @@ jobs:
           # prebuilts (Darwin toolchains, Android emulator binaries, qemu
           # kernels, legacy GCC). kernel/prebuilts stays for Virtualization.
           rm -rf .repo prebuilts/clang/host/darwin-x86 prebuilts/go/darwin-x86 prebuilts/bazel/darwin-x86_64 prebuilts/gdb/darwin-x86 prebuilts/python/darwin-x86 prebuilts/android-emulator prebuilts/qemu-kernel
-          # Keep the mingw prebuilt: build/soong/Android.bp defines libwinpthread
-          # (with notice :mingw-libwinpthread-notice) and Soong analyzes it even
-          # for Linux builds. Deleting all of prebuilts/gcc makes bootstrap fail
-          # with: "libwinpthread" depends on undefined module
-          # "mingw-libwinpthread-notice". Drop only the other, far larger GCC
-          # prebuilts and keep the mingw toolchain.
-          find prebuilts/gcc -mindepth 1 -maxdepth 1 -type d ! -name linux-x86 -exec rm -rf {} + 2>/dev/null || true
-          find prebuilts/gcc/linux-x86 -mindepth 1 -maxdepth 1 -type d ! -name host -exec rm -rf {} + 2>/dev/null || true
-          find prebuilts/gcc/linux-x86/host -mindepth 1 -maxdepth 1 -type d ! -name x86_64-w64-mingw32-4.8 -exec rm -rf {} + 2>/dev/null || true
+          # Keep prebuilts/gcc. Soong's x86_64 Linux host toolchain compiles
+          # every host binary with --gcc-toolchain and --sysroot pointing at
+          # prebuilts/gcc/linux-x86/host/x86_64-linux-glibc2.17-4.8, and the
+          # mingw tree provides mingw-libwinpthread-notice for libwinpthread.
+          # Pruning either breaks the build (missing sysroot or missing module).
           # vulkan-cereal provides libgfxstream_backend (needed by external/crosvm).
           df -h
           du -sh . 2>/dev/null || true
+
+      - name: Verify toolchain prebuilts
+        run: |
+          cd $GITHUB_WORKSPACE/src
+          test -d prebuilts/gcc/linux-x86/host/x86_64-linux-glibc2.17-4.8/sysroot/usr/include
+          test -d prebuilts/gcc/linux-x86/host/x86_64-linux-glibc2.17-4.8/x86_64-linux/include/c++/4.8.3
+          test -f prebuilts/gcc/linux-x86/host/x86_64-w64-mingw32-4.8/licenses/mingw-w64-svn-r5861/mingw-w64-libraries/winpthreads/COPYING
+          echo "host gcc sysroot and mingw notice present"
 
       - name: Build ROM
         timeout-minutes: 330
