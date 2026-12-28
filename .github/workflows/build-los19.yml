@@ -331,6 +331,20 @@ jobs:
           test -f prebuilts/gcc/linux-x86/host/x86_64-w64-mingw32-4.8/licenses/mingw-w64-svn-r5861/mingw-w64-libraries/winpthreads/COPYING
           echo "host gcc sysroot and mingw notice present"
 
+      - name: Reduce native debug information size
+        run: |
+          cd "$GITHUB_WORKSPACE/src"
+          python3 - <<'PY'
+          from pathlib import Path
+          p = Path('build/soong/cc/config/global.go')
+          s = p.read_text()
+          old = '"-g",'
+          if s.count(old) != 1:
+              raise SystemExit('Expected exactly one global full-debug flag')
+          p.write_text(s.replace(old, '"-gline-tables-only",'))
+          print('Native debug info: retain source line tables without full variable/type DWARF')
+          PY
+
       - name: Build ROM
         timeout-minutes: 330
         env:
