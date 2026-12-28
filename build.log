@@ -285,3 +285,1494 @@ PRODUCT_SOONG_NAMESPACES=hardware/qcom-caf/msm8996 vendor/qcom/opensource/data-i
 [ 98% 249/252] cp out/soong/.bootstrap/bin/soong_build
 [ 99% 250/252] test android/soong/sdk
 [ 99% 251/252] test android/soong/apex
+[100% 252/252] out/soong/.bootstrap/bin/soong_build out/soong/build.ninja
+out/build-lineage_c7ltechn-cleanspec.ninja is missing, regenerating...
+out/build-lineage_c7ltechn.ninja is missing, regenerating...
+[100% 253/253] initializing build system ...
+[ 53% 254/478] including out/soong/Android-lineage_c7ltechn.mk ...
+[ 53% 255/478] including art/Android.mk ...
+[ 53% 256/478] including bionic/Android.mk ...
+[ 53% 257/478] including bootable/recovery/Android.mk ...
+[ 53% 258/478] including build/make/target/board/Android.mk ...
+[ 54% 259/478] including build/make/target/product/gsi/Android.mk ...
+[ 54% 260/478] including build/make/target/product/security/Android.mk ...
+[ 54% 261/478] including build/make/tools/fs_config/Android.mk ...
+[ 54% 262/478] including cts/apps/CameraITS/Android.mk ...
+[ 55% 263/478] including cts/apps/CtsVerifier/Android.mk ...
+[ 55% 264/478] including cts/apps/MainlineModuleDetector/Android.mk ...
+[ 55% 265/478] including cts/build/Android.mk ...
+[ 55% 266/478] including cts/hostsidetests/Android.mk ...
+[ 55% 267/478] including cts/suite/audio_quality/Android.mk ...
+[ 56% 268/478] including cts/tests/camera/Android.mk ...
+[ 56% 269/478] including cts/tests/location/Android.mk ...
+[ 56% 270/478] including cts/tests/rotationresolverservice/Android.mk ...
+[ 56% 271/478] including cts/tests/signature/api-check/shared-libs-api/Android.mk ...
+[ 56% 272/478] including cts/tests/signature/api-check/system-api/Android.mk ...
+[ 57% 273/478] including cts/tests/signature/api/Android.mk ...
+[ 57% 274/478] including cts/tests/tests/bionic/Android.mk ...
+[ 57% 275/478] including cts/tests/tests/content/Android.mk ...
+[ 57% 276/478] including cts/tests/tests/nativemedia/aaudio/Android.mk ...
+[ 57% 277/478] including cts/tests/tests/nativemedia/sl/Android.mk ...
+[ 58% 278/478] including cts/tests/tests/nativemedia/xa/Android.mk ...
+[ 58% 279/478] including cts/tests/tests/nativemidi/Android.mk ...
+[ 58% 280/478] including cts/tests/tests/neuralnetworks/Android.mk ...
+[ 58% 281/478] including cts/tests/tests/os/Android.mk ...
+[ 58% 282/478] including cts/tests/tests/renderscript/Android.mk ...
+[ 59% 283/478] including cts/tests/tests/rsblas/Android.mk ...
+[ 59% 284/478] including cts/tests/tests/rscpp/Android.mk ...
+[ 59% 285/478] including cts/tests/tests/simpleperf/Android.mk ...
+[ 59% 286/478] including cts/tests/tests/wrap/nowrap/Android.mk ...
+[ 60% 287/478] including cts/tests/tests/wrap/wrap_debug/Android.mk ...
+[ 60% 288/478] including cts/tests/tests/wrap/wrap_debug_malloc_debug/Android.mk ...
+[ 60% 289/478] including cts/tests/tests/wrap/wrap_nodebug/Android.mk ...
+[ 60% 290/478] including cts/tools/cts-device-info/Android.mk ...
+[ 60% 291/478] including cts/tools/cts-dynamic-config/Android.mk ...
+[ 61% 292/478] including cts/tools/vm-tests-tf/Android.mk ...
+[ 61% 293/478] including dalvik/Android.mk ...
+[ 61% 294/478] including development/apps/Development/Android.mk ...
+[ 61% 295/478] including development/apps/DumpViewer/Android.mk ...
+[ 61% 296/478] including development/build/Android.mk ...
+[ 62% 297/478] including development/samples/ApiDemos/Android.mk ...
+[ 62% 298/478] including development/samples/RenderScript/Android.mk ...
+[ 62% 299/478] including development/samples/ShortcutDemo/Android.mk ...
+[ 62% 300/478] including development/samples/UiAutomator/Android.mk ...
+[ 62% 301/478] including development/testrunner/Android.mk ...
+[ 63% 302/478] including device/generic/goldfish-opengl/Android.mk ...
+[ 63% 303/478] including device/generic/goldfish/Android.mk ...
+[ 63% 304/478] including device/google/atv/LeanbackSampleApp/Android.mk ...
+[ 63% 305/478] including device/google/atv/sdk/Android.mk ...
+[ 64% 306/478] including device/google/contexthub/firmware/Android.mk ...
+[ 64% 307/478] including device/google/contexthub/lefty/Android.mk ...
+[ 64% 308/478] including device/google/contexthub/lib/Android.mk ...
+[ 64% 309/478] including device/google/contexthub/sensorhal/Android.mk ...
+[ 64% 310/478] including device/google/cuttlefish/Android.mk ...
+[ 65% 311/478] including device/lineage/atv/Android.mk ...
+[ 65% 312/478] including device/sample/Android.mk ...
+[ 65% 313/478] including device/samsung/c7ltechn/Android.mk ...
+[ 65% 314/478] including external/android-nn-driver/Android.mk ...
+[ 65% 315/478] including external/ant-wireless/ant_native/Android.mk ...
+[ 66% 316/478] including external/ant-wireless/ant_service/Android.mk ...
+[ 66% 317/478] including external/armnn/Android.mk ...
+[ 66% 318/478] including external/bash/Android.mk ...
+[ 66% 319/478] including external/chromium-trace/Android.mk ...
+[ 66% 320/478] including external/chromium-webview/Android.mk ...
+[ 67% 321/478] including external/clang/Android.mk ...
+[ 67% 322/478] including external/e2fsprogs/Android.mk ...
+[ 67% 323/478] including external/exoplayer/Android.mk ...
+[ 67% 324/478] including external/flatbuffers/Android.mk ...
+[ 67% 325/478] including external/fmtlib/support/Android.mk ...
+[ 68% 326/478] including external/google-breakpad/Android.mk ...
+[ 68% 327/478] including external/googletest/googletest/Android.mk ...
+[ 68% 328/478] including external/htop/Android.mk ...
+[ 68% 329/478] including external/hyphenation-patterns/Android.mk ...
+[ 69% 330/478] including external/icu/icu4c/Android.mk ...
+[ 69% 331/478] including external/json-c/Android.mk ...
+[ 69% 332/478] including external/libaom/Android.mk ...
+[ 69% 333/478] including external/libncurses/Android.mk ...
+[ 69% 334/478] including external/libusb/Android.mk ...
+[ 70% 335/478] including external/libvpx/Android.mk ...
+[ 70% 336/478] including external/libwebsockets/Android.mk ...
+[ 70% 337/478] including external/ltp/Android.mk ...
+[ 70% 338/478] including external/markdown/Android.mk ...
+[ 70% 339/478] including external/mesa3d/Android.mk ...
+[ 71% 340/478] including external/nano/Android.mk ...
+[ 71% 341/478] including external/noto-fonts/emoji-compat-flatbuffers/Android.mk ...
+[ 71% 342/478] including external/proguard/Android.mk ...
+[ 71% 343/478] including external/robolectric-shadows/Android.mk ...
+[ 71% 344/478] including external/v4l2_codec2/tests/Android.mk ...
+[ 72% 345/478] including external/vim/Android.mk ...
+[ 72% 346/478] including external/vixl/Android.mk ...
+[ 72% 347/478] including external/vogar/Android.mk ...
+[ 72% 348/478] including external/vulkan-validation-layers/Android.mk ...
+[ 73% 349/478] including external/walt/android/WALT/app/src/main/jni/Android.mk ...
+[ 73% 350/478] including external/webrtc/Android.mk ...
+[ 73% 351/478] including external/wpa_supplicant_8/Android.mk ...
+[ 73% 352/478] including frameworks/av/camera/Android.mk ...
+[ 73% 353/478] including frameworks/av/cmds/stagefright/Android.mk ...
+[ 74% 354/478] including frameworks/av/media/codec2/Android.mk ...
+[ 74% 355/478] including frameworks/av/services/camera/libcameraservice/Android.mk ...
+[ 74% 356/478] including frameworks/base/Android.mk ...
+[ 74% 357/478] including frameworks/native/cmds/flatland/Android.mk ...
+[ 74% 358/478] including frameworks/native/cmds/ip-up-vpn/Android.mk ...
+[ 75% 359/478] including frameworks/opt/car/services/tests/Android.mk ...
+[ 75% 360/478] including frameworks/opt/localepicker/tests/Android.mk ...
+[ 75% 361/478] including frameworks/opt/net/wifi/libwifi_hal/Android.mk ...
+[ 75% 362/478] including frameworks/rs/Android.mk ...
+[ 75% 363/478] including hardware/broadcom/libbt/Android.mk ...
+[ 76% 364/478] including hardware/broadcom/wlan/bcmdhd/Android.mk ...
+[ 76% 365/478] including hardware/google/easel/amber/camera/Android.mk ...
+[ 76% 366/478] including hardware/google/gchips/Android.mk ...
+[ 76% 367/478] including hardware/google/graphics/common/Android.mk ...
+[ 76% 368/478] including hardware/google/graphics/gs101/libhwc2.1/Android.mk ...
+[ 77% 369/478] including hardware/interfaces/compatibility_matrices/Android.mk ...
+[ 77% 370/478] including hardware/interfaces/configstore/1.1/default/Android.mk ...
+[ 77% 371/478] including hardware/interfaces/graphics/composer/2.2/default/Android.mk ...
+[ 77% 372/478] including hardware/interfaces/keymaster/3.0/default/Android.mk ...
+[ 78% 373/478] including hardware/interfaces/media/1.0/xml/Android.mk ...
+[ 78% 374/478] including hardware/interfaces/soundtrigger/2.0/default/Android.mk ...
+[ 78% 375/478] including hardware/interfaces/soundtrigger/2.1/default/Android.mk ...
+[ 78% 376/478] including hardware/interfaces/wifi/1.5/default/Android.mk ...
+[ 78% 377/478] including hardware/interfaces/wifi/supplicant/1.1/vts/Android.mk ...
+[ 79% 378/478] including hardware/invensense/Android.mk ...
+[ 79% 379/478] including hardware/knowles/athletico/sound_trigger_hal/Android.mk ...
+[ 79% 380/478] including hardware/libhardware/Android.mk ...
+[ 79% 381/478] including hardware/lineage/interfaces/wifi/1.0-legacy/Android.mk ...
+[ 79% 382/478] including hardware/qcom-caf/bt/Android.mk ...
+[ 80% 383/478] including hardware/qcom-caf/msm8953/Android.mk ...
+[ 80% 384/478] including hardware/qcom-caf/msm8996/Android.mk ...
+[ 80% 385/478] including hardware/qcom-caf/msm8998/Android.mk ...
+[ 80% 386/478] including hardware/qcom-caf/sdm845/Android.mk ...
+[ 80% 387/478] including hardware/qcom-caf/sm8150/Android.mk ...
+[ 81% 388/478] including hardware/qcom-caf/sm8250/Android.mk ...
+[ 81% 389/478] including hardware/qcom-caf/sm8350/Android.mk ...
+[ 81% 390/478] including hardware/qcom-caf/vr/Android.mk ...
+[ 81% 391/478] including hardware/qcom-caf/wlan/Android.mk ...
+[ 82% 392/478] including hardware/qcom/Android.mk ...
+[ 82% 393/478] including hardware/ril/libril/Android.mk ...
+[ 82% 394/478] including hardware/ril/reference-ril/Android.mk ...
+[ 82% 395/478] including hardware/ril/rild/Android.mk ...
+[ 82% 396/478] including lineage-sdk/Android.mk ...
+[ 83% 397/478] including packages/apps/AudioFX/tests/Android.mk ...
+[ 83% 398/478] including packages/apps/Backgrounds/Android.mk ...
+[ 83% 399/478] including packages/apps/Bluetooth/tests/Android.mk ...
+[ 83% 400/478] including packages/apps/Camera2/Android.mk ...
+[ 83% 401/478] including packages/apps/Car/SystemUI/tests/Android.mk ...
+[ 84% 402/478] including packages/apps/Car/libs/car-ui-lib/Android.mk ...
+[ 84% 403/478] including packages/apps/Dialer/Android.mk ...
+[ 84% 404/478] including packages/apps/FMRadio/Android.mk ...
+[ 84% 405/478] including packages/apps/LineageCustomizer/Android.mk ...
+[ 84% 406/478] including packages/apps/Messaging/Android.mk ...
+[ 85% 407/478] including packages/apps/SetupWizard/tests/Android.mk ...
+[ 85% 408/478] including packages/apps/TV/common/tests/robotests/Android.mk ...
+[ 85% 409/478] including packages/apps/TV/tests/Android.mk ...
+[ 85% 410/478] including packages/apps/TV/tuner/tests/robotests/Android.mk ...
+[ 85% 411/478] including packages/apps/TV/tuner/tests/testing/Android.mk ...
+[ 86% 412/478] including packages/apps/ThemePicker/robolectric_tests/Android.mk ...
+[ 86% 413/478] including packages/apps/TimeZoneData/Android.mk ...
+[ 86% 414/478] including packages/apps/Trebuchet/Android.mk ...
+[ 86% 415/478] including packages/apps/WallpaperPicker2/robolectric_tests/Android.mk ...
+[ 87% 416/478] including packages/overlays/Lineage/customizations/BlackTheme/Android.mk ...
+[ 87% 417/478] including packages/overlays/Lineage/customizations/NavigationBarNoHint/Android.mk ...
+[ 87% 418/478] including packages/overlays/Lineage/fonts/etc/Android.mk ...
+[ 87% 419/478] including packages/overlays/Lineage/stub/Android.mk ...
+[ 87% 420/478] including packages/services/Car/Android.mk ...
+[ 88% 421/478] including pdk/apps/HelloPDK/Android.mk ...
+[ 88% 422/478] including pdk/apps/TestingCamera/Android.mk ...
+[ 88% 423/478] including pdk/apps/TestingCamera2/Android.mk ...
+[ 88% 424/478] including platform_testing/scripts/androidx-perf-setup/Android.mk ...
+[ 88% 425/478] including platform_testing/scripts/perf-load-setup/Android.mk ...
+[ 89% 426/478] including platform_testing/scripts/perf-setup/Android.mk ...
+[ 89% 427/478] including platform_testing/scripts/perfetto-setup/Android.mk ...
+[ 89% 428/478] including platform_testing/tests/bootdoa/Android.mk ...
+[ 89% 429/478] including platform_testing/utils/crashcollector/Android.mk ...
+[ 89% 430/478] including prebuilts/asuite/acloud/linux-x86/Android.mk ...
+[ 90% 431/478] including prebuilts/clang/host/linux-x86/Android.mk ...
+[ 90% 432/478] including prebuilts/ndk/Android.mk ...
+[ 90% 433/478] including prebuilts/runtime/Android.mk ...
+[ 90% 434/478] including prebuilts/sdk/Android.mk ...
+[ 91% 435/478] including system/bt/gd/Android.mk ...
+[ 91% 436/478] including system/chre/Android.mk ...
+[ 91% 437/478] including system/core/fastboot/Android.mk ...
+[ 91% 438/478] including system/core/init/Android.mk ...
+[ 91% 439/478] including system/core/rootdir/Android.mk ...
+[ 92% 440/478] including system/extras/Android.mk ...
+[ 92% 441/478] including system/iorap/Android.mk ...
+[ 92% 442/478] including system/libfmq/benchmarks/Android.mk ...
+[ 92% 443/478] including system/libhidl/vintfdata/Android.mk ...
+[ 92% 444/478] including system/libvintf/Android.mk ...
+[ 93% 445/478] including system/sepolicy/Android.mk ...
+system/sepolicy/Android.mk:57: warning: BOARD_PLAT_PUBLIC_SEPOLICY_DIR has been deprecated. Use SYSTEM_EXT_PUBLIC_SEPOLICY_DIRS instead.
+system/sepolicy/Android.mk:62: warning: BOARD_PLAT_PRIVATE_SEPOLICY_DIR has been deprecated. Use SYSTEM_EXT_PRIVATE_SEPOLICY_DIRS instead.
+[ 93% 446/478] including system/timezone/Android.mk ...
+[ 93% 447/478] including system/tools/hidl/build/Android.mk ...
+[ 93% 448/478] including test/mlts/benchmark/Android.mk ...
+[ 93% 449/478] including test/vti/test_serving/configs/global/Android.mk ...
+[ 94% 450/478] including test/vts-testcase/hal/neuralnetworks/V1_2/benchmark/java/Android.mk ...
+[ 94% 451/478] including test/vts-testcase/hal/neuralnetworks/V1_3/benchmark/java/Android.mk ...
+[ 94% 452/478] including test/vts-testcase/security/poc/target/Android.mk ...
+[ 94% 453/478] including test/vts/compilation_tools/vtsc/test/Android.mk ...
+[ 94% 454/478] including test/vts/specification/Android.mk ...
+[ 95% 455/478] including test/vts/utils/python/archive/Android.mk ...
+[ 95% 456/478] including test/vts/utils/python/coverage/Android.mk ...
+[ 95% 457/478] including tools/platform-compat/Android.mk ...
+[ 95% 458/478] including tools/test/connectivity/Android.mk ...
+[ 96% 459/478] including tools/test/graphicsbenchmark/Android.mk ...
+[ 96% 460/478] including tools/tradefederation/prebuilts/test_harness/Android.mk ...
+[ 96% 461/478] including vendor/lineage/bootanimation/Android.mk ...
+[ 96% 462/478] including vendor/lineage/charger/Android.mk ...
+[ 96% 463/478] including vendor/lineage/config/Android.mk ...
+[ 97% 464/478] including vendor/nxp/opensource/pn5xx/Android.mk ...
+[ 97% 465/478] including vendor/nxp/opensource/sn100x/Android.mk ...
+[ 97% 466/478] including vendor/qcom/opensource/audio-hal/st-hal/Android.mk ...
+[ 97% 467/478] including vendor/qcom/opensource/audio/Android.mk ...
+[ 97% 468/478] including vendor/qcom/opensource/commonsys/packages/apps/Bluetooth/tests/Android.mk ...
+[ 98% 469/478] including vendor/qcom/opensource/data-ipa-cfg-mgr/ipanat/test/Android.mk ...
+[ 98% 470/478] including vendor/qcom/opensource/dataservices/datatop/Android.mk ...
+[ 98% 471/478] including vendor/qcom/opensource/dataservices/rmnetctl/Android.mk ...
+[ 98% 472/478] including vendor/qcom/opensource/libfmjni/Android.mk ...
+[ 98% 473/478] including vendor/qcom/opensource/power/Android.mk ...
+[ 99% 474/478] including vendor/qcom/opensource/wfd-commonsys/Android.mk ...
+[ 99% 475/478] including vendor/samsung/c7ltechn/Android.mk ...
+[ 99% 476/478] including out/soong/late-lineage_c7ltechn.mk ...
+[ 99% 477/478] finishing build rules ...
+vendor/lineage/build/tasks/kernel.mk:133: warning: ***************************************************************
+vendor/lineage/build/tasks/kernel.mk:134: warning: * Using prebuilt kernel binary instead of source              *
+vendor/lineage/build/tasks/kernel.mk:135: warning: * THIS IS DEPRECATED, AND IS NOT ADVISED.                     *
+vendor/lineage/build/tasks/kernel.mk:136: warning: * Please configure your device to download the kernel         *
+vendor/lineage/build/tasks/kernel.mk:137: warning: * source repository to kernel/samsung/c7ltechn
+vendor/lineage/build/tasks/kernel.mk:138: warning: * for more information                                        *
+vendor/lineage/build/tasks/kernel.mk:139: warning: ***************************************************************
+[100% 478/478] writing build rules ...
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/bin/hw/android.hardware.gatekeeper@1.0-service'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/bin/hw/android.hardware.gatekeeper@1.0-service'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/bin/hw/android.hardware.keymaster@3.0-service'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/bin/hw/android.hardware.keymaster@3.0-service'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/bin/hw/android.hardware.power@1.0-service'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/bin/hw/android.hardware.power@1.0-service'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/bin/hw/android.hardware.thermal@1.0-service'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/bin/hw/android.hardware.thermal@1.0-service'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/bin/hw/rild'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/bin/hw/rild'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/etc/init/android.hardware.gatekeeper@1.0-service.rc'
+build/make/core/base_rules.mk:552: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/etc/init/android.hardware.gatekeeper@1.0-service.rc'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/etc/init/android.hardware.keymaster@3.0-service.rc'
+build/make/core/base_rules.mk:552: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/etc/init/android.hardware.keymaster@3.0-service.rc'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/etc/init/android.hardware.power@1.0-service.rc'
+build/make/core/base_rules.mk:552: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/etc/init/android.hardware.power@1.0-service.rc'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/etc/init/android.hardware.thermal@1.0-service.rc'
+build/make/core/base_rules.mk:552: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/etc/init/android.hardware.thermal@1.0-service.rc'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/etc/init/rild.rc'
+build/make/core/base_rules.mk:552: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/etc/init/rild.rc'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/lib/hw/android.hardware.gatekeeper@1.0-impl.so'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/lib/hw/android.hardware.gatekeeper@1.0-impl.so'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/lib/hw/android.hardware.graphics.mapper@2.0-impl.so'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/lib/hw/android.hardware.graphics.mapper@2.0-impl.so'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/lib/hw/android.hardware.keymaster@3.0-impl.so'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/lib/hw/android.hardware.keymaster@3.0-impl.so'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/lib/hw/android.hardware.nfc@1.0-impl.so'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/lib/hw/android.hardware.nfc@1.0-impl.so'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/lib/hw/android.hardware.power@1.0-impl.so'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/lib/hw/android.hardware.power@1.0-impl.so'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/lib/hw/android.hardware.thermal@1.0-impl.so'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/lib/hw/android.hardware.thermal@1.0-impl.so'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/lib/hw/audio.primary.default.so'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/lib/hw/audio.primary.default.so'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/lib/hw/audio.primary.msm8953.so'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/lib/hw/audio.primary.msm8953.so'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/lib/hw/audio.r_submix.default.so'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/lib/hw/audio.r_submix.default.so'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/lib/hw/audio.usb.default.so'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/lib/hw/audio.usb.default.so'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/lib/hw/fingerprint.default.so'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/lib/hw/fingerprint.default.so'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/lib/hw/gralloc.default.so'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/lib/hw/gralloc.default.so'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/lib/hw/gralloc.msm8953.so'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/lib/hw/gralloc.msm8953.so'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/lib/hw/hwcomposer.msm8953.so'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/lib/hw/hwcomposer.msm8953.so'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/lib/hw/memtrack.msm8953.so'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/lib/hw/memtrack.msm8953.so'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/lib/hw/nfc_nci.default.so'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/lib/hw/nfc_nci.default.so'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/lib/hw/power.default.so'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/lib/hw/power.default.so'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/lib/hw/vibrator.default.so'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/lib/hw/vibrator.default.so'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/lib/libOmxAacEnc.so'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/lib/libOmxAacEnc.so'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/lib/libOmxAmrEnc.so'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/lib/libOmxAmrEnc.so'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/lib/libOmxCore.so'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/lib/libOmxCore.so'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/lib/libOmxEvrcEnc.so'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/lib/libOmxEvrcEnc.so'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/lib/libOmxQcelp13Enc.so'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/lib/libOmxQcelp13Enc.so'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/lib/libOmxVdec.so'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/lib/libOmxVdec.so'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/lib/libOmxVenc.so'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/lib/libOmxVenc.so'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/lib/libbt-vendor.so'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/lib/libbt-vendor.so'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/lib/libc2dcolorconvert.so'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/lib/libc2dcolorconvert.so'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/lib/libdrmutils.so'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/lib/libdrmutils.so'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/lib/libgpu_tonemapper.so'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/lib/libgpu_tonemapper.so'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/lib/libgrallocutils.so'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/lib/libgrallocutils.so'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/lib/libmm-omxcore.so'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/lib/libmm-omxcore.so'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/lib/libqdMetaData.so'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/lib/libqdMetaData.so'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/lib/libqdutils.so'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/lib/libqdutils.so'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/lib/libqservice.so'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/lib/libqservice.so'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/lib/libsdmcore.so'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/lib/libsdmcore.so'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/lib/libsdmutils.so'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/lib/libsdmutils.so'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/lib/libsensorndkbridge.so'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/lib/libsensorndkbridge.so'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/lib/libstagefrighthw.so'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/lib/libstagefrighthw.so'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/lib/libwifi-hal.so'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/lib/libwifi-hal.so'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/lib/mediadrm/libdrmclearkeyplugin.so'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/lib/mediadrm/libdrmclearkeyplugin.so'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/lib/soundfx/libaudiopreprocessing.so'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/lib/soundfx/libaudiopreprocessing.so'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/lib/soundfx/libqcompostprocbundle.so'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/lib/soundfx/libqcompostprocbundle.so'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/lib/soundfx/libqcomvisualizer.so'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/lib/soundfx/libqcomvisualizer.so'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/lib/soundfx/libqcomvoiceprocessing.so'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/lib/soundfx/libqcomvoiceprocessing.so'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/lib64/hw/android.hardware.gatekeeper@1.0-impl.so'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/lib64/hw/android.hardware.gatekeeper@1.0-impl.so'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/lib64/hw/android.hardware.graphics.mapper@2.0-impl.so'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/lib64/hw/android.hardware.graphics.mapper@2.0-impl.so'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/lib64/hw/android.hardware.keymaster@3.0-impl.so'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/lib64/hw/android.hardware.keymaster@3.0-impl.so'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/lib64/hw/android.hardware.nfc@1.0-impl.so'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/lib64/hw/android.hardware.nfc@1.0-impl.so'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/lib64/hw/android.hardware.power@1.0-impl.so'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/lib64/hw/android.hardware.power@1.0-impl.so'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/lib64/hw/android.hardware.thermal@1.0-impl.so'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/lib64/hw/android.hardware.thermal@1.0-impl.so'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/lib64/hw/audio.primary.default.so'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/lib64/hw/audio.primary.default.so'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/lib64/hw/audio.r_submix.default.so'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/lib64/hw/audio.r_submix.default.so'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/lib64/hw/audio.usb.default.so'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/lib64/hw/audio.usb.default.so'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/lib64/hw/fingerprint.default.so'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/lib64/hw/fingerprint.default.so'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/lib64/hw/gralloc.default.so'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/lib64/hw/gralloc.default.so'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/lib64/hw/gralloc.msm8953.so'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/lib64/hw/gralloc.msm8953.so'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/lib64/hw/hwcomposer.msm8953.so'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/lib64/hw/hwcomposer.msm8953.so'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/lib64/hw/memtrack.msm8953.so'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/lib64/hw/memtrack.msm8953.so'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/lib64/hw/nfc_nci.default.so'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/lib64/hw/nfc_nci.default.so'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/lib64/hw/power.default.so'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/lib64/hw/power.default.so'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/lib64/hw/vibrator.default.so'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/lib64/hw/vibrator.default.so'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/lib64/libOmxAacEnc.so'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/lib64/libOmxAacEnc.so'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/lib64/libOmxAmrEnc.so'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/lib64/libOmxAmrEnc.so'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/lib64/libOmxCore.so'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/lib64/libOmxCore.so'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/lib64/libOmxEvrcEnc.so'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/lib64/libOmxEvrcEnc.so'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/lib64/libOmxQcelp13Enc.so'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/lib64/libOmxQcelp13Enc.so'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/lib64/libOmxVdec.so'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/lib64/libOmxVdec.so'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/lib64/libOmxVenc.so'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/lib64/libOmxVenc.so'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/lib64/libbt-vendor.so'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/lib64/libbt-vendor.so'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/lib64/libc2dcolorconvert.so'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/lib64/libc2dcolorconvert.so'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/lib64/libdrmutils.so'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/lib64/libdrmutils.so'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/lib64/libgpu_tonemapper.so'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/lib64/libgpu_tonemapper.so'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/lib64/libgrallocutils.so'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/lib64/libgrallocutils.so'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/lib64/libkeystore-engine-wifi-hidl.so'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/lib64/libkeystore-engine-wifi-hidl.so'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/lib64/libkeystore-wifi-hidl.so'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/lib64/libkeystore-wifi-hidl.so'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/lib64/libmm-omxcore.so'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/lib64/libmm-omxcore.so'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/lib64/libqdMetaData.so'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/lib64/libqdMetaData.so'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/lib64/libqdutils.so'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/lib64/libqdutils.so'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/lib64/libqservice.so'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/lib64/libqservice.so'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/lib64/libsdmcore.so'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/lib64/libsdmcore.so'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/lib64/libsdmutils.so'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/lib64/libsdmutils.so'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/lib64/libsensorndkbridge.so'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/lib64/libsensorndkbridge.so'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/lib64/libstagefrighthw.so'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/lib64/libstagefrighthw.so'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/lib64/mediadrm/libdrmclearkeyplugin.so'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/lib64/mediadrm/libdrmclearkeyplugin.so'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/lib64/soundfx/libaudiopreprocessing.so'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/lib64/soundfx/libaudiopreprocessing.so'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/lib64/soundfx/libqcompostprocbundle.so'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/lib64/soundfx/libqcompostprocbundle.so'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/lib64/soundfx/libqcomvisualizer.so'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/lib64/soundfx/libqcomvisualizer.so'
+build/make/core/Makefile:61: warning: overriding commands for target `out/target/product/c7ltechn/system/vendor/lib64/soundfx/libqcomvoiceprocessing.so'
+build/make/core/base_rules.mk:525: warning: ignoring old commands for target `out/target/product/c7ltechn/system/vendor/lib64/soundfx/libqcomvoiceprocessing.so'
+out/build-lineage_c7ltechn-package.ninja is missing, regenerating...
+[ 99% 479/481] initializing packaging system ...
+[ 99% 480/481] including distdir.mk ...
+[100% 481/481] writing packaging rules ...
+Starting ninja...
+[  0% 482/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/bin/appcompat.sh.meta_module
+[  0% 483/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/EXECUTABLES/veridex-appcompat_intermediates/appcompat.sh.meta_module
+[  0% 484/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/HEADER_LIBRARIES/art_libartbase_headers_intermediates/art_libartbase_headers.a.meta_module
+[  0% 485/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/HEADER_LIBRARIES/bionic_libc_platform_headers_intermediates/bionic_libc_platform_headers.a.meta_module
+[  0% 486/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/veridex-appcompat.meta_lic
+[  0% 487/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/art_libartbase_headers.meta_lic
+[  0% 488/123798] Notice file: art/NOTICE -- out/host/linux-x86/obj/NOTICE_FILES/src/bin/appcompat.sh.txt
+[  0% 489/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/STATIC_LIBRARIES/libclang_rt.builtins-aarch64-android_intermediates/libclang_rt.builtins-aarch64-android.a.meta_module
+[  0% 490/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/bionic_libc_platform_headers.meta_lic
+[  0% 491/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/STATIC_LIBRARIES/libc++abi_intermediates/libc++abi.a.meta_module
+[  0% 492/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/STATIC_LIBRARIES/libc++abi_intermediates/libc++abi.a.meta_module
+[  0% 493/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/STATIC_LIBRARIES/libc++_static_intermediates/libc++_static.a.meta_module
+[  0% 494/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libclang_rt.builtins-aarch64-android.meta_lic
+[  0% 495/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/STATIC_LIBRARIES/libc++_static_intermediates/libc++_static.a.meta_module
+[  0% 496/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/STATIC_LIBRARIES/libc++demangle_intermediates/libc++demangle.a.meta_module
+[  0% 497/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/HEADER_LIBRARIES/libgtest_prod_headers_intermediates/libgtest_prod_headers.a.meta_module
+[  0% 498/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/HEADER_LIBRARIES/libgtest_prod_headers_intermediates/libgtest_prod_headers.a.meta_module
+[  0% 499/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libc++abi.meta_lic
+[  0% 500/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libc++demangle.meta_lic
+[  0% 501/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libgtest_prod_headers.meta_lic
+[  0% 502/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/SHARED_LIBRARIES/libziparchive_intermediates/libziparchive.so.meta_module
+[  0% 503/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/lib64/libziparchive.so.meta_module
+[  0% 504/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/STATIC_LIBRARIES/libziparchive_intermediates/libziparchive.a.meta_module
+[  0% 505/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libziparchive_intermediates/libziparchive.so.meta_module
+[  0% 506/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/STATIC_LIBRARIES/libziparchive_intermediates/libziparchive.a.meta_module
+[  0% 507/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/system/lib64/libziparchive.so.meta_module
+[  0% 508/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/lib64/libartbase.so.meta_module
+[  0% 509/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/SHARED_LIBRARIES/libartbase_intermediates/libartbase.so.meta_module
+[  0% 510/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/STATIC_LIBRARIES/libartbase_intermediates/libartbase.a.meta_module
+[  0% 511/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libc++_static.meta_lic
+[  0% 512/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/STATIC_LIBRARIES/libartbase_intermediates/libartbase.a.meta_module
+[  0% 513/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/STATIC_LIBRARIES/fmtlib_intermediates/fmtlib.a.meta_module
+[  0% 514/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/STATIC_LIBRARIES/fmtlib_intermediates/fmtlib.a.meta_module
+[  0% 515/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/HEADER_LIBRARIES/libbase_headers_intermediates/libbase_headers.a.meta_module
+[  0% 516/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/HEADER_LIBRARIES/libbase_headers_intermediates/libbase_headers.a.meta_module
+[  0% 517/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libbase_headers.meta_lic
+[  0% 518/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/lib64/libbase.so.meta_module
+[  0% 519/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/SHARED_LIBRARIES/libbase_intermediates/libbase.so.meta_module
+[  0% 520/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libziparchive.meta_lic
+[  0% 521/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/fmtlib.meta_lic
+[  0% 522/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/STATIC_LIBRARIES/libbase_intermediates/libbase.a.meta_module
+[  0% 523/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libbase_intermediates/libbase.so.meta_module
+[  0% 524/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/STATIC_LIBRARIES/libbase_intermediates/libbase.a.meta_module
+[  0% 525/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/system/lib64/libbase.so.meta_module
+[  0% 526/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/HEADER_LIBRARIES/jni_headers_intermediates/jni_headers.a.meta_module
+[  0% 527/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/HEADER_LIBRARIES/jni_headers_intermediates/jni_headers.a.meta_module
+[  0% 528/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/jni_headers.meta_lic
+[  0% 529/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/HEADER_LIBRARIES/libdexfile_external_headers_intermediates/libdexfile_external_headers.a.meta_module
+[  0% 530/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/HEADER_LIBRARIES/libdexfile_external_headers_intermediates/libdexfile_external_headers.a.meta_module
+[  0% 531/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libdexfile_external_headers.meta_lic
+[  0% 532/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/lib64/libdexfile.so.meta_module
+[  0% 533/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/SHARED_LIBRARIES/libdexfile_intermediates/libdexfile.so.meta_module
+[  0% 534/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libartbase.meta_lic
+[  0% 535/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/STATIC_LIBRARIES/libdexfile_intermediates/libdexfile.a.meta_module
+[  0% 536/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libbase.meta_lic
+[  0% 537/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libdexfile_intermediates/libdexfile.so.meta_module
+[  0% 538/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/STATIC_LIBRARIES/libdexfile_intermediates/libdexfile.a.meta_module
+[  0% 539/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/HEADER_LIBRARIES/libcutils_headers_intermediates/libcutils_headers.a.meta_module
+[  0% 540/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/HEADER_LIBRARIES/libcutils_headers_intermediates/libcutils_headers.a.meta_module
+[  0% 541/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/HEADER_LIBRARIES/liblog_headers_intermediates/liblog_headers.a.meta_module
+[  0% 542/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/HEADER_LIBRARIES/liblog_headers_intermediates/liblog_headers.a.meta_module
+[  0% 543/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libcutils_headers.meta_lic
+[  0% 544/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/lib64/liblog.so.meta_module
+[  0% 545/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/liblog_headers.meta_lic
+[  0% 546/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/SHARED_LIBRARIES/liblog_intermediates/liblog.so.meta_module
+[  0% 547/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/STATIC_LIBRARIES/liblog_intermediates/liblog.a.meta_module
+[  0% 548/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/SHARED_LIBRARIES/liblog_intermediates/liblog.so.meta_module
+[  0% 549/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/STATIC_LIBRARIES/liblog_intermediates/liblog.a.meta_module
+[  0% 550/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/system/lib64/liblog.so.meta_module
+[  0% 551/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/lib64/libz-host.so.meta_module
+[  0% 552/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/SHARED_LIBRARIES/libz_intermediates/libz.so.meta_module
+[  0% 553/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/STATIC_LIBRARIES/libz_intermediates/libz.a.meta_module
+[  0% 554/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libz_intermediates/libz.so.meta_module
+[  0% 555/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/STATIC_LIBRARIES/libz_intermediates/libz.a.meta_module
+[  0% 556/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/system/lib64/libz.so.meta_module
+[  0% 557/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libz.meta_lic
+[  0% 558/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/bin/veridex.meta_module
+[  0% 559/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libdexfile.meta_lic
+[  0% 560/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/EXECUTABLES/veridex_intermediates/veridex.meta_module
+[  0% 561/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/EXECUTABLES/veridex_intermediates/veridex.meta_module
+[  0% 562/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/liblog.meta_lic
+[  0% 563/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/system/bin/veridex.meta_module
+[  0% 564/123798] Notice file: art/NOTICE -- out/host/linux-x86/obj/NOTICE_FILES/src/lib64/libdexfile.a.txt
+[  0% 565/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj_arm/STATIC_LIBRARIES/libclang_rt.builtins-arm-android_intermediates/libclang_rt.builtins-arm-android.a.meta_module
+[  0% 566/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/lib/libdexfile.so.meta_module
+[  0% 567/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj32/SHARED_LIBRARIES/libdexfile_intermediates/libdexfile.so.meta_module
+[  0% 568/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libclang_rt.builtins-arm-android_32.meta_lic
+[  0% 569/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj32/STATIC_LIBRARIES/libdexfile_intermediates/libdexfile.a.meta_module
+[  0% 570/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libdexfile_intermediates/libdexfile.so.meta_module
+[  0% 571/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj_arm/STATIC_LIBRARIES/libdexfile_intermediates/libdexfile.a.meta_module
+[  0% 572/123798] Notice file: external/libcxx/NOTICE -- out/host/linux-x86/obj/NOTICE_FILES/src/lib64/libc++_static.a.txt
+[  0% 573/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj32/STATIC_LIBRARIES/libc++_static_intermediates/libc++_static.a.meta_module
+[  0% 574/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj_arm/STATIC_LIBRARIES/libc++_static_intermediates/libc++_static.a.meta_module
+[  0% 575/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libc++_static_32.meta_lic
+[  0% 576/123798] Notice file: external/libcxx/NOTICE -- out/host/linux-x86/obj/NOTICE_FILES/src/lib/libc++_static.a.txt
+[  0% 577/123798] Notice file: external/libcxxabi/NOTICE -- out/host/linux-x86/obj/NOTICE_FILES/src/lib64/libc++abi.a.txt
+[  0% 578/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj32/STATIC_LIBRARIES/libc++abi_intermediates/libc++abi.a.meta_module
+[  0% 579/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj_arm/STATIC_LIBRARIES/libc++abi_intermediates/libc++abi.a.meta_module
+[  0% 580/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libc++abi_32.meta_lic
+[  0% 581/123798] Notice file: external/libcxxabi/NOTICE -- out/host/linux-x86/obj/NOTICE_FILES/src/lib/libc++abi.a.txt
+[  0% 582/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libdexfile_32.meta_lic
+[  0% 583/123798] Notice file: art/NOTICE -- out/host/linux-x86/obj/NOTICE_FILES/src/lib64/libartbase.a.txt
+[  0% 584/123798] Notice file: art/NOTICE -- out/host/linux-x86/obj/NOTICE_FILES/src/lib/libdexfile.a.txt
+[  0% 585/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/lib/libartbase.so.meta_module
+[  0% 586/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj32/SHARED_LIBRARIES/libartbase_intermediates/libartbase.so.meta_module
+[  0% 587/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj32/STATIC_LIBRARIES/libartbase_intermediates/libartbase.a.meta_module
+[  0% 588/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj_arm/STATIC_LIBRARIES/libartbase_intermediates/libartbase.a.meta_module
+[  0% 589/123798] Notice file: system/libbase/NOTICE -- out/host/linux-x86/obj/NOTICE_FILES/src/lib64/libbase.a.txt
+[  0% 590/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/lib/libbase.so.meta_module
+[  0% 591/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj32/SHARED_LIBRARIES/libbase_intermediates/libbase.so.meta_module
+[  0% 592/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj32/STATIC_LIBRARIES/libbase_intermediates/libbase.a.meta_module
+[  0% 593/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libbase_intermediates/libbase.so.meta_module
+[  0% 594/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj_arm/STATIC_LIBRARIES/libbase_intermediates/libbase.a.meta_module
+[  0% 595/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/system/lib/libbase.so.meta_module
+[  0% 596/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/veridex.meta_lic
+[  0% 597/123798] Notice file: art/NOTICE -- out/host/linux-x86/obj/NOTICE_FILES/src/bin/veridex.txt
+[  0% 598/123798] Notice file: external/fmtlib/NOTICE -- out/host/linux-x86/obj/NOTICE_FILES/src/lib64/fmtlib.a.txt
+[  0% 599/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj32/STATIC_LIBRARIES/fmtlib_intermediates/fmtlib.a.meta_module
+[  0% 600/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj_arm/STATIC_LIBRARIES/fmtlib_intermediates/fmtlib.a.meta_module
+[  0% 601/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libartbase_32.meta_lic
+[  0% 602/123798] Notice file: art/NOTICE -- out/host/linux-x86/obj/NOTICE_FILES/src/lib/libartbase.a.txt
+[  0% 603/123798] Notice file: system/logging/liblog/NOTICE -- out/host/linux-x86/obj/NOTICE_FILES/src/lib64/liblog.a.txt
+[  0% 604/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/lib/liblog.so.meta_module
+[  0% 605/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj32/SHARED_LIBRARIES/liblog_intermediates/liblog.so.meta_module
+[  0% 606/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj32/STATIC_LIBRARIES/liblog_intermediates/liblog.a.meta_module
+[  0% 607/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libbase_32.meta_lic
+[  0% 608/123798] Notice file: system/libbase/NOTICE -- out/host/linux-x86/obj/NOTICE_FILES/src/lib/libbase.a.txt
+[  0% 609/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/liblog_intermediates/liblog.so.meta_module
+[  0% 610/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj_arm/STATIC_LIBRARIES/liblog_intermediates/liblog.a.meta_module
+[  0% 611/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/fmtlib_32.meta_lic
+[  0% 612/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/system/lib/liblog.so.meta_module
+[  0% 613/123798] Notice file: external/fmtlib/NOTICE -- out/host/linux-x86/obj/NOTICE_FILES/src/lib/fmtlib.a.txt
+[  0% 614/123798] Notice file: external/zlib/LICENSE -- out/host/linux-x86/obj/NOTICE_FILES/src/lib64/libz.a.txt
+[  0% 615/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj32/SHARED_LIBRARIES/libz_intermediates/libz.so.meta_module
+[  0% 616/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/lib/libz-host.so.meta_module
+[  0% 617/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj32/STATIC_LIBRARIES/libz_intermediates/libz.a.meta_module
+[  0% 618/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libz_intermediates/libz.so.meta_module
+[  0% 619/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj_arm/STATIC_LIBRARIES/libz_intermediates/libz.a.meta_module
+[  0% 620/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/system/lib/libz.so.meta_module
+[  0% 621/123798] Notice file: build/soong/licenses/LICENSE -- out/host/linux-x86/obj/NOTICE_FILES/src/lib64/libziparchive.a.txt
+[  0% 622/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/lib/libziparchive.so.meta_module
+[  0% 623/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj32/SHARED_LIBRARIES/libziparchive_intermediates/libziparchive.so.meta_module
+[  0% 624/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libz_32.meta_lic
+[  0% 625/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj32/STATIC_LIBRARIES/libziparchive_intermediates/libziparchive.a.meta_module
+[  0% 626/123798] Notice file: external/zlib/LICENSE -- out/host/linux-x86/obj/NOTICE_FILES/src/lib/libz.a.txt
+[  0% 627/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libziparchive_intermediates/libziparchive.so.meta_module
+[  0% 628/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj_arm/STATIC_LIBRARIES/libziparchive_intermediates/libziparchive.a.meta_module
+[  0% 629/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/system/lib/libziparchive.so.meta_module
+[  0% 630/123798] Copy: out/target/product/c7ltechn/symbols/system/bin/gdbserver64
+[  0% 631/123798] target Prebuilt: libclang_rt.ubsan_minimal-aarch64-android (out/target/product/c7ltechn/obj/STATIC_LIBRARIES/libclang_rt.ubsan_minimal-aarch64-android_intermediates/libclang_rt.ubsan_minimal-aarch64-android.a)
+[  0% 632/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/liblog_32.meta_lic
+[  0% 633/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libziparchive_32.meta_lic
+[  0% 634/123798] Notice file: system/logging/liblog/NOTICE -- out/host/linux-x86/obj/NOTICE_FILES/src/lib/liblog.a.txt
+[  0% 635/123798] Copy: out/target/product/c7ltechn/symbols/system/lib64/libclang_rt.ubsan_standalone-aarch64-android.so
+[  0% 636/123798] Notice file: build/soong/licenses/LICENSE -- out/host/linux-x86/obj/NOTICE_FILES/src/lib/libziparchive.a.txt
+[  0% 637/123798] target Prebuilt: libunwind (out/target/product/c7ltechn/obj/STATIC_LIBRARIES/libunwind_intermediates/libunwind.a)
+[  0% 638/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/lib64/libc++.so.meta_module
+[  0% 639/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/SHARED_LIBRARIES/libc++_intermediates/libc++.so.meta_module
+[  0% 640/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libc++_intermediates/libc++.so.meta_module
+[  0% 641/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/system/lib64/libc++.so.meta_module
+[  0% 642/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/lib/libc++.so.meta_module
+[  0% 643/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj32/SHARED_LIBRARIES/libc++_intermediates/libc++.so.meta_module
+[  0% 644/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libc++_intermediates/libc++.so.meta_module
+[  0% 645/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/system/lib/libc++.so.meta_module
+[  0% 646/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/HEADER_LIBRARIES/libbacktrace_headers_intermediates/libbacktrace_headers.a.meta_module
+[  0% 647/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/HEADER_LIBRARIES/libbacktrace_headers_intermediates/libbacktrace_headers.a.meta_module
+[  0% 648/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libbacktrace_headers.meta_lic
+[  0% 649/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/HEADER_LIBRARIES/libprocessgroup_headers_intermediates/libprocessgroup_headers.a.meta_module
+[  0% 650/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/HEADER_LIBRARIES/libprocessgroup_headers_intermediates/libprocessgroup_headers.a.meta_module
+[  0% 651/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libc++.meta_lic
+[  0% 652/123798] Notice file: external/libcxx/NOTICE -- out/host/linux-x86/obj/NOTICE_FILES/src/lib64/libc++.so.txt
+[  0% 653/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libprocessgroup_headers.meta_lic
+[  0% 654/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/HEADER_LIBRARIES/libsystem_headers_intermediates/libsystem_headers.a.meta_module
+[  0% 655/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/HEADER_LIBRARIES/libsystem_headers_intermediates/libsystem_headers.a.meta_module
+[  0% 656/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libc++_32.meta_lic
+[  0% 657/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/HEADER_LIBRARIES/libutils_headers_intermediates/libutils_headers.a.meta_module
+[  0% 658/123798] Notice file: external/libcxx/NOTICE -- out/host/linux-x86/obj/NOTICE_FILES/src/lib/libc++.so.txt
+[  0% 659/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libsystem_headers.meta_lic
+[  0% 660/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/HEADER_LIBRARIES/libutils_headers_intermediates/libutils_headers.a.meta_module
+[  0% 661/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/lib64/libutils.so.meta_module
+[  0% 662/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/SHARED_LIBRARIES/libutils_intermediates/libutils.so.meta_module
+[  0% 663/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/STATIC_LIBRARIES/libutils_intermediates/libutils.a.meta_module
+[  0% 664/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libutils_intermediates/libutils.so.meta_module
+[  0% 665/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/STATIC_LIBRARIES/libutils_intermediates/libutils.a.meta_module
+[  0% 666/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/system/lib64/libutils.so.meta_module
+[  0% 667/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/lib/libutils.so.meta_module
+[  0% 668/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj32/SHARED_LIBRARIES/libutils_intermediates/libutils.so.meta_module
+[  0% 669/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj32/STATIC_LIBRARIES/libutils_intermediates/libutils.a.meta_module
+[  0% 670/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libutils_intermediates/libutils.so.meta_module
+[  0% 671/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj_arm/STATIC_LIBRARIES/libutils_intermediates/libutils.a.meta_module
+[  0% 672/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/system/lib/libutils.so.meta_module
+[  0% 673/123798] Export SDK libs out/target/common/obj/JAVA_LIBRARIES/androidx.legacy_legacy-support-v4_intermediates/exported-sdk-libs
+[  0% 674/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/HEADER_LIBRARIES/llvm-headers-no-generated-headers_intermediates/llvm-headers-no-generated-headers.a.meta_module
+[  0% 675/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/HEADER_LIBRARIES/llvm-headers-no-generated-headers_intermediates/llvm-headers-no-generated-headers.a.meta_module
+[  0% 676/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/HEADER_LIBRARIES/llvm-headers_intermediates/llvm-headers.a.meta_module
+[  0% 677/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/HEADER_LIBRARIES/llvm-headers_intermediates/llvm-headers.a.meta_module
+[  0% 678/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libutils_headers.meta_lic
+[  0% 679/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/llvm-headers-no-generated-headers.meta_lic
+[  0% 680/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/STATIC_LIBRARIES/libLLVMBitReader_intermediates/libLLVMBitReader.a.meta_module
+[  0% 681/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/llvm-headers.meta_lic
+[  0% 682/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/STATIC_LIBRARIES/libLLVMBitReader_intermediates/libLLVMBitReader.a.meta_module
+[  0% 683/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libLLVMBitReader.meta_lic
+[  0% 684/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/STATIC_LIBRARIES/libLLVMBitReader_2_7_intermediates/libLLVMBitReader_2_7.a.meta_module
+[  0% 685/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/STATIC_LIBRARIES/libLLVMBitReader_2_7_intermediates/libLLVMBitReader_2_7.a.meta_module
+[  0% 686/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libutils.meta_lic
+[  0% 687/123798] Notice file: system/core/libutils/NOTICE -- out/host/linux-x86/obj/NOTICE_FILES/src/lib64/libutils.a.txt
+[  0% 688/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libutils_32.meta_lic
+[  0% 689/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/STATIC_LIBRARIES/libLLVMBitReader_3_0_intermediates/libLLVMBitReader_3_0.a.meta_module
+[  0% 690/123798] Notice file: system/core/libutils/NOTICE -- out/host/linux-x86/obj/NOTICE_FILES/src/lib/libutils.a.txt
+[  0% 691/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/STATIC_LIBRARIES/libLLVMBitReader_3_0_intermediates/libLLVMBitReader_3_0.a.meta_module
+[  0% 692/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/HEADER_LIBRARIES/clang-headers_intermediates/clang-headers.a.meta_module
+[  0% 693/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/HEADER_LIBRARIES/clang-headers_intermediates/clang-headers.a.meta_module
+[  0% 694/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/clang-headers.meta_lic
+[  0% 695/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/STATIC_LIBRARIES/libLLVMBitWriter_3_2_intermediates/libLLVMBitWriter_3_2.a.meta_module
+[  0% 696/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/STATIC_LIBRARIES/libLLVMBitWriter_3_2_intermediates/libLLVMBitWriter_3_2.a.meta_module
+[  0% 697/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libLLVMBitReader_2_7.meta_lic
+[  0% 698/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/STATIC_LIBRARIES/libLLVMCore_intermediates/libLLVMCore.a.meta_module
+[  0% 699/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/STATIC_LIBRARIES/libLLVMCore_intermediates/libLLVMCore.a.meta_module
+[  0% 700/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libLLVMBitReader_3_0.meta_lic
+[  0% 701/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/STATIC_LIBRARIES/libLLVMSupport_intermediates/libLLVMSupport.a.meta_module
+[  0% 702/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/STATIC_LIBRARIES/libLLVMSupport_intermediates/libLLVMSupport.a.meta_module
+[  0% 703/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libLLVMBitWriter_3_2.meta_lic
+[  0% 704/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/HEADER_LIBRARIES/libbcinfo-headers_intermediates/libbcinfo-headers.a.meta_module
+[  0% 705/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/HEADER_LIBRARIES/libbcinfo-headers_intermediates/libbcinfo-headers.a.meta_module
+[  0% 706/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libLLVMCore.meta_lic
+[  0% 707/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libbcinfo-headers.meta_lic
+[  0% 708/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/STATIC_LIBRARIES/libLLVMWrap_intermediates/libLLVMWrap.a.meta_module
+[  0% 709/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/STATIC_LIBRARIES/libLLVMWrap_intermediates/libLLVMWrap.a.meta_module
+[  0% 710/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libLLVMSupport.meta_lic
+[  0% 711/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/STATIC_LIBRARIES/libStripUnkAttr_intermediates/libStripUnkAttr.a.meta_module
+[  0% 712/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/STATIC_LIBRARIES/libStripUnkAttr_intermediates/libStripUnkAttr.a.meta_module
+[  0% 713/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/lib64/libcutils_sockets.so.meta_module
+[  0% 714/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/SHARED_LIBRARIES/libcutils_sockets_intermediates/libcutils_sockets.so.meta_module
+[  0% 715/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/STATIC_LIBRARIES/libcutils_sockets_intermediates/libcutils_sockets.a.meta_module
+[  0% 716/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libcutils_sockets_intermediates/libcutils_sockets.so.meta_module
+[  0% 717/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/STATIC_LIBRARIES/libcutils_sockets_intermediates/libcutils_sockets.a.meta_module
+[  0% 718/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/system/lib64/libcutils_sockets.so.meta_module
+[  0% 719/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libLLVMWrap.meta_lic
+[  0% 720/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/lib64/libcutils.so.meta_module
+[  0% 721/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/SHARED_LIBRARIES/libcutils_intermediates/libcutils.so.meta_module
+[  0% 722/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/STATIC_LIBRARIES/libcutils_intermediates/libcutils.a.meta_module
+[  0% 723/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libStripUnkAttr.meta_lic
+[  0% 724/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libcutils_intermediates/libcutils.so.meta_module
+[  0% 725/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/STATIC_LIBRARIES/libcutils_intermediates/libcutils.a.meta_module
+[  0% 726/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/system/lib64/libcutils.so.meta_module
+[  0% 727/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/lib64/libbcinfo.so.meta_module
+[  0% 728/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/SHARED_LIBRARIES/libbcinfo_intermediates/libbcinfo.so.meta_module
+[  0% 729/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libbcinfo_intermediates/libbcinfo.so.meta_module
+[  0% 730/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/system/lib64/libbcinfo.so.meta_module
+[  0% 731/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/lib/libcutils.so.meta_module
+[  0% 732/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj32/SHARED_LIBRARIES/libcutils_intermediates/libcutils.so.meta_module
+[  0% 733/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj32/STATIC_LIBRARIES/libcutils_intermediates/libcutils.a.meta_module
+[  0% 734/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libcutils_intermediates/libcutils.so.meta_module
+[  0% 735/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj_arm/STATIC_LIBRARIES/libcutils_intermediates/libcutils.a.meta_module
+[  0% 736/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/system/lib/libcutils.so.meta_module
+[  0% 737/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/lib/libcutils_sockets.so.meta_module
+[  0% 738/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj32/SHARED_LIBRARIES/libcutils_sockets_intermediates/libcutils_sockets.so.meta_module
+[  0% 739/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libcutils_sockets.meta_lic
+[  0% 740/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj32/STATIC_LIBRARIES/libcutils_sockets_intermediates/libcutils_sockets.a.meta_module
+[  0% 741/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libcutils_sockets_intermediates/libcutils_sockets.so.meta_module
+[  0% 742/123798] Notice file: system/core/libcutils/NOTICE -- out/host/linux-x86/obj/NOTICE_FILES/src/lib64/libcutils_sockets.a.txt
+[  0% 743/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj_arm/STATIC_LIBRARIES/libcutils_sockets_intermediates/libcutils_sockets.a.meta_module
+[  0% 744/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/system/lib/libcutils_sockets.so.meta_module
+[  0% 745/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libcutils.meta_lic
+[  0% 746/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libcutils_32.meta_lic
+[  0% 747/123798] Notice file: system/core/libcutils/NOTICE -- out/host/linux-x86/obj/NOTICE_FILES/src/lib64/libcutils.a.txt
+[  0% 748/123798] Notice file: system/core/libcutils/NOTICE -- out/host/linux-x86/obj/NOTICE_FILES/src/lib/libcutils.a.txt
+[  0% 749/123798] Notice file: frameworks/compile/libbcc/NOTICE -- out/host/linux-x86/obj/NOTICE_FILES/src/lib64/libLLVMWrap.a.txt
+[  0% 750/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj32/STATIC_LIBRARIES/libLLVMWrap_intermediates/libLLVMWrap.a.meta_module
+[  0% 751/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj_arm/STATIC_LIBRARIES/libLLVMWrap_intermediates/libLLVMWrap.a.meta_module
+[  0% 752/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libcutils_sockets_32.meta_lic
+[  0% 753/123798] Notice file: system/core/libcutils/NOTICE -- out/host/linux-x86/obj/NOTICE_FILES/src/lib/libcutils_sockets.a.txt
+[  0% 754/123798] Notice file: frameworks/compile/libbcc/NOTICE -- out/host/linux-x86/obj/NOTICE_FILES/src/lib64/libLLVMBitReader_2_7.a.txt
+[  0% 755/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj32/STATIC_LIBRARIES/libLLVMBitReader_2_7_intermediates/libLLVMBitReader_2_7.a.meta_module
+[  0% 756/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj_arm/STATIC_LIBRARIES/libLLVMBitReader_2_7_intermediates/libLLVMBitReader_2_7.a.meta_module
+[  0% 757/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libLLVMWrap_32.meta_lic
+[  0% 758/123798] Notice file: frameworks/compile/libbcc/NOTICE -- out/host/linux-x86/obj/NOTICE_FILES/src/lib/libLLVMWrap.a.txt
+[  0% 759/123798] Notice file: frameworks/compile/libbcc/NOTICE -- out/host/linux-x86/obj/NOTICE_FILES/src/lib64/libLLVMBitReader_3_0.a.txt
+[  0% 760/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj32/STATIC_LIBRARIES/libLLVMBitReader_3_0_intermediates/libLLVMBitReader_3_0.a.meta_module
+[  0% 761/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj_arm/STATIC_LIBRARIES/libLLVMBitReader_3_0_intermediates/libLLVMBitReader_3_0.a.meta_module
+[  0% 762/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libLLVMBitReader_2_7_32.meta_lic
+[  0% 763/123798] Notice file: frameworks/compile/libbcc/NOTICE -- out/host/linux-x86/obj/NOTICE_FILES/src/lib/libLLVMBitReader_2_7.a.txt
+[  0% 764/123798] Notice file: frameworks/compile/slang/NOTICE -- out/host/linux-x86/obj/NOTICE_FILES/src/lib64/libLLVMBitWriter_3_2.a.txt
+[  0% 765/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj32/STATIC_LIBRARIES/libLLVMBitWriter_3_2_intermediates/libLLVMBitWriter_3_2.a.meta_module
+[  0% 766/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj_arm/STATIC_LIBRARIES/libLLVMBitWriter_3_2_intermediates/libLLVMBitWriter_3_2.a.meta_module
+[  0% 767/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libLLVMBitReader_3_0_32.meta_lic
+[  0% 768/123798] Notice file: frameworks/compile/libbcc/NOTICE -- out/host/linux-x86/obj/NOTICE_FILES/src/lib/libLLVMBitReader_3_0.a.txt
+[  0% 769/123798] Notice file: frameworks/compile/slang/NOTICE -- out/host/linux-x86/obj/NOTICE_FILES/src/lib64/libStripUnkAttr.a.txt
+[  0% 770/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj32/STATIC_LIBRARIES/libStripUnkAttr_intermediates/libStripUnkAttr.a.meta_module
+[  0% 771/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj_arm/STATIC_LIBRARIES/libStripUnkAttr_intermediates/libStripUnkAttr.a.meta_module
+[  0% 772/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libLLVMBitWriter_3_2_32.meta_lic
+[  0% 773/123798] Notice file: frameworks/compile/slang/NOTICE -- out/host/linux-x86/obj/NOTICE_FILES/src/lib/libLLVMBitWriter_3_2.a.txt
+[  0% 774/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/STATIC_LIBRARIES/llvm-aarch64-headers_intermediates/llvm-aarch64-headers.a.meta_module
+[  0% 775/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libbcinfo.meta_lic
+[  0% 776/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/STATIC_LIBRARIES/llvm-aarch64-headers_intermediates/llvm-aarch64-headers.a.meta_module
+[  0% 777/123798] Notice file: frameworks/compile/libbcc/NOTICE -- out/host/linux-x86/obj/NOTICE_FILES/src/lib64/libbcinfo.so.txt
+[  0% 778/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/STATIC_LIBRARIES/libLLVMAArch64AsmParser_intermediates/libLLVMAArch64AsmParser.a.meta_module
+[  0% 779/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/STATIC_LIBRARIES/libLLVMAArch64AsmParser_intermediates/libLLVMAArch64AsmParser.a.meta_module
+[  0% 780/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/STATIC_LIBRARIES/libLLVMAArch64AsmPrinter_intermediates/libLLVMAArch64AsmPrinter.a.meta_module
+[  0% 781/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/STATIC_LIBRARIES/libLLVMAArch64AsmPrinter_intermediates/libLLVMAArch64AsmPrinter.a.meta_module
+[  0% 782/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/STATIC_LIBRARIES/libLLVMAArch64CodeGen_intermediates/libLLVMAArch64CodeGen.a.meta_module
+[  0% 783/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/STATIC_LIBRARIES/libLLVMAArch64CodeGen_intermediates/libLLVMAArch64CodeGen.a.meta_module
+[  0% 784/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/STATIC_LIBRARIES/libLLVMAArch64Desc_intermediates/libLLVMAArch64Desc.a.meta_module
+[  0% 785/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libStripUnkAttr_32.meta_lic
+[  0% 786/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/STATIC_LIBRARIES/libLLVMAArch64Desc_intermediates/libLLVMAArch64Desc.a.meta_module
+[  0% 787/123798] Notice file: frameworks/compile/slang/NOTICE -- out/host/linux-x86/obj/NOTICE_FILES/src/lib/libStripUnkAttr.a.txt
+[  0% 788/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/llvm-aarch64-headers.meta_lic
+[  0% 789/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/STATIC_LIBRARIES/libLLVMAArch64Disassembler_intermediates/libLLVMAArch64Disassembler.a.meta_module
+[  0% 790/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/STATIC_LIBRARIES/libLLVMAArch64Disassembler_intermediates/libLLVMAArch64Disassembler.a.meta_module
+[  0% 791/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libLLVMAArch64AsmParser.meta_lic
+[  0% 792/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libLLVMAArch64AsmPrinter.meta_lic
+[  0% 793/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libLLVMAArch64CodeGen.meta_lic
+[  0% 794/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/STATIC_LIBRARIES/libLLVMAArch64Info_intermediates/libLLVMAArch64Info.a.meta_module
+[  0% 795/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/STATIC_LIBRARIES/libLLVMAArch64Info_intermediates/libLLVMAArch64Info.a.meta_module
+[  0% 796/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libLLVMAArch64Desc.meta_lic
+[  0% 797/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libLLVMAArch64Disassembler.meta_lic
+[  0% 798/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libLLVMAArch64Info.meta_lic
+[  0% 799/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/STATIC_LIBRARIES/libLLVMAArch64Utils_intermediates/libLLVMAArch64Utils.a.meta_module
+[  0% 800/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/STATIC_LIBRARIES/libLLVMAArch64Utils_intermediates/libLLVMAArch64Utils.a.meta_module
+[  0% 801/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/STATIC_LIBRARIES/llvm-arm-headers_intermediates/llvm-arm-headers.a.meta_module
+[  0% 802/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/STATIC_LIBRARIES/llvm-arm-headers_intermediates/llvm-arm-headers.a.meta_module
+[  0% 803/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/STATIC_LIBRARIES/libLLVMARMAsmParser_intermediates/libLLVMARMAsmParser.a.meta_module
+[  0% 804/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/STATIC_LIBRARIES/libLLVMARMAsmParser_intermediates/libLLVMARMAsmParser.a.meta_module
+[  0% 805/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/STATIC_LIBRARIES/libLLVMARMAsmPrinter_intermediates/libLLVMARMAsmPrinter.a.meta_module
+[  0% 806/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/STATIC_LIBRARIES/libLLVMARMAsmPrinter_intermediates/libLLVMARMAsmPrinter.a.meta_module
+[  0% 807/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/STATIC_LIBRARIES/libLLVMARMCodeGen_intermediates/libLLVMARMCodeGen.a.meta_module
+[  0% 808/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/STATIC_LIBRARIES/libLLVMARMCodeGen_intermediates/libLLVMARMCodeGen.a.meta_module
+[  0% 809/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/STATIC_LIBRARIES/libLLVMARMDesc_intermediates/libLLVMARMDesc.a.meta_module
+[  0% 810/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/STATIC_LIBRARIES/libLLVMARMDesc_intermediates/libLLVMARMDesc.a.meta_module
+[  0% 811/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/STATIC_LIBRARIES/libLLVMARMDisassembler_intermediates/libLLVMARMDisassembler.a.meta_module
+[  0% 812/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/llvm-arm-headers.meta_lic
+[  0% 813/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/STATIC_LIBRARIES/libLLVMARMDisassembler_intermediates/libLLVMARMDisassembler.a.meta_module
+[  0% 814/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libLLVMAArch64Utils.meta_lic
+[  0% 815/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libLLVMARMAsmParser.meta_lic
+[  0% 816/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libLLVMARMAsmPrinter.meta_lic
+[  0% 817/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libLLVMARMCodeGen.meta_lic
+[  0% 818/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/STATIC_LIBRARIES/libLLVMARMInfo_intermediates/libLLVMARMInfo.a.meta_module
+[  0% 819/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/STATIC_LIBRARIES/libLLVMARMInfo_intermediates/libLLVMARMInfo.a.meta_module
+[  0% 820/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libLLVMARMDesc.meta_lic
+[  0% 821/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libLLVMARMDisassembler.meta_lic
+[  0% 822/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/STATIC_LIBRARIES/libLLVMAnalysis_intermediates/libLLVMAnalysis.a.meta_module
+[  0% 823/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/STATIC_LIBRARIES/libLLVMAnalysis_intermediates/libLLVMAnalysis.a.meta_module
+[  0% 824/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/STATIC_LIBRARIES/libLLVMAsmParser_intermediates/libLLVMAsmParser.a.meta_module
+[  0% 825/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/STATIC_LIBRARIES/libLLVMAsmParser_intermediates/libLLVMAsmParser.a.meta_module
+[  0% 826/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libLLVMARMInfo.meta_lic
+[  0% 827/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/STATIC_LIBRARIES/libLLVMAsmPrinter_intermediates/libLLVMAsmPrinter.a.meta_module
+[  0% 828/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/STATIC_LIBRARIES/libLLVMAsmPrinter_intermediates/libLLVMAsmPrinter.a.meta_module
+[  0% 829/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libLLVMAnalysis.meta_lic
+[  0% 830/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libLLVMAsmParser.meta_lic
+[  0% 831/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/STATIC_LIBRARIES/libLLVMBitWriter_intermediates/libLLVMBitWriter.a.meta_module
+[  0% 832/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/STATIC_LIBRARIES/libLLVMBitWriter_intermediates/libLLVMBitWriter.a.meta_module
+[  0% 833/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/STATIC_LIBRARIES/libLLVMCodeGen_intermediates/libLLVMCodeGen.a.meta_module
+[  0% 834/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/STATIC_LIBRARIES/libLLVMCodeGen_intermediates/libLLVMCodeGen.a.meta_module
+[  0% 835/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libLLVMAsmPrinter.meta_lic
+[  0% 836/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/STATIC_LIBRARIES/libLLVMDebugInfoCodeView_intermediates/libLLVMDebugInfoCodeView.a.meta_module
+[  0% 837/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/STATIC_LIBRARIES/libLLVMDebugInfoCodeView_intermediates/libLLVMDebugInfoCodeView.a.meta_module
+[  0% 838/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libLLVMBitWriter.meta_lic
+[  0% 839/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/STATIC_LIBRARIES/libLLVMDebugInfoDWARF_intermediates/libLLVMDebugInfoDWARF.a.meta_module
+[  0% 840/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libLLVMCodeGen.meta_lic
+[  0% 841/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/STATIC_LIBRARIES/libLLVMDebugInfoDWARF_intermediates/libLLVMDebugInfoDWARF.a.meta_module
+[  0% 842/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/STATIC_LIBRARIES/libLLVMDebugInfoPDB_intermediates/libLLVMDebugInfoPDB.a.meta_module
+[  0% 843/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/STATIC_LIBRARIES/libLLVMDebugInfoPDB_intermediates/libLLVMDebugInfoPDB.a.meta_module
+[  0% 844/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libLLVMDebugInfoCodeView.meta_lic
+[  0% 845/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/STATIC_LIBRARIES/libLLVMExecutionEngine_intermediates/libLLVMExecutionEngine.a.meta_module
+[  0% 846/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/STATIC_LIBRARIES/libLLVMExecutionEngine_intermediates/libLLVMExecutionEngine.a.meta_module
+[  0% 847/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libLLVMDebugInfoDWARF.meta_lic
+[  0% 848/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/STATIC_LIBRARIES/libLLVMGlobalISel_intermediates/libLLVMGlobalISel.a.meta_module
+[  0% 849/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libLLVMDebugInfoPDB.meta_lic
+[  0% 850/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/STATIC_LIBRARIES/libLLVMGlobalISel_intermediates/libLLVMGlobalISel.a.meta_module
+[  0% 851/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/STATIC_LIBRARIES/libLLVMIRReader_intermediates/libLLVMIRReader.a.meta_module
+[  0% 852/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/STATIC_LIBRARIES/libLLVMIRReader_intermediates/libLLVMIRReader.a.meta_module
+[  0% 853/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libLLVMExecutionEngine.meta_lic
+[  0% 854/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/STATIC_LIBRARIES/libLLVMInstCombine_intermediates/libLLVMInstCombine.a.meta_module
+[  0% 855/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/STATIC_LIBRARIES/libLLVMInstCombine_intermediates/libLLVMInstCombine.a.meta_module
+[  0% 856/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libLLVMGlobalISel.meta_lic
+[  0% 857/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libLLVMIRReader.meta_lic
+[  0% 858/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/STATIC_LIBRARIES/libLLVMInstrumentation_intermediates/libLLVMInstrumentation.a.meta_module
+[  0% 859/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/STATIC_LIBRARIES/libLLVMInstrumentation_intermediates/libLLVMInstrumentation.a.meta_module
+[  0% 860/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/STATIC_LIBRARIES/libLLVMLTO_intermediates/libLLVMLTO.a.meta_module
+[  0% 861/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libLLVMInstCombine.meta_lic
+[  0% 862/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/STATIC_LIBRARIES/libLLVMLTO_intermediates/libLLVMLTO.a.meta_module
+[  0% 863/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/STATIC_LIBRARIES/libLLVMLibDriver_intermediates/libLLVMLibDriver.a.meta_module
+[  0% 864/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/STATIC_LIBRARIES/libLLVMLibDriver_intermediates/libLLVMLibDriver.a.meta_module
+[  0% 865/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libLLVMInstrumentation.meta_lic
+[  0% 866/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/STATIC_LIBRARIES/libLLVMLinker_intermediates/libLLVMLinker.a.meta_module
+[  0% 867/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libLLVMLTO.meta_lic
+[  0% 868/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/STATIC_LIBRARIES/libLLVMMC_intermediates/libLLVMMC.a.meta_module
+[  0% 869/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/STATIC_LIBRARIES/libLLVMLinker_intermediates/libLLVMLinker.a.meta_module
+[  0% 870/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libLLVMLibDriver.meta_lic
+[  0% 871/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/STATIC_LIBRARIES/libLLVMMC_intermediates/libLLVMMC.a.meta_module
+[  0% 872/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/STATIC_LIBRARIES/libLLVMMCDisassembler_intermediates/libLLVMMCDisassembler.a.meta_module
+[  0% 873/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/STATIC_LIBRARIES/libLLVMMCDisassembler_intermediates/libLLVMMCDisassembler.a.meta_module
+[  0% 874/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libLLVMLinker.meta_lic
+[  0% 875/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/STATIC_LIBRARIES/libLLVMMCJIT_intermediates/libLLVMMCJIT.a.meta_module
+[  0% 876/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libLLVMMC.meta_lic
+[  0% 877/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/STATIC_LIBRARIES/libLLVMMCJIT_intermediates/libLLVMMCJIT.a.meta_module
+[  0% 878/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/STATIC_LIBRARIES/libLLVMMCParser_intermediates/libLLVMMCParser.a.meta_module
+[  0% 879/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libLLVMMCDisassembler.meta_lic
+[  0% 880/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/STATIC_LIBRARIES/libLLVMMCParser_intermediates/libLLVMMCParser.a.meta_module
+[  0% 881/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/STATIC_LIBRARIES/libLLVMObject_intermediates/libLLVMObject.a.meta_module
+[  0% 882/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/STATIC_LIBRARIES/libLLVMObject_intermediates/libLLVMObject.a.meta_module
+[  0% 883/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libLLVMMCJIT.meta_lic
+[  0% 884/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libLLVMMCParser.meta_lic
+[  0% 885/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/STATIC_LIBRARIES/libLLVMOption_intermediates/libLLVMOption.a.meta_module
+[  0% 886/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/STATIC_LIBRARIES/libLLVMOption_intermediates/libLLVMOption.a.meta_module
+[  0% 887/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/STATIC_LIBRARIES/libLLVMOrcJIT_intermediates/libLLVMOrcJIT.a.meta_module
+[  0% 888/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libLLVMObject.meta_lic
+[  0% 889/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/STATIC_LIBRARIES/libLLVMOrcJIT_intermediates/libLLVMOrcJIT.a.meta_module
+[  0% 890/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/STATIC_LIBRARIES/libLLVMProfileData_intermediates/libLLVMProfileData.a.meta_module
+[  0% 891/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/STATIC_LIBRARIES/libLLVMProfileData_intermediates/libLLVMProfileData.a.meta_module
+[  0% 892/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libLLVMOption.meta_lic
+[  0% 893/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/STATIC_LIBRARIES/libLLVMProfileDataCoverage_intermediates/libLLVMProfileDataCoverage.a.meta_module
+[  0% 894/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libLLVMOrcJIT.meta_lic
+[  0% 895/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/STATIC_LIBRARIES/libLLVMProfileDataCoverage_intermediates/libLLVMProfileDataCoverage.a.meta_module
+[  0% 896/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/STATIC_LIBRARIES/libLLVMRuntimeDyld_intermediates/libLLVMRuntimeDyld.a.meta_module
+[  0% 897/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libLLVMProfileData.meta_lic
+[  0% 898/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/STATIC_LIBRARIES/libLLVMRuntimeDyld_intermediates/libLLVMRuntimeDyld.a.meta_module
+[  0% 899/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/STATIC_LIBRARIES/libLLVMScalarOpts_intermediates/libLLVMScalarOpts.a.meta_module
+[  0% 900/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/STATIC_LIBRARIES/libLLVMScalarOpts_intermediates/libLLVMScalarOpts.a.meta_module
+[  0% 901/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libLLVMProfileDataCoverage.meta_lic
+[  0% 902/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/STATIC_LIBRARIES/libLLVMSelectionDAG_intermediates/libLLVMSelectionDAG.a.meta_module
+[  0% 903/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libLLVMRuntimeDyld.meta_lic
+[  0% 904/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/STATIC_LIBRARIES/libLLVMSelectionDAG_intermediates/libLLVMSelectionDAG.a.meta_module
+[  0% 905/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/STATIC_LIBRARIES/libLLVMSymbolize_intermediates/libLLVMSymbolize.a.meta_module
+[  0% 906/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libLLVMScalarOpts.meta_lic
+[  0% 907/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/STATIC_LIBRARIES/libLLVMSymbolize_intermediates/libLLVMSymbolize.a.meta_module
+[  0% 908/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/STATIC_LIBRARIES/libLLVMTarget_intermediates/libLLVMTarget.a.meta_module
+[  0% 909/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/STATIC_LIBRARIES/libLLVMTarget_intermediates/libLLVMTarget.a.meta_module
+[  0% 910/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libLLVMSelectionDAG.meta_lic
+[  0% 911/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/STATIC_LIBRARIES/libLLVMTransformObjCARC_intermediates/libLLVMTransformObjCARC.a.meta_module
+[  0% 912/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libLLVMSymbolize.meta_lic
+[  0% 913/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/STATIC_LIBRARIES/libLLVMTransformObjCARC_intermediates/libLLVMTransformObjCARC.a.meta_module
+[  0% 914/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/STATIC_LIBRARIES/libLLVMTransformUtils_intermediates/libLLVMTransformUtils.a.meta_module
+[  0% 915/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libLLVMTarget.meta_lic
+[  0% 916/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/STATIC_LIBRARIES/libLLVMTransformUtils_intermediates/libLLVMTransformUtils.a.meta_module
+[  0% 917/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/STATIC_LIBRARIES/libLLVMVectorize_intermediates/libLLVMVectorize.a.meta_module
+[  0% 918/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/STATIC_LIBRARIES/libLLVMVectorize_intermediates/libLLVMVectorize.a.meta_module
+[  0% 919/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libLLVMTransformObjCARC.meta_lic
+[  0% 920/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libLLVMTransformUtils.meta_lic
+[  0% 921/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libLLVMVectorize.meta_lic
+[  0% 922/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/STATIC_LIBRARIES/libLLVMipo_intermediates/libLLVMipo.a.meta_module
+[  0% 923/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/STATIC_LIBRARIES/libLLVMipo_intermediates/libLLVMipo.a.meta_module
+[  0% 924/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/lib64/libLLVM_android.so.meta_module
+[  0% 925/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/host/linux-x86/obj/SHARED_LIBRARIES/libLLVM_android_intermediates/libLLVM_android.so.meta_module
+[  0% 926/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libLLVM_android_intermediates/libLLVM_android.so.meta_module
+[  0% 927/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/obj/STATIC_LIBRARIES/libLLVM_android_intermediates/libLLVM_android.a.meta_module
+[  0% 928/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/out/target/product/c7ltechn/system/lib64/libLLVM_android.so.meta_module
+[  0% 929/123798] Export SDK libs out/target/common/obj/JAVA_LIBRARIES/android-common_intermediates/exported-sdk-libs
+[  0% 930/123798] Export SDK libs out/target/common/obj/JAVA_LIBRARIES/android-support-v4_intermediates/exported-sdk-libs
+[  0% 931/123798] Export SDK libs out/target/common/obj/JAVA_LIBRARIES/xmp_toolkit_intermediates/exported-sdk-libs
+[  0% 932/123798] Export SDK libs out/target/common/obj/JAVA_LIBRARIES/androidx.annotation_annotation_intermediates/exported-sdk-libs
+[  0% 933/123798] Export SDK libs out/target/common/obj/JAVA_LIBRARIES/androidx.collection_collection_intermediates/exported-sdk-libs
+[  0% 934/123798] Export SDK libs out/target/common/obj/JAVA_LIBRARIES/androidx.legacy_legacy-support-core-ui_intermediates/exported-sdk-libs
+[  0% 935/123798] Export SDK libs out/target/common/obj/JAVA_LIBRARIES/androidx.legacy_legacy-support-v13_intermediates/exported-sdk-libs
+[  0% 936/123798] Export SDK libs out/target/common/obj/JAVA_LIBRARIES/androidx.core_core_intermediates/exported-sdk-libs
+[  0% 937/123798] Export SDK libs out/target/common/obj/JAVA_LIBRARIES/androidx.media_media_intermediates/exported-sdk-libs
+[  0% 938/123798] Export SDK libs out/target/common/obj/JAVA_LIBRARIES/androidx.appcompat_appcompat_intermediates/exported-sdk-libs
+[  0% 939/123798] Export SDK libs out/target/common/obj/JAVA_LIBRARIES/androidx.recyclerview_recyclerview_intermediates/exported-sdk-libs
+[  0% 940/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libLLVMipo.meta_lic
+[  0% 941/123798] target  C: lights.qcom <= device/samsung/c7ltechn/liblight/lights.c
+[  0% 942/123798] target  C: bash <= external/bash/alias.c
+[  0% 943/123798] target  C: bash <= external/bash/array.c
+[  0% 944/123798] target  C: bash <= external/bash/arrayfunc.c
+[  0% 945/123798] target  C: bash <= external/bash/assoc.c
+[  0% 946/123798] target  C: bash <= external/bash/bashhist.c
+[  0% 947/123798] target  C: bash <= external/bash/bracecomp.c
+[  0% 948/123798] build out/target/product/c7ltechn/gen/META/lic_intermediates/libLLVM_android.meta_lic
+[  0% 949/123798] Notice file: external/llvm/NOTICE -- out/host/linux-x86/obj/NOTICE_FILES/src/lib64/libLLVM_android.so.txt
+[  0% 950/123798] target  C: bash <= external/bash/copy_cmd.c
+[  0% 951/123798] target  C: bash <= external/bash/braces.c
+[  0% 952/123798] target  C: bash <= external/bash/dispose_cmd.c
+[  0% 953/123798] target  C: bash <= external/bash/error.c
+[  0% 954/123798] target  C: bash <= external/bash/eval.c
+[  0% 955/123798] target  C: bash <= external/bash/bashline.c
+[  0% 956/123798] target  C: bash <= external/bash/findcmd.c
+[  0% 957/123798] target  C: bash <= external/bash/flags.c
+[  0% 958/123798] target  C: bash <= external/bash/expr.c
+[  0% 959/123798] target  C: bash <= external/bash/general.c
+[  0% 960/123798] target  C: bash <= external/bash/hashcmd.c
+[  0% 961/123798] target  C: bash <= external/bash/input.c
+[  0% 962/123798] target  C: bash <= external/bash/hashlib.c
+[  0% 963/123798] target  C: bash <= external/bash/execute_cmd.c
+[  0% 964/123798] target  C: bash <= external/bash/list.c
+[  0% 965/123798] target  C: bash <= external/bash/mailcheck.c
+[  0% 966/123798] target  C: bash <= external/bash/locale.c
+[  0% 967/123798] target  C: bash <= external/bash/pathexp.c
+[  0% 968/123798] target  C: bash <= external/bash/make_cmd.c
+[  0% 969/123798] target  C: bash <= external/bash/pcomplib.c
+[  0% 970/123798] target  C: bash <= external/bash/pcomplete.c
+[  0% 971/123798] target  C: bash <= external/bash/jobs.c
+[  0% 972/123798] target  C: bash <= external/bash/redir.c
+[  0% 973/123798] target  C: bash <= external/bash/shell.c
+[  0% 974/123798] target  C: bash <= external/bash/siglist.c
+[  0% 975/123798] target  C: bash <= external/bash/print_cmd.c
+[  0% 976/123798] target  C: bash <= external/bash/sig.c
+[  0% 977/123798] target  C: bash <= external/bash/syntax.c
+[  0% 978/123798] target  C: bash <= external/bash/stringlib.c
+[  0% 979/123798] target  C: bash <= external/bash/trap.c
+[  0% 980/123798] target  C: bash <= external/bash/test.c
+[  0% 981/123798] target  C: bash <= external/bash/unwind_prot.c
+[  0% 982/123798] target  C: bash <= external/bash/version.c
+[  0% 983/123798] target  C: bash <= external/bash/xmalloc.c
+[  0% 984/123798] target  C: bash <= external/bash/variables.c
+[  0% 985/123798] target  C: libncurses <= external/libncurses/ncurses/tty/hardscroll.c
+[  0% 986/123798] target  C: libncurses <= external/libncurses/ncurses/tty/hashmap.c
+[  0% 987/123798] target  C: libncurses <= external/libncurses/ncurses/tty/lib_mvcur.c
+[  0% 988/123798] target  C: bash <= external/bash/y.tab.c
+[  0% 989/123798] target  C: libncurses <= external/libncurses/ncurses/tty/lib_tstp.c
+[  0% 990/123798] target  C: libncurses <= external/libncurses/ncurses/tty/lib_twait.c
+[  0% 991/123798] target  C: bash <= external/bash/subst.c
+[  0% 992/123798] target  C: libncurses <= external/libncurses/ncurses/tty/lib_vidattr.c
+[  0% 993/123798] target  C: libncurses <= external/libncurses/ncurses/base/key_defined.c
+[  0% 994/123798] target  C: libncurses <= external/libncurses/ncurses/base/define_key.c
+[  0% 995/123798] target  C: libncurses <= external/libncurses/ncurses/base/keybound.c
+[  0% 996/123798] target  C: libncurses <= external/libncurses/ncurses/base/legacy_coding.c
+[  0% 997/123798] target  C: libncurses <= external/libncurses/ncurses/base/keyok.c
+[  0% 998/123798] target  C: libncurses <= external/libncurses/ncurses/base/lib_addstr.c
+[  0% 999/123798] target  C: libncurses <= external/libncurses/ncurses/base/lib_beep.c
+[  0% 1000/123798] target  C: libncurses <= external/libncurses/ncurses/base/lib_addch.c
+[  0% 1001/123798] target  C: libncurses <= external/libncurses/ncurses/base/lib_box.c
+[  0% 1002/123798] target  C: libncurses <= external/libncurses/ncurses/base/lib_bkgd.c
+[  0% 1003/123798] target  C: libncurses <= external/libncurses/ncurses/tty/tty_update.c
+[  0% 1004/123798] target  C: libncurses <= external/libncurses/ncurses/base/lib_chgat.c
+[  0% 1005/123798] target  C: libncurses <= external/libncurses/ncurses/base/lib_clear.c
+[  0% 1006/123798] target  C: libncurses <= external/libncurses/ncurses/base/lib_clearok.c
+[  0% 1007/123798] target  C: libncurses <= external/libncurses/ncurses/base/lib_clrbot.c
+[  0% 1008/123798] target  C: libncurses <= external/libncurses/ncurses/base/lib_clreol.c
+[  0% 1009/123798] target  C: libncurses <= external/libncurses/ncurses/base/lib_colorset.c
+[  0% 1010/123798] target  C: libncurses <= external/libncurses/ncurses/base/lib_delwin.c
+[  0% 1011/123798] target  C: libncurses <= external/libncurses/ncurses/base/lib_delch.c
+[  0% 1012/123798] target  C: libncurses <= external/libncurses/ncurses/base/lib_dft_fgbg.c
+[  0% 1013/123798] target  C: libncurses <= external/libncurses/ncurses/base/lib_color.c
+[  0% 1014/123798] target  C: libncurses <= external/libncurses/ncurses/base/lib_echo.c
+[  0% 1015/123798] target  C: libncurses <= external/libncurses/ncurses/base/lib_endwin.c
+[  0% 1016/123798] target  C: libncurses <= external/libncurses/ncurses/base/lib_flash.c
+[  0% 1017/123798] target  C: libncurses <= external/libncurses/ncurses/base/lib_erase.c
+[  0% 1018/123798] target  C: libncurses <= external/libncurses/ncurses/base/lib_freeall.c
+[  0% 1019/123798] target  C: libncurses <= external/libncurses/ncurses/base/lib_getstr.c
+[  0% 1020/123798] target  C: libncurses <= external/libncurses/ncurses/base/lib_immedok.c
+[  0% 1021/123798] target  C: libncurses <= external/libncurses/ncurses/base/lib_hline.c
+[  0% 1022/123798] target  C: libncurses <= external/libncurses/ncurses/base/lib_getch.c
+[  0% 1023/123798] target  C: libncurses <= external/libncurses/ncurses/base/lib_inchstr.c
+[  0% 1024/123798] target  C: libncurses <= external/libncurses/ncurses/base/lib_initscr.c
+[  0% 1025/123798] target  C: libncurses <= external/libncurses/ncurses/base/lib_insch.c
+[  0% 1026/123798] target  C: libncurses <= external/libncurses/ncurses/base/lib_insdel.c
+[  0% 1027/123798] target  C: libncurses <= external/libncurses/ncurses/base/lib_insnstr.c
+[  0% 1028/123798] target  C: libncurses <= external/libncurses/ncurses/base/lib_isendwin.c
+[  0% 1029/123798] target  C: libncurses <= external/libncurses/ncurses/base/lib_instr.c
+[  0% 1030/123798] target  C: libncurses <= external/libncurses/ncurses/base/lib_move.c
+[  0% 1031/123798] target  C: libncurses <= external/libncurses/ncurses/base/lib_leaveok.c
+[  0% 1032/123798] target  C: libncurses <= external/libncurses/ncurses/base/lib_mvwin.c
+[  0% 1033/123798] target  C: libncurses <= external/libncurses/ncurses/base/lib_newterm.c
+[  0% 1034/123798] target  C: libncurses <= external/libncurses/ncurses/base/lib_mouse.c
+[  0% 1035/123798] target  C: libncurses <= external/libncurses/ncurses/base/lib_newwin.c
+[  0% 1036/123798] target  C: libncurses <= external/libncurses/ncurses/base/lib_nl.c
+[  0% 1037/123798] target  C: libncurses <= external/libncurses/ncurses/base/lib_printw.c
+[  0% 1038/123798] target  C: libncurses <= external/libncurses/ncurses/base/lib_overlay.c
+[  0% 1039/123798] target  C: libncurses <= external/libncurses/ncurses/base/lib_pad.c
+[  0% 1040/123798] target  C: libncurses <= external/libncurses/ncurses/base/lib_redrawln.c
+[  0% 1041/123798] target  C: libncurses <= external/libncurses/ncurses/base/lib_restart.c
+[  0% 1042/123798] target  C: libncurses <= external/libncurses/ncurses/base/lib_refresh.c
+[  0% 1043/123798] target  C: libncurses <= external/libncurses/ncurses/base/lib_scanw.c
+[  0% 1044/123798] target  C: libncurses <= external/libncurses/ncurses/base/lib_scroll.c
+[  0% 1045/123798] target  C: libncurses <= external/libncurses/ncurses/base/lib_scrollok.c
+[  0% 1046/123798] target  C: libncurses <= external/libncurses/ncurses/base/lib_screen.c
+[  0% 1047/123798] target  C: libncurses <= external/libncurses/ncurses/base/lib_scrreg.c
+[  0% 1048/123798] target  C: libncurses <= external/libncurses/ncurses/base/lib_slkatr_set.c
+[  0% 1049/123798] target  C: libncurses <= external/libncurses/ncurses/base/lib_set_term.c
+[  0% 1050/123798] target  C: libncurses <= external/libncurses/ncurses/base/lib_slk.c
+[  0% 1051/123798] target  C: libncurses <= external/libncurses/ncurses/base/lib_slkatron.c
+[  0% 1052/123798] target  C: libncurses <= external/libncurses/ncurses/base/lib_slkatrof.c
+[  0% 1053/123798] target  C: libncurses <= external/libncurses/ncurses/base/lib_slkatrset.c
+[  0% 1054/123798] target  C: libncurses <= external/libncurses/ncurses/base/lib_slkcolor.c
+[  0% 1055/123798] target  C: libncurses <= external/libncurses/ncurses/base/lib_slkattr.c
+[  0% 1056/123798] target  C: libncurses <= external/libncurses/ncurses/base/lib_slkclear.c
+[  0% 1057/123798] target  C: libncurses <= external/libncurses/ncurses/base/lib_slklab.c
+[  0% 1058/123798] target  C: libncurses <= external/libncurses/ncurses/base/lib_slkinit.c
+[  0% 1059/123798] target  C: libncurses <= external/libncurses/ncurses/base/lib_slkrefr.c
+[  0% 1060/123798] target  C: libncurses <= external/libncurses/ncurses/base/lib_slkset.c
+[  0% 1061/123798] target  C: libncurses <= external/libncurses/ncurses/base/lib_slktouch.c
+[  0% 1062/123798] target  C: libncurses <= external/libncurses/ncurses/base/lib_touch.c
+[  0% 1063/123798] target  C: libncurses <= external/libncurses/ncurses/base/lib_vline.c
+[  0% 1064/123798] target  C: libncurses <= external/libncurses/ncurses/base/lib_ungetch.c
+[  0% 1065/123798] target  C: libncurses <= external/libncurses/ncurses/base/lib_wattroff.c
+[  0% 1066/123798] target  C: libncurses <= external/libncurses/ncurses/base/lib_wattron.c
+[  0% 1067/123798] target  C: libncurses <= external/libncurses/ncurses/base/lib_winch.c
+[  0% 1068/123798] target  C: libncurses <= external/libncurses/ncurses/base/lib_window.c
+[  0% 1069/123798] target  C: libncurses <= external/libncurses/ncurses/base/nc_panel.c
+[  0% 1070/123798] target  C: libncurses <= external/libncurses/ncurses/base/new_pair.c
+[  0% 1071/123798] target  C: libncurses <= external/libncurses/ncurses/base/safe_sprintf.c
+[  0% 1072/123798] target  C: libncurses <= external/libncurses/ncurses/base/tries.c
+[  0% 1073/123798] target  C: libncurses <= external/libncurses/ncurses/base/resizeterm.c
+[  0% 1074/123798] target  C: libncurses <= external/libncurses/ncurses/base/use_window.c
+[  0% 1075/123798] target  C: libncurses <= external/libncurses/ncurses/base/version.c
+[  0% 1076/123798] target  C: libncurses <= external/libncurses/ncurses/base/vsscanf.c
+[  0% 1077/123798] target  C: libncurses <= external/libncurses/ncurses/base/wresize.c
+[  0% 1078/123798] target  C: libncurses <= external/libncurses/ncurses/tinfo/add_tries.c
+[  0% 1079/123798] target  C: libncurses <= external/libncurses/ncurses/tinfo/access.c
+[  0% 1080/123798] target  C: libncurses <= external/libncurses/ncurses/tinfo/alloc_entry.c
+[  0% 1081/123798] target  C: libncurses <= external/libncurses/ncurses/tinfo/comp_error.c
+[  0% 1082/123798] target  C: libncurses <= external/libncurses/ncurses/tinfo/comp_expand.c
+[  0% 1083/123798] target  C: libncurses <= external/libncurses/ncurses/tinfo/captoinfo.c
+[  0% 1084/123798] target  C: libncurses <= external/libncurses/ncurses/tinfo/alloc_ttype.c
+[  0% 1085/123798] target  C: libncurses <= external/libncurses/ncurses/tinfo/comp_hash.c
+[  0% 1086/123798] target  C: libncurses <= external/libncurses/ncurses/tinfo/comp_scan.c
+[  0% 1087/123798] target  C: libncurses <= external/libncurses/ncurses/tinfo/comp_parse.c
+[  0% 1088/123798] target  C: libncurses <= external/libncurses/ncurses/tinfo/db_iterator.c
+[  0% 1089/123798] target  C: libncurses <= external/libncurses/ncurses/tinfo/free_ttype.c
+[  0% 1090/123798] target  C: libncurses <= external/libncurses/ncurses/tinfo/entries.c
+[  0% 1091/123798] target  C: libncurses <= external/libncurses/ncurses/tinfo/getenv_num.c
+[  0% 1092/123798] target  C: libncurses <= external/libncurses/ncurses/tinfo/hashed_db.c
+[  0% 1093/123798] target  C: libncurses <= external/libncurses/ncurses/tinfo/home_terminfo.c
+[  0% 1094/123798] target  C: libncurses <= external/libncurses/ncurses/tinfo/init_keytry.c
+[  0% 1095/123798] target  C: libncurses <= external/libncurses/ncurses/tinfo/lib_acs.c
+[  0% 1096/123798] target  C: libncurses <= external/libncurses/ncurses/tinfo/lib_baudrate.c
+[  0% 1097/123798] target  C: libncurses <= external/libncurses/ncurses/tinfo/lib_data.c
+[  0% 1098/123798] target  C: libncurses <= external/libncurses/ncurses/tinfo/lib_cur_term.c
+[  0% 1099/123798] target  C: libncurses <= external/libncurses/ncurses/tinfo/lib_kernel.c
+[  0% 1100/123798] target  C: libncurses <= external/libncurses/ncurses/tinfo/lib_has_cap.c
+[  0% 1101/123798] target  C: libncurses <= external/libncurses/ncurses/tinfo/lib_longname.c
+[  0% 1102/123798] target  C: libncurses <= external/libncurses/ncurses/tinfo/lib_napms.c
+[  0% 1103/123798] target  C: libncurses <= external/libncurses/ncurses/tinfo/lib_print.c
+[  0% 1104/123798] target  C: libncurses <= external/libncurses/ncurses/tinfo/lib_options.c
+[  0% 1105/123798] target  C: libncurses <= external/libncurses/ncurses/tinfo/lib_setup.c
+[  0% 1106/123798] target  C: libncurses <= external/libncurses/ncurses/tinfo/lib_raw.c
+[  0% 1107/123798] target  C: libncurses <= external/libncurses/ncurses/tinfo/lib_termname.c
+[  0% 1108/123798] target  C: libncurses <= external/libncurses/ncurses/tinfo/lib_termcap.c
+[  0% 1109/123798] target  C: libncurses <= external/libncurses/ncurses/tinfo/lib_tgoto.c
+[  0% 1110/123798] target  C: libncurses <= external/libncurses/ncurses/tinfo/lib_ti.c
+[  0% 1111/123798] target  C: libncurses <= external/libncurses/ncurses/tinfo/lib_tputs.c
+[  0% 1112/123798] target  C: libncurses <= external/libncurses/ncurses/tinfo/make_hash.c
+[  0% 1113/123798] target  C: libncurses <= external/libncurses/ncurses/tinfo/lib_ttyflags.c
+[  0% 1114/123798] target  C: libncurses <= external/libncurses/ncurses/tinfo/name_match.c
+[  0% 1115/123798] target  C: libncurses <= external/libncurses/ncurses/tinfo/lib_tparm.c
+[  0% 1116/123798] target  C: libncurses <= external/libncurses/ncurses/tinfo/obsolete.c
+[  0% 1117/123798] target  C: libncurses <= external/libncurses/ncurses/tinfo/read_termcap.c
+[  0% 1118/123798] target  C: libncurses <= external/libncurses/ncurses/tinfo/read_entry.c
+[  0% 1119/123798] target  C: libncurses <= external/libncurses/ncurses/tinfo/strings.c
+[  0% 1120/123798] target  C: libncurses <= external/libncurses/ncurses/tinfo/use_screen.c
+[  0% 1121/123798] target  C: libncurses <= external/libncurses/ncurses/tinfo/parse_entry.c
+[  0% 1122/123798] target  C: libncurses <= external/libncurses/ncurses/tinfo/trim_sgr0.c
+[  0% 1123/123798] target  C: libncurses <= external/libncurses/ncurses/codes.c
+[  0% 1124/123798] target  C: libncurses <= external/libncurses/ncurses/comp_userdefs.c
+[  0% 1125/123798] target  C: libncurses <= external/libncurses/ncurses/comp_captab.c
+[  0% 1126/123798] target  C: libncurses <= external/libncurses/ncurses/tinfo/write_entry.c
+[  0% 1127/123798] target  C: libncurses <= external/libncurses/ncurses/expanded.c
+[  0% 1128/123798] target  C: libncurses <= external/libncurses/ncurses/fallback.c
+[  0% 1129/123798] target  C: libncurses <= external/libncurses/ncurses/names.c
+[  0% 1130/123798] target  C: libncurses <= external/libncurses/ncurses/lib_keyname.c
+[  0% 1131/123798] target  C: libncurses <= external/libncurses/ncurses/unctrl.c
+[  0% 1132/123798] target  C: libncurses <= external/libncurses/ncurses/trace/lib_trace.c
+[  0% 1133/123798] target  C: libncurses <= external/libncurses/ncurses/lib_gen.c
+[  0% 1134/123798] target  C: libncurses <= external/libncurses/ncurses/trace/varargs.c
+[  0% 1135/123798] target  C: libbuiltins <= external/bash/builtins/bashgetopt.c
+[  0% 1136/123798] target  C: libncurses <= external/libncurses/ncurses/trace/visbuf.c
+[  0% 1137/123798] target  C: libbuiltins <= external/bash/builtins/alias.c
+[  0% 1138/123798] target  C: libbuiltins <= external/bash/builtins/break.c
+[  0% 1139/123798] target  C: libbuiltins <= external/bash/builtins/builtin.c
+[  0% 1140/123798] target  C: libbuiltins <= external/bash/builtins/bind.c
+[  0% 1141/123798] target  C: libbuiltins <= external/bash/builtins/builtins.c
+[  0% 1142/123798] target  C: libbuiltins <= external/bash/builtins/caller.c
+[  0% 1143/123798] target  C: libbuiltins <= external/bash/builtins/colon.c
+[  0% 1144/123798] target  C: libbuiltins <= external/bash/builtins/cd.c
+[  0% 1145/123798] target  C: libbuiltins <= external/bash/builtins/command.c
+[  0% 1146/123798] target  C: libbuiltins <= external/bash/builtins/common.c
+[  0% 1147/123798] target  C: libbuiltins <= external/bash/builtins/complete.c
+[  0% 1148/123798] target  C: libbuiltins <= external/bash/builtins/echo.c
+[  0% 1149/123798] target  C: libbuiltins <= external/bash/builtins/eval.c
+[  0% 1150/123798] target  C: libbuiltins <= external/bash/builtins/declare.c
+[  0% 1151/123798] target  C: libbuiltins <= external/bash/builtins/enable.c
+[  0% 1152/123798] target  C: libbuiltins <= external/bash/builtins/exec.c
+[  0% 1153/123798] target  C: libbuiltins <= external/bash/builtins/evalfile.c
+[  0% 1154/123798] target  C: libbuiltins <= external/bash/builtins/evalstring.c
+[  0% 1155/123798] target  C: libbuiltins <= external/bash/builtins/exit.c
+[  0% 1156/123798] target  C: libbuiltins <= external/bash/builtins/fc.c
+[  0% 1157/123798] target  C: libbuiltins <= external/bash/builtins/fg_bg.c
+[  0% 1158/123798] target  C: libbuiltins <= external/bash/builtins/gen-helpfiles.c
+[  0% 1159/123798] target  C: libbuiltins <= external/bash/builtins/getopt.c
+[  0% 1160/123798] target  C: libbuiltins <= external/bash/builtins/getopts.c
+[  0% 1161/123798] target  C: libbuiltins <= external/bash/builtins/hash.c
+[  0% 1162/123798] target  C: libbuiltins <= external/bash/builtins/inlib.c
+[  0% 1163/123798] target  C: libbuiltins <= external/bash/builtins/help.c
+[  0% 1164/123798] target  C: libbuiltins <= external/bash/builtins/history.c
+[  0% 1165/123798] target  C: libbuiltins <= external/bash/builtins/kill.c
+[  0% 1166/123798] target  C: libbuiltins <= external/bash/builtins/jobs.c
+[  0% 1167/123798] target  C: libbuiltins <= external/bash/builtins/let.c
+[  0% 1168/123798] target  C: libbuiltins <= external/bash/builtins/mapfile.c
+[  0% 1169/123798] target  C: libbuiltins <= external/bash/builtins/psize.c
+[  0% 1170/123798] target  C: libbuiltins <= external/bash/builtins/pushd.c
+[  0% 1171/123798] target  C: libbuiltins <= external/bash/builtins/read.c
+[  0% 1172/123798] target  C: libbuiltins <= external/bash/builtins/return.c
+[  0% 1173/123798] target  C: libbuiltins <= external/bash/builtins/printf.c
+[  0% 1174/123798] target  C: libbuiltins <= external/bash/builtins/setattr.c
+[  0% 1175/123798] target  C: libbuiltins <= external/bash/builtins/shift.c
+[  0% 1176/123798] target  C: libbuiltins <= external/bash/builtins/set.c
+[  0% 1177/123798] target  C: libbuiltins <= external/bash/builtins/source.c
+[  0% 1178/123798] target  C: libbuiltins <= external/bash/builtins/suspend.c
+[  0% 1179/123798] target  C: libbuiltins <= external/bash/builtins/shopt.c
+[  0% 1180/123798] target  C: libbuiltins <= external/bash/builtins/test.c
+[  0% 1181/123798] target  C: libbuiltins <= external/bash/builtins/times.c
+[  0% 1182/123798] target  C: libbuiltins <= external/bash/builtins/tmpbuiltins.c
+[  0% 1183/123798] target  C: libbuiltins <= external/bash/builtins/trap.c
+[  0% 1184/123798] target  C: libbuiltins <= external/bash/builtins/type.c
+[  0% 1185/123798] target  C: libbuiltins <= external/bash/builtins/ulimit.c
+[  0% 1186/123798] target  C: libbuiltins <= external/bash/builtins/umask.c
+[  0% 1187/123798] target  C: libbuiltins <= external/bash/builtins/wait.c
+[  0% 1188/123798] target StaticLib: libbuiltins (out/target/product/c7ltechn/obj/STATIC_LIBRARIES/libbuiltins_intermediates/libbuiltins.a)
+[  0% 1189/123798] target  C: libglob <= external/bash/lib/glob/strmatch.c
+[  0% 1190/123798] target  C: libglob <= external/bash/lib/glob/xmbsrtowcs.c
+[  0% 1191/123798] target  C: libglob <= external/bash/lib/glob/glob.c
+[  0% 1192/123798] target  C: libglob <= external/bash/lib/glob/gmisc.c
+[  0% 1193/123798] target  C: libsh <= external/bash/lib/sh/casemod.c
+[  0% 1194/123798] target  C: libsh <= external/bash/lib/sh/clktck.c
+[  0% 1195/123798] target  C: libsh <= external/bash/lib/sh/clock.c
+[  0% 1196/123798] target  C: libsh <= external/bash/lib/sh/dprintf.c
+[  0% 1197/123798] target  C: libsh <= external/bash/lib/sh/fmtullong.c
+[  0% 1198/123798] target  C: libsh <= external/bash/lib/sh/eaccess.c
+[  0% 1199/123798] target  C: libsh <= external/bash/lib/sh/fmtulong.c
+[  0% 1200/123798] target  C: libglob <= external/bash/lib/glob/smatch.c
+[  0% 1201/123798] target StaticLib: libglob (out/target/product/c7ltechn/obj/STATIC_LIBRARIES/libglob_intermediates/libglob.a)
+[  0% 1202/123798] target  C: libsh <= external/bash/lib/sh/fmtumax.c
+[  0% 1203/123798] target  C: libsh <= external/bash/lib/sh/fnxform.c
+[  0% 1204/123798] target  C: libsh <= external/bash/lib/sh/fpurge.c
+[  0% 1205/123798] target  C: libsh <= external/bash/lib/sh/getcwd.c
+[  0% 1206/123798] target  C: libsh <= external/bash/lib/sh/gettimeofday.c
+[  0% 1207/123798] target  C: libsh <= external/bash/lib/sh/inet_aton.c
+[  0% 1208/123798] target  C: libsh <= external/bash/lib/sh/getenv.c
+[  0% 1209/123798] target  C: libsh <= external/bash/lib/sh/input_avail.c
+[  0% 1210/123798] target  C: libsh <= external/bash/lib/sh/itos.c
+[  0% 1211/123798] target  C: libsh <= external/bash/lib/sh/mailstat.c
+[  0% 1212/123798] target  C: libsh <= external/bash/lib/sh/mbscasecmp.c
+[  0% 1213/123798] target  C: libsh <= external/bash/lib/sh/makepath.c
+[  0% 1214/123798] target  C: libsh <= external/bash/lib/sh/mbschr.c
+[  0% 1215/123798] target  C: libsh <= external/bash/lib/sh/mbscmp.c
+[  0% 1216/123798] target  C: libsh <= external/bash/lib/sh/mktime.c
+[  0% 1217/123798] target  C: libsh <= external/bash/lib/sh/netconn.c
+[  0% 1218/123798] target  C: libsh <= external/bash/lib/sh/netopen.c
+[  0% 1219/123798] target  C: libsh <= external/bash/lib/sh/pathcanon.c
+[  0% 1220/123798] target  C: libsh <= external/bash/lib/sh/oslib.c
+[  0% 1221/123798] target  C: libsh <= external/bash/lib/sh/rename.c
+[  0% 1222/123798] target  C: libsh <= external/bash/lib/sh/setlinebuf.c
+[  0% 1223/123798] target  C: libsh <= external/bash/lib/sh/random.c
+[  0% 1224/123798] target  C: libsh <= external/bash/lib/sh/pathphys.c
+[  0% 1225/123798] target  C: libsh <= external/bash/lib/sh/shmatch.c
+[  0% 1226/123798] target  C: libsh <= external/bash/lib/sh/shmbchar.c
+[  0% 1227/123798] target  C: libsh <= external/bash/lib/sh/snprintf.c
+[  0% 1228/123798] target  C: libsh <= external/bash/lib/sh/shtty.c
+[  0% 1229/123798] target  C: libsh <= external/bash/lib/sh/spell.c
+[  0% 1230/123798] target  C: libsh <= external/bash/lib/sh/strcasecmp.c
+[  0% 1231/123798] target  C: libsh <= external/bash/lib/sh/shquote.c
+[  0% 1232/123798] target  C: libsh <= external/bash/lib/sh/strcasestr.c
+[  0% 1233/123798] target  C: libsh <= external/bash/lib/sh/strchrnul.c
+[  0% 1234/123798] target  C: libsh <= external/bash/lib/sh/strerror.c
+[  0% 1235/123798] target  C: libsh <= external/bash/lib/sh/strdup.c
+[  0% 1236/123798] target  C: libsh <= external/bash/lib/sh/stringlist.c
+[  0% 1237/123798] target  C: libsh <= external/bash/lib/sh/stringvec.c
+[  1% 1238/123798] target  C: libsh <= external/bash/lib/sh/strftime.c
+[  1% 1239/123798] target  C: libsh <= external/bash/lib/sh/strnlen.c
+[  1% 1240/123798] target  C: libsh <= external/bash/lib/sh/strpbrk.c
+[  1% 1241/123798] target  C: libsh <= external/bash/lib/sh/strtod.c
+[  1% 1242/123798] target  C: libsh <= external/bash/lib/sh/strstr.c
+[  1% 1243/123798] target  C: libsh <= external/bash/lib/sh/strtoimax.c
+[  1% 1244/123798] target  C: libsh <= external/bash/lib/sh/strtol.c
+[  1% 1245/123798] target  C: libsh <= external/bash/lib/sh/strtoll.c
+[  1% 1246/123798] target  C: libsh <= external/bash/lib/sh/strtoul.c
+[  1% 1247/123798] target  C: libsh <= external/bash/lib/sh/strtoull.c
+[  1% 1248/123798] target  C: libsh <= external/bash/lib/sh/times.c
+[  1% 1249/123798] target  C: libsh <= external/bash/lib/sh/strtoumax.c
+[  1% 1250/123798] target  C: libsh <= external/bash/lib/sh/timeval.c
+[  1% 1251/123798] target  C: libsh <= external/bash/lib/sh/tmpfile.c
+[  1% 1252/123798] target  C: libsh <= external/bash/lib/sh/strtrans.c
+[  1% 1253/123798] target  C: libsh <= external/bash/lib/sh/ufuncs.c
+[  1% 1254/123798] target  C: libsh <= external/bash/lib/sh/uconvert.c
+[  1% 1255/123798] target  C: libsh <= external/bash/lib/sh/utf8.c
+[  1% 1256/123798] target  C: libsh <= external/bash/lib/sh/vprint.c
+[  1% 1257/123798] target  C: libsh <= external/bash/lib/sh/unicode.c
+[  1% 1258/123798] target  C: libsh <= external/bash/lib/sh/wcswidth.c
+[  1% 1259/123798] target  C: libsh <= external/bash/lib/sh/wcsdup.c
+[  1% 1260/123798] target  C: libsh <= external/bash/lib/sh/wcsnwidth.c
+[  1% 1261/123798] target  C: libsh <= external/bash/lib/sh/zcatfd.c
+[  1% 1262/123798] target  C: libsh <= external/bash/lib/sh/winsize.c
+[  1% 1263/123798] target  C: libsh <= external/bash/lib/sh/zgetline.c
+[  1% 1264/123798] target  C: libsh <= external/bash/lib/sh/zmapfd.c
+[  1% 1265/123798] target  C: libsh <= external/bash/lib/sh/zread.c
+[  1% 1266/123798] target  C: libsh <= external/bash/lib/sh/zwrite.c
+[  1% 1267/123798] target StaticLib: libsh (out/target/product/c7ltechn/obj/STATIC_LIBRARIES/libsh_intermediates/libsh.a)
+[  1% 1268/123798] target  C: libtilde <= external/bash/lib/tilde/tilde.c
+[  1% 1269/123798] target StaticLib: libtilde (out/target/product/c7ltechn/obj/STATIC_LIBRARIES/libtilde_intermediates/libtilde.a)
+[  1% 1270/123798] target  C: libhistory <= external/bash/lib/readline/history.c
+[  1% 1271/123798] target  C: libhistory <= external/bash/lib/readline/histfile.c
+[  1% 1272/123798] target  C: libhistory <= external/bash/lib/readline/histsearch.c
+[  1% 1273/123798] target  C: libhistory <= external/bash/lib/readline/savestring.c
+[  1% 1274/123798] target  C: libhistory <= external/bash/lib/readline/shell.c
+[  1% 1275/123798] target  C: libhistory <= external/bash/lib/readline/xmalloc.c
+[  1% 1276/123798] target  C: libhistory <= external/bash/lib/readline/mbutil.c
+[  1% 1277/123798] target  C: libhistory <= external/bash/lib/readline/histexpand.c
+[  1% 1278/123798] target StaticLib: libhistory (out/target/product/c7ltechn/obj/STATIC_LIBRARIES/libhistory_intermediates/libhistory.a)
+[  1% 1279/123798] target  C: libreadline <= external/bash/lib/readline/funmap.c
+[  1% 1280/123798] target  C: libreadline <= external/bash/lib/readline/readline.c
+[  1% 1281/123798] target  C: libreadline <= external/bash/lib/readline/keymaps.c
+[  1% 1282/123798] target  C: libreadline <= external/bash/lib/readline/parens.c
+[  1% 1283/123798] target  C: libreadline <= external/bash/lib/readline/rltty.c
+[  1% 1284/123798] target  C: libreadline <= external/bash/lib/readline/search.c
+[  1% 1285/123798] target  C: libreadline <= external/bash/lib/readline/vi_mode.c
+[  1% 1286/123798] target  C: libreadline <= external/bash/lib/readline/colors.c
+[  1% 1287/123798] target  C: libreadline <= external/bash/lib/readline/parse-colors.c
+[  1% 1288/123798] target  C: libreadline <= external/bash/lib/readline/isearch.c
+[  1% 1289/123798] target  C: libreadline <= external/bash/lib/readline/complete.c
+[  1% 1290/123798] target  C: libreadline <= external/bash/lib/readline/bind.c
+[  1% 1291/123798] target  C: libreadline <= external/bash/lib/readline/util.c
+[  1% 1292/123798] target  C: libreadline <= external/bash/lib/readline/signals.c
+[  1% 1293/123798] target  C: libreadline <= external/bash/lib/readline/undo.c
+[  1% 1294/123798] target  C: libreadline <= external/bash/lib/readline/macro.c
+[  1% 1295/123798] target  C: libreadline <= external/bash/lib/readline/kill.c
+[  1% 1296/123798] target  C: libreadline <= external/bash/lib/readline/callback.c
+[  1% 1297/123798] target  C: libreadline <= external/bash/lib/readline/input.c
+[  1% 1298/123798] target  C: libreadline <= external/bash/lib/readline/terminal.c
+[  1% 1299/123798] target  C: libreadline <= external/bash/lib/readline/nls.c
+[  1% 1300/123798] target  C: libreadline <= external/bash/lib/readline/misc.c
+[  1% 1301/123798] target  C: libreadline <= external/bash/lib/readline/display.c
+[  1% 1302/123798] target  C: libreadline <= external/bash/lib/readline/text.c
+[  1% 1303/123798] target  C: libreadline <= external/bash/lib/readline/history.c
+[  1% 1304/123798] target  C: libreadline <= external/bash/lib/readline/histsearch.c
+[  1% 1305/123798] target  C: libreadline <= external/bash/lib/readline/shell.c
+[  1% 1306/123798] target  C: libreadline <= external/bash/lib/readline/savestring.c
+[  1% 1307/123798] target  C: libreadline <= external/bash/lib/readline/histfile.c
+[  1% 1308/123798] target  C: libreadline <= external/bash/lib/readline/tilde.c
+[  1% 1309/123798] target  C: libreadline <= external/bash/lib/readline/mbutil.c
+[  1% 1310/123798] target  C: libreadline <= external/bash/lib/readline/histexpand.c
+[  1% 1311/123798] target  C: libreadline <= external/bash/lib/readline/xmalloc.c
+[  1% 1312/123798] target  C: libreadline <= external/bash/lib/readline/compat.c
+[  1% 1313/123798] target StaticLib: libreadline (out/target/product/c7ltechn/obj/STATIC_LIBRARIES/libreadline_intermediates/libreadline.a)
+[  1% 1314/123798] target  C: htop <= external/htop/Affinity.c
+[  1% 1315/123798] target  C: htop <= external/htop/AffinityPanel.c
+[  1% 1316/123798] target  C: htop <= external/htop/AvailableMetersPanel.c
+[  1% 1317/123798] target  C: htop <= external/htop/AvailableColumnsPanel.c
+[  1% 1318/123798] target  C: htop <= external/htop/Action.c
+[  1% 1319/123798] target  C: htop <= external/htop/BatteryMeter.c
+[  1% 1320/123798] target  C: htop <= external/htop/CategoriesPanel.c
+[  1% 1321/123798] target  C: htop <= external/htop/ClockMeter.c
+[  1% 1322/123798] target  C: htop <= external/htop/ColorsPanel.c
+[  1% 1323/123798] target  C: htop <= external/htop/CommandScreen.c
+[  1% 1324/123798] target  C: htop <= external/htop/ColumnsPanel.c
+[  1% 1325/123798] target  C: htop <= external/htop/Compat.c
+[  1% 1326/123798] target  C: htop <= external/htop/CommandLine.c
+[  1% 1327/123798] target  C: htop <= external/htop/CRT.c
+[  1% 1328/123798] target  C: htop <= external/htop/DateMeter.c
+[  1% 1329/123798] target  C: htop <= external/htop/DateTimeMeter.c
+[  1% 1330/123798] target  C: htop <= external/htop/CPUMeter.c
+[  1% 1331/123798] target  C: htop <= external/htop/DiskIOMeter.c
+[  1% 1332/123798] target  C: htop <= external/htop/DisplayOptionsPanel.c
+[  1% 1333/123798] target  C: htop <= external/htop/DynamicColumn.c
+[  1% 1334/123798] target  C: htop <= external/htop/DynamicMeter.c
+[  1% 1335/123798] target  C: htop <= external/htop/EnvScreen.c
+[  1% 1336/123798] target  C: htop <= external/htop/FunctionBar.c
+[  1% 1337/123798] target  C: htop <= external/htop/Hashtable.c
+[  1% 1338/123798] target  C: htop <= external/htop/HeaderOptionsPanel.c
+[  1% 1339/123798] target  C: htop <= external/htop/HostnameMeter.c
+[  1% 1340/123798] target  C: htop <= external/htop/htop.c
+[  1% 1341/123798] target  C: htop <= external/htop/Header.c
+[  1% 1342/123798] target  C: htop <= external/htop/InfoScreen.c
+[  1% 1343/123798] target  C: htop <= external/htop/ListItem.c
+[  1% 1344/123798] target  C: htop <= external/htop/IncSet.c
+[  1% 1345/123798] target  C: htop <= external/htop/MemoryMeter.c
+[  1% 1346/123798] target  C: htop <= external/htop/LoadAverageMeter.c
+[  1% 1347/123798] target  C: htop <= external/htop/MainPanel.c
+[  1% 1348/123798] target  C: htop <= external/htop/MemorySwapMeter.c
+[  1% 1349/123798] target  C: htop <= external/htop/MetersPanel.c
+[  1% 1350/123798] target  C: htop <= external/htop/NetworkIOMeter.c
+[  1% 1351/123798] target  C: htop <= external/htop/Object.c
+[  1% 1352/123798] target  C: htop <= external/htop/Meter.c
+[  1% 1353/123798] target  C: htop <= external/htop/OpenFilesScreen.c
+[  1% 1354/123798] target  C: htop <= external/htop/OptionItem.c
+[  1% 1355/123798] target  C: htop <= external/htop/Panel.c
+[  1% 1356/123798] target  C: htop <= external/htop/ProcessLocksScreen.c
+[  1% 1357/123798] target  C: htop <= external/htop/ProcessList.c
+[  1% 1358/123798] target  C: htop <= external/htop/RichString.c
+[  1% 1359/123798] target  C: htop <= external/htop/Process.c
+[  1% 1360/123798] target  C: htop <= external/htop/ScreenManager.c
+[  1% 1361/123798] target  C: htop <= external/htop/ScreensPanel.c
+[  1% 1362/123798] target  C: htop <= external/htop/SignalsPanel.c
+[  1% 1363/123798] target  C: htop <= external/htop/SysArchMeter.c
+[  1% 1364/123798] target  C: htop <= external/htop/SwapMeter.c
+[  1% 1365/123798] target  C: htop <= external/htop/TasksMeter.c
+[  1% 1366/123798] target  C: htop <= external/htop/TraceScreen.c
+[  1% 1367/123798] target  C: htop <= external/htop/Settings.c
+[  1% 1368/123798] target  C: htop <= external/htop/UptimeMeter.c
+[  1% 1369/123798] target  C: htop <= external/htop/UsersTable.c
+[  1% 1370/123798] target  C: htop <= external/htop/generic/gettime.c
+[  1% 1371/123798] target  C: htop <= external/htop/Vector.c
+[  1% 1372/123798] target  C: htop <= external/htop/generic/hostname.c
+[  1% 1373/123798] target  C: htop <= external/htop/generic/uname.c
+[  1% 1374/123798] target  C: htop <= external/htop/XUtils.c
+[  1% 1375/123798] target  C: htop <= external/htop/linux/IOPriorityPanel.c
+[  1% 1376/123798] target  C: htop <= external/htop/linux/HugePageMeter.c
+[  1% 1377/123798] target  C: htop <= external/htop/linux/CGroupUtils.c
+[  1% 1378/123798] target  C: htop <= external/htop/linux/LibSensors.c
+[  1% 1379/123798] target  C: htop <= external/htop/linux/LinuxProcess.c
+[  1% 1380/123798] target  C: htop <= external/htop/linux/PressureStallMeter.c
+[  1% 1381/123798] target  C: htop <= external/htop/linux/Platform.c
+[  1% 1382/123798] target  C: htop <= external/htop/linux/SELinuxMeter.c
+[  1% 1383/123798] target  C: htop <= external/htop/linux/ZramMeter.c
+[  1% 1384/123798] target  C: htop <= external/htop/linux/SystemdMeter.c
+[  1% 1385/123798] target  C: htop <= external/htop/zfs/ZfsArcMeter.c
+[  1% 1386/123798] target  C: htop <= external/htop/linux/LinuxProcessList.c
+[  1% 1387/123798] target  C: htop <= external/htop/zfs/ZfsCompressedArcMeter.c
+[  1% 1388/123798] target  C: nano <= external/nano/src/color.c
+[  1% 1389/123798] target  C: nano <= external/nano/src/chars.c
+[  1% 1390/123798] target  C: nano <= external/nano/src/browser.c
+[  1% 1391/123798] target  C: nano <= external/nano/src/cut.c
+[  1% 1392/123798] target  C: nano <= external/nano/src/help.c
+[  1% 1393/123798] target  C: nano <= external/nano/src/history.c
+[  1% 1394/123798] target  C: nano <= external/nano/src/move.c
+[  1% 1395/123798] target  C: nano <= external/nano/src/files.c
+[  1% 1396/123798] target  C: nano <= external/nano/src/global.c
+[  1% 1397/123798] target  C: nano <= external/nano/src/prompt.c
+[  1% 1398/123798] target  C: nano <= external/nano/src/nano.c
+[  1% 1399/123798] target  C: nano <= external/nano/src/search.c
+[  1% 1400/123798] target  C: nano <= external/nano/src/rcfile.c
+[  1% 1401/123798] target  C: nano <= external/nano/src/utils.c
+[  1% 1402/123798] Export SDK libs out/target/common/obj/JAVA_LIBRARIES/androidx.fragment_fragment_intermediates/exported-sdk-libs
+[  1% 1403/123798] target  C: vim <= external/vim/src/auto/pathdef.c
+[  1% 1404/123798] target  C: vim <= external/vim/src/alloc.c
+[  1% 1405/123798] target  C: nano <= external/nano/src/text.c
+[  1% 1406/123798] target  C: vim <= external/vim/src/arabic.c
+[  1% 1407/123798] target  C: nano <= external/nano/src/winio.c
+[  1% 1408/123798] target  C: vim <= external/vim/src/beval.c
+[  1% 1409/123798] target  C: vim <= external/vim/src/blob.c
+[  1% 1410/123798] target  C: vim <= external/vim/src/autocmd.c
+[  1% 1411/123798] target  C: vim <= external/vim/src/arglist.c
+[  1% 1412/123798] target  C: vim <= external/vim/src/blowfish.c
+[  1% 1413/123798] target  C: vim <= external/vim/src/bufwrite.c
+[  1% 1414/123798] target  C: vim <= external/vim/src/change.c
+[  1% 1415/123798] target  C: vim <= external/vim/src/channel.c
+[  1% 1416/123798] target  C: vim <= external/vim/src/buffer.c
+[  1% 1417/123798] target  C: vim <= external/vim/src/cindent.c
+[  1% 1418/123798] target  C: vim <= external/vim/src/clientserver.c
+[  1% 1419/123798] target  C: vim <= external/vim/src/clipboard.c
+[  1% 1420/123798] target  C: vim <= external/vim/src/cmdhist.c
+[  1% 1421/123798] target  C: vim <= external/vim/src/charset.c
+[  1% 1422/123798] target  C: vim <= external/vim/src/cmdexpand.c
+[  1% 1423/123798] target  C: vim <= external/vim/src/crypt_zip.c
+[  1% 1424/123798] target  C: vim <= external/vim/src/crypt.c
+[  1% 1425/123798] target  C: vim <= external/vim/src/dict.c
+[  1% 1426/123798] target  C: vim <= external/vim/src/debugger.c
+[  1% 1427/123798] target  C: vim <= external/vim/src/diff.c
+[  1% 1428/123798] target  C: vim <= external/vim/src/digraph.c
+[  1% 1429/123798] target  C: vim <= external/vim/src/drawline.c
+[  1% 1430/123798] target  C: vim <= external/vim/src/evalbuffer.c
+[  1% 1431/123798] target  C: vim <= external/vim/src/drawscreen.c
+[  1% 1432/123798] target  C: vim <= external/vim/src/evalfunc.c
+[  1% 1433/123798] target  C: vim <= external/vim/src/eval.c
+[  1% 1434/123798] target  C: vim <= external/vim/src/evalvars.c
+[  1% 1435/123798] target  C: vim <= external/vim/src/evalwindow.c
+[  1% 1436/123798] target  C: vim <= external/vim/src/ex_cmds2.c
+[  1% 1437/123798] target  C: vim <= external/vim/src/edit.c
+[  1% 1438/123798] target  C: vim <= external/vim/src/ex_eval.c
+[  1% 1439/123798] target  C: vim <= external/vim/src/ex_cmds.c
+[  1% 1440/123798] target  C: vim <= external/vim/src/ex_getln.c
+[  1% 1441/123798] target  C: vim <= external/vim/src/ex_docmd.c
+[  1% 1442/123798] target  C: vim <= external/vim/src/findfile.c
+[  1% 1443/123798] target  C: vim <= external/vim/src/float.c
+[  1% 1444/123798] target  C: vim <= external/vim/src/filepath.c
+[  1% 1445/123798] target  C: vim <= external/vim/src/fold.c
+[  1% 1446/123798] target  C: vim <= external/vim/src/hardcopy.c
+[  1% 1447/123798] target  C: vim <= external/vim/src/fileio.c
+[  1% 1448/123798] target  C: vim <= external/vim/src/hashtab.c
+[  1% 1449/123798] target  C: vim <= external/vim/src/help.c
+[  1% 1450/123798] target  C: vim <= external/vim/src/if_cscope.c
+[  1% 1451/123798] target  C: vim <= external/vim/src/getchar.c
+[  1% 1452/123798] target  C: vim <= external/vim/src/iid_ole.c
+[  1% 1453/123798] target  C: vim <= external/vim/src/if_xcmdsrv.c
+[  1% 1454/123798] target  C: vim <= external/vim/src/highlight.c
+[  1% 1455/123798] target  C: vim <= external/vim/src/iscygpty.c
+[  1% 1456/123798] target  C: vim <= external/vim/src/indent.c
+[  1% 1457/123798] target  C: vim <= external/vim/src/json.c
+[  1% 1458/123798] target  C: vim <= external/vim/src/job.c
+[  1% 1459/123798] target  C: vim <= external/vim/src/list.c
+[  1% 1460/123798] target  C: vim <= external/vim/src/locale.c
+[  1% 1461/123798] target  C: vim <= external/vim/src/map.c
+[  1% 1462/123798] target  C: vim <= external/vim/src/insexpand.c
+[  1% 1463/123798] target  C: vim <= external/vim/src/main.c
+[  1% 1464/123798] target  C: vim <= external/vim/src/match.c
+[  1% 1465/123798] target  C: vim <= external/vim/src/memfile.c
+[  1% 1466/123798] target  C: vim <= external/vim/src/mark.c
+[  1% 1467/123798] target  C: vim <= external/vim/src/menu.c
+[  1% 1468/123798] target  C: vim <= external/vim/src/mbyte.c
+[  1% 1469/123798] target  C: vim <= external/vim/src/memline.c
+[  1% 1470/123798] target  C: vim <= external/vim/src/misc2.c
+[  1% 1471/123798] target  C: vim <= external/vim/src/misc1.c
+[  1% 1472/123798] target  C: vim <= external/vim/src/message.c
+[  1% 1473/123798] target  C: vim <= external/vim/src/nbdebug.c
+[  1% 1474/123798] target  C: vim <= external/vim/src/netbeans.c
+[  1% 1475/123798] target  C: vim <= external/vim/src/mouse.c
+[  1% 1476/123798] target  C: vim <= external/vim/src/move.c
+[  1% 1477/123798] target  C: vim <= external/vim/src/normal.c
+[  1% 1478/123798] target  C: vim <= external/vim/src/ops.c
+[  1% 1479/123798] target  C: vim <= external/vim/src/optionstr.c
+[  1% 1480/123798] target  C: vim <= external/vim/src/popupmenu.c
+[  1% 1481/123798] target  C: vim <= external/vim/src/popupwin.c
+[  1% 1482/123798] target  C: vim <= external/vim/src/option.c
+[  1% 1483/123798] target  C: vim <= external/vim/src/profiler.c
+[  1% 1484/123798] target  C: vim <= external/vim/src/quickfix.c
+[  1% 1485/123798] target  C: vim <= external/vim/src/pty.c
+[  1% 1486/123798] target  C: vim <= external/vim/src/os_unix.c
+[  1% 1487/123798] target  C: vim <= external/vim/src/register.c
+[  1% 1488/123798] target  C: vim <= external/vim/src/scriptfile.c
+[  1% 1489/123798] target  C: vim <= external/vim/src/screen.c
+[  1% 1490/123798] target  C: vim <= external/vim/src/session.c
+[  1% 1491/123798] target  C: vim <= external/vim/src/sha256.c
+[  1% 1492/123798] target  C: vim <= external/vim/src/sign.c
+[  1% 1493/123798] target  C: vim <= external/vim/src/sound.c
+[  1% 1494/123798] target  C: vim <= external/vim/src/search.c
+[  1% 1495/123798] target  C: vim <= external/vim/src/spellfile.c
+[  1% 1496/123798] target  C: vim <= external/vim/src/spell.c
+[  1% 1497/123798] target  C: vim <= external/vim/src/spellsuggest.c
+[  1% 1498/123798] target  C: vim <= external/vim/src/syntax.c
+[  1% 1499/123798] target  C: vim <= external/vim/src/strings.c
+[  1% 1500/123798] target  C: vim <= external/vim/src/tag.c
+[  1% 1501/123798] target  C: vim <= external/vim/src/terminal.c
+[  1% 1502/123798] target  C: vim <= external/vim/src/testing.c
+[  1% 1503/123798] target  C: vim <= external/vim/src/textformat.c
+[  1% 1504/123798] target  C: vim <= external/vim/src/textobject.c
+[  1% 1505/123798] target  C: vim <= external/vim/src/term.c
+[  1% 1506/123798] target  C: vim <= external/vim/src/textprop.c
+[  1% 1507/123798] target  C: vim <= external/vim/src/typval.c
+[  1% 1508/123798] target  C: vim <= external/vim/src/time.c
+[  1% 1509/123798] target  C: vim <= external/vim/src/ui.c
+[  1% 1510/123798] target  C: vim <= external/vim/src/undo.c
+[  1% 1511/123798] target  C: vim <= external/vim/src/userfunc.c
+[  1% 1512/123798] target  C: vim <= external/vim/src/version.c
+[  1% 1513/123798] target  C: vim <= external/vim/src/vim9cmds.c
+[  1% 1514/123798] target  C: vim <= external/vim/src/usercmd.c
+[  1% 1515/123798] target  C: vim <= external/vim/src/vim9compile.c
+[  1% 1516/123798] target  C: vim <= external/vim/src/vim9expr.c
+[  1% 1517/123798] target  C: vim <= external/vim/src/vim9execute.c
+[  1% 1518/123798] target  C: vim <= external/vim/src/vim9instr.c
+[  1% 1519/123798] target  C: vim <= external/vim/src/vim9script.c
+[  1% 1520/123798] target  C: vim <= external/vim/src/vim9type.c
+[  1% 1521/123798] target  C: vim <= external/vim/src/viminfo.c
+[  1% 1522/123798] Export SDK libs out/target/common/obj/JAVA_LIBRARIES/guava_intermediates/exported-sdk-libs
+[  1% 1523/123798] target  C: ip-up-vpn <= frameworks/native/cmds/ip-up-vpn/ip-up-vpn.c
+[  1% 1524/123798] target  C++: gralloc.default <= hardware/libhardware/modules/gralloc/gralloc.cpp
+[  1% 1525/123798] target  C++: gralloc.default <= hardware/libhardware/modules/gralloc/framebuffer.cpp
+[  1% 1526/123798] target  C: vim <= external/vim/src/regexp.c
+[  1% 1527/123798] target  C++: gralloc.default <= hardware/libhardware/modules/gralloc/mapper.cpp
+[  1% 1528/123798] target  C++: libmm-omxcore <= hardware/qcom-caf/msm8996/media/mm-core/src/common/omx_core_cmp.cpp
+[  1% 1529/123798] target  C: libmm-omxcore <= hardware/qcom-caf/msm8996/media/mm-core/src/common/qc_omx_core.c
+[  1% 1530/123798] target  C: libqcomvoiceprocessing <= hardware/qcom-caf/msm8996/audio/voice_processing/voice_processing.c
+[  1% 1531/123798] target  C: libmm-omxcore <= hardware/qcom-caf/msm8996/media/mm-core/src/msm8953/registry_table.c
+[  1% 1532/123798] target  C: vim <= external/vim/src/window.c
+[  1% 1533/123798] target  C: libqcomvisualizer <= hardware/qcom-caf/msm8996/audio/visualizer/offload_visualizer.c
