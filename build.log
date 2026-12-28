@@ -1,537 +1,4 @@
-//packages/modules/adb:libadb_host clang-tidy adb.cpp [linux_glibc]
-[ 61% 76429/123798] //packages/modules/adb:libadb_host clang++ adb_listeners.cpp [linux_glibc]
-[ 61% 76430/123798] //packages/modules/adb:libadb_host clang++ adb_mdns.cpp [linux_glibc]
-[ 61% 76431/123798] //packages/modules/adb:libadb_host clang-tidy adb_listeners.cpp [linux_glibc]
-[ 61% 76432/123798] //packages/modules/adb:libadb_host clang-tidy adb_mdns.cpp [linux_glibc]
-[ 61% 76433/123798] //packages/modules/adb:libadb_host clang++ adb_unique_fd.cpp [linux_glibc]
-[ 61% 76434/123798] //packages/modules/adb:libadb_host clang++ adb_trace.cpp [linux_glibc]
-[ 61% 76435/123798] //packages/modules/adb:libadb_host clang-tidy adb_unique_fd.cpp [linux_glibc]
-[ 61% 76436/123798] //system/sepolicy:plat_sepolicy.cil Building cil for plat_sepolicy.cil [common]
-[ 61% 76437/123798] target Prebuilt: plat_sepolicy.cil (out/target/product/c7ltechn/obj/ETC/plat_sepolicy.cil_intermediates/plat_sepolicy.cil)
-[ 61% 76438/123798] Install: out/target/product/c7ltechn/system/etc/selinux/plat_sepolicy.cil
-[ 61% 76439/123798] //packages/modules/adb:libadb_host clang-tidy adb_trace.cpp [linux_glibc]
-[ 61% 76440/123798] //packages/modules/adb:libadb_host clang++ adb_utils.cpp [linux_glibc]
-[ 61% 76441/123798] //packages/modules/adb:libadb_host clang++ fdevent/fdevent.cpp [linux_glibc]
-[ 61% 76442/123798] //packages/modules/adb:libadb_host clang-tidy fdevent/fdevent.cpp [linux_glibc]
-[ 61% 76443/123798] //packages/modules/adb:libadb_host clang-tidy adb_utils.cpp [linux_glibc]
-[ 61% 76444/123798] //packages/modules/adb:libadb_host clang++ services.cpp [linux_glibc]
-[ 61% 76445/123798] //packages/modules/adb:libadb_host clang++ sockets.cpp [linux_glibc]
-[ 61% 76446/123798] //packages/modules/adb:libadb_host clang++ socket_spec.cpp [linux_glibc]
-[ 61% 76447/123798] //packages/modules/adb:libadb_host clang-tidy services.cpp [linux_glibc]
-[ 61% 76448/123798] //packages/modules/adb:libadb_host clang++ sysdeps/env.cpp [linux_glibc]
-[ 61% 76449/123798] //packages/modules/adb:libadb_host clang-tidy socket_spec.cpp [linux_glibc]
-[ 61% 76450/123798] //packages/modules/adb:libadb_host clang-tidy sockets.cpp [linux_glibc]
-[ 61% 76451/123798] //packages/modules/adb:libadb_host clang-tidy sysdeps/env.cpp [linux_glibc]
-[ 61% 76452/123798] //packages/modules/adb:libadb_host clang++ sysdeps/errno.cpp [linux_glibc]
-[ 61% 76453/123798] //packages/modules/adb:libadb_host clang++ transport_fd.cpp [linux_glibc]
-[ 61% 76454/123798] //packages/modules/adb:libadb_host clang-tidy sysdeps/errno.cpp [linux_glibc]
-[ 61% 76455/123798] //packages/modules/adb:libadb_host clang++ types.cpp [linux_glibc]
-[ 61% 76456/123798] //packages/modules/adb:libadb_host clang-tidy transport_fd.cpp [linux_glibc]
-[ 61% 76457/123798] //packages/modules/adb:libadb_host clang-tidy types.cpp [linux_glibc]
-[ 61% 76458/123798] //packages/modules/adb:libadb_host clang++ transport.cpp [linux_glibc]
-[ 61% 76459/123798] //packages/modules/adb:libadb_host clang++ client/openscreen/mdns_service_info.cpp [linux_glibc]
-[ 61% 76460/123798] //packages/modules/adb:libadb_host clang-tidy client/openscreen/mdns_service_info.cpp [linux_glibc]
-[ 61% 76461/123798] //packages/modules/adb:libadb_host clang++ client/openscreen/mdns_service_watcher.cpp [linux_glibc]
-[ 61% 76462/123798] //packages/modules/adb:libadb_host clang++ client/openscreen/platform/logging.cpp [linux_glibc]
-[ 61% 76463/123798] //packages/modules/adb:libadb_host clang-tidy client/openscreen/mdns_service_watcher.cpp [linux_glibc]
-[ 61% 76464/123798] //packages/modules/adb:libadb_host clang-tidy client/openscreen/platform/logging.cpp [linux_glibc]
-[ 61% 76465/123798] //packages/modules/adb:libadb_host clang-tidy transport.cpp [linux_glibc]
-[ 61% 76466/123798] //packages/modules/adb:libadb_host clang++ client/openscreen/platform/task_runner.cpp [linux_glibc]
-[ 61% 76467/123798] //packages/modules/adb:libadb_host clang++ client/openscreen/platform/udp_socket.cpp [linux_glibc]
-[ 61% 76468/123798] //packages/modules/adb:libadb_host clang-tidy client/openscreen/platform/udp_socket.cpp [linux_glibc]
-[ 61% 76469/123798] //packages/modules/adb:libadb_host clang-tidy client/openscreen/platform/task_runner.cpp [linux_glibc]
-[ 61% 76470/123798] //packages/modules/adb:libadb_host clang++ client/auth.cpp [linux_glibc]
-[ 61% 76471/123798] //packages/modules/adb:libadb_host clang++ client/adb_wifi.cpp [linux_glibc]
-[ 61% 76472/123798] //packages/modules/adb:libadb_host clang++ client/usb_libusb.cpp [linux_glibc]
-[ 61% 76473/123798] //packages/modules/adb:libadb_host clang-tidy client/auth.cpp [linux_glibc]
-[ 61% 76474/123798] //packages/modules/adb:libadb_host clang++ client/transport_local.cpp [linux_glibc]
-[ 61% 76475/123798] //packages/modules/adb:libadb_host clang-tidy client/adb_wifi.cpp [linux_glibc]
-[ 61% 76476/123798] //packages/modules/adb:libadb_host clang-tidy client/usb_libusb.cpp [linux_glibc]
-[ 61% 76477/123798] //packages/modules/adb:libadb_host clang-tidy client/transport_local.cpp [linux_glibc]
-[ 61% 76478/123798] //packages/modules/adb:libadb_host clang++ client/mdns_utils.cpp [linux_glibc]
-[ 61% 76479/123798] //packages/modules/adb:libadb_host clang++ client/mdnsresponder_client.cpp [linux_glibc]
-[ 61% 76480/123798] //packages/modules/adb:libadb_host clang-tidy client/mdns_utils.cpp [linux_glibc]
-[ 61% 76481/123798] //packages/modules/adb:libadb_host clang++ client/transport_usb.cpp [linux_glibc]
-[ 61% 76482/123798] //packages/modules/adb:libadb_host clang++ client/transport_mdns.cpp [linux_glibc]
-[ 61% 76483/123798] //packages/modules/adb:libadb_host clang-tidy client/transport_usb.cpp [linux_glibc]
-[ 61% 76484/123798] //packages/modules/adb:libadb_host clang-tidy client/mdnsresponder_client.cpp [linux_glibc]
-[ 61% 76485/123798] //packages/modules/adb:libadb_host clang++ client/pairing/pairing_client.cpp [linux_glibc]
-[ 61% 76486/123798] //packages/modules/adb:libadb_host clang++ client/usb_linux.cpp [linux_glibc]
-[ 61% 76487/123798] //packages/modules/adb:libadb_host clang-tidy client/transport_mdns.cpp [linux_glibc]
-[ 61% 76488/123798] //packages/modules/adb:libadb_host clang-tidy client/pairing/pairing_client.cpp [linux_glibc]
-[ 61% 76489/123798] //packages/modules/adb:libadb_host clang++ sysdeps_unix.cpp [linux_glibc]
-[ 61% 76490/123798] //packages/modules/adb:libadb_host clang-tidy client/usb_linux.cpp [linux_glibc]
-[ 61% 76491/123798] //packages/modules/adb:libadb_host clang-tidy sysdeps_unix.cpp [linux_glibc]
-[ 61% 76492/123798] //packages/modules/adb:libadb_host clang++ fdevent/fdevent_epoll.cpp [linux_glibc]
-[ 61% 76493/123798] //packages/modules/adb:libadb_host clang++ sysdeps/posix/network.cpp [linux_glibc]
-[ 61% 76494/123798] //packages/modules/adb:libadb_host clang-tidy fdevent/fdevent_epoll.cpp [linux_glibc]
-[ 61% 76495/123798] //packages/modules/adb:libadbd_core clang++ adb.cpp
-[ 61% 76496/123798] //packages/modules/adb:libadb_host clang-tidy sysdeps/posix/network.cpp [linux_glibc]
-[ 61% 76497/123798] //packages/modules/adb:libadb_host static link libadb_host.a [linux_glibc]
-[ 61% 76498/123798] //packages/modules/adb:libadbd_core clang++ adb_io.cpp
-[ 61% 76499/123798] //packages/modules/adb:libadbd_core clang++ adb_listeners.cpp
-[ 61% 76500/123798] //packages/modules/adb:libadbd_core clang-tidy adb_io.cpp
-[ 61% 76501/123798] //packages/modules/adb:libadbd_core clang-tidy adb.cpp
-[ 61% 76502/123798] //packages/modules/adb:libadbd_core clang++ adb_mdns.cpp
-[ 61% 76503/123798] //packages/modules/adb:libadbd_core clang-tidy adb_mdns.cpp
-[ 61% 76504/123798] //packages/modules/adb:libadbd_core clang++ adb_unique_fd.cpp
-[ 61% 76505/123798] //packages/modules/adb:libadbd_core clang-tidy adb_listeners.cpp
-[ 61% 76506/123798] //packages/modules/adb:libadbd_core clang++ adb_trace.cpp
-[ 61% 76507/123798] //packages/modules/adb:libadbd_core clang-tidy adb_unique_fd.cpp
-[ 61% 76508/123798] //packages/modules/adb:libadbd_core clang++ adb_utils.cpp
-[ 61% 76509/123798] //packages/modules/adb:libadbd_core clang-tidy adb_trace.cpp
-[ 61% 76510/123798] //packages/modules/adb:libadbd_core clang++ fdevent/fdevent.cpp
-[ 61% 76511/123798] //packages/modules/adb:libadbd_core clang-tidy adb_utils.cpp
-[ 61% 76512/123798] //packages/modules/adb:libadbd_core clang++ services.cpp
-[ 61% 76513/123798] //packages/modules/adb:libadbd_core clang++ sockets.cpp
-[ 61% 76514/123798] //packages/modules/adb:libadbd_core clang-tidy fdevent/fdevent.cpp
-[ 61% 76515/123798] //packages/modules/adb:libadbd_core clang-tidy services.cpp
-[ 61% 76516/123798] //packages/modules/adb:libadbd_core clang++ sysdeps/env.cpp
-[ 61% 76517/123798] //packages/modules/adb:libadbd_core clang-tidy sockets.cpp
-[ 61% 76518/123798] //packages/modules/adb:libadbd_core clang-tidy sysdeps/env.cpp
-[ 61% 76519/123798] //packages/modules/adb:libadbd_core clang++ socket_spec.cpp
-[ 61% 76520/123798] //packages/modules/adb:libadbd_core clang++ sysdeps/errno.cpp
-[ 61% 76521/123798] //packages/modules/adb:libadbd_core clang-tidy socket_spec.cpp
-[ 61% 76522/123798] //packages/modules/adb:libadbd_core clang-tidy sysdeps/errno.cpp
-[ 61% 76523/123798] //packages/modules/adb:libadbd_core clang++ transport.cpp
-[ 61% 76524/123798] //packages/modules/adb:libadbd_core clang++ transport_fd.cpp
-[ 61% 76525/123798] //packages/modules/adb:libadbd_core clang++ types.cpp
-[ 61% 76526/123798] //packages/modules/adb:libadbd_core clang-tidy types.cpp
-[ 61% 76527/123798] //packages/modules/adb:libadbd_core clang-tidy transport_fd.cpp
-[ 61% 76528/123798] //packages/modules/adb:libadbd_core clang-tidy transport.cpp
-[ 61% 76529/123798] //packages/modules/adb:libadbd_core clang++ sysdeps_unix.cpp
-[ 61% 76530/123798] //packages/modules/adb:libadbd_core clang++ sysdeps/posix/network.cpp
-[ 61% 76531/123798] //packages/modules/adb:libadbd_core clang++ fdevent/fdevent_epoll.cpp
-[ 61% 76532/123798] //packages/modules/adb:libadbd_core clang-tidy sysdeps_unix.cpp
-[ 61% 76533/123798] //packages/modules/adb:libadbd_core clang-tidy sysdeps/posix/network.cpp
-[ 61% 76534/123798] //packages/modules/adb:libadbd_core clang-tidy fdevent/fdevent_epoll.cpp
-[ 61% 76535/123798] //packages/modules/adb:libadbd_core clang++ daemon/adb_wifi.cpp
-[ 61% 76536/123798] //packages/modules/adb:libadbd_core clang++ daemon/auth.cpp
-[ 61% 76537/123798] //packages/modules/adb:libadbd_core clang++ daemon/jdwp_service.cpp
-[ 61% 76538/123798] //packages/modules/adb:libadbd_core clang-tidy daemon/adb_wifi.cpp
-[ 61% 76539/123798] //packages/modules/adb:libadbd_core clang-tidy daemon/auth.cpp
-[ 61% 76540/123798] //packages/modules/adb:libadbd_core clang++ daemon/logging.cpp
-[ 61% 76541/123798] //packages/modules/adb:libadbd_core clang++ daemon/transport_local.cpp
-[ 61% 76542/123798] //packages/modules/adb:libadbd_core clang-tidy daemon/logging.cpp
-[ 61% 76543/123798] //packages/modules/adb:libadbd_core clang-tidy daemon/jdwp_service.cpp
-[ 61% 76544/123798] //packages/modules/adb:libadbd_core clang++ daemon/property_monitor.cpp
-[ 61% 76545/123798] //packages/modules/adb:libadbd_core clang-tidy daemon/transport_local.cpp
-[ 61% 76546/123798] //packages/modules/adb:libadbd_core clang++ daemon/usb_ffs.cpp
-[ 61% 76547/123798] //packages/modules/adb:libadbd_core clang-tidy daemon/property_monitor.cpp
-[ 61% 76548/123798] //packages/modules/adb:libadbd_core clang++ daemon/usb.cpp
-[ 61% 76549/123798] //packages/modules/adb:libadbd_core clang-tidy daemon/usb_ffs.cpp
-[ 61% 76550/123798] //packages/modules/adb:libadbd_core clang++ daemon/watchdog.cpp
-[ 61% 76551/123798] //packages/modules/adb:libadbd_core clang-tidy daemon/watchdog.cpp
-[ 61% 76552/123798] //packages/modules/adb:libadbd_core clang-tidy daemon/usb.cpp
-[ 61% 76553/123798] //packages/modules/adb:libadbd_core static link libadbd_core.a
-[ 61% 76554/123798] //packages/modules/adb:libadbd_core clang++ adb.cpp [apex10000]
-[ 61% 76555/123798] //packages/modules/adb:libadbd_core clang++ adb_io.cpp [apex10000]
-[ 61% 76556/123798] //packages/modules/adb:libadbd_core clang++ adb_listeners.cpp [apex10000]
-[ 61% 76557/123798] //packages/modules/adb:libadbd_core clang-tidy adb_io.cpp [apex10000]
-[ 61% 76558/123798] //packages/modules/adb:libadbd_core clang++ adb_mdns.cpp [apex10000]
-[ 61% 76559/123798] //packages/modules/adb:libadbd_core clang-tidy adb.cpp [apex10000]
-[ 61% 76560/123798] //packages/modules/adb:libadbd_core clang-tidy adb_listeners.cpp [apex10000]
-[ 61% 76561/123798] //packages/modules/adb:libadbd_core clang-tidy adb_mdns.cpp [apex10000]
-[ 61% 76562/123798] //packages/modules/adb:libadbd_core clang++ adb_unique_fd.cpp [apex10000]
-[ 61% 76563/123798] //packages/modules/adb:libadbd_core clang++ adb_trace.cpp [apex10000]
-[ 61% 76564/123798] //packages/modules/adb:libadbd_core clang++ adb_utils.cpp [apex10000]
-[ 61% 76565/123798] //packages/modules/adb:libadbd_core clang-tidy adb_unique_fd.cpp [apex10000]
-[ 61% 76566/123798] //packages/modules/adb:libadbd_core clang-tidy adb_trace.cpp [apex10000]
-[ 61% 76567/123798] //packages/modules/adb:libadbd_core clang++ services.cpp [apex10000]
-[ 61% 76568/123798] //packages/modules/adb:libadbd_core clang++ fdevent/fdevent.cpp [apex10000]
-[ 61% 76569/123798] //packages/modules/adb:libadbd_core clang-tidy adb_utils.cpp [apex10000]
-[ 61% 76570/123798] //packages/modules/adb:libadbd_core clang-tidy fdevent/fdevent.cpp [apex10000]
-[ 61% 76571/123798] //packages/modules/adb:libadbd_core clang++ sockets.cpp [apex10000]
-[ 61% 76572/123798] //packages/modules/adb:libadbd_core clang-tidy services.cpp [apex10000]
-[ 61% 76573/123798] //packages/modules/adb:libadbd_core clang++ sysdeps/env.cpp [apex10000]
-[ 61% 76574/123798] //packages/modules/adb:libadbd_core clang-tidy sysdeps/env.cpp [apex10000]
-[ 61% 76575/123798] //packages/modules/adb:libadbd_core clang++ socket_spec.cpp [apex10000]
-[ 61% 76576/123798] //packages/modules/adb:libadbd_core clang++ sysdeps/errno.cpp [apex10000]
-[ 61% 76577/123798] //packages/modules/adb:libadbd_core clang-tidy sockets.cpp [apex10000]
-[ 61% 76578/123798] //packages/modules/adb:libadbd_core clang-tidy sysdeps/errno.cpp [apex10000]
-[ 61% 76579/123798] //packages/modules/adb:libadbd_core clang-tidy socket_spec.cpp [apex10000]
-[ 61% 76580/123798] //packages/modules/adb:libadbd_core clang++ types.cpp [apex10000]
-[ 61% 76581/123798] //packages/modules/adb:libadbd_core clang++ transport_fd.cpp [apex10000]
-[ 61% 76582/123798] //packages/modules/adb:libadbd_core clang-tidy types.cpp [apex10000]
-[ 61% 76583/123798] //packages/modules/adb:libadbd_core clang++ transport.cpp [apex10000]
-[ 61% 76584/123798] //packages/modules/adb:libadbd_core clang-tidy transport_fd.cpp [apex10000]
-[ 61% 76585/123798] //packages/modules/adb:libadbd_core clang++ fdevent/fdevent_epoll.cpp [apex10000]
-[ 61% 76586/123798] //packages/modules/adb:libadbd_core clang++ sysdeps_unix.cpp [apex10000]
-[ 61% 76587/123798] //packages/modules/adb:libadbd_core clang-tidy sysdeps_unix.cpp [apex10000]
-[ 61% 76588/123798] //packages/modules/adb:libadbd_core clang++ sysdeps/posix/network.cpp [apex10000]
-[ 61% 76589/123798] //packages/modules/adb:libadbd_core clang-tidy fdevent/fdevent_epoll.cpp [apex10000]
-[ 61% 76590/123798] //packages/modules/adb:libadbd_core clang-tidy sysdeps/posix/network.cpp [apex10000]
-[ 61% 76591/123798] //packages/modules/adb:libadbd_core clang-tidy transport.cpp [apex10000]
-[ 61% 76592/123798] //packages/modules/adb:libadbd_core clang++ daemon/adb_wifi.cpp [apex10000]
-[ 61% 76593/123798] //packages/modules/adb:libadbd_core clang++ daemon/jdwp_service.cpp [apex10000]
-[ 61% 76594/123798] //packages/modules/adb:libadbd_core clang++ daemon/auth.cpp [apex10000]
-[ 61% 76595/123798] //packages/modules/adb:libadbd_core clang-tidy daemon/adb_wifi.cpp [apex10000]
-[ 61% 76596/123798] //packages/modules/adb:libadbd_core clang-tidy daemon/jdwp_service.cpp [apex10000]
-[ 61% 76597/123798] //packages/modules/adb:libadbd_core clang++ daemon/logging.cpp [apex10000]
-[ 61% 76598/123798] //packages/modules/adb:libadbd_core clang-tidy daemon/logging.cpp [apex10000]
-[ 61% 76599/123798] //packages/modules/adb:libadbd_core clang++ daemon/transport_local.cpp [apex10000]
-[ 61% 76600/123798] //packages/modules/adb:libadbd_core clang-tidy daemon/auth.cpp [apex10000]
-[ 61% 76601/123798] //packages/modules/adb:libadbd_core clang++ daemon/property_monitor.cpp [apex10000]
-[ 61% 76602/123798] //packages/modules/adb:libadbd_core clang-tidy daemon/property_monitor.cpp [apex10000]
-[ 61% 76603/123798] //packages/modules/adb:libadbd_core clang-tidy daemon/transport_local.cpp [apex10000]
-[ 61% 76604/123798] //packages/modules/adb:libadbd_core clang++ daemon/usb.cpp [apex10000]
-[ 61% 76605/123798] //packages/modules/adb:libadbd_core clang++ daemon/usb_ffs.cpp [apex10000]
-[ 61% 76606/123798] //packages/modules/adb:libadbd_core clang++ daemon/watchdog.cpp [apex10000]
-[ 61% 76607/123798] //packages/modules/adb:libadbd_core clang-tidy daemon/usb.cpp [apex10000]
-[ 61% 76608/123798] //packages/modules/adb:libadbd_core clang-tidy daemon/usb_ffs.cpp [apex10000]
-[ 61% 76609/123798] //packages/modules/adb:libadbd_core clang-tidy daemon/watchdog.cpp [apex10000]
-[ 61% 76610/123798] //packages/modules/adb:libadbd_core static link libadbd_core.a [apex10000]
-[ 61% 76611/123798] //packages/modules/adb:libadbd_core clang++ adb.cpp
-[ 61% 76612/123798] //packages/modules/adb:libadbd_core clang++ adb_io.cpp
-[ 61% 76613/123798] //packages/modules/adb:libadbd_core clang++ adb_listeners.cpp
-[ 61% 76614/123798] //packages/modules/adb:libadbd_core clang-tidy adb.cpp
-[ 61% 76615/123798] //packages/modules/adb:libadbd_core clang-tidy adb_io.cpp
-[ 61% 76616/123798] //packages/modules/adb:libadbd_core clang++ adb_mdns.cpp
-[ 61% 76617/123798] //packages/modules/adb:libadbd_core clang++ adb_trace.cpp
-[ 61% 76618/123798] //packages/modules/adb:libadbd_core clang-tidy adb_listeners.cpp
-[ 61% 76619/123798] //packages/modules/adb:libadbd_core clang-tidy adb_mdns.cpp
-[ 61% 76620/123798] //packages/modules/adb:libadbd_core clang++ adb_unique_fd.cpp
-[ 61% 76621/123798] //packages/modules/adb:libadbd_core clang++ adb_utils.cpp
-[ 61% 76622/123798] //packages/modules/adb:libadbd_core clang-tidy adb_unique_fd.cpp
-[ 61% 76623/123798] //packages/modules/adb:libadbd_core clang-tidy adb_trace.cpp
-[ 61% 76624/123798] //packages/modules/adb:libadbd_core clang++ services.cpp
-[ 61% 76625/123798] //packages/modules/adb:libadbd_core clang-tidy adb_utils.cpp
-[ 61% 76626/123798] //packages/modules/adb:libadbd_core clang++ fdevent/fdevent.cpp
-[ 61% 76627/123798] //packages/modules/adb:libadbd_core clang++ sockets.cpp
-[ 61% 76628/123798] //packages/modules/adb:libadbd_core clang-tidy services.cpp
-[ 61% 76629/123798] //packages/modules/adb:libadbd_core clang-tidy fdevent/fdevent.cpp
-[ 61% 76630/123798] //packages/modules/adb:libadbd_core clang-tidy sockets.cpp
-[ 61% 76631/123798] //packages/modules/adb:libadbd_core clang++ sysdeps/env.cpp
-[ 61% 76632/123798] //packages/modules/adb:libadbd_core clang++ socket_spec.cpp
-[ 61% 76633/123798] //packages/modules/adb:libadbd_core clang-tidy sysdeps/env.cpp
-[ 61% 76634/123798] //packages/modules/adb:libadbd_core clang++ sysdeps/errno.cpp
-[ 61% 76635/123798] //packages/modules/adb:libadbd_core clang-tidy socket_spec.cpp
-[ 61% 76636/123798] //packages/modules/adb:libadbd_core clang++ transport_fd.cpp
-[ 61% 76637/123798] //packages/modules/adb:libadbd_core clang-tidy sysdeps/errno.cpp
-[ 61% 76638/123798] //packages/modules/adb:libadbd_core clang++ types.cpp
-[ 61% 76639/123798] //packages/modules/adb:libadbd_core clang++ transport.cpp
-[ 61% 76640/123798] //packages/modules/adb:libadbd_core clang-tidy transport_fd.cpp
-[ 61% 76641/123798] //packages/modules/adb:libadbd_core clang-tidy types.cpp
-[ 61% 76642/123798] //packages/modules/adb:libadbd_core clang++ sysdeps_unix.cpp
-[ 61% 76643/123798] //packages/modules/adb:libadbd_core clang++ fdevent/fdevent_epoll.cpp
-[ 61% 76644/123798] //packages/modules/adb:libadbd_core clang-tidy sysdeps_unix.cpp
-[ 61% 76645/123798] //packages/modules/adb:libadbd_core clang-tidy transport.cpp
-[ 61% 76646/123798] //packages/modules/adb:libadbd_core clang++ sysdeps/posix/network.cpp
-[ 61% 76647/123798] //packages/modules/adb:libadbd_core clang-tidy fdevent/fdevent_epoll.cpp
-[ 61% 76648/123798] //packages/modules/adb:libadbd_core clang-tidy sysdeps/posix/network.cpp
-[ 61% 76649/123798] //packages/modules/adb:libadbd_core clang++ daemon/adb_wifi.cpp
-[ 61% 76650/123798] //packages/modules/adb:libadbd_core clang++ daemon/jdwp_service.cpp
-[ 61% 76651/123798] //packages/modules/adb:libadbd_core clang-tidy daemon/jdwp_service.cpp
-[ 61% 76652/123798] //packages/modules/adb:libadbd_core clang++ daemon/auth.cpp
-[ 61% 76653/123798] //packages/modules/adb:libadbd_core clang++ daemon/logging.cpp
-[ 61% 76654/123798] //packages/modules/adb:libadbd_core clang-tidy daemon/adb_wifi.cpp
-[ 61% 76655/123798] //packages/modules/adb:libadbd_core clang-tidy daemon/logging.cpp
-[ 61% 76656/123798] //packages/modules/adb:libadbd_core clang++ daemon/property_monitor.cpp
-[ 61% 76657/123798] //packages/modules/adb:libadbd_core clang++ daemon/transport_local.cpp
-[ 61% 76658/123798] //packages/modules/adb:libadbd_core clang-tidy daemon/property_monitor.cpp
-[ 61% 76659/123798] //packages/modules/adb:libadbd_core clang-tidy daemon/auth.cpp
-[ 61% 76660/123798] //packages/modules/adb:libadbd_core clang-tidy daemon/transport_local.cpp
-[ 61% 76661/123798] //packages/modules/adb:libadbd_core clang++ daemon/usb.cpp
-[ 61% 76662/123798] //packages/modules/adb:libadbd_core clang++ daemon/usb_ffs.cpp
-[ 61% 76663/123798] //packages/modules/adb:libadbd_core clang++ daemon/watchdog.cpp
-[ 61% 76664/123798] //packages/modules/adb:libadbd_core clang-tidy daemon/usb_ffs.cpp
-[ 61% 76665/123798] //system/core/fastboot:libfastboot clang++ bootimg_utils.cpp [linux_glibc]
-[ 61% 76666/123798] //packages/modules/adb:libadbd_core clang-tidy daemon/usb.cpp
-[ 61% 76667/123798] //packages/modules/adb:libadbd_core clang-tidy daemon/watchdog.cpp
-[ 61% 76668/123798] //packages/modules/adb:libadbd_core static link libadbd_core.a
-[ 61% 76669/123798] //system/core/fastboot:libfastboot clang++ fs.cpp [linux_glibc]
-[ 61% 76670/123798] //system/core/fastboot:libfastboot clang++ socket.cpp [linux_glibc]
-[ 61% 76671/123798] //system/core/fastboot:libfastboot clang++ tcp.cpp [linux_glibc]
-[ 61% 76672/123798] //system/core/fastboot:libfastboot clang++ udp.cpp [linux_glibc]
-[ 61% 76673/123798] //system/core/fastboot:libfastboot clang++ util.cpp [linux_glibc]
-[ 61% 76674/123798] //system/core/fastboot:libfastboot clang++ vendor_boot_img_utils.cpp [linux_glibc]
-[ 61% 76675/123798] //system/core/fastboot:libfastboot clang++ usb_linux.cpp [linux_glibc]
-[ 61% 76676/123798] //external/perfetto:perfetto_trace_protos static link perfetto_trace_protos.a [arm apex31]
-[ 61% 76677/123798] //external/one-true-awk:proctab.c generate proctab.c
-[ 61% 76678/123798] //external/one-true-awk:awk clang proctab.c
-[ 61% 76679/123798] //external/one-true-awk:awk_vendor clang proctab.c
-[ 61% 76680/123798] AIDL Rust system/extras/profcollectd/binder/com/android/server/profcollect/IProfCollectd.aidl
-[ 61% 76681/123798] //system/core/fastboot:libfastboot clang++ fastboot_driver.cpp [linux_glibc]
-[ 61% 76682/123798] system/tools/aidl/build/aidl_rust_glue.py out/soong/.intermediates/system/extras/profcollectd/libprofcollectd/profcollectd_aidl_interface-rust/android_arm64_armv8-a_cortex-a53_source/profcollectd_aidl_interface.rs out/soong/.intermediates/system/extras/profcollectd/libprofcollectd/profcollectd_aidl_interface-rust-source/gen out/soong/.intermediates/system/extras/profcollectd/libprofcollectd/profcollectd_aidl_interface-rust-source/gen/com/android/server/profcollect/IProfCollectd.rs 
-[ 61% 76683/123798] //external/perfetto:protozero_plugin clang++ src/base/ctrl_c_handler.cc [linux_glibc]
-[ 61% 76684/123798] //system/core/fastboot:libfastboot clang++ fastboot.cpp [linux_glibc]
-[ 61% 76685/123798] //system/core/fastboot:libfastboot static link libfastboot.a [linux_glibc]
-[ 61% 76686/123798] //external/perfetto:protozero_plugin clang++ src/base/event_fd.cc [linux_glibc]
-[ 61% 76687/123798] //system/core/fastboot:fastboot link fastboot [linux_glibc]
-[ 61% 76688/123798] //external/perfetto:protozero_plugin clang++ src/base/getopt_compat.cc [linux_glibc]
-[ 61% 76689/123798] //external/perfetto:protozero_plugin clang++ src/base/file_utils.cc [linux_glibc]
-[ 61% 76690/123798] //external/perfetto:protozero_plugin clang++ src/base/logging.cc [linux_glibc]
-[ 61% 76691/123798] //external/perfetto:protozero_plugin clang++ src/base/metatrace.cc [linux_glibc]
-[ 61% 76692/123798] //external/perfetto:protozero_plugin clang++ src/base/paged_memory.cc [linux_glibc]
-[ 61% 76693/123798] //external/perfetto:protozero_plugin clang++ src/base/pipe.cc [linux_glibc]
-[ 61% 76694/123798] //external/perfetto:protozero_plugin clang++ src/base/periodic_task.cc [linux_glibc]
-[ 61% 76695/123798] //external/perfetto:protozero_plugin clang++ src/base/string_splitter.cc [linux_glibc]
-[ 61% 76696/123798] //external/perfetto:protozero_plugin clang++ src/base/status.cc [linux_glibc]
-[ 61% 76697/123798] //external/perfetto:protozero_plugin clang++ src/base/string_view.cc [linux_glibc]
-[ 61% 76698/123798] //external/perfetto:protozero_plugin clang++ src/base/string_utils.cc [linux_glibc]
-[ 61% 76699/123798] //external/perfetto:protozero_plugin clang++ src/base/subprocess.cc [linux_glibc]
-[ 61% 76700/123798] //external/perfetto:protozero_plugin clang++ src/base/subprocess_posix.cc [linux_glibc]
-[ 61% 76701/123798] //external/perfetto:protozero_plugin clang++ src/base/temp_file.cc [linux_glibc]
-[ 61% 76702/123798] //external/perfetto:protozero_plugin clang++ src/base/subprocess_windows.cc [linux_glibc]
-[ 61% 76703/123798] //external/perfetto:protozero_plugin clang++ src/base/thread_checker.cc [linux_glibc]
-[ 61% 76704/123798] //external/perfetto:protozero_plugin clang++ src/base/time.cc [linux_glibc]
-[ 61% 76705/123798] //external/perfetto:protozero_plugin clang++ src/base/thread_task_runner.cc [linux_glibc]
-[ 61% 76706/123798] //external/perfetto:protozero_plugin clang++ src/base/utils.cc [linux_glibc]
-[ 61% 76707/123798] //external/perfetto:protozero_plugin clang++ src/base/unix_task_runner.cc [linux_glibc]
-[ 61% 76708/123798] //external/perfetto:protozero_plugin clang++ src/base/version.cc [linux_glibc]
-[ 61% 76709/123798] //external/perfetto:protozero_plugin clang++ src/base/virtual_destructors.cc [linux_glibc]
-[ 61% 76710/123798] //external/perfetto:protozero_plugin clang++ src/base/waitable_event.cc [linux_glibc]
-[ 61% 76711/123798] //external/perfetto:protozero_plugin clang++ src/base/uuid.cc [linux_glibc]
-[ 61% 76712/123798] //external/perfetto:protozero_plugin clang++ src/base/watchdog_posix.cc [linux_glibc]
-[ 61% 76713/123798] //system/core/fs_mgr:remount clang++ fs_mgr_remount.cpp
-[ 61% 76714/123798] //system/sepolicy:reqd_policy_mask.cil Building cil for reqd_policy_mask.cil [common]
-[ 61% 76715/123798] target Prebuilt: reqd_policy_mask.cil (out/target/product/c7ltechn/obj/ETC/reqd_policy_mask.cil_intermediates/reqd_policy_mask.cil)
-[ 61% 76716/123798] AIDL ndk frameworks/av/services/mediaresourcemanager/aidl/android/media/IResourceManagerClient.aidl
-[ 61% 76717/123798] AIDL ndk frameworks/av/services/mediaresourcemanager/aidl/android/media/IResourceManagerService.aidl
-WARNING: frameworks/av/services/mediaresourcemanager/aidl/android/media/IResourceManagerService.aidl:31.28-64: Constants should be named in upper case: kPolicySupportsMultipleSecureCodecs [-Wconst-name]
-WARNING: frameworks/av/services/mediaresourcemanager/aidl/android/media/IResourceManagerService.aidl:33.28-68: Constants should be named in upper case: kPolicySupportsSecureWithNonSecureCodec [-Wconst-name]
-[ 61% 76718/123798] AIDL ndk frameworks/av/services/mediaresourcemanager/aidl/android/media/MediaResourceType.aidl
-WARNING: frameworks/av/services/mediaresourcemanager/aidl/android/media/MediaResourceType.aidl:26.1-17: Enum values should be named in upper case: kUnspecified [-Wconst-name]
-WARNING: frameworks/av/services/mediaresourcemanager/aidl/android/media/MediaResourceType.aidl:27.1-17: Enum values should be named in upper case: kSecureCodec [-Wconst-name]
-WARNING: frameworks/av/services/mediaresourcemanager/aidl/android/media/MediaResourceType.aidl:28.1-20: Enum values should be named in upper case: kNonSecureCodec [-Wconst-name]
-WARNING: frameworks/av/services/mediaresourcemanager/aidl/android/media/MediaResourceType.aidl:29.1-19: Enum values should be named in upper case: kGraphicMemory [-Wconst-name]
-WARNING: frameworks/av/services/mediaresourcemanager/aidl/android/media/MediaResourceType.aidl:30.1-14: Enum values should be named in upper case: kCpuBoost [-Wconst-name]
-WARNING: frameworks/av/services/mediaresourcemanager/aidl/android/media/MediaResourceType.aidl:31.1-13: Enum values should be named in upper case: kBattery [-Wconst-name]
-WARNING: frameworks/av/services/mediaresourcemanager/aidl/android/media/MediaResourceType.aidl:32.1-16: Enum values should be named in upper case: kDrmSession [-Wconst-name]
-[ 61% 76719/123798] AIDL ndk frameworks/av/services/mediaresourcemanager/aidl/android/media/MediaResourceSubType.aidl
-WARNING: frameworks/av/services/mediaresourcemanager/aidl/android/media/MediaResourceSubType.aidl:26.1-24: Enum values should be named in upper case: kUnspecifiedSubType [-Wconst-name]
-WARNING: frameworks/av/services/mediaresourcemanager/aidl/android/media/MediaResourceSubType.aidl:27.1-16: Enum values should be named in upper case: kAudioCodec [-Wconst-name]
-WARNING: frameworks/av/services/mediaresourcemanager/aidl/android/media/MediaResourceSubType.aidl:28.1-16: Enum values should be named in upper case: kVideoCodec [-Wconst-name]
-[ 61% 76720/123798] AIDL ndk frameworks/av/services/mediaresourcemanager/aidl/android/media/MediaResourceParcel.aidl
-WARNING: frameworks/av/services/mediaresourcemanager/aidl/android/media/MediaResourceParcel.aidl:34.22-27: The enum field 'type' has no explicit value. [-Wenum-explicit-default]
-WARNING: frameworks/av/services/mediaresourcemanager/aidl/android/media/MediaResourceParcel.aidl:39.25-33: The enum field 'subType' has no explicit value. [-Wenum-explicit-default]
-[ 61% 76721/123798] AIDL ndk frameworks/av/services/mediaresourcemanager/aidl/android/media/MediaResourcePolicyParcel.aidl
-[ 61% 76722/123798] //frameworks/av/services/mediaresourcemanager:resourcemanager_aidl_interface-ndk_platform clang++ android/media/IResourceManagerClient.cpp
-[ 61% 76723/123798] //external/perfetto:protozero_plugin clang++ src/protozero/protoc_plugin/protozero_plugin.cc [linux_glibc]
-[ 61% 76724/123798] //external/perfetto:protozero_plugin link protozero_plugin [linux_glibc]
-[ 61% 76725/123798] //external/perfetto:perfetto_protos_perfetto_common_zero_gen generate
-[ 61% 76726/123798] //external/perfetto:perfetto_protos_perfetto_common_zero_gen_headers generate
-[ 61% 76727/123798] //external/perfetto:perfetto_protos_perfetto_config_android_zero_gen generate
-[ 61% 76728/123798] //external/perfetto:perfetto_protos_perfetto_config_android_zero_gen_headers generate
-[ 61% 76729/123798] //external/perfetto:perfetto_protos_perfetto_config_ftrace_zero_gen generate ftrace_config.pbzero.cc
-[ 61% 76730/123798] //external/perfetto:perfetto_protos_perfetto_config_ftrace_zero_gen_headers generate ftrace_config.pbzero.h
-[ 61% 76731/123798] //external/perfetto:perfetto_protos_perfetto_config_gpu_zero_gen generate
-[ 61% 76732/123798] //external/perfetto:perfetto_protos_perfetto_config_gpu_zero_gen_headers generate
-[ 61% 76733/123798] //external/perfetto:perfetto_protos_perfetto_config_inode_file_zero_gen generate inode_file_config.pbzero.cc
-[ 61% 76734/123798] //frameworks/av/services/mediaresourcemanager:resourcemanager_aidl_interface-ndk_platform clang-tidy android/media/IResourceManagerClient.cpp
-[ 61% 76735/123798] //external/perfetto:perfetto_protos_perfetto_config_inode_file_zero_gen_headers generate inode_file_config.pbzero.h
-[ 61% 76736/123798] //external/perfetto:perfetto_protos_perfetto_config_interceptors_zero_gen generate console_config.pbzero.cc
-[ 61% 76737/123798] //external/perfetto:perfetto_protos_perfetto_config_interceptors_zero_gen_headers generate console_config.pbzero.h
-[ 61% 76738/123798] //external/perfetto:perfetto_protos_perfetto_config_power_zero_gen generate android_power_config.pbzero.cc
-[ 61% 76739/123798] //external/perfetto:perfetto_protos_perfetto_config_power_zero_gen_headers generate android_power_config.pbzero.h
-[ 61% 76740/123798] //external/perfetto:perfetto_protos_perfetto_config_process_stats_zero_gen generate process_stats_config.pbzero.cc
-[ 61% 76741/123798] //external/perfetto:perfetto_protos_perfetto_config_process_stats_zero_gen_headers generate process_stats_config.pbzero.h
-[ 61% 76742/123798] //external/perfetto:perfetto_protos_perfetto_config_profiling_zero_gen generate
-[ 61% 76743/123798] //external/perfetto:perfetto_protos_perfetto_config_profiling_zero_gen_headers generate
-[ 61% 76744/123798] //external/perfetto:perfetto_protos_perfetto_config_sys_stats_zero_gen generate sys_stats_config.pbzero.cc
-[ 61% 76745/123798] //external/perfetto:perfetto_protos_perfetto_config_sys_stats_zero_gen_headers generate sys_stats_config.pbzero.h
-[ 61% 76746/123798] //external/perfetto:perfetto_protos_perfetto_config_track_event_zero_gen generate track_event_config.pbzero.cc
-[ 61% 76747/123798] //external/perfetto:perfetto_protos_perfetto_config_track_event_zero_gen_headers generate track_event_config.pbzero.h
-[ 61% 76748/123798] //external/perfetto:perfetto_protos_perfetto_config_zero_gen generate
-[ 61% 76749/123798] //external/perfetto:perfetto_protos_perfetto_config_zero_gen_headers generate
-[ 61% 76750/123798] //external/perfetto:perfetto_protos_perfetto_trace_android_zero_gen generate
-[ 61% 76751/123798] //external/perfetto:perfetto_protos_perfetto_trace_android_zero_gen_headers generate
-[ 61% 76752/123798] //external/perfetto:perfetto_protos_perfetto_trace_chrome_zero_gen generate
-[ 61% 76753/123798] //external/perfetto:perfetto_protos_perfetto_trace_chrome_zero_gen_headers generate
-[ 61% 76754/123798] //external/perfetto:perfetto_protos_perfetto_trace_filesystem_zero_gen generate inode_file_map.pbzero.cc
-[ 62% 76755/123798] //external/perfetto:perfetto_protos_perfetto_trace_filesystem_zero_gen_headers generate inode_file_map.pbzero.h
-[ 62% 76756/123798] //external/perfetto:perfetto_protos_perfetto_trace_ftrace_zero_gen generate
-[ 62% 76757/123798] //external/perfetto:perfetto_protos_perfetto_trace_ftrace_zero_gen_headers generate
-[ 62% 76758/123798] //external/perfetto:perfetto_protos_perfetto_trace_gpu_zero_gen generate
-[ 62% 76759/123798] //external/perfetto:perfetto_protos_perfetto_trace_gpu_zero_gen_headers generate
-[ 62% 76760/123798] //external/perfetto:perfetto_protos_perfetto_trace_interned_data_zero_gen generate interned_data.pbzero.cc
-[ 62% 76761/123798] //external/perfetto:perfetto_protos_perfetto_trace_minimal_zero_gen generate
-[ 62% 76762/123798] //external/perfetto:perfetto_protos_perfetto_trace_interned_data_zero_gen_headers generate interned_data.pbzero.h
-[ 62% 76763/123798] //external/perfetto:perfetto_protos_perfetto_trace_minimal_zero_gen_headers generate
-[ 62% 76764/123798] //external/perfetto:perfetto_protos_perfetto_trace_non_minimal_zero_gen generate
-[ 62% 76765/123798] //external/perfetto:perfetto_protos_perfetto_trace_non_minimal_zero_gen_headers generate
-[ 62% 76766/123798] //external/perfetto:perfetto_protos_perfetto_trace_perfetto_zero_gen generate
-[ 62% 76767/123798] //external/perfetto:perfetto_protos_perfetto_trace_perfetto_zero_gen_headers generate
-[ 62% 76768/123798] //external/perfetto:perfetto_protos_perfetto_trace_power_zero_gen generate
-[ 62% 76769/123798] //external/perfetto:perfetto_protos_perfetto_trace_profiling_zero_gen generate
-[ 62% 76770/123798] //external/perfetto:perfetto_protos_perfetto_trace_power_zero_gen_headers generate
-[ 62% 76771/123798] //external/perfetto:perfetto_protos_perfetto_trace_profiling_zero_gen_headers generate
-[ 62% 76772/123798] //external/perfetto:perfetto_protos_perfetto_trace_ps_zero_gen generate
-[ 62% 76773/123798] //external/perfetto:perfetto_protos_perfetto_trace_ps_zero_gen_headers generate
-[ 62% 76774/123798] //external/perfetto:perfetto_protos_perfetto_trace_sys_stats_zero_gen generate sys_stats.pbzero.cc
-[ 62% 76775/123798] //external/perfetto:perfetto_protos_perfetto_trace_sys_stats_zero_gen_headers generate sys_stats.pbzero.h
-[ 62% 76776/123798] //external/perfetto:perfetto_protos_perfetto_trace_system_info_zero_gen generate cpu_info.pbzero.cc
-[ 62% 76777/123798] //external/perfetto:perfetto_protos_perfetto_trace_track_event_zero_gen generate
-[ 62% 76778/123798] //external/perfetto:perfetto_protos_perfetto_trace_system_info_zero_gen_headers generate cpu_info.pbzero.h
-[ 62% 76779/123798] //external/perfetto:perfetto_protos_perfetto_trace_track_event_zero_gen_headers generate
-[ 62% 76780/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/common/android_energy_consumer_descriptor.gen.cc
-[ 62% 76781/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/common/android_log_constants.gen.cc
-[ 62% 76782/123798] //frameworks/av/services/mediaresourcemanager:resourcemanager_aidl_interface-ndk_platform clang++ android/media/IResourceManagerService.cpp
-[ 62% 76783/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/common/builtin_clock.gen.cc
-[ 62% 76784/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/common/commit_data_request.gen.cc
-[ 62% 76785/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/common/data_source_descriptor.gen.cc
-[ 62% 76786/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/common/gpu_counter_descriptor.gen.cc
-[ 62% 76787/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/common/descriptor.gen.cc
-[ 62% 76788/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/common/interceptor_descriptor.gen.cc
-[ 62% 76789/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/common/observable_events.gen.cc
-[ 62% 76790/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/common/perf_events.gen.cc
-[ 62% 76791/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/common/sys_stats_counters.gen.cc
-[ 62% 76792/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/common/trace_stats.gen.cc
-[ 62% 76793/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/common/tracing_service_capabilities.gen.cc
-[ 62% 76794/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/common/track_event_descriptor.gen.cc
-[ 62% 76795/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/common/android_energy_consumer_descriptor.pbzero.cc
-[ 62% 76796/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/common/android_log_constants.pbzero.cc
-[ 62% 76797/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/common/builtin_clock.pbzero.cc
-[ 62% 76798/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/common/commit_data_request.pbzero.cc
-[ 62% 76799/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/common/data_source_descriptor.pbzero.cc
-[ 62% 76800/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/common/descriptor.pbzero.cc
-[ 62% 76801/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/common/gpu_counter_descriptor.pbzero.cc
-[ 62% 76802/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/common/interceptor_descriptor.pbzero.cc
-[ 62% 76803/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/common/observable_events.pbzero.cc
-[ 62% 76804/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/common/perf_events.pbzero.cc
-[ 62% 76805/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/common/sys_stats_counters.pbzero.cc
-[ 62% 76806/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/common/trace_stats.pbzero.cc
-[ 62% 76807/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/common/tracing_service_capabilities.pbzero.cc
-[ 62% 76808/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/common/tracing_service_state.pbzero.cc
-[ 62% 76809/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/common/track_event_descriptor.pbzero.cc
-[ 62% 76810/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/common/tracing_service_state.gen.cc
-[ 62% 76811/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/config/android/android_polled_state_config.gen.cc
-[ 62% 76812/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/config/android/android_log_config.gen.cc
-[ 62% 76813/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/config/android/android_log_config.pbzero.cc
-[ 62% 76814/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/config/android/android_polled_state_config.pbzero.cc
-[ 62% 76815/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/config/android/packages_list_config.pbzero.cc
-[ 62% 76816/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/config/android/packages_list_config.gen.cc
-[ 62% 76817/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/config/chrome/chrome_config.gen.cc
-[ 62% 76818/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/config/data_source_config.gen.cc
-[ 62% 76819/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/config/interceptor_config.gen.cc
-[ 62% 76820/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/config/stress_test_config.gen.cc
-[ 62% 76821/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/config/test_config.gen.cc
-[ 62% 76822/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/config/ftrace/ftrace_config.gen.cc
-[ 62% 76823/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/config/ftrace/ftrace_config.pbzero.cc
-[ 62% 76824/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/config/gpu/gpu_counter_config.gen.cc
-[ 62% 76825/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/config/trace_config.gen.cc
-[ 62% 76826/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/config/gpu/gpu_counter_config.pbzero.cc
-[ 62% 76827/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/config/gpu/vulkan_memory_config.pbzero.cc
-[ 62% 76828/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/config/gpu/vulkan_memory_config.gen.cc
-[ 62% 76829/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/config/inode_file/inode_file_config.pbzero.cc
-[ 62% 76830/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/config/inode_file/inode_file_config.gen.cc
-[ 62% 76831/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/config/interceptors/console_config.pbzero.cc
-[ 62% 76832/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/config/interceptors/console_config.gen.cc
-[ 62% 76833/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/config/power/android_power_config.pbzero.cc
-[ 62% 76834/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/config/power/android_power_config.gen.cc
-[ 62% 76835/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/config/process_stats/process_stats_config.pbzero.cc
-[ 62% 76836/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/config/process_stats/process_stats_config.gen.cc
-[ 62% 76837/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/config/profiling/heapprofd_config.gen.cc
-[ 62% 76838/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/config/profiling/java_hprof_config.gen.cc
-[ 62% 76839/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/config/profiling/heapprofd_config.pbzero.cc
-[ 62% 76840/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/config/profiling/java_hprof_config.pbzero.cc
-[ 62% 76841/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/config/profiling/perf_event_config.pbzero.cc
-[ 62% 76842/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/config/profiling/perf_event_config.gen.cc
-[ 62% 76843/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/config/sys_stats/sys_stats_config.pbzero.cc
-[ 62% 76844/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/config/sys_stats/sys_stats_config.gen.cc
-[ 62% 76845/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/config/track_event/track_event_config.pbzero.cc
-[ 62% 76846/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/config/chrome/chrome_config.pbzero.cc
-[ 62% 76847/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/config/data_source_config.pbzero.cc
-[ 62% 76848/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/config/interceptor_config.pbzero.cc
-[ 62% 76849/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/config/stress_test_config.pbzero.cc
-[ 62% 76850/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/config/test_config.pbzero.cc
-[ 62% 76851/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/config/trace_config.pbzero.cc
-[ 62% 76852/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/config/track_event/track_event_config.gen.cc
-[ 62% 76853/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/ipc/producer_port.gen.cc
-[ 62% 76854/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/ipc/consumer_port.gen.cc
-[ 62% 76855/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/ipc/consumer_port.ipc.cc
-[ 62% 76856/123798] //external/rust/crates/protobuf-codegen:protoc-gen-rust rustc src/bin/protoc-gen-rust.rs [linux_glibc]
-[ 62% 76857/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/android/android_log.pbzero.cc
-[ 62% 76858/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/ipc/producer_port.ipc.cc
-[ 62% 76859/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/android/frame_timeline_event.pbzero.cc
-[ 62% 76860/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/android/gpu_mem_event.pbzero.cc
-[ 62% 76861/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/android/initial_display_state.pbzero.cc
-[ 62% 76862/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/android/graphics_frame_event.pbzero.cc
-[ 62% 76863/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/chrome/chrome_benchmark_metadata.pbzero.cc
-[ 62% 76864/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/android/packages_list.pbzero.cc
-[ 62% 76865/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/chrome/chrome_metadata.pbzero.cc
-[ 62% 76866/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/chrome/chrome_trace_event.pbzero.cc
-[ 62% 76867/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/filesystem/inode_file_map.pbzero.cc
-[ 62% 76868/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/ftrace/binder.pbzero.cc
-[ 62% 76869/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/ftrace/cgroup.pbzero.cc
-[ 62% 76870/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/ftrace/block.pbzero.cc
-[ 62% 76871/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/ftrace/clk.pbzero.cc
-[ 62% 76872/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/ftrace/compaction.pbzero.cc
-[ 62% 76873/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/ftrace/cpuhp.pbzero.cc
-[ 62% 76874/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/ftrace/dmabuf_heap.pbzero.cc
-[ 62% 76875/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/ftrace/ext4.pbzero.cc
-[ 62% 76876/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/ftrace/dpu.pbzero.cc
-[ 62% 76877/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/ftrace/f2fs.pbzero.cc
-[ 62% 76878/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/ftrace/fastrpc.pbzero.cc
-[ 62% 76879/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/ftrace/fence.pbzero.cc
-[ 62% 76880/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/ftrace/filemap.pbzero.cc
-[ 62% 76881/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/ftrace/ftrace.pbzero.cc
-[ 62% 76882/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/ftrace/ftrace_event.pbzero.cc
-[ 62% 76883/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/ftrace/ftrace_event_bundle.pbzero.cc
-[ 62% 76884/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/ftrace/ftrace_stats.pbzero.cc
-[ 62% 76885/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/ftrace/g2d.pbzero.cc
-[ 62% 76886/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/ftrace/generic.pbzero.cc
-[ 62% 76887/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/ftrace/i2c.pbzero.cc
-[ 62% 76888/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/ftrace/gpu_mem.pbzero.cc
-[ 62% 76889/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/ftrace/ion.pbzero.cc
-[ 62% 76890/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/ftrace/ipi.pbzero.cc
-[ 62% 76891/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/ftrace/kmem.pbzero.cc
-[ 62% 76892/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/ftrace/irq.pbzero.cc
-[ 62% 76893/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/ftrace/lowmemorykiller.pbzero.cc
-[ 62% 76894/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/ipc/wire_protocol.gen.cc
-[ 62% 76895/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/ftrace/mali.pbzero.cc
-[ 62% 76896/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/ftrace/mm_event.pbzero.cc
-[ 62% 76897/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/ftrace/mdss.pbzero.cc
-[ 62% 76898/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/ftrace/oom.pbzero.cc
-[ 62% 76899/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/ftrace/power.pbzero.cc
-[ 62% 76900/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/ftrace/raw_syscalls.pbzero.cc
-[ 62% 76901/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/ftrace/regulator.pbzero.cc
-[ 62% 76902/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/ftrace/sde.pbzero.cc
-[ 62% 76903/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/ftrace/sched.pbzero.cc
-[ 62% 76904/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/ftrace/scm.pbzero.cc
-[ 62% 76905/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/ftrace/sync.pbzero.cc
-[ 62% 76906/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/ftrace/signal.pbzero.cc
-[ 62% 76907/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/ftrace/systrace.pbzero.cc
-[ 62% 76908/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/ftrace/test_bundle_wrapper.pbzero.cc
-[ 62% 76909/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/ftrace/task.pbzero.cc
-[ 62% 76910/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/ftrace/thermal.pbzero.cc
-[ 62% 76911/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/ftrace/vmscan.pbzero.cc
-[ 62% 76912/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/ftrace/workqueue.pbzero.cc
-[ 62% 76913/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/gpu/gpu_counter_event.pbzero.cc
-[ 62% 76914/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/gpu/gpu_log.pbzero.cc
-[ 62% 76915/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/gpu/gpu_render_stage_event.pbzero.cc
-[ 62% 76916/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/gpu/vulkan_api_event.pbzero.cc
-[ 62% 76917/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/gpu/vulkan_memory_event.pbzero.cc
-[ 62% 76918/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/interned_data/interned_data.pbzero.cc
-[ 62% 76919/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/clock_snapshot.pbzero.cc
-[ 62% 76920/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/trigger.pbzero.cc
-[ 62% 76921/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/system_info.pbzero.cc
-[ 62% 76922/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/extension_descriptor.pbzero.cc
-[ 62% 76923/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/memory_graph.pbzero.cc
-[ 62% 76924/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/test_event.pbzero.cc
-[ 62% 76925/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/test_extensions.pbzero.cc
-[ 62% 76926/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/trace_packet.pbzero.cc
-[ 62% 76927/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/trace.pbzero.cc
-[ 62% 76928/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/trace_packet_defaults.pbzero.cc
-[ 62% 76929/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/ui_state.pbzero.cc
-[ 62% 76930/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/perfetto/perfetto_metatrace.pbzero.cc
-[ 62% 76931/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/perfetto/tracing_service_event.pbzero.cc
-[ 62% 76932/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/power/battery_counters.pbzero.cc
-[ 62% 76933/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/power/android_energy_estimation_breakdown.pbzero.cc
-[ 62% 76934/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/power/power_rails.pbzero.cc
-[ 62% 76935/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/profiling/profile_common.pbzero.cc
-[ 62% 76936/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/profiling/deobfuscation.pbzero.cc
-[ 62% 76937/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/profiling/heap_graph.pbzero.cc
-[ 62% 76938/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/ps/process_stats.pbzero.cc
-[ 62% 76939/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/profiling/profile_packet.pbzero.cc
-[ 62% 76940/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/profiling/smaps.pbzero.cc
-[ 62% 76941/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/system_info/cpu_info.pbzero.cc
-[ 62% 76942/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/ps/process_tree.pbzero.cc
-[ 62% 76943/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/sys_stats/sys_stats.pbzero.cc
-[ 62% 76944/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_application_state_info.gen.cc
-[ 62% 76945/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_content_settings_event_info.gen.cc
-[ 62% 76946/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_frame_reporter.gen.cc
-[ 62% 76947/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_histogram_sample.gen.cc
+l/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_histogram_sample.gen.cc
 [ 62% 76948/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_compositor_scheduler_state.gen.cc
 [ 62% 76949/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_keyed_service.gen.cc
 [ 62% 76950/123798] //external/perfetto:heapprofd clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_message_pump.gen.cc
@@ -2308,3 +1775,380 @@ using namespace android::incremental;
 [ 63% 78703/123798] //frameworks/base/services/incremental:service.incremental clang++ path.cpp [arm]
 [ 63% 78704/123798] //frameworks/base/services/incremental:service.incremental clang-tidy path.cpp [arm]
 [ 63% 78705/123798] //frameworks/base/services/incremental:service.incremental clang++ ServiceWrappers.cpp [arm]
+[ 63% 78706/123798] //frameworks/base/services/incremental:service.incremental clang-tidy ServiceWrappers.cpp [arm]
+[ 63% 78707/123798] //frameworks/base/services/incremental:service.incremental.proto static link service.incremental.proto.a
+[ 63% 78708/123798] //frameworks/base/services/incremental:service.incremental.proto static link service.incremental.proto.a [arm]
+[ 63% 78709/123798] //frameworks/native/cmds/servicemanager:servicemanager clang++ Access.cpp
+[ 63% 78710/123798] //frameworks/native/cmds/servicemanager:servicemanager clang++ ServiceManager.cpp
+[ 63% 78711/123798] //frameworks/native/cmds/servicemanager:servicemanager clang++ main.cpp
+[ 63% 78712/123798] //frameworks/base/services/core/java/com/android/server/speech:services.speech for turbine [common]
+[ 63% 78713/123798] //frameworks/base/services/core/java/com/android/server/speech:services.speech for javac [common]
+[ 63% 78714/123798] //system/core/set-verity-state:set-verity-state clang++ set-verity-state.cpp
+[ 63% 78715/123798] AIDL cpp frameworks/av/media/libshmem/aidl/android/media/SharedFileRegion.aidl
+[ 63% 78716/123798] //frameworks/av/media/libaaudio/src:aaudio-aidl-cpp clang++ aaudio/Endpoint.cpp
+[ 63% 78717/123798] //frameworks/av/media/libaaudio/src:aaudio-aidl-cpp clang-tidy aaudio/Endpoint.cpp
+[ 63% 78718/123798] //frameworks/av/media/libaaudio/src:aaudio-aidl-cpp clang++ aaudio/RingBuffer.cpp
+[ 63% 78719/123798] //frameworks/av/media/libaaudio/src:aaudio-aidl-cpp clang-tidy aaudio/RingBuffer.cpp
+[ 63% 78720/123798] //frameworks/av/media/libaaudio/src:aaudio-aidl-cpp clang++ aaudio/SharedRegion.cpp
+[ 63% 78721/123798] //frameworks/av/media/libaaudio/src:aaudio-aidl-cpp clang-tidy aaudio/SharedRegion.cpp
+[ 63% 78722/123798] //frameworks/av/media/libaaudio/src:aaudio-aidl-cpp clang++ aaudio/StreamParameters.cpp
+[ 63% 78723/123798] //frameworks/av/media/libaaudio/src:aaudio-aidl-cpp clang-tidy aaudio/StreamParameters.cpp
+[ 63% 78724/123798] //frameworks/av/media/libaaudio/src:aaudio-aidl-cpp clang++ aaudio/StreamRequest.cpp
+[ 63% 78725/123798] //frameworks/base/services/incremental:service.incremental clang-tidy IncrementalService.cpp
+out/soong/.intermediates/frameworks/base/services/incremental/service.incremental.proto/android_arm64_armv8-a_cortex-a53_static/gen/proto/frameworks/base/services/incremental/Metadata.pb.h:503:17: warning: operator=() does not handle self-assignment properly [bugprone-unhandled-self-assignment]
+  inline Mount& operator=(const Mount& from) {
+                ^
+[ 63% 78726/123798] //frameworks/av/media/libaaudio/src:aaudio-aidl-cpp clang++ aaudio/IAAudioClient.cpp
+[ 63% 78727/123798] //frameworks/av/media/libaaudio/src:aaudio-aidl-cpp clang-tidy aaudio/StreamRequest.cpp
+[ 63% 78728/123798] //frameworks/av/media/libaaudio/src:aaudio-aidl-cpp clang-tidy aaudio/IAAudioClient.cpp
+[ 63% 78729/123798] //frameworks/av/media/libaaudio/src:aaudio-aidl-cpp clang++ aaudio/Endpoint.cpp [arm]
+[ 63% 78730/123798] //frameworks/av/media/libaaudio/src:aaudio-aidl-cpp clang++ aaudio/IAAudioService.cpp
+[ 63% 78731/123798] //frameworks/base/services/incremental:service.incremental clang-tidy IncrementalService.cpp [arm]
+out/soong/.intermediates/frameworks/base/services/incremental/service.incremental.proto/android_arm_armv8-a_cortex-a53_static/gen/proto/frameworks/base/services/incremental/Metadata.pb.h:503:17: warning: operator=() does not handle self-assignment properly [bugprone-unhandled-self-assignment]
+  inline Mount& operator=(const Mount& from) {
+                ^
+[ 63% 78732/123798] //frameworks/av/media/libaaudio/src:aaudio-aidl-cpp clang-tidy aaudio/Endpoint.cpp [arm]
+[ 63% 78733/123798] //frameworks/av/media/libaaudio/src:aaudio-aidl-cpp clang++ aaudio/RingBuffer.cpp [arm]
+[ 63% 78734/123798] //frameworks/av/media/libaaudio/src:aaudio-aidl-cpp clang++ aaudio/SharedRegion.cpp [arm]
+[ 63% 78735/123798] //frameworks/av/media/libaaudio/src:aaudio-aidl-cpp clang-tidy aaudio/IAAudioService.cpp
+[ 63% 78736/123798] //frameworks/av/media/libaaudio/src:aaudio-aidl-cpp clang++ aaudio/StreamParameters.cpp [arm]
+[ 63% 78737/123798] //frameworks/av/media/libaaudio/src:aaudio-aidl-cpp clang-tidy aaudio/SharedRegion.cpp [arm]
+[ 63% 78738/123798] //frameworks/av/media/libaaudio/src:aaudio-aidl-cpp clang-tidy aaudio/RingBuffer.cpp [arm]
+[ 63% 78739/123798] //frameworks/av/media/libaaudio/src:aaudio-aidl-cpp clang++ aaudio/IAAudioClient.cpp [arm]
+[ 63% 78740/123798] //frameworks/av/media/libaaudio/src:aaudio-aidl-cpp clang++ aaudio/StreamRequest.cpp [arm]
+[ 63% 78741/123798] //frameworks/av/media/libaaudio/src:aaudio-aidl-cpp clang-tidy aaudio/StreamParameters.cpp [arm]
+[ 63% 78742/123798] //frameworks/av/media/libaaudio/src:aaudio-aidl-cpp clang-tidy aaudio/IAAudioClient.cpp [arm]
+[ 63% 78743/123798] //frameworks/av/media/libaaudio/src:aaudio-aidl-cpp clang++ aaudio/IAAudioService.cpp [arm]
+[ 63% 78744/123798] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang++ android/media/CreateEffectRequest.cpp
+[ 63% 78745/123798] //frameworks/av/media/libaaudio/src:aaudio-aidl-cpp clang-tidy aaudio/StreamRequest.cpp [arm]
+[ 63% 78746/123798] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang++ android/media/CreateEffectResponse.cpp
+[ 63% 78747/123798] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang-tidy android/media/CreateEffectRequest.cpp
+[ 63% 78748/123798] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang++ android/media/CreateRecordRequest.cpp
+[ 63% 78749/123798] //frameworks/av/media/libaaudio/src:aaudio-aidl-cpp clang-tidy aaudio/IAAudioService.cpp [arm]
+[ 63% 78750/123798] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang++ android/media/CreateRecordResponse.cpp
+[ 63% 78751/123798] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang-tidy android/media/CreateEffectResponse.cpp
+[ 63% 78752/123798] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang++ android/media/CreateTrackRequest.cpp
+[ 63% 78753/123798] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang-tidy android/media/CreateRecordResponse.cpp
+[ 63% 78754/123798] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang-tidy android/media/CreateRecordRequest.cpp
+[ 63% 78755/123798] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang++ android/media/CreateTrackResponse.cpp
+[ 63% 78756/123798] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang++ android/media/OpenInputRequest.cpp
+[ 63% 78757/123798] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang-tidy android/media/CreateTrackResponse.cpp
+[ 63% 78758/123798] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang-tidy android/media/CreateTrackRequest.cpp
+[ 63% 78759/123798] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang++ android/media/OpenInputResponse.cpp
+[ 63% 78760/123798] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang-tidy android/media/OpenInputRequest.cpp
+[ 63% 78761/123798] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang++ android/media/OpenOutputRequest.cpp
+[ 63% 78762/123798] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang++ android/media/OpenOutputResponse.cpp
+[ 63% 78763/123798] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang-tidy android/media/OpenInputResponse.cpp
+[ 63% 78764/123798] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang++ android/media/RenderPosition.cpp
+[ 63% 78765/123798] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang-tidy android/media/OpenOutputResponse.cpp
+[ 63% 78766/123798] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang-tidy android/media/RenderPosition.cpp
+[ 63% 78767/123798] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang++ android/media/IAudioFlingerClient.cpp
+[ 63% 78768/123798] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang-tidy android/media/OpenOutputRequest.cpp
+[ 63% 78769/123798] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang++ android/media/IAudioRecord.cpp
+[ 63% 78770/123798] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang++ android/media/IAudioFlingerService.cpp
+[ 63% 78771/123798] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang-tidy android/media/IAudioFlingerClient.cpp
+[ 63% 78772/123798] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang++ android/media/IAudioTrack.cpp
+[ 63% 78773/123798] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang-tidy android/media/IAudioRecord.cpp
+[ 63% 78774/123798] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang++ android/media/IAudioTrackCallback.cpp
+[ 63% 78775/123798] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang-tidy android/media/IAudioTrack.cpp
+[ 63% 78776/123798] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang++ android/media/CreateEffectRequest.cpp [arm]
+[ 63% 78777/123798] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang-tidy android/media/IAudioTrackCallback.cpp
+[ 63% 78778/123798] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang-tidy android/media/CreateEffectRequest.cpp [arm]
+[ 63% 78779/123798] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang++ android/media/CreateEffectResponse.cpp [arm]
+[ 63% 78780/123798] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang-tidy android/media/IAudioFlingerService.cpp
+[ 63% 78781/123798] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang++ android/media/CreateRecordRequest.cpp [arm]
+[ 63% 78782/123798] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang++ android/media/CreateRecordResponse.cpp [arm]
+[ 63% 78783/123798] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang-tidy android/media/CreateEffectResponse.cpp [arm]
+[ 63% 78784/123798] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang-tidy android/media/CreateRecordResponse.cpp [arm]
+[ 63% 78785/123798] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang-tidy android/media/CreateRecordRequest.cpp [arm]
+[ 63% 78786/123798] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang++ android/media/CreateTrackRequest.cpp [arm]
+[ 63% 78787/123798] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang++ android/media/CreateTrackResponse.cpp [arm]
+[ 63% 78788/123798] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang++ android/media/OpenInputRequest.cpp [arm]
+[ 63% 78789/123798] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang-tidy android/media/CreateTrackResponse.cpp [arm]
+[ 63% 78790/123798] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang++ android/media/OpenInputResponse.cpp [arm]
+[ 63% 78791/123798] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang-tidy android/media/OpenInputRequest.cpp [arm]
+[ 63% 78792/123798] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang-tidy android/media/CreateTrackRequest.cpp [arm]
+[ 63% 78793/123798] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang++ android/media/OpenOutputResponse.cpp [arm]
+[ 63% 78794/123798] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang++ android/media/OpenOutputRequest.cpp [arm]
+[ 63% 78795/123798] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang-tidy android/media/OpenInputResponse.cpp [arm]
+[ 63% 78796/123798] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang++ android/media/RenderPosition.cpp [arm]
+[ 63% 78797/123798] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang-tidy android/media/OpenOutputResponse.cpp [arm]
+[ 63% 78798/123798] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang-tidy android/media/OpenOutputRequest.cpp [arm]
+[ 63% 78799/123798] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang++ android/media/IAudioFlingerClient.cpp [arm]
+[ 63% 78800/123798] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang-tidy android/media/RenderPosition.cpp [arm]
+[ 63% 78801/123798] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang++ android/media/IAudioRecord.cpp [arm]
+[ 63% 78802/123798] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang++ android/media/IAudioFlingerService.cpp [arm]
+[ 63% 78803/123798] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang-tidy android/media/IAudioRecord.cpp [arm]
+[ 63% 78804/123798] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang++ android/media/IAudioTrack.cpp [arm]
+[ 63% 78805/123798] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang-tidy android/media/IAudioFlingerClient.cpp [arm]
+[ 63% 78806/123798] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang++ android/media/IAudioTrackCallback.cpp [arm]
+[ 63% 78807/123798] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang-tidy android/media/IAudioTrackCallback.cpp [arm]
+[ 63% 78808/123798] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang-tidy android/media/IAudioTrack.cpp [arm]
+[ 63% 78809/123798] //frameworks/av/media/libaudioclient:effect-aidl-cpp clang++ android/media/IEffect.cpp
+[ 63% 78810/123798] //frameworks/av/media/libaudioclient:effect-aidl-cpp clang++ android/media/IEffectClient.cpp
+[ 63% 78811/123798] //frameworks/av/media/libaudioclient:effect-aidl-cpp clang-tidy android/media/IEffect.cpp
+[ 63% 78812/123798] //frameworks/av/media/libaudioclient:effect-aidl-cpp clang++ android/media/IEffect.cpp [arm]
+[ 63% 78813/123798] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang-tidy android/media/IAudioFlingerService.cpp [arm]
+[ 63% 78814/123798] //frameworks/av/media/libaudioclient:effect-aidl-cpp clang-tidy android/media/IEffectClient.cpp
+[ 63% 78815/123798] //frameworks/av/media/libaudioclient:effect-aidl-cpp clang++ android/media/IEffectClient.cpp [arm]
+[ 63% 78816/123798] //frameworks/av/media/libaudioclient:effect-aidl-cpp static link effect-aidl-cpp.a
+[ 63% 78817/123798] //frameworks/av/media/libaudioclient:effect-aidl-cpp clang-tidy android/media/IEffectClient.cpp [arm]
+[ 63% 78818/123798] //frameworks/av/media/libaudioclient:effect-aidl-cpp clang-tidy android/media/IEffect.cpp [arm]
+[ 63% 78819/123798] //frameworks/av/media/libaudioclient:effect-aidl-cpp static link effect-aidl-cpp.a [arm]
+[ 63% 78820/123798] //frameworks/av/media/libaudiofoundation:libaudiofoundation clang++ AudioContainers.cpp
+[ 63% 78821/123798] //frameworks/av/media/libaudiofoundation:libaudiofoundation clang++ AudioDeviceTypeAddr.cpp
+[ 63% 78822/123798] //frameworks/av/media/libaudiofoundation:libaudiofoundation clang++ AudioGain.cpp
+[ 63% 78823/123798] //frameworks/av/media/libaudioclient:libaudioclient_aidl_conversion clang++ AidlConversion.cpp [arm]
+[ 63% 78824/123798] //frameworks/av/media/libaudiofoundation:libaudiofoundation clang++ AudioPort.cpp
+[ 63% 78825/123798] //frameworks/av/media/libaudioclient:libaudioclient_aidl_conversion clang++ AidlConversion.cpp
+[ 63% 78826/123798] //frameworks/av/media/libaudiofoundation:libaudiofoundation clang++ AudioContainers.cpp [arm]
+[ 63% 78827/123798] //frameworks/av/media/libaudiofoundation:libaudiofoundation clang++ DeviceDescriptorBase.cpp
+[ 63% 78828/123798] //frameworks/av/media/libaudiofoundation:libaudiofoundation clang++ AudioProfile.cpp
+[ 63% 78829/123798] //frameworks/av/media/libaudiofoundation:libaudiofoundation clang++ AudioGain.cpp [arm]
+[ 63% 78830/123798] //frameworks/av/media/libaudiofoundation:libaudiofoundation clang++ AudioPort.cpp [arm]
+[ 63% 78831/123798] //frameworks/av/media/libaudiofoundation:libaudiofoundation clang++ AudioDeviceTypeAddr.cpp [arm]
+[ 63% 78832/123798] //frameworks/av/media/utils:libmediautils clang++ AImageReaderUtils.cpp
+[ 63% 78833/123798] //frameworks/av/media/libaudiofoundation:libaudiofoundation clang++ AudioProfile.cpp [arm]
+[ 63% 78834/123798] //frameworks/av/media/utils:libmediautils clang++ ISchedulingPolicyService.cpp
+[ 63% 78835/123798] //frameworks/av/media/utils:libmediautils clang++ LimitProcessMemory.cpp
+[ 63% 78836/123798] //frameworks/av/media/utils:libmediautils clang++ BatteryNotifier.cpp
+[ 63% 78837/123798] //frameworks/av/media/libaudiofoundation:libaudiofoundation clang++ DeviceDescriptorBase.cpp [arm]
+[ 63% 78838/123798] //frameworks/av/media/libaudiofoundation:libaudiofoundation static link libaudiofoundation.a [arm]
+[ 63% 78839/123798] //frameworks/av/media/utils:libmediautils clang++ MemoryLeakTrackUtil.cpp
+[ 63% 78840/123798] //frameworks/av/media/utils:libmediautils clang++ SchedulingPolicyService.cpp
+[ 63% 78841/123798] //frameworks/av/media/utils:libmediautils clang++ ProcessInfo.cpp
+[ 63% 78842/123798] //frameworks/av/media/utils:libmediautils clang++ TimeCheck.cpp
+[ 63% 78843/123798] //frameworks/av/media/utils:libmediautils clang++ AImageReaderUtils.cpp [arm]
+[ 63% 78844/123798] //frameworks/av/media/utils:libmediautils clang++ BatteryNotifier.cpp [arm]
+[ 63% 78845/123798] //frameworks/av/media/utils:libmediautils clang++ LimitProcessMemory.cpp [arm]
+[ 63% 78846/123798] //frameworks/av/media/utils:libmediautils clang++ ISchedulingPolicyService.cpp [arm]
+[ 63% 78847/123798] //frameworks/av/media/utils:libmediautils clang++ MemoryLeakTrackUtil.cpp [arm]
+[ 63% 78848/123798] //frameworks/av/media/utils:libmediautils clang++ ProcessInfo.cpp [arm]
+[ 63% 78849/123798] //frameworks/av/media/utils:libmediautils clang++ ServiceUtilities.cpp
+[ 63% 78850/123798] //frameworks/av/media/utils:libmediautils clang++ SchedulingPolicyService.cpp [arm]
+[ 63% 78851/123798] //frameworks/av/media/utils:libmediautils clang++ TimeCheck.cpp [arm]
+[ 63% 78852/123798] //frameworks/av/media/libshmem:libshmemcompat clang++ ShmemCompat.cpp
+[ 63% 78853/123798] //frameworks/av/media/libshmem:libshmemutil clang++ ShmemUtil.cpp
+[ 63% 78854/123798] //frameworks/av/media/libshmem:libshmemcompat clang++ ShmemCompat.cpp [arm]
+[ 63% 78855/123798] //frameworks/av/media/libshmem:libshmemutil clang++ ShmemUtil.cpp [arm]
+[ 63% 78856/123798] //frameworks/av/media/libshmem:shared-file-region-aidl-cpp clang++ android/media/SharedFileRegion.cpp
+[ 63% 78857/123798] //frameworks/av/media/libshmem:shared-file-region-aidl-cpp clang++ android/media/SharedFileRegion.cpp [arm]
+[ 63% 78858/123798] //frameworks/av/media/utils:libmediautils clang++ ServiceUtilities.cpp [arm]
+[ 63% 78859/123798] compile out/soong/.primary/soong-symbol_inject/test/android/soong/symbol_inject.a
+[ 63% 78860/123798] gotestmain out/soong/.primary/soong-symbol_inject/test/test.go
+[ 63% 78861/123798] compile out/soong/.primary/soong-symbol_inject/test/test.a
+[ 63% 78862/123798] link out/soong/.primary/soong-symbol_inject/test/test
+[ 63% 78863/123798] test android/soong/symbol_inject
+[ 63% 78864/123798] compile out/soong/.primary/soong-symbol_inject/pkg/android/soong/symbol_inject.a
+[ 63% 78865/123798] compile out/soong/.primary/soong-zip/test/android/soong/zip.a
+[ 63% 78866/123798] gotestmain out/soong/.primary/soong-zip/test/test.go
+[ 63% 78867/123798] compile out/soong/.primary/soong-zip/test/test.a
+[ 63% 78868/123798] //frameworks/av/media/libshmem:shared-file-region-aidl-cpp clang-tidy android/media/SharedFileRegion.cpp
+[ 63% 78869/123798] //frameworks/av/media/libshmem:shared-file-region-aidl-cpp static link shared-file-region-aidl-cpp.a
+[ 63% 78870/123798] link out/soong/.primary/soong-zip/test/test
+[ 63% 78871/123798] test android/soong/zip
+[ 63% 78872/123798] compile out/soong/.primary/soong-zip/pkg/android/soong/zip.a
+[ 63% 78873/123798] compile out/soong/.primary/soong_javac_wrapper/test/soong_javac_wrapper.a
+[ 63% 78874/123798] gotestmain out/soong/.primary/soong_javac_wrapper/test/test.go
+[ 63% 78875/123798] compile out/soong/.primary/soong_javac_wrapper/test/test.a
+[ 63% 78876/123798] compile out/soong/.primary/soong_javac_wrapper/obj/soong_javac_wrapper.a
+[ 63% 78877/123798] link out/soong/.primary/soong_javac_wrapper/obj/a.out
+[ 63% 78878/123798] link out/soong/.primary/soong_javac_wrapper/test/test
+[ 63% 78879/123798] compile out/soong/.primary/soong_zip/obj/soong_zip.a
+[ 63% 78880/123798] test soong_javac_wrapper
+[ 63% 78881/123798] cp out/soong/host/linux-x86/bin/soong_javac_wrapper
+[ 63% 78882/123798] create out/soong/.intermediates/frameworks/base/media/soundtrigger_middleware-aidl-java-source/gen/timestamp
+[ 63% 78883/123798] AIDL Java frameworks/base/media/aidl/android/media/soundtrigger_middleware/AudioCapabilities.aidl
+[ 63% 78884/123798] AIDL Java frameworks/base/media/aidl/android/media/soundtrigger_middleware/ConfidenceLevel.aidl
+[ 63% 78885/123798] AIDL Java frameworks/base/media/aidl/android/media/soundtrigger_middleware/ISoundTriggerCallback.aidl
+[ 63% 78886/123798] AIDL Java frameworks/base/media/aidl/android/media/soundtrigger_middleware/ISoundTriggerMiddlewareService.aidl
+[ 63% 78887/123798] AIDL Java frameworks/base/media/aidl/android/media/soundtrigger_middleware/ISoundTriggerModule.aidl
+[ 63% 78888/123798] AIDL Java frameworks/base/media/aidl/android/media/soundtrigger_middleware/ModelParameter.aidl
+[ 63% 78889/123798] AIDL Java frameworks/base/media/aidl/android/media/soundtrigger_middleware/ModelParameterRange.aidl
+[ 63% 78890/123798] AIDL Java frameworks/base/media/aidl/android/media/soundtrigger_middleware/Phrase.aidl
+[ 63% 78891/123798] AIDL Java frameworks/base/media/aidl/android/media/soundtrigger_middleware/PhraseRecognitionEvent.aidl
+[ 63% 78892/123798] AIDL Java frameworks/base/media/aidl/android/media/soundtrigger_middleware/PhraseRecognitionExtra.aidl
+[ 63% 78893/123798] AIDL Java frameworks/base/media/aidl/android/media/soundtrigger_middleware/PhraseSoundModel.aidl
+[ 63% 78894/123798] AIDL Java frameworks/base/media/aidl/android/media/soundtrigger_middleware/RecognitionConfig.aidl
+[ 63% 78895/123798] AIDL Java frameworks/base/media/aidl/android/media/soundtrigger_middleware/RecognitionEvent.aidl
+WARNING: frameworks/base/media/aidl/android/media/soundtrigger_middleware/RecognitionEvent.aidl:28.22-29: The enum field 'status' has no explicit value. [-Wenum-explicit-default]
+WARNING: frameworks/base/media/aidl/android/media/soundtrigger_middleware/RecognitionEvent.aidl:30.19-24: The enum field 'type' has no explicit value. [-Wenum-explicit-default]
+[ 63% 78896/123798] AIDL Java frameworks/base/media/aidl/android/media/soundtrigger_middleware/RecognitionMode.aidl
+[ 63% 78897/123798] AIDL Java frameworks/base/media/aidl/android/media/soundtrigger_middleware/RecognitionStatus.aidl
+[ 63% 78898/123798] AIDL Java frameworks/base/media/aidl/android/media/soundtrigger_middleware/SoundModel.aidl
+WARNING: frameworks/base/media/aidl/android/media/soundtrigger_middleware/SoundModel.aidl:28.19-24: The enum field 'type' has no explicit value. [-Wenum-explicit-default]
+[ 63% 78899/123798] AIDL Java frameworks/base/media/aidl/android/media/soundtrigger_middleware/SoundModelType.aidl
+[ 63% 78900/123798] //frameworks/av/media/libshmem:shared-file-region-aidl-cpp clang-tidy android/media/SharedFileRegion.cpp [arm]
+[ 63% 78901/123798] AIDL Java frameworks/base/media/aidl/android/media/soundtrigger_middleware/SoundTriggerModuleDescriptor.aidl
+[ 63% 78902/123798] //frameworks/av/media/libshmem:shared-file-region-aidl-cpp static link shared-file-region-aidl-cpp.a [arm]
+[ 63% 78903/123798] AIDL Java frameworks/base/media/aidl/android/media/soundtrigger_middleware/Status.aidl
+[ 63% 78904/123798] AIDL Java frameworks/base/media/aidl/android/media/soundtrigger_middleware/SoundTriggerModuleProperties.aidl
+[ 63% 78905/123798] create out/soong/.intermediates/frameworks/av/media/libaudioclient/spatializer-aidl-cpp-source/gen/timestamp
+[ 63% 78906/123798] create out/soong/.intermediates/frameworks/av/media/libaudioclient/spatializer-aidl-java-source/gen/timestamp
+[ 63% 78907/123798] AIDL cpp frameworks/av/media/libaudioclient/aidl/android/media/INativeSpatializerCallback.aidl
+[ 63% 78908/123798] link out/soong/.primary/soong_zip/obj/a.out
+[ 63% 78909/123798] cp out/soong/host/linux-x86/bin/soong_zip
+[ 63% 78910/123798] AIDL cpp frameworks/av/media/libaudioclient/aidl/android/media/ISpatializer.aidl
+WARNING: frameworks/av/media/libaudioclient/aidl/android/media/ISpatializer.aidl:132.45-51: value is 'inout'. Avoid inout parameters. This is somewhat confusing for clients because although the parameters are 'in', they look out 'out' parameters. [-Winout-parameter]
+WARNING: frameworks/av/media/libaudioclient/aidl/android/media/ISpatializer.aidl:132.10-23: The method 'getParameter' an array output parameter 'value'. Instead prefer APIs like 'byte[] getParameter(...). [-Wout-array]
+[ 63% 78911/123798] AIDL cpp frameworks/av/media/libaudioclient/aidl/android/media/ISpatializerHeadTrackingCallback.aidl
+[ 63% 78912/123798] build out/target/product/c7ltechn/obj/ETC/otacerts.recovery_intermediates/otacerts.zip
+[ 63% 78913/123798] build out/target/product/c7ltechn/obj/ETC/otacerts_intermediates/otacerts.zip
+[ 63% 78914/123798] Install: out/target/product/c7ltechn/recovery/root/system/etc/security/otacerts.zip
+[ 63% 78915/123798] Install: out/target/product/c7ltechn/system/etc/security/otacerts.zip
+[ 63% 78916/123798] //development/tools/bugreport:BugReport jar [linux_glibc common]
+[ 63% 78917/123798] //packages/apps/ManagedProvisioning:ManagedProvisioning aidl [common]
+[ 63% 78918/123798] //packages/modules/Permission/PermissionController:PermissionController protoc [common apex30]
+[ 63% 78919/123798] //frameworks/base/packages/PrintSpooler:PrintSpooler aidl [common]
+[ 63% 78920/123798] Protoc: out/target/common/obj/APPS/Dialer_intermediates/proto.srcjar <= packages/apps/Dialer/java/com/android/contacts/common/widget/select_phone_account_dialog_options.proto packages/apps/Dialer/java/com/android/dialer/blockreportspam/block_report_spam_dialog_info.proto packages/apps/Dialer/java/com/android/dialer/calldetails/proto/call_details_entries.proto packages/apps/Dialer/java/com/android/dialer/calldetails/proto/call_details_header_info.proto packages/apps/Dialer/java/com/android/dialer/callintent/call_initiation_type.proto packages/apps/Dialer/java/com/android/dialer/callintent/call_specific_app_data.proto packages/apps/Dialer/java/com/android/dialer/callintent/speed_dial_contact_type.proto packages/apps/Dialer/java/com/android/dialer/calllog/database/contract/coalesced_ids.proto packages/apps/Dialer/java/com/android/dialer/calllog/database/contract/number_attributes.proto packages/apps/Dialer/java/com/android/dialer/calllog/model/coalesced_row.proto packages/apps/Dialer/java/com/android/dialer/dialercontact/dialer_contact.proto packages/apps/Dialer/java/com/android/dialer/enrichedcall/historyquery/proto/history_result.proto packages/apps/Dialer/java/com/android/dialer/glidephotomanager/photo_info.proto packages/apps/Dialer/java/com/android/dialer/historyitemactions/history_item_action_module_info.proto packages/apps/Dialer/java/com/android/dialer/historyitemactions/history_item_bottom_sheet_header_info.proto packages/apps/Dialer/java/com/android/dialer/logging/contact_lookup_result.proto packages/apps/Dialer/java/com/android/dialer/logging/contact_source.proto packages/apps/Dialer/java/com/android/dialer/logging/dialer_impression.proto packages/apps/Dialer/java/com/android/dialer/logging/interaction_event.proto packages/apps/Dialer/java/com/android/dialer/logging/people_api_lookup_error.proto packages/apps/Dialer/java/com/android/dialer/logging/reporting_location.proto packages/apps/Dialer/java/com/android/dialer/logging/screen_event.proto packages/apps/Dialer/java/com/android/dialer/logging/ui_action.proto packages/apps/Dialer/java/com/android/dialer/logging/video_tech.proto packages/apps/Dialer/java/com/android/dialer/phonelookup/phone_lookup_info.proto packages/apps/Dialer/java/com/android/dialer/phonenumberproto/dialer_phone_number.proto packages/apps/Dialer/java/com/android/dialer/rtt/rtt_transcript.proto packages/apps/Dialer/java/com/android/dialer/voicemail/model/voicemail_entry.proto packages/apps/Dialer/java/com/android/incallui/callconfiguration/call_configuration.proto packages/apps/Dialer/java/com/android/voicemail/impl/transcribe/grpc/voicemail_transcription.proto
+[ 63% 78921/123798] //packages/apps/SettingsIntelligence:SettingsIntelligence-core protoc [common]
+[ 63% 78922/123798] //frameworks/base/packages/SettingsLib/search:SettingsLib-annotation-processor jar [linux_glibc common]
+[ 63% 78923/123798] //frameworks/base/packages/Shell:Shell aidl [common]
+[ 63% 78924/123798] //frameworks/base/packages/SystemUI:SystemUI-core aidl [common]
+[ 63% 78925/123798] //frameworks/base/packages/SystemUI:SystemUI-proto protoc [common]
+[libprotobuf WARNING external/protobuf/src/google/protobuf/compiler/parser.cc:647] No syntax specified for the proto file: frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/notification/logging/Notifications.proto. Please use 'syntax = "proto2";' or 'syntax = "proto3";' to specify a syntax version. (Defaulted to proto2 syntax.)
+[ 63% 78926/123798] //packages/services/Telephony:TeleService protoc [common]
+[ 63% 78927/123798] //packages/services/Telecomm:Telecom protoc [common]
+[ 63% 78928/123798] //packages/providers/TelephonyProvider:TelephonyProvider protoc [common]
+[ 63% 78929/123798] //frameworks/base/packages/SystemUI/shared:SystemUISharedLib aidl [common]
+[ 63% 78930/123798] //packages/apps/ThemePicker:ThemePicker_res generate ThemePicker_res.zip
+[ 63% 78931/123798] //packages/apps/WallpaperPicker2:WallpaperPicker2_res generate wallpaperpicker2_res.zip
+[ 63% 78932/123798] //frameworks/base/libs/WindowManager/Shell:WindowManager-Shell aidl [common]
+[ 63% 78933/123798] //art/tools/ahat:ahat jar [linux_glibc common]
+[ 63% 78934/123798] //frameworks/base/libs/WindowManager/Shell:WindowManager-Shell-proto protoc [common]
+[ 63% 78935/123798] //frameworks/base/cmds/am:am protoc [common]
+[ 63% 78936/123798] //packages/services/Car/car-lib:android.car aidl 1 [common]
+[ 63% 78937/123798] //packages/services/Car/car-lib:android.car aidl 2 [common]
+[ 63% 78938/123798] //packages/services/Car/car-lib:android.car aidl 0 [common]
+[ 63% 78939/123798] HIDL java: hardware/interfaces/audio/common/2.0/types.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 63% 78940/123798] //hardware/interfaces/audio/effect/all-versions/default:android.hardware.audio.effect@7.0-impl clang++ AudioBufferManager.cpp [arm]
+[ 63% 78941/123798] //hardware/interfaces/audio/effect/all-versions/default:android.hardware.audio.effect@7.0-impl clang++ AcousticEchoCancelerEffect.cpp [arm]
+[ 63% 78942/123798] //hardware/interfaces/audio/effect/all-versions/default:android.hardware.audio.effect@7.0-impl clang++ AutomaticGainControlEffect.cpp [arm]
+[ 63% 78943/123798] //hardware/interfaces/audio/effect/all-versions/default:android.hardware.audio.effect@7.0-impl clang++ BassBoostEffect.cpp [arm]
+[ 63% 78944/123798] //hardware/interfaces/audio/effect/all-versions/default:android.hardware.audio.effect@7.0-impl clang++ DownmixEffect.cpp [arm]
+[ 63% 78945/123798] //hardware/interfaces/audio/effect/all-versions/default:android.hardware.audio.effect@7.0-impl clang++ EffectsFactory.cpp [arm]
+[ 63% 78946/123798] //hardware/interfaces/audio/effect/all-versions/default:android.hardware.audio.effect@7.0-impl clang++ Effect.cpp [arm]
+[ 63% 78947/123798] //hardware/interfaces/audio/effect/all-versions/default:android.hardware.audio.effect@7.0-impl clang++ EnvironmentalReverbEffect.cpp [arm]
+[ 63% 78948/123798] //hardware/interfaces/audio/effect/all-versions/default:android.hardware.audio.effect@7.0-impl clang++ LoudnessEnhancerEffect.cpp [arm]
+[ 63% 78949/123798] //hardware/interfaces/audio/effect/all-versions/default:android.hardware.audio.effect@7.0-impl clang++ EqualizerEffect.cpp [arm]
+[ 63% 78950/123798] //hardware/interfaces/audio/effect/all-versions/default:android.hardware.audio.effect@7.0-impl clang++ PresetReverbEffect.cpp [arm]
+[ 63% 78951/123798] //hardware/interfaces/audio/effect/all-versions/default:android.hardware.audio.effect@7.0-impl clang++ NoiseSuppressionEffect.cpp [arm]
+[ 63% 78952/123798] //hardware/interfaces/audio/effect/all-versions/default:android.hardware.audio.effect@7.0-impl clang++ VisualizerEffect.cpp [arm]
+[ 63% 78953/123798] //hardware/interfaces/audio/effect/all-versions/default:android.hardware.audio.effect@7.0-impl clang++ VirtualizerEffect.cpp [arm]
+[ 63% 78954/123798] HIDL java: hardware/interfaces/authsecret/1.0/IAuthSecret.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 63% 78955/123798] HIDL java: hardware/interfaces/biometrics/fingerprint/2.1/types.hal hardware/interfaces/biometrics/fingerprint/2.1/IBiometricsFingerprint.hal hardware/interfaces/biometrics/fingerprint/2.1/IBiometricsFingerprintClientCallback.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 63% 78956/123798] HIDL java: hardware/interfaces/biometrics/face/1.0/types.hal hardware/interfaces/biometrics/face/1.0/IBiometricsFace.hal hardware/interfaces/biometrics/face/1.0/IBiometricsFaceClientCallback.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 63% 78957/123798] HIDL java: hardware/interfaces/biometrics/fingerprint/2.2/types.hal hardware/interfaces/biometrics/fingerprint/2.2/IBiometricsFingerprint.hal hardware/interfaces/biometrics/fingerprint/2.2/IBiometricsFingerprintClientCallback.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 63% 78958/123798] HIDL java: hardware/interfaces/biometrics/fingerprint/2.3/IBiometricsFingerprint.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 63% 78959/123798] HIDL java: hardware/interfaces/boot/1.0/types.hal hardware/interfaces/boot/1.0/IBootControl.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 63% 78960/123798] HIDL java: hardware/interfaces/boot/1.1/types.hal hardware/interfaces/boot/1.1/IBootControl.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 63% 78961/123798] HIDL java: hardware/interfaces/boot/1.2/IBootControl.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 63% 78962/123798] HIDL java: hardware/interfaces/broadcastradio/2.0/types.hal hardware/interfaces/broadcastradio/2.0/IAnnouncementListener.hal hardware/interfaces/broadcastradio/2.0/IBroadcastRadio.hal hardware/interfaces/broadcastradio/2.0/ICloseHandle.hal hardware/interfaces/broadcastradio/2.0/ITunerCallback.hal hardware/interfaces/broadcastradio/2.0/ITunerSession.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 63% 78963/123798] HIDL java: hardware/interfaces/cas/1.0/types.hal hardware/interfaces/cas/1.0/ICas.hal hardware/interfaces/cas/1.0/ICasListener.hal hardware/interfaces/cas/1.0/IDescramblerBase.hal hardware/interfaces/cas/1.0/IMediaCasService.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 63% 78964/123798] HIDL java: hardware/interfaces/cas/1.1/ICas.hal hardware/interfaces/cas/1.1/ICasListener.hal hardware/interfaces/cas/1.1/IMediaCasService.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 63% 78965/123798] HIDL java: hardware/interfaces/cas/1.2/types.hal hardware/interfaces/cas/1.2/ICas.hal hardware/interfaces/cas/1.2/ICasListener.hal hardware/interfaces/cas/1.2/IMediaCasService.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 63% 78966/123798] HIDL java: hardware/interfaces/configstore/1.0/types.hal hardware/interfaces/configstore/1.0/ISurfaceFlingerConfigs.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 63% 78967/123798] HIDL java: hardware/interfaces/configstore/1.1/types.hal hardware/interfaces/configstore/1.1/ISurfaceFlingerConfigs.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 63% 78968/123798] HIDL java: hardware/interfaces/contexthub/1.0/types.hal hardware/interfaces/contexthub/1.0/IContexthub.hal hardware/interfaces/contexthub/1.0/IContexthubCallback.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 63% 78969/123798] HIDL java: hardware/interfaces/contexthub/1.1/types.hal hardware/interfaces/contexthub/1.1/IContexthub.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 63% 78970/123798] HIDL java: hardware/interfaces/contexthub/1.2/types.hal hardware/interfaces/contexthub/1.2/IContexthub.hal hardware/interfaces/contexthub/1.2/IContexthubCallback.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 63% 78971/123798] HIDL java: hardware/interfaces/dumpstate/1.0/IDumpstateDevice.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 63% 78972/123798] HIDL java: hardware/interfaces/dumpstate/1.1/types.hal hardware/interfaces/dumpstate/1.1/IDumpstateDevice.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 63% 78973/123798] HIDL java: hardware/interfaces/gnss/1.0/types.hal hardware/interfaces/gnss/1.0/IAGnss.hal hardware/interfaces/gnss/1.0/IAGnssCallback.hal hardware/interfaces/gnss/1.0/IAGnssRil.hal hardware/interfaces/gnss/1.0/IAGnssRilCallback.hal hardware/interfaces/gnss/1.0/IGnss.hal hardware/interfaces/gnss/1.0/IGnssBatching.hal hardware/interfaces/gnss/1.0/IGnssBatchingCallback.hal hardware/interfaces/gnss/1.0/IGnssCallback.hal hardware/interfaces/gnss/1.0/IGnssConfiguration.hal hardware/interfaces/gnss/1.0/IGnssDebug.hal hardware/interfaces/gnss/1.0/IGnssGeofenceCallback.hal hardware/interfaces/gnss/1.0/IGnssGeofencing.hal hardware/interfaces/gnss/1.0/IGnssMeasurement.hal hardware/interfaces/gnss/1.0/IGnssMeasurementCallback.hal hardware/interfaces/gnss/1.0/IGnssNavigationMessage.hal hardware/interfaces/gnss/1.0/IGnssNavigationMessageCallback.hal hardware/interfaces/gnss/1.0/IGnssNi.hal hardware/interfaces/gnss/1.0/IGnssNiCallback.hal hardware/interfaces/gnss/1.0/IGnssXtra.hal hardware/interfaces/gnss/1.0/IGnssXtraCallback.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 63% 78974/123798] HIDL java: hardware/interfaces/gnss/1.1/IGnss.hal hardware/interfaces/gnss/1.1/IGnssCallback.hal hardware/interfaces/gnss/1.1/IGnssConfiguration.hal hardware/interfaces/gnss/1.1/IGnssMeasurement.hal hardware/interfaces/gnss/1.1/IGnssMeasurementCallback.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 63% 78975/123798] HIDL java: hardware/interfaces/gnss/2.1/types.hal hardware/interfaces/gnss/2.1/IGnss.hal hardware/interfaces/gnss/2.1/IGnssAntennaInfo.hal hardware/interfaces/gnss/2.1/IGnssAntennaInfoCallback.hal hardware/interfaces/gnss/2.1/IGnssCallback.hal hardware/interfaces/gnss/2.1/IGnssConfiguration.hal hardware/interfaces/gnss/2.1/IGnssMeasurement.hal hardware/interfaces/gnss/2.1/IGnssMeasurementCallback.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 63% 78976/123798] HIDL java: hardware/interfaces/gnss/2.0/types.hal hardware/interfaces/gnss/2.0/IAGnss.hal hardware/interfaces/gnss/2.0/IAGnssCallback.hal hardware/interfaces/gnss/2.0/IAGnssRil.hal hardware/interfaces/gnss/2.0/IGnss.hal hardware/interfaces/gnss/2.0/IGnssBatching.hal hardware/interfaces/gnss/2.0/IGnssBatchingCallback.hal hardware/interfaces/gnss/2.0/IGnssCallback.hal hardware/interfaces/gnss/2.0/IGnssConfiguration.hal hardware/interfaces/gnss/2.0/IGnssDebug.hal hardware/interfaces/gnss/2.0/IGnssMeasurement.hal hardware/interfaces/gnss/2.0/IGnssMeasurementCallback.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 63% 78977/123798] HIDL java: hardware/interfaces/gnss/measurement_corrections/1.0/types.hal hardware/interfaces/gnss/measurement_corrections/1.0/IMeasurementCorrections.hal hardware/interfaces/gnss/measurement_corrections/1.0/IMeasurementCorrectionsCallback.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 63% 78978/123798] HIDL java: hardware/interfaces/gnss/measurement_corrections/1.1/types.hal hardware/interfaces/gnss/measurement_corrections/1.1/IMeasurementCorrections.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 63% 78979/123798] HIDL java: hardware/interfaces/gnss/visibility_control/1.0/IGnssVisibilityControl.hal hardware/interfaces/gnss/visibility_control/1.0/IGnssVisibilityControlCallback.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 63% 78980/123798] HIDL java: hardware/interfaces/health/1.0/types.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 63% 78981/123798] HIDL java: hardware/interfaces/health/2.0/types.hal hardware/interfaces/health/2.0/IHealth.hal hardware/interfaces/health/2.0/IHealthInfoCallback.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 63% 78982/123798] HIDL java: hardware/interfaces/health/2.1/types.hal hardware/interfaces/health/2.1/IHealth.hal hardware/interfaces/health/2.1/IHealthInfoCallback.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 63% 78983/123798] HIDL java: hardware/interfaces/light/2.0/types.hal hardware/interfaces/light/2.0/ILight.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 63% 78984/123798] HIDL java: hardware/interfaces/oemlock/1.0/types.hal hardware/interfaces/oemlock/1.0/IOemLock.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 63% 78985/123798] HIDL java: hardware/interfaces/power/1.0/types.hal hardware/interfaces/power/1.0/IPower.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 63% 78986/123798] HIDL java: hardware/interfaces/radio/1.1/types.hal hardware/interfaces/radio/1.1/IRadio.hal hardware/interfaces/radio/1.1/IRadioIndication.hal hardware/interfaces/radio/1.1/IRadioResponse.hal hardware/interfaces/radio/1.1/ISap.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 63% 78987/123798] HIDL java: hardware/interfaces/radio/1.0/types.hal hardware/interfaces/radio/1.0/IRadio.hal hardware/interfaces/radio/1.0/IRadioIndication.hal hardware/interfaces/radio/1.0/IRadioResponse.hal hardware/interfaces/radio/1.0/ISap.hal hardware/interfaces/radio/1.0/ISapCallback.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 63% 78988/123798] HIDL java: hardware/interfaces/radio/1.3/types.hal hardware/interfaces/radio/1.3/IRadio.hal hardware/interfaces/radio/1.3/IRadioIndication.hal hardware/interfaces/radio/1.3/IRadioResponse.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 63% 78989/123798] HIDL java: hardware/interfaces/radio/1.2/types.hal hardware/interfaces/radio/1.2/IRadio.hal hardware/interfaces/radio/1.2/IRadioIndication.hal hardware/interfaces/radio/1.2/IRadioResponse.hal hardware/interfaces/radio/1.2/ISap.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 63% 78990/123798] HIDL java: hardware/interfaces/radio/1.4/types.hal hardware/interfaces/radio/1.4/IRadio.hal hardware/interfaces/radio/1.4/IRadioIndication.hal hardware/interfaces/radio/1.4/IRadioResponse.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 63% 78991/123798] HIDL java: hardware/interfaces/radio/1.5/types.hal hardware/interfaces/radio/1.5/IRadio.hal hardware/interfaces/radio/1.5/IRadioIndication.hal hardware/interfaces/radio/1.5/IRadioResponse.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 63% 78992/123798] HIDL java: hardware/interfaces/radio/config/1.0/types.hal hardware/interfaces/radio/config/1.0/IRadioConfig.hal hardware/interfaces/radio/config/1.0/IRadioConfigIndication.hal hardware/interfaces/radio/config/1.0/IRadioConfigResponse.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 63% 78993/123798] HIDL java: hardware/interfaces/radio/config/1.1/types.hal hardware/interfaces/radio/config/1.1/IRadioConfig.hal hardware/interfaces/radio/config/1.1/IRadioConfigIndication.hal hardware/interfaces/radio/config/1.1/IRadioConfigResponse.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 63% 78994/123798] HIDL java: hardware/interfaces/radio/1.6/types.hal hardware/interfaces/radio/1.6/IRadio.hal hardware/interfaces/radio/1.6/IRadioIndication.hal hardware/interfaces/radio/1.6/IRadioResponse.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 63% 78995/123798] HIDL java: hardware/interfaces/radio/config/1.2/types.hal hardware/interfaces/radio/config/1.2/IRadioConfigIndication.hal hardware/interfaces/radio/config/1.2/IRadioConfigResponse.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 63% 78996/123798] HIDL java: hardware/interfaces/radio/deprecated/1.0/IOemHook.hal hardware/interfaces/radio/deprecated/1.0/IOemHookIndication.hal hardware/interfaces/radio/deprecated/1.0/IOemHookResponse.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 63% 78997/123798] HIDL java: hardware/interfaces/secure_element/1.0/types.hal hardware/interfaces/secure_element/1.0/ISecureElement.hal hardware/interfaces/secure_element/1.0/ISecureElementHalCallback.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 63% 78998/123798] HIDL java: hardware/interfaces/secure_element/1.1/ISecureElement.hal hardware/interfaces/secure_element/1.1/ISecureElementHalCallback.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 63% 78999/123798] HIDL java: hardware/interfaces/radio/config/1.3/IRadioConfig.hal hardware/interfaces/radio/config/1.3/IRadioConfigResponse.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 63% 79000/123798] HIDL java: hardware/interfaces/secure_element/1.2/ISecureElement.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 63% 79001/123798] HIDL java: hardware/interfaces/soundtrigger/2.1/ISoundTriggerHw.hal hardware/interfaces/soundtrigger/2.1/ISoundTriggerHwCallback.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 63% 79002/123798] HIDL java: hardware/interfaces/soundtrigger/2.0/types.hal hardware/interfaces/soundtrigger/2.0/ISoundTriggerHw.hal hardware/interfaces/soundtrigger/2.0/ISoundTriggerHwCallback.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 63% 79003/123798] HIDL java: hardware/interfaces/soundtrigger/2.3/types.hal hardware/interfaces/soundtrigger/2.3/ISoundTriggerHw.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 63% 79004/123798] HIDL java: hardware/interfaces/soundtrigger/2.2/ISoundTriggerHw.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 63% 79005/123798] HIDL java: hardware/interfaces/tetheroffload/config/1.0/IOffloadConfig.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 63% 79006/123798] HIDL java: hardware/interfaces/tetheroffload/control/1.0/types.hal hardware/interfaces/tetheroffload/control/1.0/IOffloadControl.hal hardware/interfaces/tetheroffload/control/1.0/ITetheringOffloadCallback.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 63% 79007/123798] HIDL java: hardware/interfaces/tetheroffload/control/1.1/types.hal hardware/interfaces/tetheroffload/control/1.1/IOffloadControl.hal hardware/interfaces/tetheroffload/control/1.1/ITetheringOffloadCallback.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 63% 79008/123798] HIDL java: hardware/interfaces/thermal/1.1/IThermal.hal hardware/interfaces/thermal/1.1/IThermalCallback.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 63% 79009/123798] HIDL java: hardware/interfaces/thermal/1.0/types.hal hardware/interfaces/thermal/1.0/IThermal.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 63% 79010/123798] HIDL java: hardware/interfaces/tv/cec/1.0/types.hal hardware/interfaces/tv/cec/1.0/IHdmiCec.hal hardware/interfaces/tv/cec/1.0/IHdmiCecCallback.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 63% 79011/123798] HIDL java: hardware/interfaces/thermal/2.0/types.hal hardware/interfaces/thermal/2.0/IThermal.hal hardware/interfaces/thermal/2.0/IThermalChangedCallback.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 63% 79012/123798] HIDL java: hardware/interfaces/tv/cec/1.1/types.hal hardware/interfaces/tv/cec/1.1/IHdmiCec.hal hardware/interfaces/tv/cec/1.1/IHdmiCecCallback.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 63% 79013/123798] HIDL java: hardware/interfaces/usb/1.0/types.hal hardware/interfaces/usb/1.0/IUsb.hal hardware/interfaces/usb/1.0/IUsbCallback.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 63% 79014/123798] HIDL java: hardware/interfaces/usb/1.2/types.hal hardware/interfaces/usb/1.2/IUsb.hal hardware/interfaces/usb/1.2/IUsbCallback.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 63% 79015/123798] HIDL java: hardware/interfaces/usb/1.1/types.hal hardware/interfaces/usb/1.1/IUsb.hal hardware/interfaces/usb/1.1/IUsbCallback.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 63% 79016/123798] HIDL java: hardware/interfaces/usb/1.3/IUsb.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 63% 79017/123798] HIDL java: hardware/interfaces/usb/gadget/1.0/types.hal hardware/interfaces/usb/gadget/1.0/IUsbGadget.hal hardware/interfaces/usb/gadget/1.0/IUsbGadgetCallback.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 63% 79018/123798] HIDL java: hardware/interfaces/usb/gadget/1.1/IUsbGadget.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 63% 79019/123798] HIDL java: hardware/interfaces/usb/gadget/1.2/types.hal hardware/interfaces/usb/gadget/1.2/IUsbGadget.hal hardware/interfaces/usb/gadget/1.2/IUsbGadgetCallback.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 63% 79020/123798] HIDL java: hardware/interfaces/vibrator/1.0/types.hal hardware/interfaces/vibrator/1.0/IVibrator.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 63% 79021/123798] HIDL java: hardware/interfaces/vibrator/1.1/types.hal hardware/interfaces/vibrator/1.1/IVibrator.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 63% 79022/123798] HIDL java: hardware/interfaces/vibrator/1.2/types.hal hardware/interfaces/vibrator/1.2/IVibrator.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 63% 79023/123798] HIDL java: hardware/interfaces/vibrator/1.3/types.hal hardware/interfaces/vibrator/1.3/IVibrator.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 63% 79024/123798] HIDL java: hardware/interfaces/weaver/1.0/types.hal hardware/interfaces/weaver/1.0/IWeaver.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 63% 79025/123798] HIDL java: hardware/interfaces/wifi/1.1/IWifi.hal hardware/interfaces/wifi/1.1/IWifiChip.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 63% 79026/123798] HIDL java: hardware/interfaces/wifi/1.0/types.hal hardware/interfaces/wifi/1.0/IWifi.hal hardware/interfaces/wifi/1.0/IWifiApIface.hal hardware/interfaces/wifi/1.0/IWifiChip.hal hardware/interfaces/wifi/1.0/IWifiChipEventCallback.hal hardware/interfaces/wifi/1.0/IWifiEventCallback.hal hardware/interfaces/wifi/1.0/IWifiIface.hal hardware/interfaces/wifi/1.0/IWifiNanIface.hal hardware/interfaces/wifi/1.0/IWifiNanIfaceEventCallback.hal hardware/interfaces/wifi/1.0/IWifiP2pIface.hal hardware/interfaces/wifi/1.0/IWifiRttController.hal hardware/interfaces/wifi/1.0/IWifiRttControllerEventCallback.hal hardware/interfaces/wifi/1.0/IWifiStaIface.hal hardware/interfaces/wifi/1.0/IWifiStaIfaceEventCallback.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 63% 79027/123798] HIDL java: hardware/interfaces/wifi/1.2/types.hal hardware/interfaces/wifi/1.2/IWifi.hal hardware/interfaces/wifi/1.2/IWifiChip.hal hardware/interfaces/wifi/1.2/IWifiChipEventCallback.hal hardware/interfaces/wifi/1.2/IWifiNanIface.hal hardware/interfaces/wifi/1.2/IWifiNanIfaceEventCallback.hal hardware/interfaces/wifi/1.2/IWifiStaIface.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 63% 79028/123798] HIDL java: hardware/interfaces/wifi/1.3/types.hal hardware/interfaces/wifi/1.3/IWifi.hal hardware/interfaces/wifi/1.3/IWifiChip.hal hardware/interfaces/wifi/1.3/IWifiStaIface.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 63% 79029/123798] HIDL java: hardware/interfaces/wifi/1.4/types.hal hardware/interfaces/wifi/1.4/IWifi.hal hardware/interfaces/wifi/1.4/IWifiApIface.hal hardware/interfaces/wifi/1.4/IWifiChip.hal hardware/interfaces/wifi/1.4/IWifiChipEventCallback.hal hardware/interfaces/wifi/1.4/IWifiNanIface.hal hardware/interfaces/wifi/1.4/IWifiRttController.hal hardware/interfaces/wifi/1.4/IWifiRttControllerEventCallback.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 63% 79030/123798] HIDL java: hardware/interfaces/wifi/hostapd/1.0/types.hal hardware/interfaces/wifi/hostapd/1.0/IHostapd.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 63% 79031/123798] HIDL java: hardware/interfaces/wifi/1.5/types.hal hardware/interfaces/wifi/1.5/IWifi.hal hardware/interfaces/wifi/1.5/IWifiChip.hal hardware/interfaces/wifi/1.5/IWifiApIface.hal hardware/interfaces/wifi/1.5/IWifiNanIface.hal hardware/interfaces/wifi/1.5/IWifiNanIfaceEventCallback.hal hardware/interfaces/wifi/1.5/IWifiStaIface.hal hardware/interfaces/wifi/1.5/IWifiEventCallback.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 63% 79032/123798] HIDL java: hardware/interfaces/wifi/hostapd/1.2/types.hal hardware/interfaces/wifi/hostapd/1.2/IHostapd.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 63% 79033/123798] HIDL java: hardware/interfaces/wifi/hostapd/1.1/IHostapd.hal hardware/interfaces/wifi/hostapd/1.1/IHostapdCallback.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 63% 79034/123798] HIDL java: hardware/interfaces/wifi/hostapd/1.3/types.hal hardware/interfaces/wifi/hostapd/1.3/IHostapd.hal hardware/interfaces/wifi/hostapd/1.3/IHostapdCallback.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 63% 79035/123798] HIDL java: hardware/interfaces/wifi/supplicant/1.0/types.hal hardware/interfaces/wifi/supplicant/1.0/ISupplicant.hal hardware/interfaces/wifi/supplicant/1.0/ISupplicantCallback.hal hardware/interfaces/wifi/supplicant/1.0/ISupplicantIface.hal hardware/interfaces/wifi/supplicant/1.0/ISupplicantNetwork.hal hardware/interfaces/wifi/supplicant/1.0/ISupplicantP2pIface.hal hardware/interfaces/wifi/supplicant/1.0/ISupplicantP2pIfaceCallback.hal hardware/interfaces/wifi/supplicant/1.0/ISupplicantP2pNetwork.hal hardware/interfaces/wifi/supplicant/1.0/ISupplicantP2pNetworkCallback.hal hardware/interfaces/wifi/supplicant/1.0/ISupplicantStaIface.hal hardware/interfaces/wifi/supplicant/1.0/ISupplicantStaIfaceCallback.hal hardware/interfaces/wifi/supplicant/1.0/ISupplicantStaNetwork.hal hardware/interfaces/wifi/supplicant/1.0/ISupplicantStaNetworkCallback.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 63% 79036/123798] HIDL java: hardware/interfaces/wifi/supplicant/1.1/ISupplicant.hal hardware/interfaces/wifi/supplicant/1.1/ISupplicantStaIface.hal hardware/interfaces/wifi/supplicant/1.1/ISupplicantStaIfaceCallback.hal hardware/interfaces/wifi/supplicant/1.1/ISupplicantStaNetwork.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 63% 79037/123798] HIDL java: hardware/interfaces/wifi/supplicant/1.2/types.hal hardware/interfaces/wifi/supplicant/1.2/ISupplicant.hal hardware/interfaces/wifi/supplicant/1.2/ISupplicantP2pIface.hal hardware/interfaces/wifi/supplicant/1.2/ISupplicantStaIface.hal hardware/interfaces/wifi/supplicant/1.2/ISupplicantStaIfaceCallback.hal hardware/interfaces/wifi/supplicant/1.2/ISupplicantStaNetwork.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 63% 79038/123798] HIDL java: hardware/interfaces/wifi/supplicant/1.3/types.hal hardware/interfaces/wifi/supplicant/1.3/ISupplicant.hal hardware/interfaces/wifi/supplicant/1.3/ISupplicantStaIface.hal hardware/interfaces/wifi/supplicant/1.3/ISupplicantStaIfaceCallback.hal hardware/interfaces/wifi/supplicant/1.3/ISupplicantStaNetwork.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 63% 79039/123798] HIDL java: system/libhidl/transport/base/1.0/types.hal system/libhidl/transport/base/1.0/IBase.hal system/libhidl/transport/current.txt => srcs.srcjar
+[ 63% 79040/123798] HIDL java: system/libhidl/transport/manager/1.0/IServiceManager.hal system/libhidl/transport/manager/1.0/IServiceNotification.hal system/libhidl/transport/current.txt => srcs.srcjar
+[ 63% 79041/123798] HIDL java: system/libhidl/transport/manager/1.1/IServiceManager.hal system/libhidl/transport/current.txt => srcs.srcjar
+[ 63% 79042/123798] HIDL java: system/libhidl/transport/manager/1.2/IClientCallback.hal system/libhidl/transport/manager/1.2/IServiceManager.hal system/libhidl/transport/current.txt => srcs.srcjar
+[ 63% 79043/123798] HIDL java: system/libhidl/transport/safe_union/1.0/types.hal system/libhidl/transport/current.txt => srcs.srcjar
+[ 63% 79044/123798] //frameworks/base/test-mock:android.test.mock aidl [common]
+[ 63% 79045/123798] //frameworks/base/test-mock:android.test.mock.stubs.source.system aidl [common]
+[ 63% 79046/123798] //external/apache-xml:apache-xml jar [common apex31]
+[ 63% 79047/123798] //system/apex/apexer:apex_manifest python library archive [linux_glibc]
+[ 63% 79048/123798] //system/apex/proto:apex_manifest_proto protoc apex_manifest.proto [linux_glibc]
+[ 63% 79049/123798] //system/apex/proto:apex_manifest_proto protoc apex_manifest.proto [linux_glibc]
+[ 63% 79050/123798] HIDL java: hardware/interfaces/wifi/supplicant/1.4/types.hal hardware/interfaces/wifi/supplicant/1.4/ISupplicant.hal hardware/interfaces/wifi/supplicant/1.4/ISupplicantP2pIface.hal hardware/interfaces/wifi/supplicant/1.4/ISupplicantP2pIfaceCallback.hal hardware/interfaces/wifi/supplicant/1.4/ISupplicantStaIface.hal hardware/interfaces/wifi/supplicant/1.4/ISupplicantStaNetwork.hal hardware/interfaces/wifi/supplicant/1.4/ISupplicantStaNetworkCallback.hal hardware/interfaces/wifi/supplicant/1.4/ISupplicantStaIfaceCallback.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 63% 79051/123798] //frameworks/base:api-stubs-docs-non-updatable aidl 1 [common]
+[ 63% 79052/123798] //frameworks/base:api-stubs-docs-non-updatable aidl 0 [common]
+[ 63% 79053/123798] //frameworks/base:api-stubs-docs-non-updatable aidl 2 [common]
+[ 63% 79054/123798] //frameworks/base:api-stubs-docs-non-updatable aidl 3 [common]
+[ 63% 79055/123798] //frameworks/base:api-stubs-docs-non-updatable aidl 4 [common]
+[ 63% 79056/123798] //frameworks/base:api-stubs-docs-non-updatable aidl 5 [common]
+[ 63% 79057/123798] //frameworks/base:api-stubs-docs-non-updatable aidl 6 [common]
+[ 63% 79058/123798] //frameworks/base:api-stubs-docs-non-updatable aidl 7 [common]
+[ 63% 79059/123798] //frameworks/base:api-stubs-docs-non-updatable aidl 8 [common]
+[ 63% 79060/123798] //frameworks/base:api-stubs-docs-non-updatable aidl 10 [common]
+[ 63% 79061/123798] //frameworks/base:api-stubs-docs-non-updatable aidl 9 [common]
+[ 63% 79062/123798] //frameworks/base:api-stubs-docs-non-updatable aidl 11 [common]
+[ 63% 79063/123798] //frameworks/base:api-stubs-docs-non-updatable aidl 12 [common]
+[ 63% 79064/123798] //frameworks/base:api-stubs-docs-non-updatable aidl 13 [common]
+[ 63% 79065/123798] //frameworks/base:api-stubs-docs-non-updatable aidl 14 [common]
+[ 63% 79066/123798] //frameworks/base:api-stubs-docs-non-updatable aidl 15 [common]
+[ 63% 79067/123798] //frameworks/base:api-stubs-docs-non-updatable aidl 16 [common]
+[ 63% 79068/123798] //frameworks/base:api-stubs-docs-non-updatable aidl 18 [common]
+[ 63% 79069/123798] //frameworks/base:api-stubs-docs-non-updatable aidl 17 [common]
+[ 63% 79070/123798] //frameworks/base:api-stubs-docs-non-updatable aidl 19 [common]
