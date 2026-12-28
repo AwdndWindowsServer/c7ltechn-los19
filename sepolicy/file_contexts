@@ -1,3 +1,10 @@
 # All vendor binaries run in the c7_vendor domain so init can transition to them.
 /(vendor|system/vendor)/bin(/.*)?    u:object_r:c7_vendor_exec:s0
 /(vendor|system/vendor)/bin/hw(/.*)? u:object_r:c7_vendor_exec:s0
+
+# Label only the empty root mount points, not files on mounted partitions.
+# Android 12 platform policy already labels /efs.
+/dsp             u:object_r:mnt_vendor_file:s0
+/persist         u:object_r:mnt_vendor_file:s0
+/firmware        u:object_r:mnt_vendor_file:s0
+/firmware-modem  u:object_r:mnt_vendor_file:s0
