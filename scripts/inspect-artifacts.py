@@ -10,10 +10,12 @@ import sys
 import tempfile
 import zlib
 
-REQUIRED_RAMDISK = ['init', 'init.rc', 'default.prop', 'vendor', 'bin', 'etc', 'fstab.qcom', 'init.qcom.rc', 'ueventd.rc']
+REQUIRED_RAMDISK = ['init']
+OPTIONAL_RAMDISK = ['init.rc', 'default.prop', 'vendor', 'bin', 'etc', 'fstab.qcom', 'init.qcom.rc', 'ueventd.rc']
 VENDOR_PROPS = ('ro.build.version.release', 'ro.build.version.sdk', 'ro.lineage.version',
                 'ro.build.fingerprint', 'ro.hardware', 'ro.sf.lcd_density', 'ro.zygote',
-                'ro.vndk.version', 'ro.debuggable', 'ro.secure', 'ro.product.device')
+                'ro.vndk.version', 'ro.debuggable', 'ro.secure', 'ro.product.device',
+                'ro.product.first_api_level', 'ro.crypto.state', 'ro.kernel.ebpf.supported')
 
 
 def align4(n):
@@ -100,8 +102,14 @@ def inspect_boot(path, out):
     names = [e[0] for e in entries]
     out.append('- ramdisk entries=%d' % len(entries))
     for req in REQUIRED_RAMDISK:
-        out.append('- ramdisk %-14s %s' % (req, 'PRESENT' if req in names else 'MISSING'))
+        out.append('- ramdisk required %-14s %s' % (req, 'PRESENT' if req in names else 'MISSING'))
+    out.append('- note: AOSP 12 first-stage init reads fstab from the DTB; ramdisk fstab/init.qcom.rc are optional')
+    for req in OPTIONAL_RAMDISK:
+        out.append('- ramdisk optional %-14s %s' % (req, 'present' if req in names else 'absent'))
     for name, mode, size, blob in entries:
+        ftype = mode & 0o170000
+        kind = 'dir' if ftype == 0o040000 else ('lnk' if ftype == 0o120000 else ('reg' if ftype == 0o100000 else oct(ftype)))
+        out.append('- ramdisk entry %s %s %d' % (kind, name, size))
         ftype = mode & 0o170000
         if name in ('vendor', 'bin', 'etc', 'system', 'data', 'sdcard') and ftype == 0o120000:
             out.append('- symlink %s -> %s' % (name, blob.decode('utf-8', 'replace')))
@@ -153,6 +161,20 @@ def inspect_system(gzpath, work, out):
     rc, roots = debugfs(raw, 'ls -l /')
     out.append('### root ls -l')
     out.append(roots.strip()[:20000])
+    # Non-SAR boot: first stage mounts this image at /system, pivots to it, then
+    # runs /system/bin/init.  The new root must therefore contain a nested
+    # /system tree plus the root symlinks copied from TARGET_ROOT_OUT.
+    for rel in ['/init', '/bin', '/etc', '/vendor', '/system']:
+        rc, st = debugfs(raw, 'stat ' + rel)
+        if 'File not found' in st or 'Inode:' not in st:
+            out.append('- root %-8s MISSING' % rel)
+            continue
+        parts = []
+        for line in st.splitlines():
+            line = line.strip()
+            if 'Type:' in line or line.startswith('Fast link dest:'):
+                parts.append(line)
+        out.append('- root %-8s %s' % (rel, '; '.join(parts)[:300]))
     rc, sbuild = debugfs(raw, 'stat /system/build.prop')
     sysprefix = '/system' if 'Inode:' in sbuild else ''
     out.append('- image prefix: %r' % sysprefix)
@@ -174,6 +196,7 @@ def inspect_system(gzpath, work, out):
             '/vendor/lib/hw/camera.msm8953.so',
             '/vendor/bin/hw/android.hardware.graphics.composer@2.1-service',
             '/vendor/bin/hw/android.hardware.graphics.allocator@2.0-service',
+            '/etc/init/hw/init.rc',
             '/vendor/etc/init/hw/init.qcom.rc', '/vendor/etc/fstab.qcom',
             '/vendor/ueventd.rc', '/apex/com.android.runtime.apex']
     for rel in rels:
