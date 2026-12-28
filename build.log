@@ -1,225 +1,4 @@
-IDL inheritance hierarchy: hidl_format_test_pkg@1.0::IFoo => 'out/soong/.intermediates/system/tools/hidl/test/format_test/1.0/hidl_format_test_pkg@1.0-inheritance-hierarchy/gen/IFoo_inheritance_hierarchy.json'
-[ 58% 72993/123809] HIDL inheritance hierarchy: hidl_format_test_pkg@1.0::IBar => 'out/soong/.intermediates/system/tools/hidl/test/format_test/1.0/hidl_format_test_pkg@1.0-inheritance-hierarchy/gen/IBar_inheritance_hierarchy.json'
-[ 58% 72994/123809] HIDL inheritance hierarchy: hidl_test_product@2.0::IFoo => 'out/soong/.intermediates/system/tools/hidl/test/build_variants/2.0/hidl_test_product@2.0-inheritance-hierarchy/gen/IFoo_inheritance_hierarchy.json'
-[ 58% 72995/123809] HIDL inheritance hierarchy: hidl_test_system_ext@1.0::IFoo => 'out/soong/.intermediates/system/tools/hidl/test/build_variants/1.0/hidl_test_system_ext@1.0-inheritance-hierarchy/gen/IFoo_inheritance_hierarchy.json'
-[ 58% 72996/123809] //system/hwservicemanager:hwservicemanager clang++ service.cpp
-[ 58% 72997/123809] //system/core/gatekeeperd:gatekeeperd clang++ gatekeeperd.cpp
-[ 58% 72998/123809] //frameworks/native/cmds/idlcli:idlcli clang++ main.cpp
-[ 58% 72999/123809] //frameworks/rs:libRS clang++ rsFallbackAdaptation.cpp
-[ 58% 73000/123809] //frameworks/rs:libRS clang++ rsApiStubs.cpp
-[ 58% 73001/123809] //frameworks/rs:libRS clang++ rsApiStubs.cpp [arm]
-[ 58% 73002/123809] //frameworks/rs:libRS clang++ rsFallbackAdaptation.cpp [arm]
-[ 58% 73003/123809] //frameworks/rs:libRS clang++ rsHidlAdaptation.cpp
-[ 58% 73004/123809] //frameworks/av/media/libaudiohal:libaudiohal clang++ EffectsFactoryHalInterface.cpp
-[ 58% 73005/123809] //frameworks/rs:libRS clang++ rsHidlAdaptation.cpp [arm]
-[ 58% 73006/123809] //frameworks/av/media/libaudiohal:libaudiohal clang++ DevicesFactoryHalInterface.cpp
-[ 58% 73007/123809] //frameworks/av/media/libaudiohal:libaudiohal clang++ FactoryHalHidl.cpp
-[ 58% 73008/123809] //frameworks/av/media/libaudiohal:libaudiohal_deathhandler clang++ HalDeathHandlerHidl.cpp
-[ 58% 73009/123809] //system/core/healthd:libbatterymonitor clang++ BatteryMonitor.cpp
-[ 58% 73010/123809] //frameworks/native/libs/binder/rust:libbinder_ndk_bindgen bindgen sys/BinderBindings.hpp
-[ 58% 73011/123809] //system/core/healthd:libbatterymonitor static link libbatterymonitor.a
-[ 58% 73012/123809] //frameworks/native/libs/binder/rust:libbinder_ndk_sys cp out
-[ 58% 73013/123809] //frameworks/native/libs/binder/rust:libbinder_ndk_sys cp out
-[ 58% 73014/123809] //system/core/healthd:libbatterymonitor clang++ BatteryMonitor.cpp
-[ 58% 73015/123809] //system/core/healthd:libbatterymonitor static link libbatterymonitor.a
-[ 58% 73016/123809] //system/bt/gd/rust/hal:libbt_hidl_hal_cxx clang++ hidl_hal_generated.cc
-[ 58% 73017/123809] //system/bt/gd/rust/hal:libbt_hidl_hal_cxx clang++ hidl_hal_generated.cc [arm]
-[ 58% 73018/123809] //system/bt/gd/rust/hal:libbt_hidl_hal_cxx clang++ src/ffi/hidl.cc [arm]
-[ 58% 73019/123809] //system/bt/gd/rust/hal:libbt_hidl_hal_cxx static link libbt_hidl_hal_cxx.a [arm]
-[ 58% 73020/123809] //system/bt/gd/rust/hal:libbt_hidl_hal_cxx clang++ src/ffi/hidl.cc
-[ 58% 73021/123809] //system/bt/gd/rust/hal:libbt_hidl_hal_cxx static link libbt_hidl_hal_cxx.a
-[ 58% 73022/123809] //frameworks/native/libs/vr/libbufferhub:libbufferhub clang++ buffer_hub_base.cpp
-[ 58% 73023/123809] //frameworks/native/libs/vr/libbufferhub:libbufferhub clang++ buffer_hub_rpc.cpp
-[ 58% 73024/123809] //frameworks/native/libs/vr/libbufferhub:libbufferhub clang++ consumer_buffer.cpp
-[ 58% 73025/123809] //frameworks/native/libs/vr/libbufferhub:libbufferhub clang++ ion_buffer.cpp
-[ 58% 73026/123809] //frameworks/native/libs/vr/libbufferhub:libbufferhub clang++ buffer_hub_rpc.cpp [arm]
-[ 58% 73027/123809] //frameworks/native/libs/vr/libbufferhub:libbufferhub clang++ producer_buffer.cpp
-[ 58% 73028/123809] //frameworks/native/libs/vr/libbufferhub:libbufferhub static link libbufferhub.a
-[ 58% 73029/123809] //frameworks/native/libs/vr/libbufferhub:libbufferhub clang++ buffer_hub_base.cpp [arm]
-[ 58% 73030/123809] //frameworks/native/libs/vr/libbufferhub:libbufferhub clang++ ion_buffer.cpp [arm]
-[ 58% 73031/123809] //frameworks/native/libs/vr/libbufferhub:libbufferhub clang++ consumer_buffer.cpp [arm]
-[ 58% 73032/123809] //frameworks/native/libs/vr/libbufferhubqueue:libbufferhubqueue clang++ buffer_hub_queue_parcelable.cpp
-[ 58% 73033/123809] //frameworks/native/libs/vr/libbufferhub:libbufferhub clang++ producer_buffer.cpp [arm]
-[ 58% 73034/123809] //frameworks/native/libs/vr/libbufferhub:libbufferhub static link libbufferhub.a [arm]
-[ 58% 73035/123809] //frameworks/native/libs/vr/libbufferhubqueue:libbufferhubqueue clang++ buffer_hub_queue_parcelable.cpp [arm]
-[ 58% 73036/123809] //frameworks/native/libs/vr/libbufferhubqueue:libbufferhubqueue clang++ buffer_hub_queue_client.cpp [arm]
-[ 58% 73037/123809] //frameworks/native/libs/vr/libbufferhubqueue:libbufferhubqueue clang++ buffer_hub_queue_client.cpp
-[ 58% 73038/123809] //frameworks/av/media/codec2/hidl/1.0/utils:libcodec2_hidl@1.0 clang++ Component.cpp
-[ 58% 73039/123809] //frameworks/av/media/codec2/hidl/1.0/utils:libcodec2_hidl@1.0 clang++ ComponentInterface.cpp
-[ 58% 73040/123809] //frameworks/av/media/codec2/hidl/1.0/utils:libcodec2_hidl@1.0 clang++ Configurable.cpp
-[ 58% 73041/123809] //frameworks/av/media/codec2/hidl/1.0/utils:libcodec2_hidl@1.0 clang++ ComponentStore.cpp
-[ 58% 73042/123809] //frameworks/av/media/codec2/hidl/1.0/utils:libcodec2_hidl@1.0 clang++ InputBufferManager.cpp
-[ 58% 73043/123809] //frameworks/av/media/codec2/hidl/1.0/utils:libcodec2_hidl@1.0 clang++ InputSurface.cpp
-[ 58% 73044/123809] //frameworks/av/media/codec2/hidl/1.0/utils:libcodec2_hidl@1.0 clang++ types.cpp
-[ 58% 73045/123809] //frameworks/av/media/codec2/hidl/1.0/utils:libcodec2_hidl@1.0 clang++ InputSurfaceConnection.cpp
-[ 58% 73046/123809] //frameworks/av/media/codec2/hidl/1.0/utils:libcodec2_hidl@1.0 clang++ Component.cpp [com.android.media.swcodec]
-[ 58% 73047/123809] //frameworks/av/media/codec2/hidl/1.0/utils:libcodec2_hidl@1.0 clang++ ComponentInterface.cpp [com.android.media.swcodec]
-[ 59% 73048/123809] //frameworks/av/media/codec2/hidl/1.0/utils:libcodec2_hidl@1.0 clang++ Configurable.cpp [com.android.media.swcodec]
-[ 59% 73049/123809] //frameworks/av/media/codec2/hidl/1.0/utils:libcodec2_hidl@1.0 clang++ ComponentStore.cpp [com.android.media.swcodec]
-[ 59% 73050/123809] //frameworks/av/media/codec2/hidl/1.0/utils:libcodec2_hidl@1.0 clang++ InputBufferManager.cpp [com.android.media.swcodec]
-[ 59% 73051/123809] //frameworks/av/media/codec2/hidl/1.0/utils:libcodec2_hidl@1.0 clang++ InputSurface.cpp [com.android.media.swcodec]
-[ 59% 73052/123809] //frameworks/av/media/codec2/hidl/1.0/utils:libcodec2_hidl@1.0 clang++ InputSurfaceConnection.cpp [com.android.media.swcodec]
-[ 59% 73053/123809] //frameworks/av/media/codec2/hidl/1.1/utils:libcodec2_hidl@1.1 clang++ ComponentInterface.cpp
-[ 59% 73054/123809] //frameworks/av/media/codec2/hidl/1.1/utils:libcodec2_hidl@1.1 clang++ Component.cpp
-[ 59% 73055/123809] //frameworks/av/media/codec2/hidl/1.0/utils:libcodec2_hidl@1.0 clang++ types.cpp [com.android.media.swcodec]
-[ 59% 73056/123809] //frameworks/av/media/codec2/hidl/1.1/utils:libcodec2_hidl@1.1 clang++ Configurable.cpp
-[ 59% 73057/123809] //frameworks/av/media/codec2/hidl/1.1/utils:libcodec2_hidl@1.1 clang++ InputBufferManager.cpp
-[ 59% 73058/123809] //frameworks/av/media/codec2/hidl/1.1/utils:libcodec2_hidl@1.1 clang++ InputSurface.cpp
-[ 59% 73059/123809] //frameworks/av/media/codec2/hidl/1.1/utils:libcodec2_hidl@1.1 clang++ ComponentStore.cpp
-[ 59% 73060/123809] //frameworks/av/media/codec2/hidl/1.1/utils:libcodec2_hidl@1.1 clang++ types.cpp
-[ 59% 73061/123809] //frameworks/av/media/codec2/hidl/1.1/utils:libcodec2_hidl@1.1 clang++ InputSurfaceConnection.cpp
-[ 59% 73062/123809] //frameworks/av/media/codec2/hidl/1.1/utils:libcodec2_hidl@1.1 clang++ ComponentInterface.cpp [com.android.media.swcodec]
-[ 59% 73063/123809] //frameworks/av/media/codec2/hidl/1.1/utils:libcodec2_hidl@1.1 clang++ Configurable.cpp [com.android.media.swcodec]
-[ 59% 73064/123809] //frameworks/av/media/codec2/hidl/1.1/utils:libcodec2_hidl@1.1 clang++ InputBufferManager.cpp [com.android.media.swcodec]
-[ 59% 73065/123809] //frameworks/av/media/codec2/hidl/1.1/utils:libcodec2_hidl@1.1 clang++ Component.cpp [com.android.media.swcodec]
-[ 59% 73066/123809] //frameworks/av/media/codec2/hidl/1.1/utils:libcodec2_hidl@1.1 clang++ ComponentStore.cpp [com.android.media.swcodec]
-[ 59% 73067/123809] //frameworks/av/media/codec2/hidl/1.1/utils:libcodec2_hidl@1.1 clang++ InputSurface.cpp [com.android.media.swcodec]
-[ 59% 73068/123809] //frameworks/av/media/codec2/hidl/1.1/utils:libcodec2_hidl@1.1 clang++ InputSurfaceConnection.cpp [com.android.media.swcodec]
-[ 59% 73069/123809] //frameworks/av/media/codec2/hidl/1.1/utils:libcodec2_hidl@1.1 clang++ types.cpp [com.android.media.swcodec]
-[ 59% 73070/123809] //frameworks/av/media/codec2/hidl/1.2/utils:libcodec2_hidl@1.2 clang++ ComponentInterface.cpp
-[ 59% 73071/123809] //frameworks/av/media/codec2/hidl/1.2/utils:libcodec2_hidl@1.2 clang++ Configurable.cpp
-[ 59% 73072/123809] //frameworks/av/media/codec2/hidl/1.2/utils:libcodec2_hidl@1.2 clang++ Component.cpp
-[ 59% 73073/123809] //frameworks/av/media/codec2/hidl/1.2/utils:libcodec2_hidl@1.2 clang++ InputBufferManager.cpp
-[ 59% 73074/123809] //frameworks/av/media/codec2/hidl/1.2/utils:libcodec2_hidl@1.2 clang++ ComponentStore.cpp
-[ 59% 73075/123809] //frameworks/av/media/codec2/hidl/1.2/utils:libcodec2_hidl@1.2 clang++ InputSurfaceConnection.cpp
-[ 59% 73076/123809] //frameworks/av/media/codec2/hidl/1.2/utils:libcodec2_hidl@1.2 clang++ InputSurface.cpp
-[ 59% 73077/123809] //frameworks/av/media/codec2/hidl/1.2/utils:libcodec2_hidl@1.2 clang++ types.cpp
-[ 59% 73078/123809] //frameworks/av/media/codec2/hidl/1.2/utils:libcodec2_hidl@1.2 clang++ ComponentInterface.cpp [com.android.media.swcodec]
-[ 59% 73079/123809] //frameworks/av/media/codec2/hidl/1.2/utils:libcodec2_hidl@1.2 clang++ Component.cpp [com.android.media.swcodec]
-[ 59% 73080/123809] //frameworks/av/media/codec2/hidl/1.2/utils:libcodec2_hidl@1.2 clang++ InputBufferManager.cpp [com.android.media.swcodec]
-[ 59% 73081/123809] //frameworks/av/media/codec2/hidl/1.2/utils:libcodec2_hidl@1.2 clang++ Configurable.cpp [com.android.media.swcodec]
-[ 59% 73082/123809] //frameworks/av/media/codec2/hidl/1.2/utils:libcodec2_hidl@1.2 clang++ ComponentStore.cpp [com.android.media.swcodec]
-[ 59% 73083/123809] //frameworks/av/media/codec2/hidl/1.2/utils:libcodec2_hidl@1.2 clang++ InputSurface.cpp [com.android.media.swcodec]
-[ 59% 73084/123809] //frameworks/av/media/codec2/hidl/plugin:libcodec2_hidl_plugin_stub clang++ DefaultFilterPlugin.cpp
-[ 59% 73085/123809] //frameworks/av/media/codec2/hidl/1.2/utils:libcodec2_hidl@1.2 clang++ InputSurfaceConnection.cpp [com.android.media.swcodec]
-[ 59% 73086/123809] //frameworks/av/media/codec2/hidl/1.2/utils:libcodec2_hidl@1.2 clang++ types.cpp [com.android.media.swcodec]
-[ 59% 73087/123809] //frameworks/av/media/codec2/components/aac:libcodec2_soft_aacdec clang++ DrcPresModeWrap.cpp
-[ 59% 73088/123809] //frameworks/av/media/codec2/hidl/plugin:libcodec2_hidl_plugin_stub clang++ FilterWrapperStub.cpp
-[ 59% 73089/123809] //frameworks/av/media/codec2/components/amr_nb_wb:libcodec2_soft_amrnbdec clang++ C2SoftAmrDec.cpp
-[ 59% 73090/123809] //frameworks/av/media/codec2/components/aac:libcodec2_soft_aacenc clang++ C2SoftAacEnc.cpp
-[ 59% 73091/123809] //frameworks/av/media/codec2/components/amr_nb_wb:libcodec2_soft_amrnbenc clang++ C2SoftAmrNbEnc.cpp
-[ 59% 73092/123809] //frameworks/av/media/codec2/components/aac:libcodec2_soft_aacdec clang++ C2SoftAacDec.cpp
-[ 59% 73093/123809] //frameworks/av/media/codec2/components/amr_nb_wb:libcodec2_soft_amrwbdec clang++ C2SoftAmrDec.cpp
-[ 59% 73094/123809] //frameworks/av/media/codec2/components/amr_nb_wb:libcodec2_soft_amrwbenc clang++ C2SoftAmrWbEnc.cpp
-[ 59% 73095/123809] //frameworks/av/media/codec2/components/gav1:libcodec2_soft_av1dec_gav1 clang++ C2SoftGav1Dec.cpp
-[ 59% 73096/123809] //frameworks/av/media/codec2/components/avc:libcodec2_soft_avcdec clang++ C2SoftAvcDec.cpp
-[ 59% 73097/123809] //frameworks/av/media/codec2/components/base:libcodec2_soft_common clang++ SimpleC2Component.cpp
-[ 59% 73098/123809] //frameworks/av/media/codec2/components/avc:libcodec2_soft_avcenc clang++ C2SoftAvcEnc.cpp
-[ 59% 73099/123809] //frameworks/av/media/codec2/components/flac:libcodec2_soft_flacdec clang++ C2SoftFlacDec.cpp
-[ 59% 73100/123809] //frameworks/av/media/codec2/components/base:libcodec2_soft_common clang++ SimpleC2Interface.cpp
-[ 59% 73101/123809] //frameworks/av/media/codec2/components/g711:libcodec2_soft_g711alawdec clang++ C2SoftG711Dec.cpp
-[ 59% 73102/123809] //frameworks/av/media/codec2/components/flac:libcodec2_soft_flacenc clang++ C2SoftFlacEnc.cpp
-[ 59% 73103/123809] //frameworks/av/media/codec2/components/g711:libcodec2_soft_g711mlawdec clang++ C2SoftG711Dec.cpp
-[ 59% 73104/123809] //frameworks/av/media/codec2/components/gsm:libcodec2_soft_gsmdec clang++ C2SoftGsmDec.cpp
-[ 59% 73105/123809] //frameworks/av/media/codec2/components/mpeg4_h263:libcodec2_soft_h263dec clang++ C2SoftMpeg4Dec.cpp
-[ 59% 73106/123809] //frameworks/av/media/codec2/components/mpeg4_h263:libcodec2_soft_h263enc clang++ C2SoftMpeg4Enc.cpp
-[ 59% 73107/123809] //frameworks/av/media/codec2/components/mp3:libcodec2_soft_mp3dec clang++ C2SoftMp3Dec.cpp
-[ 59% 73108/123809] //frameworks/av/media/codec2/components/hevc:libcodec2_soft_hevcdec clang++ C2SoftHevcDec.cpp
-[ 59% 73109/123809] //frameworks/av/media/codec2/components/hevc:libcodec2_soft_hevcenc clang++ C2SoftHevcEnc.cpp
-[ 59% 73110/123809] //frameworks/av/media/codec2/components/mpeg4_h263:libcodec2_soft_mpeg4dec clang++ C2SoftMpeg4Dec.cpp
-[ 59% 73111/123809] //frameworks/av/media/codec2/components/mpeg4_h263:libcodec2_soft_mpeg4enc clang++ C2SoftMpeg4Enc.cpp
-[ 59% 73112/123809] //frameworks/av/media/codec2/components/mpeg2:libcodec2_soft_mpeg2dec clang++ C2SoftMpeg2Dec.cpp
-[ 59% 73113/123809] //frameworks/av/media/codec2/components/opus:libcodec2_soft_opusdec clang++ C2SoftOpusDec.cpp
-[ 59% 73114/123809] //frameworks/av/media/codec2/components/opus:libcodec2_soft_opusenc clang++ C2SoftOpusEnc.cpp
-[ 59% 73115/123809] //frameworks/av/media/codec2/components/raw:libcodec2_soft_rawdec clang++ C2SoftRawDec.cpp
-[ 59% 73116/123809] //frameworks/av/media/codec2/components/vorbis:libcodec2_soft_vorbisdec clang++ C2SoftVorbisDec.cpp
-[ 59% 73117/123809] //frameworks/av/media/codec2/components/vpx:libcodec2_soft_vp8enc clang++ C2SoftVpxEnc.cpp
-[ 59% 73118/123809] //frameworks/av/media/codec2/components/vpx:libcodec2_soft_vp8dec clang++ C2SoftVpxDec.cpp
-[ 59% 73119/123809] //frameworks/av/media/codec2/components/vpx:libcodec2_soft_vp8enc clang++ C2SoftVp8Enc.cpp
-[ 59% 73120/123809] //frameworks/av/media/codec2/components/vpx:libcodec2_soft_vp9enc clang++ C2SoftVp9Enc.cpp
-[ 59% 73121/123809] //frameworks/av/media/codec2/components/vpx:libcodec2_soft_vp9dec clang++ C2SoftVpxDec.cpp
-[ 59% 73122/123809] //frameworks/av/media/codec2/components/vpx:libcodec2_soft_vp9enc clang++ C2SoftVpxEnc.cpp
-[ 59% 73123/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2AllocatorBlob.cpp
-[ 59% 73124/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2AllocatorIon.cpp
-[ 59% 73125/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2AllocatorGralloc.cpp
-[ 59% 73126/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2DmaBufAllocator.cpp
-[ 59% 73127/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2Fence.cpp
-[ 59% 73128/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2Config.cpp
-[ 59% 73129/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2PlatformStorePluginLoader.cpp
-[ 59% 73130/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2Buffer.cpp
-[ 59% 73131/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ platform/C2SurfaceSyncObj.cpp
-[ 59% 73132/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ platform/C2BqBuffer.cpp
-[ 59% 73133/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ types.cpp
-[ 59% 73134/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ util/C2Debug.cpp
-[ 59% 73135/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2Store.cpp
-[ 59% 73136/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ util/C2InterfaceHelper.cpp
-[ 59% 73137/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ util/C2ParamUtils.cpp
-[ 59% 73138/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2AllocatorBlob.cpp [com.android.media.swcodec]
-[ 59% 73139/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2AllocatorIon.cpp [com.android.media.swcodec]
-[ 59% 73140/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2AllocatorGralloc.cpp [com.android.media.swcodec]
-[ 59% 73141/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ util/C2InterfaceUtils.cpp
-[ 59% 73142/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2Config.cpp [com.android.media.swcodec]
-[ 59% 73143/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2Fence.cpp [com.android.media.swcodec]
-[ 59% 73144/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2DmaBufAllocator.cpp [com.android.media.swcodec]
-[ 59% 73145/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2Buffer.cpp [com.android.media.swcodec]
-[ 59% 73146/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2PlatformStorePluginLoader.cpp [com.android.media.swcodec]
-[ 59% 73147/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ platform/C2SurfaceSyncObj.cpp [com.android.media.swcodec]
-[ 59% 73148/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ platform/C2BqBuffer.cpp [com.android.media.swcodec]
-[ 59% 73149/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ types.cpp [com.android.media.swcodec]
-[ 59% 73150/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ util/C2Debug.cpp [com.android.media.swcodec]
-[ 59% 73151/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ util/C2InterfaceHelper.cpp [com.android.media.swcodec]
-[ 59% 73152/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ util/C2ParamUtils.cpp [com.android.media.swcodec]
-[ 59% 73153/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2Store.cpp [com.android.media.swcodec]
-[ 59% 73154/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2AllocatorBlob.cpp [arm]
-[ 59% 73155/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2AllocatorIon.cpp [arm]
-[ 59% 73156/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2AllocatorGralloc.cpp [arm]
-[ 59% 73157/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ util/C2InterfaceUtils.cpp [com.android.media.swcodec]
-[ 59% 73158/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2DmaBufAllocator.cpp [arm]
-[ 59% 73159/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2Fence.cpp [arm]
-[ 59% 73160/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2Config.cpp [arm]
-[ 59% 73161/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2PlatformStorePluginLoader.cpp [arm]
-[ 59% 73162/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2Buffer.cpp [arm]
-[ 59% 73163/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ platform/C2SurfaceSyncObj.cpp [arm]
-[ 59% 73164/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ types.cpp [arm]
-[ 59% 73165/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ util/C2Debug.cpp [arm]
-[ 59% 73166/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ platform/C2BqBuffer.cpp [arm]
-[ 59% 73167/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2Store.cpp [arm]
-[ 59% 73168/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ util/C2ParamUtils.cpp [arm]
-[ 59% 73169/123809] //system/core/libcutils:libcutils_bindgen bindgen rust/cutils.h
-system/core/libcutils/rust/cutils.h:1:9: warning: #pragma once in main file [-Wpragma-once-outside-header], err: false
-[ 59% 73170/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ util/C2InterfaceHelper.cpp [arm]
-[ 59% 73171/123809] //frameworks/av/media/libdatasource:libdatasource clang++ DataSourceFactory.cpp
-[ 59% 73172/123809] //frameworks/av/media/libdatasource:libdatasource clang++ DataURISource.cpp
-[ 59% 73173/123809] //frameworks/av/media/libdatasource:libdatasource clang++ FileSource.cpp
-[ 59% 73174/123809] //frameworks/av/media/libdatasource:libdatasource clang++ HTTPBase.cpp
-[ 59% 73175/123809] //frameworks/av/media/libdatasource:libdatasource clang++ MediaHTTP.cpp
-[ 59% 73176/123809] //frameworks/av/media/libdatasource:libdatasource clang++ NuCachedSource2.cpp
-[ 59% 73177/123809] //frameworks/av/media/libdatasource:libdatasource clang++ DataURISource.cpp [arm]
-[ 59% 73178/123809] //frameworks/av/media/libdatasource:libdatasource clang++ DataSourceFactory.cpp [arm]
-[ 59% 73179/123809] //frameworks/av/media/libdatasource:libdatasource clang++ FileSource.cpp [arm]
-[ 59% 73180/123809] //frameworks/av/media/libdatasource:libdatasource clang++ HTTPBase.cpp [arm]
-[ 59% 73181/123809] //frameworks/av/media/libdatasource:libdatasource clang++ MediaHTTP.cpp [arm]
-[ 59% 73182/123809] //frameworks/av/media/libdatasource:libdatasource clang++ NuCachedSource2.cpp [arm]
-[ 59% 73183/123809] //frameworks/native/libs/dumputils:libdumputils clang++ dump_utils.cpp
-[ 59% 73184/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ util/C2InterfaceUtils.cpp [arm]
-[ 59% 73185/123809] //frameworks/native/libs/gralloc/types:libgralloctypes clang++ Gralloc4.cpp
-[ 59% 73186/123809] //system/core/libgrallocusage:libgrallocusage clang++ GrallocUsageConversion.cpp
-[ 59% 73187/123809] //system/core/libgrallocusage:libgrallocusage header-abi-dumper GrallocUsageConversion.cpp
-[ 59% 73188/123809] //system/core/libgrallocusage:libgrallocusage static link libgrallocusage.a
-[ 59% 73189/123809] //system/core/libgrallocusage:libgrallocusage clang++ GrallocUsageConversion.cpp [apex29]
-[ 59% 73190/123809] //system/core/libgrallocusage:libgrallocusage static link libgrallocusage.a [apex29]
-[ 59% 73191/123809] //system/core/libgrallocusage:libgrallocusage clang++ GrallocUsageConversion.cpp
-[ 59% 73192/123809] //system/core/libgrallocusage:libgrallocusage header-abi-dumper GrallocUsageConversion.cpp
-[ 59% 73193/123809] //system/core/libgrallocusage:libgrallocusage static link libgrallocusage.a
-[ 59% 73194/123809] //system/core/libgrallocusage:libgrallocusage clang++ GrallocUsageConversion.cpp [arm]
-[ 59% 73195/123809] //system/core/libgrallocusage:libgrallocusage header-abi-dumper GrallocUsageConversion.cpp [arm]
-[ 59% 73196/123809] //system/core/libgrallocusage:libgrallocusage static link libgrallocusage.a [arm]
-[ 59% 73197/123809] //external/rust/crates/grpcio-sys:libgrpc_bindgen bindgen android/bindgen_wrapper.hpp
-[ 59% 73198/123809] //frameworks/native/libs/gralloc/types:libgralloctypes clang++ Gralloc4.cpp [com.android.media.swcodec]
-[ 59% 73199/123809] //external/rust/crates/grpcio-sys:libgrpcio_sys cp out
-[ 59% 73200/123809] //external/rust/crates/grpcio-sys:libgrpc_bindgen bindgen android/bindgen_wrapper.hpp [arm]
-[ 59% 73201/123809] //external/rust/crates/grpcio-sys:libgrpcio_sys cp out [arm]
-[ 59% 73202/123809] //frameworks/native/libs/gui:libgui_aidl_static clang++ android/gui/DisplayBrightness.cpp
-[ 59% 73203/123809] //frameworks/native/libs/gui:libgui_aidl_static clang++ android/gui/IFpsListener.cpp
-[ 59% 73204/123809] //frameworks/native/libs/gui:libgui_aidl_static clang++ android/gui/IHdrLayerInfoListener.cpp
-[ 59% 73205/123809] //frameworks/native/libs/gralloc/types:libgralloctypes clang++ Gralloc4.cpp [arm]
-[ 59% 73206/123809] //frameworks/native/libs/gui:libgui_aidl_static clang++ android/gui/ITransactionTraceListener.cpp
-[ 59% 73207/123809] //frameworks/native/libs/gui:libgui_aidl_static clang++ android/gui/ScreenCaptureResults.cpp
-[ 59% 73208/123809] //frameworks/native/libs/gui:libgui_aidl_static clang++ android/gui/ITunnelModeEnabledListener.cpp
-[ 59% 73209/123809] //frameworks/native/libs/gui:libgui_aidl_static clang++ android/gui/IScreenCaptureListener.cpp
-[ 59% 73210/123809] //frameworks/native/libs/gui:libgui_aidl_static static link libgui_aidl_static.a
-[ 59% 73211/123809] //frameworks/native/libs/gui:libgui_aidl_static clang++ android/gui/DisplayBrightness.cpp [arm]
-[ 59% 73212/123809] //frameworks/native/libs/gui:libgui_aidl_static clang++ android/gui/IFpsListener.cpp [arm]
+aidl_static clang++ android/gui/IFpsListener.cpp [arm]
 [ 59% 73213/123809] //frameworks/native/libs/gui:libgui_aidl_static clang++ android/gui/IHdrLayerInfoListener.cpp [arm]
 [ 59% 73214/123809] //frameworks/native/libs/gui:libgui_aidl_static clang++ android/gui/ITransactionTraceListener.cpp [arm]
 [ 59% 73215/123809] //frameworks/native/libs/gui:libgui_aidl_static clang++ android/gui/ScreenCaptureResults.cpp [arm]
@@ -2478,3 +2257,179 @@ WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingR
 [ 60% 75403/123809] //hardware/interfaces/neuralnetworks/1.2/utils:neuralnetworks_utils_hal_1_2 clang++ src/Device.cpp [arm apex30]
 [ 60% 75404/123809] //hardware/interfaces/neuralnetworks/1.2/utils:neuralnetworks_utils_hal_1_2 clang++ src/Conversions.cpp [arm apex30]
 [ 60% 75405/123809] //hardware/interfaces/neuralnetworks/1.2/utils:neuralnetworks_utils_hal_1_2 header-abi-dumper src/Device.cpp [arm apex30]
+[ 60% 75406/123809] //hardware/interfaces/neuralnetworks/1.2/utils:neuralnetworks_utils_hal_1_2 header-abi-dumper src/Conversions.cpp [arm apex30]
+[ 60% 75407/123809] //hardware/interfaces/neuralnetworks/1.2/utils:neuralnetworks_utils_hal_1_2 clang++ src/ExecutionBurstController.cpp [arm apex30]
+[ 60% 75408/123809] //hardware/interfaces/neuralnetworks/1.2/utils:neuralnetworks_utils_hal_1_2 clang++ src/ExecutionBurstServer.cpp [arm apex30]
+[ 60% 75409/123809] //hardware/interfaces/neuralnetworks/1.2/utils:neuralnetworks_utils_hal_1_2 header-abi-dumper src/ExecutionBurstController.cpp [arm apex30]
+[ 60% 75410/123809] //hardware/interfaces/neuralnetworks/1.2/utils:neuralnetworks_utils_hal_1_2 clang++ src/ExecutionBurstUtils.cpp [arm apex30]
+[ 60% 75411/123809] //hardware/interfaces/neuralnetworks/1.2/utils:neuralnetworks_utils_hal_1_2 header-abi-dumper src/ExecutionBurstServer.cpp [arm apex30]
+[ 60% 75412/123809] //hardware/interfaces/neuralnetworks/1.2/utils:neuralnetworks_utils_hal_1_2 header-abi-dumper src/ExecutionBurstUtils.cpp [arm apex30]
+[ 60% 75413/123809] //hardware/interfaces/neuralnetworks/1.2/utils:neuralnetworks_utils_hal_1_2 clang++ src/PreparedModel.cpp [arm apex30]
+[ 60% 75414/123809] //hardware/interfaces/neuralnetworks/1.3/utils:neuralnetworks_utils_hal_1_3 clang++ src/Assertions.cpp [apex30]
+[ 60% 75415/123809] //hardware/interfaces/neuralnetworks/1.2/utils:neuralnetworks_utils_hal_1_2 clang++ src/Service.cpp [arm apex30]
+[ 60% 75416/123809] //hardware/interfaces/neuralnetworks/1.2/utils:neuralnetworks_utils_hal_1_2 header-abi-dumper src/PreparedModel.cpp [arm apex30]
+[ 60% 75417/123809] //hardware/interfaces/neuralnetworks/1.3/utils:neuralnetworks_utils_hal_1_3 header-abi-dumper src/Assertions.cpp [apex30]
+[ 60% 75418/123809] //hardware/interfaces/neuralnetworks/1.2/utils:neuralnetworks_utils_hal_1_2 header-abi-dumper src/Service.cpp [arm apex30]
+[ 60% 75419/123809] //hardware/interfaces/neuralnetworks/1.3/utils:neuralnetworks_utils_hal_1_3 clang++ src/Buffer.cpp [apex30]
+[ 60% 75420/123809] //hardware/interfaces/neuralnetworks/1.3/utils:neuralnetworks_utils_hal_1_3 clang++ src/Callbacks.cpp [apex30]
+[ 60% 75421/123809] //hardware/interfaces/neuralnetworks/1.3/utils:neuralnetworks_utils_hal_1_3 header-abi-dumper src/Buffer.cpp [apex30]
+[ 60% 75422/123809] //hardware/interfaces/neuralnetworks/1.3/utils:neuralnetworks_utils_hal_1_3 header-abi-dumper src/Callbacks.cpp [apex30]
+[ 60% 75423/123809] //hardware/interfaces/neuralnetworks/1.3/utils:neuralnetworks_utils_hal_1_3 clang++ src/Execution.cpp [apex30]
+[ 60% 75424/123809] //hardware/interfaces/neuralnetworks/1.3/utils:neuralnetworks_utils_hal_1_3 clang++ src/Device.cpp [apex30]
+[ 60% 75425/123809] //hardware/interfaces/neuralnetworks/1.3/utils:neuralnetworks_utils_hal_1_3 header-abi-dumper src/Execution.cpp [apex30]
+[ 60% 75426/123809] //hardware/interfaces/neuralnetworks/1.3/utils:neuralnetworks_utils_hal_1_3 header-abi-dumper src/Device.cpp [apex30]
+[ 60% 75427/123809] //hardware/interfaces/neuralnetworks/1.3/utils:neuralnetworks_utils_hal_1_3 clang++ src/Service.cpp [apex30]
+[ 60% 75428/123809] //hardware/interfaces/neuralnetworks/1.3/utils:neuralnetworks_utils_hal_1_3 header-abi-dumper src/Service.cpp [apex30]
+[ 60% 75429/123809] //hardware/interfaces/neuralnetworks/1.3/utils:neuralnetworks_utils_hal_1_3 clang++ src/Conversions.cpp [apex30]
+[ 60% 75430/123809] //hardware/interfaces/neuralnetworks/1.3/utils:neuralnetworks_utils_hal_1_3 clang++ src/Assertions.cpp [arm apex30]
+[ 60% 75431/123809] //hardware/interfaces/neuralnetworks/1.3/utils:neuralnetworks_utils_hal_1_3 clang++ src/PreparedModel.cpp [apex30]
+[ 60% 75432/123809] //hardware/interfaces/neuralnetworks/1.3/utils:neuralnetworks_utils_hal_1_3 header-abi-dumper src/Assertions.cpp [arm apex30]
+[ 60% 75433/123809] //hardware/interfaces/neuralnetworks/1.3/utils:neuralnetworks_utils_hal_1_3 header-abi-dumper src/Conversions.cpp [apex30]
+[ 60% 75434/123809] //hardware/interfaces/neuralnetworks/1.3/utils:neuralnetworks_utils_hal_1_3 header-abi-dumper src/PreparedModel.cpp [apex30]
+[ 60% 75435/123809] //hardware/interfaces/neuralnetworks/1.3/utils:neuralnetworks_utils_hal_1_3 clang++ src/Buffer.cpp [arm apex30]
+[ 60% 75436/123809] //hardware/interfaces/neuralnetworks/1.3/utils:neuralnetworks_utils_hal_1_3 clang++ src/Callbacks.cpp [arm apex30]
+[ 60% 75437/123809] //hardware/interfaces/neuralnetworks/1.3/utils:neuralnetworks_utils_hal_1_3 header-abi-dumper src/Buffer.cpp [arm apex30]
+[ 60% 75438/123809] //hardware/interfaces/neuralnetworks/1.3/utils:neuralnetworks_utils_hal_1_3 header-abi-dumper src/Callbacks.cpp [arm apex30]
+[ 60% 75439/123809] //hardware/interfaces/neuralnetworks/1.3/utils:neuralnetworks_utils_hal_1_3 clang++ src/Execution.cpp [arm apex30]
+[ 60% 75440/123809] //hardware/interfaces/neuralnetworks/1.3/utils:neuralnetworks_utils_hal_1_3 header-abi-dumper src/Execution.cpp [arm apex30]
+[ 60% 75441/123809] //hardware/interfaces/neuralnetworks/1.3/utils:neuralnetworks_utils_hal_1_3 clang++ src/Device.cpp [arm apex30]
+[ 60% 75442/123809] //hardware/interfaces/neuralnetworks/1.3/utils:neuralnetworks_utils_hal_1_3 header-abi-dumper src/Device.cpp [arm apex30]
+[ 60% 75443/123809] //hardware/interfaces/neuralnetworks/1.3/utils:neuralnetworks_utils_hal_1_3 clang++ src/PreparedModel.cpp [arm apex30]
+[ 60% 75444/123809] //hardware/interfaces/neuralnetworks/1.3/utils:neuralnetworks_utils_hal_1_3 clang++ src/Service.cpp [arm apex30]
+[ 60% 75445/123809] //hardware/interfaces/neuralnetworks/1.3/utils:neuralnetworks_utils_hal_1_3 header-abi-dumper src/Service.cpp [arm apex30]
+[ 60% 75446/123809] //hardware/interfaces/neuralnetworks/1.3/utils:neuralnetworks_utils_hal_1_3 clang++ src/Conversions.cpp [arm apex30]
+[ 60% 75447/123809] //hardware/interfaces/neuralnetworks/1.3/utils:neuralnetworks_utils_hal_1_3 header-abi-dumper src/PreparedModel.cpp [arm apex30]
+[ 60% 75448/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl clang++ src/Assertions.cpp [com.android.neuralnetworks]
+[ 60% 75449/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl clang++ src/Buffer.cpp [com.android.neuralnetworks]
+[ 60% 75450/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl header-abi-dumper src/Assertions.cpp [com.android.neuralnetworks]
+[ 60% 75451/123809] //hardware/interfaces/neuralnetworks/1.3/utils:neuralnetworks_utils_hal_1_3 header-abi-dumper src/Conversions.cpp [arm apex30]
+[ 60% 75452/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl header-abi-dumper src/Buffer.cpp [com.android.neuralnetworks]
+[ 60% 75453/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl clang++ src/Callbacks.cpp [com.android.neuralnetworks]
+[ 60% 75454/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl clang++ src/Burst.cpp [com.android.neuralnetworks]
+[ 60% 75455/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl header-abi-dumper src/Callbacks.cpp [com.android.neuralnetworks]
+[ 60% 75456/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl header-abi-dumper src/Burst.cpp [com.android.neuralnetworks]
+[ 60% 75457/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl clang++ src/Execution.cpp [com.android.neuralnetworks]
+[ 60% 75458/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl header-abi-dumper src/Execution.cpp [com.android.neuralnetworks]
+[ 60% 75459/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl clang++ src/Device.cpp [com.android.neuralnetworks]
+[ 60% 75460/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl clang++ src/InvalidDevice.cpp [com.android.neuralnetworks]
+[ 60% 75461/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl header-abi-dumper src/InvalidDevice.cpp [com.android.neuralnetworks]
+[ 60% 75462/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl header-abi-dumper src/Device.cpp [com.android.neuralnetworks]
+[ 60% 75463/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl clang++ src/ProtectCallback.cpp [com.android.neuralnetworks]
+[ 60% 75464/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl clang++ src/PreparedModel.cpp [com.android.neuralnetworks]
+[ 60% 75465/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl clang++ src/Conversions.cpp [com.android.neuralnetworks]
+[ 60% 75466/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl header-abi-dumper src/ProtectCallback.cpp [com.android.neuralnetworks]
+[ 60% 75467/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl header-abi-dumper src/PreparedModel.cpp [com.android.neuralnetworks]
+[ 60% 75468/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl clang++ src/Service.cpp [com.android.neuralnetworks]
+[ 60% 75469/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl header-abi-dumper src/Conversions.cpp [com.android.neuralnetworks]
+[ 60% 75470/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl clang++ src/Assertions.cpp [arm com.android.neuralnetworks]
+[ 60% 75471/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl header-abi-dumper src/Service.cpp [com.android.neuralnetworks]
+[ 60% 75472/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl clang++ src/Utils.cpp [com.android.neuralnetworks]
+[ 60% 75473/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl header-abi-dumper src/Assertions.cpp [arm com.android.neuralnetworks]
+[ 60% 75474/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl clang++ src/Buffer.cpp [arm com.android.neuralnetworks]
+[ 60% 75475/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl header-abi-dumper src/Utils.cpp [com.android.neuralnetworks]
+[ 60% 75476/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl header-abi-dumper src/Buffer.cpp [arm com.android.neuralnetworks]
+[ 60% 75477/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl clang++ src/Callbacks.cpp [arm com.android.neuralnetworks]
+[ 60% 75478/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl clang++ src/Burst.cpp [arm com.android.neuralnetworks]
+[ 60% 75479/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl header-abi-dumper src/Callbacks.cpp [arm com.android.neuralnetworks]
+[ 60% 75480/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl header-abi-dumper src/Burst.cpp [arm com.android.neuralnetworks]
+[ 60% 75481/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl clang++ src/Execution.cpp [arm com.android.neuralnetworks]
+[ 60% 75482/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl header-abi-dumper src/Execution.cpp [arm com.android.neuralnetworks]
+[ 60% 75483/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl clang++ src/Device.cpp [arm com.android.neuralnetworks]
+[ 60% 75484/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl clang++ src/InvalidDevice.cpp [arm com.android.neuralnetworks]
+[ 60% 75485/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl header-abi-dumper src/Device.cpp [arm com.android.neuralnetworks]
+[ 60% 75486/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl header-abi-dumper src/InvalidDevice.cpp [arm com.android.neuralnetworks]
+[ 60% 75487/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl clang++ src/Conversions.cpp [arm com.android.neuralnetworks]
+[ 60% 75488/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl clang++ src/ProtectCallback.cpp [arm com.android.neuralnetworks]
+[ 60% 75489/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl clang++ src/PreparedModel.cpp [arm com.android.neuralnetworks]
+[ 60% 75490/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl header-abi-dumper src/ProtectCallback.cpp [arm com.android.neuralnetworks]
+[ 60% 75491/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl header-abi-dumper src/PreparedModel.cpp [arm com.android.neuralnetworks]
+[ 60% 75492/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl header-abi-dumper src/Conversions.cpp [arm com.android.neuralnetworks]
+[ 60% 75493/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl clang++ src/Service.cpp [arm com.android.neuralnetworks]
+[ 60% 75494/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl clang++ src/Utils.cpp [arm com.android.neuralnetworks]
+[ 60% 75495/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl header-abi-dumper src/Service.cpp [arm com.android.neuralnetworks]
+[ 60% 75496/123809] //hardware/interfaces/neuralnetworks/aidl/utils:neuralnetworks_utils_hal_aidl header-abi-dumper src/Utils.cpp [arm com.android.neuralnetworks]
+[ 60% 75497/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common clang++ src/InvalidBuffer.cpp [apex30]
+[ 60% 75498/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common clang++ src/CommonUtils.cpp [apex30]
+[ 60% 75499/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common clang++ src/InvalidBurst.cpp [apex30]
+[ 60% 75500/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common header-abi-dumper src/InvalidBuffer.cpp [apex30]
+[ 60% 75501/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common header-abi-dumper src/InvalidBurst.cpp [apex30]
+[ 60% 75502/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common header-abi-dumper src/CommonUtils.cpp [apex30]
+[ 60% 75503/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common clang++ src/InvalidExecution.cpp [apex30]
+[ 60% 75504/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common clang++ src/InvalidDevice.cpp [apex30]
+[ 60% 75505/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common clang++ src/InvalidPreparedModel.cpp [apex30]
+[ 60% 75506/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common header-abi-dumper src/InvalidExecution.cpp [apex30]
+[ 60% 75507/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common header-abi-dumper src/InvalidDevice.cpp [apex30]
+[ 60% 75508/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common header-abi-dumper src/InvalidPreparedModel.cpp [apex30]
+[ 60% 75509/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common clang++ src/ResilientBuffer.cpp [apex30]
+[ 60% 75510/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common header-abi-dumper src/ResilientBuffer.cpp [apex30]
+[ 60% 75511/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common clang++ src/ProtectCallback.cpp [apex30]
+[ 60% 75512/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common clang++ src/ResilientBurst.cpp [apex30]
+[ 60% 75513/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common header-abi-dumper src/ProtectCallback.cpp [apex30]
+[ 60% 75514/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common header-abi-dumper src/ResilientBurst.cpp [apex30]
+[ 60% 75515/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common clang++ src/ResilientDevice.cpp [apex30]
+[ 60% 75516/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common clang++ src/ResilientExecution.cpp [apex30]
+[ 60% 75517/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common clang++ src/ResilientPreparedModel.cpp [apex30]
+[ 60% 75518/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common header-abi-dumper src/ResilientExecution.cpp [apex30]
+[ 60% 75519/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common header-abi-dumper src/ResilientDevice.cpp [apex30]
+[ 60% 75520/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common clang++ src/InvalidBuffer.cpp [arm apex30]
+[ 60% 75521/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common header-abi-dumper src/ResilientPreparedModel.cpp [apex30]
+[ 60% 75522/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common header-abi-dumper src/InvalidBuffer.cpp [arm apex30]
+[ 60% 75523/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common clang++ src/InvalidDevice.cpp [arm apex30]
+[ 61% 75524/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common clang++ src/InvalidBurst.cpp [arm apex30]
+[ 61% 75525/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common header-abi-dumper src/InvalidBurst.cpp [arm apex30]
+[ 61% 75526/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common header-abi-dumper src/InvalidDevice.cpp [arm apex30]
+[ 61% 75527/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common clang++ src/InvalidExecution.cpp [arm apex30]
+[ 61% 75528/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common clang++ src/InvalidPreparedModel.cpp [arm apex30]
+[ 61% 75529/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common header-abi-dumper src/InvalidExecution.cpp [arm apex30]
+[ 61% 75530/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common clang++ src/CommonUtils.cpp [arm apex30]
+[ 61% 75531/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common header-abi-dumper src/InvalidPreparedModel.cpp [arm apex30]
+[ 61% 75532/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common clang++ src/ProtectCallback.cpp [arm apex30]
+[ 61% 75533/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common header-abi-dumper src/ProtectCallback.cpp [arm apex30]
+[ 61% 75534/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common header-abi-dumper src/CommonUtils.cpp [arm apex30]
+[ 61% 75535/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common clang++ src/ResilientBuffer.cpp [arm apex30]
+[ 61% 75536/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common clang++ src/ResilientBurst.cpp [arm apex30]
+[ 61% 75537/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common header-abi-dumper src/ResilientBuffer.cpp [arm apex30]
+[ 61% 75538/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common header-abi-dumper src/ResilientBurst.cpp [arm apex30]
+[ 61% 75539/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common clang++ src/ResilientDevice.cpp [arm apex30]
+[ 61% 75540/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common clang++ src/ResilientExecution.cpp [arm apex30]
+[ 61% 75541/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common clang++ src/ResilientPreparedModel.cpp [arm apex30]
+[ 61% 75542/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common header-abi-dumper src/ResilientDevice.cpp [arm apex30]
+[ 61% 75543/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common header-abi-dumper src/ResilientExecution.cpp [arm apex30]
+[ 61% 75544/123809] //hardware/interfaces/neuralnetworks/utils/common:neuralnetworks_utils_hal_common header-abi-dumper src/ResilientPreparedModel.cpp [arm apex30]
+[ 61% 75545/123809] //hardware/interfaces/neuralnetworks/utils/service:neuralnetworks_utils_hal_service clang++ src/Service.cpp [com.android.neuralnetworks]
+[ 61% 75546/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common static link libneuralnetworks_common.a [com.android.neuralnetworks]
+[ 61% 75547/123809] //hardware/interfaces/neuralnetworks/utils/service:neuralnetworks_utils_hal_service clang++ src/Service.cpp [arm com.android.neuralnetworks]
+[ 61% 75548/123809] //packages/modules/NeuralNetworks/common:libneuralnetworks_common static link libneuralnetworks_common.a [arm com.android.neuralnetworks]
+[ 61% 75549/123809] //hardware/interfaces/neuralnetworks/utils/service:neuralnetworks_utils_hal_service header-abi-dumper src/Service.cpp [com.android.neuralnetworks]
+[ 61% 75550/123809] //hardware/interfaces/neuralnetworks/utils/service:neuralnetworks_utils_hal_service header-abi-dumper src/Service.cpp [arm com.android.neuralnetworks]
+[ 61% 75551/123809] //system/security/ondevice-signing:odsign clang++ odsign_main.cpp
+[ 61% 75552/123809] //art/oatdump:oatdump clang++ oatdump.cc [apex31]
+[ 61% 75553/123809] //system/security/ondevice-signing:odsign clang++ CertUtils.cpp
+[ 61% 75554/123809] //system/security/ondevice-signing:odsign clang-tidy CertUtils.cpp
+[ 61% 75555/123809] //art/oatdump:oatdump clang++ oatdump.cc [linux_glibc]
+[ 61% 75556/123809] //system/security/ondevice-signing:odsign clang-tidy odsign_main.cpp
+/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/system/security/ondevice-signing/proto/lib_odsign_proto/android_arm64_armv8-a_cortex-a53_static_cfi/gen/proto/system/security/ondevice-signing/proto/odsign_info.pb.h:91:3: warning: single-argument constructors must be marked explicit to avoid unintentional implicit conversions [google-explicit-constructor]
+  OdsignInfo_FileHashesEntry_DoNotUse(::PROTOBUF_NAMESPACE_ID::Arena* arena);
+  ^
+  explicit 
+/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/system/security/ondevice-signing/proto/lib_odsign_proto/android_arm64_armv8-a_cortex-a53_static_cfi/gen/proto/system/security/ondevice-signing/proto/odsign_info.pb.h:125:22: warning: operator=() does not handle self-assignment properly [cert-oop54-cpp]
+  inline OdsignInfo& operator=(const OdsignInfo& from) {
+                     ^
+[ 61% 75557/123809] //system/security/ondevice-signing:odsign clang++ KeystoreKey.cpp
+[ 61% 75558/123809] //system/security/ondevice-signing:odsign clang++ KeystoreHmacKey.cpp
+[ 61% 75559/123809] //system/security/ondevice-signing:odsign clang++ VerityUtils.cpp
+[ 61% 75560/123809] //system/security/ondevice-signing:odsign clang-tidy KeystoreHmacKey.cpp
+[ 61% 75561/123809] AIDL cpp system/netd/server/binder/com/android/internal/net/IOemNetd.aidl
+[ 61% 75562/123809] AIDL cpp system/netd/server/binder/com/android/internal/net/IOemNetdUnsolicitedEventListener.aidl
+[ 61% 75563/123809] //system/netd/server:netd clang++ DummyNetwork.cpp
+[ 61% 75564/123809] //system/security/ondevice-signing:odsign clang-tidy KeystoreKey.cpp
+[ 61% 75565/123809] //system/security/ondevice-signing:odsign clang-tidy VerityUtils.cpp
+[ 61% 75566/123809] //system/netd/server:netd clang++ EventReporter.cpp
+[ 61% 75567/123809] //system/netd/server:netd clang++ FwmarkServer.cpp
+[ 61% 75568/123809] //system/netd/server:netd clang-tidy DummyNetwork.cpp
+[ 61% 75569/123809] //system/netd/server:netd clang++ LocalNetwork.cpp
+[ 61% 75570/123809] //system/netd/server:netd clang-tidy EventReporter.cpp
+[ 61% 75571/123809] //system/netd/server:netd clang-tidy LocalNetwork.cpp
+[ 61% 75572/123809] //system/netd/server:netd clang++ NetdCommand.cpp
+[ 61% 75573/123809] //system/netd/server:netd clang-tidy NetdCommand.cpp
+[ 61% 75574/123809] //system/netd/server:netd clang++ MDnsSdListener.cpp
