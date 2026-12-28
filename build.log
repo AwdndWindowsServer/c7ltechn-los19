@@ -1,261 +1,4 @@
-ed toolchain.
-[ 98% 121811/123798] //frameworks/base/packages/EasterEgg:EasterEgg align [common]
-[ 98% 121812/123798] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/frameworks/base/packages/EasterEgg/EasterEgg/android_common/EasterEgg-unsigned.apk out/soong/.intermediates/frameworks/base/packages/EasterEgg/EasterEgg/android_common/aligned/EasterEgg.jar out/soong/.intermediates/frameworks/base/packages/EasterEgg/EasterEgg/android_common/package-res.apk
-[ 98% 121813/123798] //frameworks/base/packages/EasterEgg:EasterEgg signapk [common]
-[ 98% 121814/123798] Copy: out/target/product/c7ltechn/obj/APPS/EasterEgg_intermediates/package.apk
-[ 98% 121815/123798] Install: out/target/product/c7ltechn/system/app/EasterEgg/EasterEgg.apk
-[ 98% 121816/123798] //frameworks/base/packages/ExternalStorageProvider:ExternalStorageProvider r8 [common]
-[ 98% 121817/123798] Copy: out/target/common/obj/APPS/ExternalStorageProvider_intermediates/proguard_dictionary
-[ 98% 121818/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/ExternalStorageProvider_intermediates/proguard_dictionary
-[ 98% 121819/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_usage_intermediates/APPS/ExternalStorageProvider_intermediates/proguard_usage.zip
-[ 98% 121820/123798] //frameworks/base/packages/ExternalStorageProvider:ExternalStorageProvider align [common]
-[ 98% 121821/123798] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/frameworks/base/packages/ExternalStorageProvider/ExternalStorageProvider/android_common/ExternalStorageProvider-unsigned.apk out/soong/.intermediates/frameworks/base/packages/ExternalStorageProvider/ExternalStorageProvider/android_common/aligned/ExternalStorageProvider.jar out/soong/.intermediates/frameworks/base/packages/ExternalStorageProvider/ExternalStorageProvider/android_common/package-res.apk
-[ 98% 121822/123798] //frameworks/base/packages/ExternalStorageProvider:ExternalStorageProvider signapk [common]
-[ 98% 121823/123798] Copy: out/target/product/c7ltechn/obj/APPS/ExternalStorageProvider_intermediates/package.apk
-[ 98% 121824/123798] Install: out/target/product/c7ltechn/system/priv-app/ExternalStorageProvider/ExternalStorageProvider.apk
-[ 98% 121825/123798] //packages/apps/Etar:Etar r8 [common]
-Warning: Missing class android.support.annotation.Keep (referenced from: kotlinx.coroutines.android.AndroidExceptionPreHandler)
-Missing class android.support.annotation.VisibleForTesting (referenced from: android.os.Handler kotlinx.coroutines.android.HandlerDispatcherKt.asHandler(android.os.Looper, boolean))
-[ 98% 121826/123798] Copy: out/target/common/obj/APPS/Etar_intermediates/proguard_dictionary
-[ 98% 121827/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/Etar_intermediates/proguard_dictionary
-[ 98% 121828/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_usage_intermediates/APPS/Etar_intermediates/proguard_usage.zip
-[ 98% 121829/123798] //packages/apps/Etar:Etar align [common]
-[ 98% 121830/123798] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/packages/apps/Etar/Etar/android_common/Etar-unsigned.apk out/soong/.intermediates/packages/apps/Etar/Etar/android_common/aligned/Etar.jar out/soong/.intermediates/packages/apps/Etar/Etar/android_common/package-res.apk
-[ 98% 121831/123798] //packages/apps/Etar:Etar signapk [common]
-[ 98% 121832/123798] //frameworks/base/packages/InputDevices:InputDevices r8 [common]
-[ 98% 121833/123798] Copy: out/target/common/obj/APPS/InputDevices_intermediates/proguard_dictionary
-[ 98% 121834/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/InputDevices_intermediates/proguard_dictionary
-[ 98% 121835/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_usage_intermediates/APPS/InputDevices_intermediates/proguard_usage.zip
-[ 98% 121836/123798] //frameworks/base/packages/InputDevices:InputDevices align [common]
-[ 98% 121837/123798] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/frameworks/base/packages/InputDevices/InputDevices/android_common/InputDevices-unsigned.apk out/soong/.intermediates/frameworks/base/packages/InputDevices/InputDevices/android_common/aligned/InputDevices.jar out/soong/.intermediates/frameworks/base/packages/InputDevices/InputDevices/android_common/package-res.apk
-[ 98% 121838/123798] //frameworks/base/packages/InputDevices:InputDevices signapk [common]
-[ 98% 121839/123798] Copy: out/target/product/c7ltechn/obj/APPS/InputDevices_intermediates/package.apk
-[ 98% 121840/123798] Install: out/target/product/c7ltechn/system/priv-app/InputDevices/InputDevices.apk
-[ 98% 121841/123798] //packages/apps/KeyChain:KeyChain javac [common]
-[ 98% 121842/123798] //packages/apps/KeyChain:KeyChain for javac [common]
-[ 98% 121843/123798] Copy: out/target/common/obj/APPS/KeyChain_intermediates/classes.jar
-[ 98% 121844/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/KeyChain_intermediates/classes.jar
-[ 98% 121845/123798] //packages/wallpapers/LivePicker:LiveWallpapersPicker javac [common]
-[ 98% 121846/123798] //packages/wallpapers/LivePicker:LiveWallpapersPicker for javac [common]
-[ 98% 121847/123798] Copy: out/target/common/obj/APPS/LiveWallpapersPicker_intermediates/classes.jar
-[ 98% 121848/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/LiveWallpapersPicker_intermediates/classes.jar
-[ 98% 121849/123798] //packages/inputmethods/LatinIME/java:LatinIME r8 [common]
-[ 98% 121850/123798] Copy: out/target/common/obj/APPS/LatinIME_intermediates/proguard_dictionary
-[ 98% 121851/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/LatinIME_intermediates/proguard_dictionary
-[ 98% 121852/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_usage_intermediates/APPS/LatinIME_intermediates/proguard_usage.zip
-[ 98% 121853/123798] //packages/inputmethods/LatinIME/java:LatinIME align [common]
-[ 98% 121854/123798] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/packages/inputmethods/LatinIME/java/LatinIME/android_common/LatinIME-unsigned.apk out/soong/.intermediates/packages/inputmethods/LatinIME/java/LatinIME/android_common/aligned/LatinIME.jar out/soong/.intermediates/packages/inputmethods/LatinIME/java/LatinIME/android_common/package-res.apk
-[ 98% 121855/123798] //packages/inputmethods/LatinIME/java:LatinIME signapk [common]
-[ 98% 121856/123798] //packages/apps/Seedvault/contactsbackup:LocalContactsBackup r8 [common]
-[ 98% 121857/123798] Copy: out/target/common/obj/APPS/LocalContactsBackup_intermediates/proguard_dictionary
-[ 98% 121858/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/LocalContactsBackup_intermediates/proguard_dictionary
-[ 98% 121859/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_usage_intermediates/APPS/LocalContactsBackup_intermediates/proguard_usage.zip
-[ 98% 121860/123798] //packages/apps/Seedvault/contactsbackup:LocalContactsBackup align [common]
-[ 98% 121861/123798] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/packages/apps/Seedvault/contactsbackup/LocalContactsBackup/android_common/LocalContactsBackup-unsigned.apk out/soong/.intermediates/packages/apps/Seedvault/contactsbackup/LocalContactsBackup/android_common/aligned/LocalContactsBackup.jar out/soong/.intermediates/packages/apps/Seedvault/contactsbackup/LocalContactsBackup/android_common/package-res.apk
-[ 98% 121862/123798] //packages/apps/Jelly/app/src/main:Jelly r8 [common]
-Warning: Missing class android.support.annotation.Keep (referenced from: kotlinx.coroutines.android.AndroidExceptionPreHandler)
-Missing class android.support.annotation.VisibleForTesting (referenced from: android.os.Handler kotlinx.coroutines.android.HandlerDispatcherKt.asHandler(android.os.Looper, boolean))
-Missing class org.jetbrains.annotations.NotNull (referenced from: java.lang.Throwable kotlin.Result$Failure.exception and 764 other contexts)
-Missing class org.jetbrains.annotations.Nullable (referenced from: java.lang.Object kotlin.Result.value and 290 other contexts)
-[ 98% 121863/123798] Copy: out/target/common/obj/APPS/Jelly_intermediates/proguard_dictionary
-[ 98% 121864/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/Jelly_intermediates/proguard_dictionary
-[ 98% 121865/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_usage_intermediates/APPS/Jelly_intermediates/proguard_usage.zip
-[ 98% 121866/123798] //packages/apps/Jelly/app/src/main:Jelly align [common]
-[ 98% 121867/123798] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/packages/apps/Jelly/app/src/main/Jelly/android_common/Jelly-unsigned.apk out/soong/.intermediates/packages/apps/Jelly/app/src/main/Jelly/android_common/aligned/Jelly.jar out/soong/.intermediates/packages/apps/Jelly/app/src/main/Jelly/android_common/package-res.apk
-[ 98% 121868/123798] //packages/apps/Seedvault/contactsbackup:LocalContactsBackup signapk [common]
-[ 98% 121869/123798] //packages/apps/Jelly/app/src/main:Jelly signapk [common]
-[ 98% 121870/123798] //frameworks/base/packages/LocalTransport:LocalTransport javac [common]
-[ 98% 121871/123798] Copy: out/target/common/obj/APPS/LocalTransport_intermediates/classes.jar
-[ 98% 121872/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/LocalTransport_intermediates/classes.jar
-[ 98% 121873/123798] //packages/apps/KeyChain:KeyChain r8 [common]
-[ 98% 121874/123798] Copy: out/target/common/obj/APPS/KeyChain_intermediates/proguard_dictionary
-[ 98% 121875/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/KeyChain_intermediates/proguard_dictionary
-[ 98% 121876/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_usage_intermediates/APPS/KeyChain_intermediates/proguard_usage.zip
-[ 98% 121877/123798] //packages/apps/KeyChain:KeyChain align [common]
-[ 98% 121878/123798] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/packages/apps/KeyChain/KeyChain/android_common/KeyChain-unsigned.apk out/soong/.intermediates/packages/apps/KeyChain/KeyChain/android_common/aligned/KeyChain.jar out/soong/.intermediates/packages/apps/KeyChain/KeyChain/android_common/package-res.apk
-[ 98% 121879/123798] //packages/apps/KeyChain:KeyChain signapk [common]
-[ 98% 121880/123798] Copy: out/target/product/c7ltechn/obj/APPS/KeyChain_intermediates/package.apk
-[ 98% 121881/123798] Install: out/target/product/c7ltechn/system/app/KeyChain/KeyChain.apk
-[ 98% 121882/123798] //frameworks/base/packages/LocalTransport:LocalTransport r8 [common]
-[ 98% 121883/123798] Copy: out/target/common/obj/APPS/LocalTransport_intermediates/proguard_dictionary
-[ 98% 121884/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/LocalTransport_intermediates/proguard_dictionary
-[ 98% 121885/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_usage_intermediates/APPS/LocalTransport_intermediates/proguard_usage.zip
-[ 98% 121886/123798] //frameworks/base/packages/LocalTransport:LocalTransport align [common]
-[ 98% 121887/123798] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/frameworks/base/packages/LocalTransport/LocalTransport/android_common/LocalTransport-unsigned.apk out/soong/.intermediates/frameworks/base/packages/LocalTransport/LocalTransport/android_common/aligned/LocalTransport.jar out/soong/.intermediates/frameworks/base/packages/LocalTransport/LocalTransport/android_common/package-res.apk
-[ 98% 121888/123798] //packages/wallpapers/LivePicker:LiveWallpapersPicker r8 [common]
-[ 98% 121889/123798] Copy: out/target/common/obj/APPS/LiveWallpapersPicker_intermediates/proguard_dictionary
-[ 98% 121890/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/LiveWallpapersPicker_intermediates/proguard_dictionary
-[ 98% 121891/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_usage_intermediates/APPS/LiveWallpapersPicker_intermediates/proguard_usage.zip
-[ 98% 121892/123798] //packages/wallpapers/LivePicker:LiveWallpapersPicker align [common]
-[ 98% 121893/123798] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/packages/wallpapers/LivePicker/LiveWallpapersPicker/android_common/LiveWallpapersPicker-unsigned.apk out/soong/.intermediates/packages/wallpapers/LivePicker/LiveWallpapersPicker/android_common/aligned/LiveWallpapersPicker.jar out/soong/.intermediates/packages/wallpapers/LivePicker/LiveWallpapersPicker/android_common/package-res.apk
-[ 98% 121894/123798] //frameworks/base/packages/LocalTransport:LocalTransport signapk [common]
-[ 98% 121895/123798] Copy: out/target/product/c7ltechn/obj/APPS/LocalTransport_intermediates/package.apk
-[ 98% 121896/123798] Install: out/target/product/c7ltechn/system/priv-app/LocalTransport/LocalTransport.apk
-[ 98% 121897/123798] //packages/wallpapers/LivePicker:LiveWallpapersPicker signapk [common]
-[ 98% 121898/123798] Copy: out/target/product/c7ltechn/obj/APPS/LiveWallpapersPicker_intermediates/package.apk
-[ 98% 121899/123798] Install: out/target/product/c7ltechn/system/app/LiveWallpapersPicker/LiveWallpapersPicker.apk
-[ 98% 121900/123798] //packages/services/Mms:MmsService javac [common]
-[ 98% 121901/123798] Copy: out/target/common/obj/APPS/MmsService_intermediates/classes.jar
-[ 98% 121902/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/MmsService_intermediates/classes.jar
-[ 98% 121903/123798] //packages/providers/MediaProvider/legacy:MediaProviderLegacy javac [common]
-[ 98% 121904/123798] //packages/providers/MediaProvider/legacy:MediaProviderLegacy for javac [common]
-[ 98% 121905/123798] Copy: out/target/common/obj/APPS/MediaProviderLegacy_intermediates/classes.jar
-[ 98% 121906/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/MediaProviderLegacy_intermediates/classes.jar
-[ 98% 121907/123798] //packages/providers/MediaProvider:MediaProvider r8 [common]
-Warning: Missing class com.google.errorprone.annotations.CanIgnoreReturnValue (referenced from: java.lang.Object com.google.common.base.AbstractIterator.endOfData() and 105 other contexts)
-Missing class com.google.errorprone.annotations.CompatibleWith (referenced from: boolean com.google.common.collect.Multimap.containsEntry(java.lang.Object, java.lang.Object) and 1 other context)
-Missing class com.google.errorprone.annotations.DoNotMock (referenced from: com.google.common.base.Optional and 6 other contexts)
-Missing class com.google.errorprone.annotations.ForOverride (referenced from: boolean com.google.common.base.Equivalence.doEquivalent(java.lang.Object, java.lang.Object) and 1 other context)
-Missing class com.google.errorprone.annotations.Immutable (referenced from: com.google.common.hash.AbstractHashFunction and 2 other contexts)
-Missing class com.google.errorprone.annotations.concurrent.GuardedBy (referenced from: void com.google.common.collect.MapMakerInternalMap$Segment.drainKeyReferenceQueue(java.lang.ref.ReferenceQueue) and 5 other contexts)
-Missing class com.google.errorprone.annotations.concurrent.LazyInit (referenced from: com.google.common.collect.ImmutableSet com.google.common.collect.ImmutableMap.entrySet and 5 other contexts)
-[ 98% 121908/123798] //packages/providers/MediaProvider:MediaProvider align [common]
-[ 98% 121909/123798] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/packages/providers/MediaProvider/MediaProvider/android_common/MediaProvider-unsigned.apk out/soong/.intermediates/packages/providers/MediaProvider/MediaProvider/android_common/aligned/MediaProvider.jar out/soong/.intermediates/packages/providers/MediaProvider/MediaProvider/android_common/package-res.apk
-[ 98% 121910/123798] //packages/providers/MediaProvider:MediaProvider signapk [common]
-[ 98% 121911/123798] //packages/services/Mms:MmsService r8 [common]
-[ 98% 121912/123798] Copy: out/target/common/obj/APPS/MmsService_intermediates/proguard_dictionary
-[ 98% 121913/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/MmsService_intermediates/proguard_dictionary
-[ 98% 121914/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_usage_intermediates/APPS/MmsService_intermediates/proguard_usage.zip
-[ 98% 121915/123798] //packages/services/Mms:MmsService align [common]
-[ 98% 121916/123798] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/packages/services/Mms/MmsService/android_common/MmsService-unsigned.apk out/soong/.intermediates/packages/services/Mms/MmsService/android_common/aligned/MmsService.jar out/soong/.intermediates/packages/services/Mms/MmsService/android_common/package-res.apk
-[ 98% 121917/123798] //packages/services/Mms:MmsService signapk [common]
-[ 98% 121918/123798] Copy: out/target/product/c7ltechn/obj/APPS/MmsService_intermediates/package.apk
-[ 98% 121919/123798] Install: out/target/product/c7ltechn/system/priv-app/MmsService/MmsService.apk
-[ 98% 121920/123798] //packages/services/Mtp:MtpService javac [common]
-[ 98% 121921/123798] //packages/services/Mtp:MtpService for javac [common]
-[ 98% 121922/123798] Copy: out/target/common/obj/APPS/MtpService_intermediates/classes.jar
-[ 98% 121923/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/MtpService_intermediates/classes.jar
-[ 98% 121924/123798] //packages/providers/MediaProvider:MediaProvider r8 [common apex30]
-Warning: Missing class com.google.errorprone.annotations.CanIgnoreReturnValue (referenced from: java.lang.Object com.google.common.base.AbstractIterator.endOfData() and 105 other contexts)
-Missing class com.google.errorprone.annotations.CompatibleWith (referenced from: boolean com.google.common.collect.Multimap.containsEntry(java.lang.Object, java.lang.Object) and 1 other context)
-Missing class com.google.errorprone.annotations.DoNotMock (referenced from: com.google.common.base.Optional and 6 other contexts)
-Missing class com.google.errorprone.annotations.ForOverride (referenced from: boolean com.google.common.base.Equivalence.doEquivalent(java.lang.Object, java.lang.Object) and 1 other context)
-Missing class com.google.errorprone.annotations.Immutable (referenced from: com.google.common.hash.AbstractHashFunction and 2 other contexts)
-Missing class com.google.errorprone.annotations.concurrent.GuardedBy (referenced from: void com.google.common.collect.MapMakerInternalMap$Segment.drainKeyReferenceQueue(java.lang.ref.ReferenceQueue) and 5 other contexts)
-Missing class com.google.errorprone.annotations.concurrent.LazyInit (referenced from: com.google.common.collect.ImmutableSet com.google.common.collect.ImmutableMap.entrySet and 5 other contexts)
-[ 98% 121925/123798] //packages/providers/MediaProvider:MediaProvider align [common apex30]
-[ 98% 121926/123798] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/packages/providers/MediaProvider/MediaProvider/android_common_apex30/MediaProvider-unsigned.apk out/soong/.intermediates/packages/providers/MediaProvider/MediaProvider/android_common_apex30/aligned/MediaProvider.jar out/soong/.intermediates/packages/providers/MediaProvider/MediaProvider/android_common_apex30/package-res.apk out/soong/.intermediates/packages/providers/MediaProvider/MediaProvider/android_common_apex30/jnilibs.zip
-[ 98% 121927/123798] //packages/modules/NetworkPermissionConfig:NetworkPermissionConfig javac [common]
-[ 98% 121928/123798] Copy: out/target/common/obj/APPS/NetworkPermissionConfig_intermediates/classes.jar
-[ 98% 121929/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/NetworkPermissionConfig_intermediates/classes.jar
-[ 98% 121930/123798] //packages/providers/MediaProvider:MediaProvider signapk [common apex30]
-[ 98% 121931/123798] Copy: out/target/product/c7ltechn/obj/ETC/MediaProvider.com.android.mediaprovider_intermediates/package.apk
-[ 98% 121932/123798] Install: out/target/product/c7ltechn/system/apex/com.android.mediaprovider/priv-app/MediaProvider/MediaProvider.apk
-[ 98% 121933/123798] //packages/apps/Nfc:NfcNci javac [common]
-[ 98% 121934/123798] //packages/apps/Nfc:NfcNci for javac [common]
-[ 98% 121935/123798] Copy: out/target/common/obj/APPS/NfcNci_intermediates/classes.jar
-[ 98% 121936/123798] //packages/modules/NetworkPermissionConfig:NetworkPermissionConfig r8 [common]
-[ 98% 121937/123798] Copy: out/target/common/obj/APPS/NetworkPermissionConfig_intermediates/proguard_dictionary
-[ 98% 121938/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/NetworkPermissionConfig_intermediates/proguard_dictionary
-[ 98% 121939/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_usage_intermediates/APPS/NetworkPermissionConfig_intermediates/proguard_usage.zip
-[ 98% 121940/123798] //packages/modules/NetworkPermissionConfig:NetworkPermissionConfig align [common]
-[ 98% 121941/123798] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/packages/modules/NetworkPermissionConfig/NetworkPermissionConfig/android_common/NetworkPermissionConfig-unsigned.apk out/soong/.intermediates/packages/modules/NetworkPermissionConfig/NetworkPermissionConfig/android_common/aligned/NetworkPermissionConfig.jar out/soong/.intermediates/packages/modules/NetworkPermissionConfig/NetworkPermissionConfig/android_common/package-res.apk
-[ 98% 121942/123798] //packages/modules/NetworkPermissionConfig:NetworkPermissionConfig signapk [common]
-[ 98% 121943/123798] Copy: out/target/product/c7ltechn/obj/APPS/NetworkPermissionConfig_intermediates/package.apk
-[ 98% 121944/123798] Install: out/target/product/c7ltechn/system/priv-app/NetworkPermissionConfig/NetworkPermissionConfig.apk
-[ 98% 121945/123798] Install: out/target/product/c7ltechn/system/priv-app/NetworkStack/NetworkStack.apk
-[ 98% 121946/123798] //packages/providers/MediaProvider/legacy:MediaProviderLegacy r8 [common]
-Warning: Missing class com.google.errorprone.annotations.CanIgnoreReturnValue (referenced from: java.lang.Object com.google.common.base.AbstractIterator.endOfData() and 105 other contexts)
-Missing class com.google.errorprone.annotations.CompatibleWith (referenced from: boolean com.google.common.collect.Multimap.containsEntry(java.lang.Object, java.lang.Object) and 1 other context)
-Missing class com.google.errorprone.annotations.DoNotMock (referenced from: com.google.common.base.Optional and 6 other contexts)
-Missing class com.google.errorprone.annotations.ForOverride (referenced from: boolean com.google.common.base.Equivalence.doEquivalent(java.lang.Object, java.lang.Object) and 1 other context)
-Missing class com.google.errorprone.annotations.concurrent.GuardedBy (referenced from: void com.google.common.collect.MapMakerInternalMap$Segment.drainKeyReferenceQueue(java.lang.ref.ReferenceQueue) and 5 other contexts)
-Missing class com.google.errorprone.annotations.concurrent.LazyInit (referenced from: com.google.common.collect.ImmutableSet com.google.common.collect.ImmutableMap.entrySet and 5 other contexts)
-[ 98% 121947/123798] Copy: out/target/common/obj/APPS/MediaProviderLegacy_intermediates/proguard_dictionary
-[ 98% 121948/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/MediaProviderLegacy_intermediates/proguard_dictionary
-[ 98% 121949/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_usage_intermediates/APPS/MediaProviderLegacy_intermediates/proguard_usage.zip
-[ 98% 121950/123798] //packages/providers/MediaProvider/legacy:MediaProviderLegacy align [common]
-[ 98% 121951/123798] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/packages/providers/MediaProvider/legacy/MediaProviderLegacy/android_common/MediaProviderLegacy-unsigned.apk out/soong/.intermediates/packages/providers/MediaProvider/legacy/MediaProviderLegacy/android_common/aligned/MediaProviderLegacy.jar out/soong/.intermediates/packages/providers/MediaProvider/legacy/MediaProviderLegacy/android_common/package-res.apk
-[ 98% 121952/123798] //packages/providers/MediaProvider/legacy:MediaProviderLegacy signapk [common]
-[ 98% 121953/123798] Copy: out/target/product/c7ltechn/obj/APPS/MediaProviderLegacy_intermediates/package.apk
-[ 98% 121954/123798] Install: out/target/product/c7ltechn/system/priv-app/MediaProviderLegacy/MediaProviderLegacy.apk
-[ 98% 121955/123798] //packages/services/Mtp:MtpService r8 [common]
-[ 98% 121956/123798] Copy: out/target/common/obj/APPS/MtpService_intermediates/proguard_dictionary
-[ 98% 121957/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/MtpService_intermediates/proguard_dictionary
-[ 98% 121958/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_usage_intermediates/APPS/MtpService_intermediates/proguard_usage.zip
-[ 98% 121959/123798] //packages/services/Mtp:MtpService align [common]
-[ 98% 121960/123798] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/packages/services/Mtp/MtpService/android_common/MtpService-unsigned.apk out/soong/.intermediates/packages/services/Mtp/MtpService/android_common/aligned/MtpService.jar out/soong/.intermediates/packages/services/Mtp/MtpService/android_common/package-res.apk
-[ 98% 121961/123798] //packages/services/Mtp:MtpService signapk [common]
-[ 98% 121962/123798] Copy: out/target/product/c7ltechn/obj/APPS/MtpService_intermediates/package.apk
-[ 98% 121963/123798] Install: out/target/product/c7ltechn/system/priv-app/MtpService/MtpService.apk
-[ 98% 121964/123798] //packages/apps/OneTimeInitializer:OneTimeInitializer r8 [common]
-[ 98% 121965/123798] Copy: out/target/common/obj/APPS/OneTimeInitializer_intermediates/proguard_dictionary
-[ 98% 121966/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/OneTimeInitializer_intermediates/proguard_dictionary
-[ 98% 121967/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_usage_intermediates/APPS/OneTimeInitializer_intermediates/proguard_usage.zip
-[ 98% 121968/123798] //packages/apps/OneTimeInitializer:OneTimeInitializer align [common]
-[ 98% 121969/123798] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/packages/apps/OneTimeInitializer/OneTimeInitializer/android_common/OneTimeInitializer-unsigned.apk out/soong/.intermediates/packages/apps/OneTimeInitializer/OneTimeInitializer/android_common/aligned/OneTimeInitializer.jar out/soong/.intermediates/packages/apps/OneTimeInitializer/OneTimeInitializer/android_common/package-res.apk
-[ 98% 121970/123798] //packages/apps/OneTimeInitializer:OneTimeInitializer signapk [common]
-[ 98% 121971/123798] //packages/apps/Nfc:NfcNci d8 [common]
-[ 98% 121972/123798] //packages/apps/Nfc:NfcNci align [common]
-[ 98% 121973/123798] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/packages/apps/Nfc/NfcNci/android_common/NfcNci-unsigned.apk out/soong/.intermediates/packages/apps/Nfc/NfcNci/android_common/aligned/NfcNci.jar out/soong/.intermediates/packages/apps/Nfc/NfcNci/android_common/package-res.apk
-[ 98% 121974/123798] //frameworks/base/packages/services/PacProcessor:PacProcessor javac [common]
-[ 98% 121975/123798] Copy: out/target/common/obj/APPS/PacProcessor_intermediates/classes.jar
-[ 98% 121976/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/PacProcessor_intermediates/classes.jar
-[ 98% 121977/123798] //packages/apps/Nfc:NfcNci signapk [common]
-[ 98% 121978/123798] Copy: out/target/product/c7ltechn/obj/APPS/NfcNci_intermediates/package.apk
-[ 98% 121979/123798] Install: out/target/product/c7ltechn/system/app/NfcNci/NfcNci.apk
-[ 98% 121980/123798] //packages/modules/Wifi/OsuLogin:OsuLogin r8 [common apex30]
-[ 98% 121981/123798] //packages/modules/Wifi/OsuLogin:OsuLogin align [common apex30]
-[ 98% 121982/123798] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/packages/modules/Wifi/OsuLogin/OsuLogin/android_common_apex30/OsuLogin-unsigned.apk out/soong/.intermediates/packages/modules/Wifi/OsuLogin/OsuLogin/android_common_apex30/aligned/OsuLogin.jar out/soong/.intermediates/packages/modules/Wifi/OsuLogin/OsuLogin/android_common_apex30/package-res.apk
-[ 98% 121983/123798] //packages/modules/Wifi/OsuLogin:OsuLogin signapk [common apex30]
-[ 98% 121984/123798] Copy: out/target/product/c7ltechn/obj/ETC/OsuLogin.com.android.wifi_intermediates/package.apk
-[ 98% 121985/123798] Install: out/target/product/c7ltechn/system/apex/com.android.wifi/app/OsuLogin/OsuLogin.apk
-[ 98% 121986/123798] //packages/screensavers/PhotoTable:PhotoTable r8 [common]
-[ 98% 121987/123798] Copy: out/target/common/obj/APPS/PhotoTable_intermediates/proguard_dictionary
-[ 98% 121988/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/PhotoTable_intermediates/proguard_dictionary
-[ 98% 121989/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_usage_intermediates/APPS/PhotoTable_intermediates/proguard_usage.zip
-[ 98% 121990/123798] //packages/screensavers/PhotoTable:PhotoTable align [common]
-[ 98% 121991/123798] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/packages/screensavers/PhotoTable/PhotoTable/android_common/PhotoTable-unsigned.apk out/soong/.intermediates/packages/screensavers/PhotoTable/PhotoTable/android_common/aligned/PhotoTable.jar out/soong/.intermediates/packages/screensavers/PhotoTable/PhotoTable/android_common/package-res.apk
-[ 98% 121992/123798] //frameworks/base/packages/services/PacProcessor:PacProcessor r8 [common]
-[ 98% 121993/123798] Copy: out/target/common/obj/APPS/PacProcessor_intermediates/proguard_dictionary
-[ 98% 121994/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/PacProcessor_intermediates/proguard_dictionary
-[ 98% 121995/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_usage_intermediates/APPS/PacProcessor_intermediates/proguard_usage.zip
-[ 98% 121996/123798] //frameworks/base/packages/services/PacProcessor:PacProcessor align [common]
-[ 98% 121997/123798] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/frameworks/base/packages/services/PacProcessor/PacProcessor/android_common/PacProcessor-unsigned.apk out/soong/.intermediates/frameworks/base/packages/services/PacProcessor/PacProcessor/android_common/aligned/PacProcessor.jar out/soong/.intermediates/frameworks/base/packages/services/PacProcessor/PacProcessor/android_common/package-res.apk
-[ 98% 121998/123798] //packages/screensavers/PhotoTable:PhotoTable signapk [common]
-[ 98% 121999/123798] //frameworks/base/packages/services/PacProcessor:PacProcessor signapk [common]
-[ 98% 122000/123798] Copy: out/target/product/c7ltechn/obj/APPS/PacProcessor_intermediates/package.apk
-[ 98% 122001/123798] Install: out/target/product/c7ltechn/system/app/PacProcessor/PacProcessor.apk
-[ 98% 122002/123798] //frameworks/base/packages/PrintRecommendationService:PrintRecommendationService r8 [common]
-[ 98% 122003/123798] Copy: out/target/common/obj/APPS/PrintRecommendationService_intermediates/proguard_dictionary
-[ 98% 122004/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/PrintRecommendationService_intermediates/proguard_dictionary
-[ 98% 122005/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_usage_intermediates/APPS/PrintRecommendationService_intermediates/proguard_usage.zip
-[ 98% 122006/123798] //frameworks/base/packages/PrintRecommendationService:PrintRecommendationService align [common]
-[ 98% 122007/123798] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/frameworks/base/packages/PrintRecommendationService/PrintRecommendationService/android_common/PrintRecommendationService-unsigned.apk out/soong/.intermediates/frameworks/base/packages/PrintRecommendationService/PrintRecommendationService/android_common/aligned/PrintRecommendationService.jar out/soong/.intermediates/frameworks/base/packages/PrintRecommendationService/PrintRecommendationService/android_common/package-res.apk
-[ 98% 122008/123798] //frameworks/base/packages/services/Proxy:ProxyHandler javac [common]
-[ 98% 122009/123798] Copy: out/target/common/obj/APPS/ProxyHandler_intermediates/classes.jar
-[ 98% 122010/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/ProxyHandler_intermediates/classes.jar
-[ 98% 122011/123798] //frameworks/base/packages/PrintRecommendationService:PrintRecommendationService signapk [common]
-[ 98% 122012/123798] Copy: out/target/product/c7ltechn/obj/APPS/PrintRecommendationService_intermediates/package.apk
-[ 98% 122013/123798] Install: out/target/product/c7ltechn/system/app/PrintRecommendationService/PrintRecommendationService.apk
-[ 98% 122014/123798] //frameworks/base/packages/PrintSpooler:PrintSpooler javac [common]
-[ 98% 122015/123798] //frameworks/base/packages/PrintSpooler:PrintSpooler for javac [common]
-[ 98% 122016/123798] Copy: out/target/common/obj/APPS/PrintSpooler_intermediates/classes.jar
-[ 98% 122017/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/PrintSpooler_intermediates/classes.jar
-[ 98% 122018/123798] //packages/apps/SecureElement:SecureElement javac [common]
-[ 98% 122019/123798] //packages/apps/SecureElement:SecureElement for javac [common]
-[ 98% 122020/123798] Copy: out/target/common/obj/APPS/SecureElement_intermediates/classes.jar
-[ 98% 122021/123798] //packages/apps/SecureElement:SecureElement d8 [common]
-[ 98% 122022/123798] //packages/apps/SecureElement:SecureElement align [common]
-[ 98% 122023/123798] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/packages/apps/SecureElement/SecureElement/android_common/SecureElement-unsigned.apk out/soong/.intermediates/packages/apps/SecureElement/SecureElement/android_common/aligned/SecureElement.jar out/soong/.intermediates/packages/apps/SecureElement/SecureElement/android_common/package-res.apk
-[ 98% 122024/123798] //frameworks/base/packages/services/Proxy:ProxyHandler r8 [common]
-[ 98% 122025/123798] Copy: out/target/common/obj/APPS/ProxyHandler_intermediates/proguard_dictionary
-[ 98% 122026/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/ProxyHandler_intermediates/proguard_dictionary
-[ 98% 122027/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_usage_intermediates/APPS/ProxyHandler_intermediates/proguard_usage.zip
-[ 98% 122028/123798] //frameworks/base/packages/services/Proxy:ProxyHandler align [common]
-[ 98% 122029/123798] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/frameworks/base/packages/services/Proxy/ProxyHandler/android_common/ProxyHandler-unsigned.apk out/soong/.intermediates/frameworks/base/packages/services/Proxy/ProxyHandler/android_common/aligned/ProxyHandler.jar out/soong/.intermediates/frameworks/base/packages/services/Proxy/ProxyHandler/android_common/package-res.apk
-[ 98% 122030/123798] //packages/apps/SecureElement:SecureElement signapk [common]
-[ 98% 122031/123798] Copy: out/target/product/c7ltechn/obj/APPS/SecureElement_intermediates/package.apk
-[ 98% 122032/123798] Install: out/target/product/c7ltechn/system/app/SecureElement/SecureElement.apk
-[ 98% 122033/123798] //frameworks/base/packages/services/Proxy:ProxyHandler signapk [common]
-[ 98% 122034/123798] Copy: out/target/product/c7ltechn/obj/APPS/ProxyHandler_intermediates/package.apk
-[ 98% 122035/123798] Install: out/target/product/c7ltechn/system/priv-app/ProxyHandler/ProxyHandler.apk
-[ 98% 122036/123798] //frameworks/base/packages/SettingsLib/DisplayDensityUtils:SettingsLibDisplayDensityUtils turbine [common]
-[ 98% 122037/123798] //frameworks/base/packages/SettingsLib/DisplayDensityUtils:SettingsLibDisplayDensityUtils for turbine [common]
-[ 98% 122038/123798] //frameworks/base/packages/SettingsLib/DisplayDensityUtils:SettingsLibDisplayDensityUtils javac [common]
-[ 98% 122039/123798] //frameworks/base/packages/SettingsLib/Tile:SettingsLibTile turbine [common]
-[ 98% 122040/123798] //frameworks/base/packages/SettingsLib/Tile:SettingsLibTile for turbine [common]
-[ 98% 122041/123798] //frameworks/base/packages/SettingsLib/AdaptiveIcon:SettingsLibAdaptiveIcon turbine [common]
+AdaptiveIcon turbine [common]
 [ 98% 122042/123798] //frameworks/base/packages/SettingsLib/AdaptiveIcon:SettingsLibAdaptiveIcon for turbine [common]
 [ 98% 122043/123798] //frameworks/base/packages/SettingsLib/AdaptiveIcon:SettingsLibAdaptiveIcon javac [common]
 [ 98% 122044/123798] //frameworks/base/packages/PrintSpooler:PrintSpooler r8 [common]
@@ -2476,3 +2219,347 @@ Missing class com.google.firebase.annotations.DeferredApi (referenced from: void
 [ 99% 123709/123798] //packages/apps/ImsServiceEntitlement:ImsServiceEntitlement align [common]
 [ 99% 123710/123798] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/packages/apps/ImsServiceEntitlement/ImsServiceEntitlement/android_common/ImsServiceEntitlement-unsigned.apk out/soong/.intermediates/packages/apps/ImsServiceEntitlement/ImsServiceEntitlement/android_common/aligned/ImsServiceEntitlement.jar out/soong/.intermediates/packages/apps/ImsServiceEntitlement/ImsServiceEntitlement/android_common/package-res.apk
 [ 99% 123711/123798] //packages/apps/ImsServiceEntitlement:ImsServiceEntitlement signapk [common]
+[ 99% 123712/123798] R8: out/target/common/obj/APPS/Dialer_intermediates/dex/classes.dex
+Warning: Missing class androidx.annotation.CallSuper (referenced from: void com.android.volley.Request.cancel())
+Missing class androidx.annotation.GuardedBy (referenced from: boolean com.android.volley.Request.mCanceled and 4 other contexts)
+Missing class androidx.annotation.NonNull (referenced from: void com.android.volley.WaitingRequestManager.<init>(com.android.volley.CacheDispatcher, java.util.concurrent.BlockingQueue, com.android.volley.ResponseDelivery))
+Missing class androidx.annotation.Nullable (referenced from: java.util.List com.android.volley.NetworkResponse.allHeaders and 32 other contexts)
+Missing class androidx.annotation.VisibleForTesting (referenced from: float com.android.volley.toolbox.DiskBasedCache.HYSTERESIS_FACTOR and 9 other contexts)
+[ 99% 123713/123798] Copying: out/target/common/obj/APPS/Dialer_intermediates/classes.dex
+[ 99% 123714/123798] Copy: out/target/product/c7ltechn/obj/APPS/ImsServiceEntitlement_intermediates/package.apk
+[ 99% 123715/123798] Install: out/target/product/c7ltechn/system/product/priv-app/ImsServiceEntitlement/ImsServiceEntitlement.apk
+[ 99% 123716/123798] //packages/apps/Settings:Settings-core for javac [common]
+[ 99% 123717/123798] //packages/apps/Settings:Settings for javac [common]
+[ 99% 123718/123798] Copy: out/target/common/obj/APPS/Settings_intermediates/classes.jar
+[ 99% 123719/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/Settings_intermediates/classes.jar
+[ 99% 123720/123798] target Package: Dialer (out/target/product/c7ltechn/obj/APPS/Dialer_intermediates/package.apk)
+[ 99% 123721/123798] Install: out/target/product/c7ltechn/system/product/priv-app/Dialer/Dialer.apk
+[ 99% 123722/123798] //packages/apps/Settings:settings-platform-compat-config Extract compat/compat_config.xml and install it [common]
+[ 99% 123723/123798] target Prebuilt: settings-platform-compat-config (out/target/product/c7ltechn/obj/ETC/settings-platform-compat-config_intermediates/settings-platform-compat-config)
+[ 99% 123724/123798] Install: out/target/product/c7ltechn/system/system_ext/etc/compatconfig/settings-platform-compat-config.xml
+[ 99% 123725/123798] //external/setupdesign/lottie_loading_layout:setupdesign-lottie-loading-layout turbine [common]
+[ 99% 123726/123798] //external/setupdesign/lottie_loading_layout:setupdesign-lottie-loading-layout for turbine [common]
+[ 99% 123727/123798] //packages/apps/SetupWizard:LineageSetupWizard r8 [common]
+Warning: Missing class org.jetbrains.annotations.NotNull (referenced from: kotlin.Unit kotlin.Unit.INSTANCE and 179 other contexts)
+Missing class org.jetbrains.annotations.Nullable (referenced from: okio.Segment okio.Buffer.head and 18 other contexts)
+[ 99% 123728/123798] Copy: out/target/common/obj/APPS/LineageSetupWizard_intermediates/proguard_dictionary
+[ 99% 123729/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/LineageSetupWizard_intermediates/proguard_dictionary
+[ 99% 123730/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_usage_intermediates/APPS/LineageSetupWizard_intermediates/proguard_usage.zip
+[ 99% 123731/123798] //packages/apps/SetupWizard:LineageSetupWizard align [common]
+[ 99% 123732/123798] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/packages/apps/SetupWizard/LineageSetupWizard/android_common/LineageSetupWizard-unsigned.apk out/soong/.intermediates/packages/apps/SetupWizard/LineageSetupWizard/android_common/aligned/LineageSetupWizard.jar out/soong/.intermediates/packages/apps/SetupWizard/LineageSetupWizard/android_common/package-res.apk
+[ 99% 123733/123798] //packages/apps/SetupWizard:LineageSetupWizard signapk [common]
+[ 99% 123734/123798] //packages/apps/ManagedProvisioning:ManagedProvisioning javac [common]
+[ 99% 123735/123798] Copy: out/target/product/c7ltechn/obj/APPS/LineageSetupWizard_intermediates/package.apk
+[ 99% 123736/123798] Install: out/target/product/c7ltechn/system/system_ext/priv-app/LineageSetupWizard/LineageSetupWizard.apk
+[ 99% 123737/123798] generate api_fingerprint.txt
+[ 99% 123738/123798] build out/target/product/c7ltechn/obj/PACKAGING/system_build_prop_intermediates/buildinfo.prop
+[ 99% 123739/123798] Building out/target/product/c7ltechn/system/build.prop
+[ 99% 123740/123798] Building out/target/product/c7ltechn/system/vendor/build.prop
+[ 99% 123741/123798] Building out/target/product/c7ltechn/system/product/etc/build.prop
+[ 99% 123742/123798] Building out/target/product/c7ltechn/system/vendor/odm/etc/build.prop
+[ 99% 123743/123798] Building out/target/product/c7ltechn/system/vendor/vendor_dlkm/etc/build.prop
+[ 99% 123744/123798] //external/setupdesign/lottie_loading_layout:setupdesign-lottie-loading-layout javac [common]
+[ 99% 123745/123798] Building out/target/product/c7ltechn/system/vendor/odm_dlkm/etc/build.prop
+[ 99% 123746/123798] Building out/target/product/c7ltechn/system/system_ext/etc/build.prop
+[ 99% 123747/123798] Building out/target/product/c7ltechn/ramdisk/system/etc/ramdisk/build.prop
+[ 99% 123748/123798] //external/setupdesign/lottie_loading_layout:setupdesign-lottie-loading-layout for javac [common]
+[ 99% 123749/123798] Installed file list: out/target/product/c7ltechn/installed-files-ramdisk.txt
+[ 99% 123750/123798] //packages/apps/ManagedProvisioning:ManagedProvisioning for javac [common]
+[ 99% 123751/123798] Copy: out/target/common/obj/APPS/ManagedProvisioning_intermediates/classes.jar
+[ 99% 123752/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/ManagedProvisioning_intermediates/classes.jar
+[ 99% 123753/123798] Target ramdisk: out/target/product/c7ltechn/ramdisk.img
+[ 99% 123754/123798] Target boot image: out/target/product/c7ltechn/boot.img
+[ 99% 123755/123798] //frameworks/base/packages/SystemUI:SystemUI-core kotlinc [common]
+WARN: The registry key 'java.correct.class.type.by.place.resolve.scope' accessed, but not loaded yet
+warning: some JAR files in the classpath have the Kotlin Runtime library bundled into them. This may cause difficult to debug problems if there's a different version of the Kotlin Runtime library in the classpath. Consider removing these libraries from the classpath
+out/soong/.intermediates/external/kotlinx.coroutines/kotlinx_coroutines/android_common/turbine-combined/kotlinx_coroutines.jar: warning: library has Kotlin runtime bundled into it
+out/soong/.intermediates/external/kotlinx.coroutines/kotlinx_coroutines_android/android_common/turbine-combined/kotlinx_coroutines_android.jar: warning: library has Kotlin runtime bundled into it
+out/soong/.intermediates/external/lottie/lottie/android_common/turbine-combined/lottie.jar: warning: library has Kotlin runtime bundled into it
+out/soong/.intermediates/frameworks/base/libs/WindowManager/Shell/WindowManager-Shell/android_common/combined/WindowManager-Shell.jar: warning: library has Kotlin runtime bundled into it
+out/soong/.intermediates/frameworks/base/packages/SettingsLib/SettingsLib/android_common/turbine-combined/SettingsLib.jar: warning: library has Kotlin runtime bundled into it
+out/soong/.intermediates/frameworks/base/packages/SystemUI/animation/SystemUIAnimationLib/android_common/turbine-combined/SystemUIAnimationLib.jar: warning: library has Kotlin runtime bundled into it
+out/soong/.intermediates/frameworks/base/packages/SystemUI/monet/monet/android_common/turbine-combined/monet.jar: warning: library has Kotlin runtime bundled into it
+out/soong/.intermediates/frameworks/base/packages/SystemUI/plugin/SystemUIPluginLib/android_common/turbine-combined/SystemUIPluginLib.jar: warning: library has Kotlin runtime bundled into it
+out/soong/.intermediates/frameworks/base/packages/SystemUI/shared/SystemUISharedLib/android_common/turbine-combined/SystemUISharedLib.jar: warning: library has Kotlin runtime bundled into it
+frameworks/base/packages/SystemUI/src/com/android/systemui/biometrics/AuthRippleController.kt:211:31: warning: 'getRealMetrics(DisplayMetrics!): Unit' is deprecated. Deprecated in Java
+        sysuiContext.display?.getRealMetrics(displayMetrics)
+                              ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/biometrics/PixelUdfpsHbmProvider.kt:38:45: warning: 'get(Class<T!>!): T!' is deprecated. Deprecated in Java
+    private val authController = Dependency.get(AuthController::class.java)
+                                            ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/biometrics/PixelUdfpsHbmProvider.kt:39:41: warning: 'get(Dependency.DependencyKey<T!>!): T!' is deprecated. Deprecated in Java
+    private val bgExecutor = Dependency.get(Dependency.BACKGROUND_EXECUTOR)
+                                        ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/biometrics/PixelUdfpsHbmProvider.kt:40:38: warning: 'get(Dependency.DependencyKey<T!>!): T!' is deprecated. Deprecated in Java
+    private val handler = Dependency.get(Dependency.MAIN_HANDLER)
+                                     ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/biometrics/SidefpsController.kt:30:37: warning: 'FingerprintManager' is deprecated. Deprecated in Java
+import android.hardware.fingerprint.FingerprintManager
+                                    ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/biometrics/SidefpsController.kt:64:25: warning: 'FingerprintManager' is deprecated. Deprecated in Java
+    fingerprintManager: FingerprintManager?,
+                        ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/biometrics/SidefpsController.kt:120:36: warning: 'TYPE_SYSTEM_ERROR: Int' is deprecated. Deprecated in Java
+        WindowManager.LayoutParams.TYPE_SYSTEM_ERROR,
+                                   ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/controls/ui/ControlActionCoordinatorImpl.kt:62:61: warning: 'VIBRATOR_SERVICE: String' is deprecated. Deprecated in Java
+    private val vibrator = context.getSystemService(Context.VIBRATOR_SERVICE) as Vibrator
+                                                            ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/controls/ui/ControlsUiControllerImpl.kt:212:33: warning: parameter 'items' is never used
+    private fun showSeedingView(items: List<SelectionItem>) {
+                                ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/controls/ui/ControlsUiControllerImpl.kt:219:38: warning: parameter 'items' is never used
+    private fun showInitialSetupView(items: List<SelectionItem>) {
+                                     ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/controls/ui/DetailDialog.kt:135:34: warning: parameter 'v' is never used, could be renamed to _
+            setOnClickListener { v: View ->
+                                 ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/controls/ui/DetailDialog.kt:140:53: warning: 'ACTION_CLOSE_SYSTEM_DIALOGS: String' is deprecated. Deprecated in Java
+                context.sendBroadcast(Intent(Intent.ACTION_CLOSE_SYSTEM_DIALOGS))
+                                                    ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/controls/ui/StatusBehavior.kt:78:61: warning: 'ACTION_CLOSE_SYSTEM_DIALOGS: String' is deprecated. Deprecated in Java
+                        context.sendBroadcast(Intent(Intent.ACTION_CLOSE_SYSTEM_DIALOGS))
+                                                            ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/controls/ui/ThumbnailBehavior.kt:62:45: warning: 'getColor(Int): Int' is deprecated. Deprecated in Java
+        shadowColor = cvh.context.resources.getColor(R.color.control_thumbnail_shadow_color)
+                                            ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/controls/ui/ThumbnailBehavior.kt:94:26: warning: 'getColor(Int): Int' is deprecated. Deprecated in Java
+                        .getColor(R.color.control_thumbnail_tint), BlendMode.LUMINOSITY))
+                         ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/media/MediaCarouselController.kt:406:22: warning: the lambda expression is unused. If you mean a block, you can use 'run { ... }'
+                } ?: {
+                     ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/media/MediaCarouselScrollHandler.kt:576:13: warning: name shadowed: destIndex
+        val destIndex = Math.min(mediaContent.getChildCount() - 1, destIndex)
+            ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/media/MediaDataFilter.kt:204:37: warning: parameter 'id' is never used
+    internal fun handleUserSwitched(id: Int) {
+                                    ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/media/MediaDataManager.kt:569:21: warning: the value 'artWorkIcon.bitmap' assigned to 'var artworkBitmap: Bitmap? defined in com.android.systemui.media.MediaDataManager.loadMediaDataInBg' is never used
+                    artworkBitmap = artWorkIcon.bitmap
+                    ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/media/MediaDataManager.kt:659:89: warning: right operand of elvis operator (?:) is useless if it is null
+        val isPlaying = mediaController.playbackState?.let { isPlayingState(it.state) } ?: null
+                                                                                        ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/media/MediaDataManager.kt:745:26: warning: parameter 'info' is never used, could be renamed to _
+                decoder, info, source -> decoder.allocator = ImageDecoder.ALLOCATOR_SOFTWARE
+                         ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/media/MediaDataManager.kt:745:32: warning: name shadowed: source
+                decoder, info, source -> decoder.allocator = ImageDecoder.ALLOCATOR_SOFTWARE
+                               ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/media/MediaDataManager.kt:745:32: warning: parameter 'source' is never used, could be renamed to _
+                decoder, info, source -> decoder.allocator = ImageDecoder.ALLOCATOR_SOFTWARE
+                               ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/media/MediaDataManager.kt:817:75: warning: unnecessary safe call on a non-null receiver of type MediaData?
+        if (useMediaResumption && removed?.resumeAction != null && removed?.isLocalSession()) {
+                                                                          ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/media/MediaDeviceManager.kt:79:35: warning: unnecessary safe call on a non-null receiver of type MediaDeviceManager.Entry?
+        if (entry == null || entry?.token != data.token) {
+                                  ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/media/MediaDeviceManager.kt:165:18: warning: parameter 'fd' is never used
+        fun dump(fd: FileDescriptor, pw: PrintWriter, args: Array<String>) {
+                 ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/media/MediaDeviceManager.kt:165:55: warning: parameter 'args' is never used
+        fun dump(fd: FileDescriptor, pw: PrintWriter, args: Array<String>) {
+                                                      ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/media/MediaResumeListener.kt:230:57: warning: unnecessary non-null assertion (!!) on a non-null receiver of type List<ResolveInfo!>
+                        tryUpdateResumptionList(key, inf!!.get(0).componentInfo.componentName)
+                                                        ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/media/MediaSessionBasedFilter.kt:133:83: warning: unnecessary safe call on a non-null receiver of type MediaController?
+                Log.d(TAG, "filtering key=$key local=${data.token} remote=${remote?.sessionToken}")
+                                                                                  ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/media/SeekBarViewModel.kt:229:39: warning: elvis operator (?:) always returns the left operand of non-nullable type Int
+        val duration = _data.duration ?: -1
+                                      ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/privacy/OngoingPrivacyChip.kt:94:18: warning: 'getColor(Int): Int' is deprecated. Deprecated in Java
+                .getColor(android.R.color.system_neutral1_900)
+                 ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/qs/AutoAddTracker.kt:124:25: warning: name shadowed: tiles
+                    val tiles = synchronized(autoAdded) {
+                        ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/qs/FooterActionsView.kt:152:26: warning: 'setColorFilter(Int, PorterDuff.Mode!): Unit' is deprecated. Deprecated in Java
+            pictureToSet.setColorFilter(
+                         ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/qs/tileimpl/QSTileViewImpl.kt:272:19: warning: parameter 'v' is never used, could be renamed to _
+                { v: View? -> tile.click(this) },
+                  ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/qs/tileimpl/QSTileViewImpl.kt:273:19: warning: parameter 'view' is never used, could be renamed to _
+                { view: View? ->
+                  ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/sensorprivacy/SensorUseDialog.kt:24:54: warning: 'FLAG_SHOW_WHEN_LOCKED: Int' is deprecated. Deprecated in Java
+        window!!.addFlags(WindowManager.LayoutParams.FLAG_SHOW_WHEN_LOCKED)
+                                                     ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/LockscreenShadeTransitionController.kt:472:32: warning: 'getter for userId: Int' is deprecated. Deprecated in Java
+            userId = entry.sbn.userId
+                               ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/LockscreenShadeTransitionController.kt:715:13: warning: variable 'x' is never used
+        val x = event.x
+            ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/MediaArtworkProcessor.kt:24:29: warning: 'Allocation' is deprecated. Deprecated in Java
+import android.renderscript.Allocation
+                            ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/MediaArtworkProcessor.kt:25:29: warning: 'Element' is deprecated. Deprecated in Java
+import android.renderscript.Element
+                            ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/MediaArtworkProcessor.kt:26:29: warning: 'RenderScript' is deprecated. Deprecated in Java
+import android.renderscript.RenderScript
+                            ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/MediaArtworkProcessor.kt:27:29: warning: 'ScriptIntrinsicBlur' is deprecated. Deprecated in Java
+import android.renderscript.ScriptIntrinsicBlur
+                            ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/MediaArtworkProcessor.kt:50:28: warning: 'RenderScript' is deprecated. Deprecated in Java
+        val renderScript = RenderScript.create(context)
+                           ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/MediaArtworkProcessor.kt:51:20: warning: 'ScriptIntrinsicBlur' is deprecated. Deprecated in Java
+        val blur = ScriptIntrinsicBlur.create(renderScript, Element.U8_4(renderScript))
+                   ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/MediaArtworkProcessor.kt:51:61: warning: 'Element' is deprecated. Deprecated in Java
+        val blur = ScriptIntrinsicBlur.create(renderScript, Element.U8_4(renderScript))
+                                                            ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/MediaArtworkProcessor.kt:52:20: warning: 'Allocation' is deprecated. Deprecated in Java
+        var input: Allocation? = null
+                   ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/MediaArtworkProcessor.kt:53:21: warning: 'Allocation' is deprecated. Deprecated in Java
+        var output: Allocation? = null
+                    ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/MediaArtworkProcessor.kt:72:21: warning: 'Allocation' is deprecated. Deprecated in Java
+            input = Allocation.createFromBitmap(renderScript, inBitmap,
+                    ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/MediaArtworkProcessor.kt:73:21: warning: 'Allocation' is deprecated. Deprecated in Java
+                    Allocation.MipmapControl.MIPMAP_NONE, Allocation.USAGE_GRAPHICS_TEXTURE)
+                    ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/MediaArtworkProcessor.kt:73:59: warning: 'Allocation' is deprecated. Deprecated in Java
+                    Allocation.MipmapControl.MIPMAP_NONE, Allocation.USAGE_GRAPHICS_TEXTURE)
+                                                          ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/MediaArtworkProcessor.kt:74:22: warning: 'Allocation' is deprecated. Deprecated in Java
+            output = Allocation.createFromBitmap(renderScript, outBitmap)
+                     ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/charging/ChargingRippleView.kt:78:38: warning: name shadowed: animator
+        animator.addUpdateListener { animator ->
+                                     ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/charging/WiredChargingRippleController.kt:75:43: warning: 'TYPE_SYSTEM_OVERLAY: Int' is deprecated. Deprecated in Java
+        type = WindowManager.LayoutParams.TYPE_SYSTEM_OVERLAY
+                                          ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/charging/WiredChargingRippleController.kt:171:25: warning: 'getRealMetrics(DisplayMetrics!): Unit' is deprecated. Deprecated in Java
+        context.display.getRealMetrics(displayMetrics)
+                        ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/connectivity/MobileState.kt:113:60: warning: 'getter for isGsm: Boolean' is deprecated. Deprecated in Java
+        return signalStrength != null && !signalStrength!!.isGsm
+                                                           ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/connectivity/MobileState.kt:223:21: warning: 'getter for isGsm: Boolean' is deprecated. Deprecated in Java
+            "isGsm=$isGsm," +
+                    ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/connectivity/WifiState.kt:30:34: warning: the corresponding parameter in the supertype 'ConnectivityState' is named 'other'. This may cause problems when calling this function with named arguments.
+    public override fun copyFrom(s: ConnectivityState) {
+                                 ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/events/PrivacyDotViewController.kt:235:28: warning: 'getRealSize(Point!): Unit' is deprecated. Deprecated in Java
+        tl.context.display.getRealSize(size)
+                           ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/events/PrivacyDotViewController.kt:502:13: warning: the corresponding parameter in the supertype 'SystemStatusAnimationCallback' is named 'contentDescription'. This may cause problems when calling this function with named arguments.
+            contentDescr: String?
+            ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/events/StatusEvent.kt:59:12: warning: 'setBackgroundDrawable(Drawable!): Unit' is deprecated. Deprecated in Java
+        iv.setBackgroundDrawable(ColorDrawable(Color.GREEN))
+           ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/events/SystemStatusAnimationScheduler.kt:195:21: warning: name shadowed: chipAnimator
+                val chipAnimator = ValueAnimator.ofFloat(1f, 0f)
+                    ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/events/SystemStatusAnimationScheduler.kt:206:21: warning: name shadowed: aSet2
+                val aSet2 = AnimatorSet()
+                    ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/notification/NotificationLaunchAnimatorController.kt:54:13: warning: parameter 'ignored' is never used
+        set(ignored) {
+            ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/notification/NotificationWakeUpCoordinator.kt:334:56: warning: parameter 'linearDozeAmount' is never used
+    private fun overrideDozeAmountIfAnimatingScreenOff(linearDozeAmount: Float): Boolean {
+                                                       ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/notification/collection/notifcollection/NotifEvent.kt:96:18: warning: 'onRankingUpdate(NotificationListenerService.RankingMap!): Unit' is deprecated. Deprecated in Java
+        listener.onRankingUpdate(rankingMap)
+                 ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/notification/collection/render/NodeSpecBuilder.kt:42:13: warning: variable 'currentSection' is never used
+        var currentSection: NotifSection? = null
+            ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/notification/collection/render/NodeSpecBuilder.kt:58:17: warning: the value 'section' assigned to 'var currentSection: NotifSection? defined in com.android.systemui.statusbar.notification.collection.render.NodeSpecBuilder.buildNodeSpec.<anonymous>' is never used
+                currentSection = section
+                ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/notification/people/PeopleNotificationIdentifier.kt:76:31: warning: name shadowed: type
+                    when (val type = upperBound(type, extractPersonTypeInfo(entry.sbn))) {
+                              ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/notification/stack/ForegroundServiceSectionController.kt:72:9: warning: parameter 'key' is never used
+        key: String,
+        ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/notification/stack/ForegroundServiceSectionController.kt:79:13: warning: variable 'isAppCancel' is never used
+        val isAppCancel = reason == REASON_APP_CANCEL || reason == REASON_APP_CANCEL_ALL
+            ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/notification/stack/NotificationSectionsManager.kt:118:75: warning: unchecked cast: View! to T
+        val inflated = layoutInflater.inflate(layoutResId, parent, false) as T
+                                                                          ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/phone/NotificationsQSContainerController.kt:53:37: warning: 'getter for stableInsetBottom: Int' is deprecated. Deprecated in Java
+        bottomStableInsets = insets.stableInsetBottom
+                                    ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/phone/StatusBarContentInsetsProvider.kt:127:25: warning: 'getRealSize(Point!): Unit' is deprecated. Deprecated in Java
+        context.display.getRealSize(point)
+                        ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/phone/StatusBarContentInsetsProvider.kt:167:25: warning: 'getRealSize(Point!): Unit' is deprecated. Deprecated in Java
+        context.display.getRealSize(point)
+                        ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/phone/StatusBarContentInsetsProvider.kt:195:5: warning: '@JvmOverloads' annotation has no effect for methods without default arguments
+    @JvmOverloads
+    ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/phone/UnlockedScreenOffAnimationController.kt:56:36: warning: 'constructor Handler()' is deprecated. Deprecated in Java
+    private val handler: Handler = Handler()
+                                   ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/phone/UnlockedScreenOffAnimationController.kt:81:47: warning: no cast needed
+                    1f - (it.animatedFraction as Float),
+                                              ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/policy/DeviceControlsControllerImpl.kt:94:51: warning: 'CONTROLS_ENABLED: String' is deprecated. Deprecated in Java
+        if (secureSettings.getInt(Settings.Secure.CONTROLS_ENABLED, 1) == 0) {
+                                                  ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/tv/VpnStatusObserver.kt:43:24: warning: 'get(Class<T!>!): T!' is deprecated. Deprecated in Java
+            Dependency.get(SecurityController::class.java)
+                       ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/util/kotlin/nullability.kt:29:1: warning: expected performance impact from inlining is insignificant. Inlining works best for functions with parameters of functional types
+inline fun <T> Optional<T>.getOrNull(): T? = orElse(null)
+^
+[ 99% 123756/123798] //packages/apps/ManagedProvisioning:ManagedProvisioning r8 [common]
+Warning: Library class com.android.internal.logging.nano.MetricsProto$MetricsEvent extends program class com.android.framework.protobuf.nano.MessageNano
+Warning: Missing class org.jetbrains.annotations.NotNull (referenced from: kotlin.Unit kotlin.Unit.INSTANCE and 179 other contexts)
+Missing class org.jetbrains.annotations.Nullable (referenced from: okio.Segment okio.Buffer.head and 18 other contexts)
+[ 99% 123757/123798] Copy: out/target/common/obj/APPS/ManagedProvisioning_intermediates/proguard_dictionary
+[ 99% 123758/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/ManagedProvisioning_intermediates/proguard_dictionary
+[ 99% 123759/123798] //packages/apps/ManagedProvisioning:ManagedProvisioning align [common]
+[ 99% 123760/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_usage_intermediates/APPS/ManagedProvisioning_intermediates/proguard_usage.zip
+[ 99% 123761/123798] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/packages/apps/ManagedProvisioning/ManagedProvisioning/android_common/ManagedProvisioning-unsigned.apk out/soong/.intermediates/packages/apps/ManagedProvisioning/ManagedProvisioning/android_common/aligned/ManagedProvisioning.jar out/soong/.intermediates/packages/apps/ManagedProvisioning/ManagedProvisioning/android_common/package-res.apk
+[ 99% 123762/123798] //packages/apps/ManagedProvisioning:ManagedProvisioning signapk [common]
+[ 99% 123763/123798] Copy: out/target/product/c7ltechn/obj/APPS/ManagedProvisioning_intermediates/package.apk
+[ 99% 123764/123798] Install: out/target/product/c7ltechn/system/priv-app/ManagedProvisioning/ManagedProvisioning.apk
+[ 99% 123765/123798] //packages/apps/Settings:Settings r8 [common]
+Warning: Missing class android.support.annotation.Nullable (referenced from: com.android.settings.intelligence.ContextualCardProto$ContextualCardList com.google.android.settings.intelligence.libs.contextualcards.ContextualCardProvider.getContextualCards())
+Missing class androidx.palette.graphics.Palette$Builder (referenced from: android.graphics.Bitmap androidx.mediarouter.app.MediaRouteControllerDialog$FetchArtTask.doInBackground(java.lang.Void[]) and 1 other context)
+Missing class androidx.palette.graphics.Palette$Swatch (referenced from: android.graphics.Bitmap androidx.mediarouter.app.MediaRouteControllerDialog$FetchArtTask.doInBackground(java.lang.Void[]) and 1 other context)
+Missing class androidx.palette.graphics.Palette (referenced from: android.graphics.Bitmap androidx.mediarouter.app.MediaRouteControllerDialog$FetchArtTask.doInBackground(java.lang.Void[]) and 1 other context)
+Missing class com.android.internal.telephony.MccTable (referenced from: java.lang.String com.android.settings.network.SubscriptionUtil.getFormattedPhoneNumber(android.content.Context, android.telephony.SubscriptionInfo))
+Missing class com.google.errorprone.annotations.CanIgnoreReturnValue (referenced from: java.lang.Object com.google.common.base.AbstractIterator.endOfData() and 135 other contexts)
+Missing class com.google.errorprone.annotations.CompatibleWith (referenced from: boolean com.google.common.collect.Multimap.containsEntry(java.lang.Object, java.lang.Object) and 1 other context)
+Missing class com.google.errorprone.annotations.DoNotMock (referenced from: com.google.common.base.Optional and 9 other contexts)
+Missing class com.google.errorprone.annotations.ForOverride (referenced from: boolean com.google.common.base.Equivalence.doEquivalent(java.lang.Object, java.lang.Object) and 2 other contexts)
+Missing class com.google.errorprone.annotations.Immutable (referenced from: com.google.common.net.InternetDomainName)
+Missing class com.google.errorprone.annotations.concurrent.GuardedBy (referenced from: void com.google.common.collect.MapMakerInternalMap$Segment.drainKeyReferenceQueue(java.lang.ref.ReferenceQueue) and 5 other contexts)
+Missing class com.google.errorprone.annotations.concurrent.LazyInit (referenced from: com.google.common.collect.ImmutableSet com.google.common.collect.ImmutableMap.entrySet and 5 other contexts)
+Missing class kotlinx.coroutines.channels.BufferOverflow (referenced from: java.lang.Object androidx.window.layout.WindowInfoTrackerImpl$windowLayoutInfo$1.invokeSuspend(java.lang.Object))
+Missing class kotlinx.coroutines.channels.Channel (referenced from: java.lang.Object androidx.window.layout.WindowInfoTrackerImpl$windowLayoutInfo$1.invokeSuspend(java.lang.Object) and 1 other context)
+Missing class kotlinx.coroutines.channels.ChannelIterator (referenced from: java.lang.Object androidx.window.layout.WindowInfoTrackerImpl$windowLayoutInfo$1.invokeSuspend(java.lang.Object))
+Missing class kotlinx.coroutines.channels.ChannelKt (referenced from: java.lang.Object androidx.window.layout.WindowInfoTrackerImpl$windowLayoutInfo$1.invokeSuspend(java.lang.Object))
+Missing class kotlinx.coroutines.flow.Flow (referenced from: kotlinx.coroutines.flow.Flow androidx.window.layout.WindowInfoTracker.windowLayoutInfo(android.app.Activity) and 1 other context)
+Missing class kotlinx.coroutines.flow.FlowCollector (referenced from: java.lang.Object androidx.window.layout.WindowInfoTrackerImpl$windowLayoutInfo$1.invoke(java.lang.Object, java.lang.Object) and 2 other contexts)
+Missing class kotlinx.coroutines.flow.FlowKt (referenced from: kotlinx.coroutines.flow.Flow androidx.window.layout.WindowInfoTrackerImpl.windowLayoutInfo(android.app.Activity))
+Missing class org.jetbrains.annotations.NotNull (referenced from: androidx.window.core.Version androidx.window.core.Version.CURRENT and 689 other contexts)
+Missing class org.jetbrains.annotations.Nullable (referenced from: java.lang.String androidx.window.embedding.ActivityFilter.intentAction and 127 other contexts)
+[ 99% 123766/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_usage_intermediates/APPS/Settings_intermediates/proguard_usage.zip
+[ 99% 123767/123798] Copy: out/target/common/obj/APPS/Settings_intermediates/proguard_dictionary
+[ 99% 123768/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/Settings_intermediates/proguard_dictionary
+[ 99% 123769/123798] //packages/apps/Settings:Settings align [common]
+[ 99% 123770/123798] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/packages/apps/Settings/Settings/android_common/Settings-unsigned.apk out/soong/.intermediates/packages/apps/Settings/Settings/android_common/aligned/Settings.jar out/soong/.intermediates/packages/apps/Settings/Settings/android_common/package-res.apk
+[ 99% 123771/123798] //packages/apps/Settings:Settings signapk [common]
+[ 99% 123772/123798] //frameworks/base/packages/SystemUI:SystemUI-core javac [common]
+[ 99% 123773/123798] //frameworks/base/packages/SystemUI:SystemUI-core for javac [common]
