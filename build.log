@@ -1,106 +1,4 @@
-t/common/obj/APPS/DeskClock_intermediates/proguard_dictionary
-[ 98% 121729/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/DeskClock_intermediates/proguard_dictionary
-[ 98% 121730/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_usage_intermediates/APPS/DeskClock_intermediates/proguard_usage.zip
-[ 98% 121731/123798] //packages/apps/DeskClock:DeskClock align [common]
-[ 98% 121732/123798] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/packages/apps/DeskClock/DeskClock/android_common/DeskClock-unsigned.apk out/soong/.intermediates/packages/apps/DeskClock/DeskClock/android_common/aligned/DeskClock.jar out/soong/.intermediates/packages/apps/DeskClock/DeskClock/android_common/package-res.apk
-[ 98% 121733/123798] //packages/providers/DownloadProvider:DownloadProvider signapk [common]
-[ 98% 121734/123798] Copy: out/target/product/c7ltechn/obj/APPS/DownloadProvider_intermediates/package.apk
-[ 98% 121735/123798] Install: out/target/product/c7ltechn/system/priv-app/DownloadProvider/DownloadProvider.apk
-[ 98% 121736/123798] //packages/apps/DeskClock:DeskClock signapk [common]
-[ 98% 121737/123798] //frameworks/base/packages/DynamicSystemInstallationService:DynamicSystemInstallationService javac [common]
-[ 98% 121738/123798] Copy: out/target/common/obj/APPS/DynamicSystemInstallationService_intermediates/classes.jar
-[ 98% 121739/123798] //packages/providers/DownloadProvider/ui:DownloadProviderUi r8 [common]
-[ 98% 121740/123798] Copy: out/target/common/obj/APPS/DownloadProviderUi_intermediates/proguard_dictionary
-[ 98% 121741/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/DownloadProviderUi_intermediates/proguard_dictionary
-[ 98% 121742/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_usage_intermediates/APPS/DownloadProviderUi_intermediates/proguard_usage.zip
-[ 98% 121743/123798] //packages/providers/DownloadProvider/ui:DownloadProviderUi align [common]
-[ 98% 121744/123798] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/packages/providers/DownloadProvider/ui/DownloadProviderUi/android_common/DownloadProviderUi-unsigned.apk out/soong/.intermediates/packages/providers/DownloadProvider/ui/DownloadProviderUi/android_common/aligned/DownloadProviderUi.jar out/soong/.intermediates/packages/providers/DownloadProvider/ui/DownloadProviderUi/android_common/package-res.apk
-[ 98% 121745/123798] //packages/providers/DownloadProvider/ui:DownloadProviderUi signapk [common]
-[ 98% 121746/123798] Copy: out/target/product/c7ltechn/obj/APPS/DownloadProviderUi_intermediates/package.apk
-[ 98% 121747/123798] Install: out/target/product/c7ltechn/system/priv-app/DownloadProviderUi/DownloadProviderUi.apk
-[ 98% 121748/123798] //frameworks/base/packages/DynamicSystemInstallationService:DynamicSystemInstallationService d8 [common]
-[ 98% 121749/123798] //frameworks/base/packages/DynamicSystemInstallationService:DynamicSystemInstallationService align [common]
-[ 98% 121750/123798] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/frameworks/base/packages/DynamicSystemInstallationService/DynamicSystemInstallationService/android_common/DynamicSystemInstallationService-unsigned.apk out/soong/.intermediates/frameworks/base/packages/DynamicSystemInstallationService/DynamicSystemInstallationService/android_common/aligned/DynamicSystemInstallationService.jar out/soong/.intermediates/frameworks/base/packages/DynamicSystemInstallationService/DynamicSystemInstallationService/android_common/package-res.apk
-[ 98% 121751/123798] //frameworks/base/packages/DynamicSystemInstallationService:DynamicSystemInstallationService signapk [common]
-[ 98% 121752/123798] Copy: out/target/product/c7ltechn/obj/APPS/DynamicSystemInstallationService_intermediates/package.apk
-[ 98% 121753/123798] Install: out/target/product/c7ltechn/system/priv-app/DynamicSystemInstallationService/DynamicSystemInstallationService.apk
-[ 98% 121754/123798] //packages/apps/Contacts:Contacts r8 [common]
-Warning: Missing class com.google.errorprone.annotations.CanIgnoreReturnValue (referenced from: java.lang.Object com.google.common.base.AbstractIterator.endOfData() and 614 other contexts)
-Missing class com.google.errorprone.annotations.CheckReturnValue (referenced from: com.google.common.primitives.ImmutableLongArray com.google.common.primitives.ImmutableLongArray$Builder.build() and 3 other contexts)
-Missing class com.google.errorprone.annotations.CompatibleWith (referenced from: boolean com.google.common.collect.Multimap.containsEntry(java.lang.Object, java.lang.Object) and 12 other contexts)
-Missing class com.google.errorprone.annotations.DoNotMock (referenced from: com.google.common.base.Optional and 23 other contexts)
-Missing class com.google.errorprone.annotations.ForOverride (referenced from: java.lang.Object com.google.common.base.Converter.doBackward(java.lang.Object) and 12 other contexts)
-Missing class com.google.errorprone.annotations.Immutable (referenced from: com.google.common.collect.DenseImmutableTable and 3 other contexts)
-Missing class com.google.errorprone.annotations.OverridingMethodsMustInvokeSuper (referenced from: void com.google.common.util.concurrent.AggregateFuture.releaseResources(com.google.common.util.concurrent.AggregateFuture$ReleaseResourcesReason))
-Missing class com.google.errorprone.annotations.concurrent.GuardedBy (referenced from: java.util.concurrent.Future com.google.common.util.concurrent.AbstractScheduledService$CustomScheduler$ReschedulableCallable.currentFuture and 37 other contexts)
-Missing class com.google.errorprone.annotations.concurrent.LazyInit (referenced from: com.google.common.base.Converter com.google.common.base.Converter.reverse and 21 other contexts)
-[ 98% 121755/123798] Copy: out/target/common/obj/APPS/Contacts_intermediates/proguard_dictionary
-[ 98% 121756/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/Contacts_intermediates/proguard_dictionary
-[ 98% 121757/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_usage_intermediates/APPS/Contacts_intermediates/proguard_usage.zip
-[ 98% 121758/123798] //packages/apps/Contacts:Contacts align [common]
-[ 98% 121759/123798] //packages/apps/Contacts:Contacts for dex resources [common]
-[ 98% 121760/123798] //packages/apps/Contacts:Contacts align [common]
-[ 98% 121761/123798] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/packages/apps/Contacts/Contacts/android_common/Contacts-unsigned.apk out/soong/.intermediates/packages/apps/Contacts/Contacts/android_common/dex-withres-aligned/Contacts.jar out/soong/.intermediates/packages/apps/Contacts/Contacts/android_common/package-res.apk
-[ 98% 121762/123798] //packages/apps/Contacts:Contacts signapk [common]
-[ 98% 121763/123798] //packages/apps/EmergencyInfo/EmergencyGestureAction:EmergencyGestureAction turbine [common]
-[ 98% 121764/123798] //packages/apps/EmergencyInfo/EmergencyGestureContentProvider:EmergencyGestureContentProvider turbine [common]
-[ 98% 121765/123798] //packages/apps/EmergencyInfo/EmergencyGestureContentProvider:EmergencyGestureContentProvider for turbine [common]
-[ 98% 121766/123798] //packages/apps/EmergencyInfo/EmergencyGestureAction:EmergencyGestureAction for turbine [common]
-[ 98% 121767/123798] //packages/apps/EmergencyInfo/EmergencyGestureContentProvider:EmergencyGestureContentProvider javac [common]
-[ 98% 121768/123798] //packages/apps/EmergencyInfo/EmergencyGestureContentProvider:EmergencyGestureContentProvider for javac [common]
-[ 98% 121769/123798] //packages/apps/EmergencyInfo/EmergencyGestureAction:EmergencyGestureAction javac [common]
-[ 98% 121770/123798] //packages/apps/EmergencyInfo/EmergencyGestureAction:EmergencyGestureAction for javac [common]
-[ 98% 121771/123798] //frameworks/base/packages/EasterEgg:EasterEgg kotlinc [common]
-warning: some JAR files in the classpath have the Kotlin Runtime library bundled into them. This may cause difficult to debug problems if there's a different version of the Kotlin Runtime library in the classpath. Consider removing these libraries from the classpath
-out/soong/.intermediates/prebuilts/tools/common/m2/kotlinx-coroutines-core/android_common/turbine-combined/kotlinx-coroutines-core.jar: warning: library has Kotlin runtime bundled into it
-frameworks/base/packages/EasterEgg/src/com/android/egg/paint/Painting.kt:306:17: warning: 'getRealMetrics(DisplayMetrics!): Unit' is deprecated. Deprecated in Java
-        display.getRealMetrics(dm)
-                ^
-[ 98% 121772/123798] //packages/apps/ExactCalculator:ExactCalculator r8 [common]
-[ 98% 121773/123798] Copy: out/target/common/obj/APPS/ExactCalculator_intermediates/proguard_dictionary
-[ 98% 121774/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/ExactCalculator_intermediates/proguard_dictionary
-[ 98% 121775/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_usage_intermediates/APPS/ExactCalculator_intermediates/proguard_usage.zip
-[ 98% 121776/123798] //packages/apps/ExactCalculator:ExactCalculator align [common]
-[ 98% 121777/123798] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/packages/apps/ExactCalculator/ExactCalculator/android_common/ExactCalculator-unsigned.apk out/soong/.intermediates/packages/apps/ExactCalculator/ExactCalculator/android_common/aligned/ExactCalculator.jar out/soong/.intermediates/packages/apps/ExactCalculator/ExactCalculator/android_common/package-res.apk
-[ 98% 121778/123798] //packages/apps/ExactCalculator:ExactCalculator signapk [common]
-[ 98% 121779/123798] //frameworks/base/packages/EasterEgg:EasterEgg javac [common]
-[ 98% 121780/123798] //frameworks/base/packages/EasterEgg:EasterEgg for javac [common]
-[ 98% 121781/123798] Copy: out/target/common/obj/APPS/EasterEgg_intermediates/classes.jar
-[ 98% 121782/123798] //frameworks/base/packages/ExtShared:ExtShared r8 [common]
-[ 98% 121783/123798] Copy: out/target/common/obj/APPS/ExtShared_intermediates/proguard_dictionary
-[ 98% 121784/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/ExtShared_intermediates/proguard_dictionary
-[ 98% 121785/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_usage_intermediates/APPS/ExtShared_intermediates/proguard_usage.zip
-[ 98% 121786/123798] //frameworks/base/packages/ExtShared:ExtShared align [common]
-[ 98% 121787/123798] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/frameworks/base/packages/ExtShared/ExtShared/android_common/ExtShared-unsigned.apk out/soong/.intermediates/frameworks/base/packages/ExtShared/ExtShared/android_common/aligned/ExtShared.jar out/soong/.intermediates/frameworks/base/packages/ExtShared/ExtShared/android_common/package-res.apk
-[ 98% 121788/123798] //frameworks/base/packages/ExtShared:ExtShared signapk [common]
-[ 98% 121789/123798] Copy: out/target/product/c7ltechn/obj/APPS/ExtShared_intermediates/package.apk
-[ 98% 121790/123798] Install: out/target/product/c7ltechn/system/app/ExtShared/ExtShared.apk
-[ 98% 121791/123798] //packages/modules/ExtServices:ExtServices r8 [common apex30]
-[ 98% 121792/123798] //packages/modules/ExtServices:ExtServices align [common apex30]
-[ 98% 121793/123798] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/packages/modules/ExtServices/ExtServices/android_common_apex30/ExtServices-unsigned.apk out/soong/.intermediates/packages/modules/ExtServices/ExtServices/android_common_apex30/aligned/ExtServices.jar out/soong/.intermediates/packages/modules/ExtServices/ExtServices/android_common_apex30/package-res.apk out/soong/.intermediates/packages/modules/ExtServices/ExtServices/android_common_apex30/jnilibs.zip
-[ 98% 121794/123798] //packages/modules/ExtServices:ExtServices signapk [common apex30]
-[ 98% 121795/123798] Copy: out/target/product/c7ltechn/obj/ETC/ExtServices.com.android.extservices_intermediates/package.apk
-[ 98% 121796/123798] Install: out/target/product/c7ltechn/system/apex/com.android.extservices/priv-app/ExtServices/ExtServices.apk
-[ 98% 121797/123798] Install: out/target/product/c7ltechn/fake_packages/com.android.extservices-timestamp
-[ 98% 121798/123798] //frameworks/base/packages/ExternalStorageProvider:ExternalStorageProvider javac [common]
-[ 98% 121799/123798] Copy: out/target/common/obj/APPS/ExternalStorageProvider_intermediates/classes.jar
-[ 98% 121800/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/ExternalStorageProvider_intermediates/classes.jar
-[ 98% 121801/123798] //packages/apps/HTMLViewer:HTMLViewer r8 [common]
-[ 98% 121802/123798] Copy: out/target/common/obj/APPS/HTMLViewer_intermediates/proguard_dictionary
-[ 98% 121803/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/HTMLViewer_intermediates/proguard_dictionary
-[ 98% 121804/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_usage_intermediates/APPS/HTMLViewer_intermediates/proguard_usage.zip
-[ 98% 121805/123798] //packages/apps/HTMLViewer:HTMLViewer align [common]
-[ 98% 121806/123798] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/packages/apps/HTMLViewer/HTMLViewer/android_common/HTMLViewer-unsigned.apk out/soong/.intermediates/packages/apps/HTMLViewer/HTMLViewer/android_common/aligned/HTMLViewer.jar out/soong/.intermediates/packages/apps/HTMLViewer/HTMLViewer/android_common/package-res.apk
-[ 98% 121807/123798] //packages/apps/HTMLViewer:HTMLViewer signapk [common]
-[ 98% 121808/123798] Copy: out/target/product/c7ltechn/obj/APPS/HTMLViewer_intermediates/package.apk
-[ 98% 121809/123798] Install: out/target/product/c7ltechn/system/app/HTMLViewer/HTMLViewer.apk
-[ 98% 121810/123798] //frameworks/base/packages/EasterEgg:EasterEgg d8 [common]
-Info: Stripped invalid locals information from 1 method.
-Info in out/soong/.intermediates/frameworks/base/packages/EasterEgg/EasterEgg/android_common/combined/EasterEgg.jar:kotlinx/coroutines/scheduling/WorkQueue.class:
-  Methods with invalid locals information:
-  void kotlinx.coroutines.scheduling.WorkQueue.offloadAllWork$kotlinx_coroutines_core(kotlinx.coroutines.scheduling.GlobalQueue)
-  Type information in locals-table is inconsistent. Cannot constrain type: BOTTOM (empty) for value: v15 by constraint INT.
-Info: Some warnings are typically a sign of using an outdated Java toolchain. To fix, recompile the source with an updated toolchain.
+ed toolchain.
 [ 98% 121811/123798] //frameworks/base/packages/EasterEgg:EasterEgg align [common]
 [ 98% 121812/123798] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/frameworks/base/packages/EasterEgg/EasterEgg/android_common/EasterEgg-unsigned.apk out/soong/.intermediates/frameworks/base/packages/EasterEgg/EasterEgg/android_common/aligned/EasterEgg.jar out/soong/.intermediates/frameworks/base/packages/EasterEgg/EasterEgg/android_common/package-res.apk
 [ 98% 121813/123798] //frameworks/base/packages/EasterEgg:EasterEgg signapk [common]
@@ -2507,3 +2405,74 @@ Note: Generating a Provider for com.android.dialer.glidephotomanager.impl.GlideP
 Note: [1] Wrote GeneratedAppGlideModule with: []
 [ 99% 123687/123798] build out/target/common/obj/APPS/Dialer_intermediates/classes-combined.jar
 [ 99% 123688/123798] Copy: out/target/common/obj/APPS/Dialer_intermediates/classes.jar
+[ 99% 123689/123798] //packages/apps/SetupWizard:LineageSetupWizard javac [common]
+[ 99% 123690/123798] //packages/apps/ImsServiceEntitlement:ImsServiceEntitlementLib javac [common]
+[ 99% 123691/123798] //packages/apps/Settings:Settings-core turbine [common]
+[ 99% 123692/123798] //packages/apps/Settings:Settings-core for turbine [common]
+[ 99% 123693/123798] //frameworks/base/packages/SystemUI:SystemUI-core kapt [common]
+WARN: The registry key 'java.correct.class.type.by.place.resolve.scope' accessed, but not loaded yet
+warning: some JAR files in the classpath have the Kotlin Runtime library bundled into them. This may cause difficult to debug problems if there's a different version of the Kotlin Runtime library in the classpath. Consider removing these libraries from the classpath
+out/soong/.intermediates/external/kotlinx.coroutines/kotlinx_coroutines/android_common/turbine-combined/kotlinx_coroutines.jar: warning: library has Kotlin runtime bundled into it
+out/soong/.intermediates/external/kotlinx.coroutines/kotlinx_coroutines_android/android_common/turbine-combined/kotlinx_coroutines_android.jar: warning: library has Kotlin runtime bundled into it
+out/soong/.intermediates/external/lottie/lottie/android_common/turbine-combined/lottie.jar: warning: library has Kotlin runtime bundled into it
+out/soong/.intermediates/frameworks/base/libs/WindowManager/Shell/WindowManager-Shell/android_common/combined/WindowManager-Shell.jar: warning: library has Kotlin runtime bundled into it
+out/soong/.intermediates/frameworks/base/packages/SettingsLib/SettingsLib/android_common/turbine-combined/SettingsLib.jar: warning: library has Kotlin runtime bundled into it
+out/soong/.intermediates/frameworks/base/packages/SystemUI/animation/SystemUIAnimationLib/android_common/turbine-combined/SystemUIAnimationLib.jar: warning: library has Kotlin runtime bundled into it
+out/soong/.intermediates/frameworks/base/packages/SystemUI/monet/monet/android_common/turbine-combined/monet.jar: warning: library has Kotlin runtime bundled into it
+out/soong/.intermediates/frameworks/base/packages/SystemUI/plugin/SystemUIPluginLib/android_common/turbine-combined/SystemUIPluginLib.jar: warning: library has Kotlin runtime bundled into it
+out/soong/.intermediates/frameworks/base/packages/SystemUI/shared/SystemUISharedLib/android_common/turbine-combined/SystemUISharedLib.jar: warning: library has Kotlin runtime bundled into it
+warning: /home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/packages/SystemUI/src/com/android/systemui/dagger/GlobalRootComponent.java:34: warning: [Dagger/DuplicateBindings] com.android.systemui.statusbar.phone.fragment.CollapsedStatusBarFragment is bound multiple times:
+public interface GlobalRootComponent {
+       ^
+      @Inject com.android.systemui.statusbar.phone.fragment.CollapsedStatusBarFragment(com.android.systemui.statusbar.phone.fragment.dagger.StatusBarFragmentComponent.Factory, com.android.systemui.statusbar.phone.ongoingcall.OngoingCallController, com.android.systemui.statusbar.events.SystemStatusAnimationScheduler, com.android.systemui.statusbar.phone.StatusBarLocationPublisher, com.android.systemui.statusbar.phone.NotificationIconAreaController, com.android.systemui.statusbar.phone.panelstate.PanelExpansionStateManager, com.android.systemui.flags.FeatureFlags, com.android.systemui.statusbar.phone.StatusBarIconController, com.android.systemui.statusbar.phone.StatusBarHideIconsForBouncerManager, com.android.systemui.statusbar.policy.KeyguardStateController, com.android.systemui.statusbar.phone.NotificationPanelViewController, com.android.systemui.statusbar.connectivity.NetworkController, com.android.systemui.plugins.statusbar.StatusBarStateController, com.android.systemui.statusbar.CommandQueue, com.android.systemui.statusbar.phone.fragment.CollapsedStatusBarFragmentLogger, com.android.systemui.statusbar.OperatorNameViewController.Factory, com.android.systemui.util.settings.SecureSettings, @com.android.systemui.dagger.qualifiers.Main java.util.concurrent.Executor) [com.android.systemui.dagger.GlobalRootComponent → com.android.systemui.dagger.SysUIComponent → com.android.systemui.statusbar.phone.dagger.StatusBarComponent]
+      com.android.systemui.statusbar.phone.fragment.dagger.StatusBarFragmentComponent.Factory.create(collapsedStatusBarFragment) [com.android.systemui.dagger.GlobalRootComponent → com.android.systemui.dagger.SysUIComponent → com.android.systemui.statusbar.phone.dagger.StatusBarComponent → com.android.systemui.statusbar.phone.fragment.dagger.StatusBarFragmentComponent]
+  This condition was never validated before, and will soon be an error. See https://dagger.dev/conflicting-inject.
+      com.android.systemui.statusbar.phone.fragment.CollapsedStatusBarFragment is injected at
+          com.android.systemui.statusbar.phone.fragment.dagger.StatusBarFragmentModule.providePhoneStatusBarView(collapsedStatusBarFragment)
+      @com.android.systemui.dagger.qualifiers.RootView com.android.systemui.statusbar.phone.PhoneStatusBarView is requested at
+          com.android.systemui.statusbar.phone.fragment.dagger.StatusBarFragmentComponent.getPhoneStatusBarView() [com.android.systemui.dagger.GlobalRootComponent → com.android.systemui.dagger.SysUIComponent → com.android.systemui.statusbar.phone.dagger.StatusBarComponent → com.android.systemui.statusbar.phone.fragment.dagger.StatusBarFragmentComponent]
+  The following other entry points also depend on it:
+      com.android.systemui.statusbar.phone.fragment.dagger.StatusBarFragmentComponent.getBatteryMeterViewController() [com.android.systemui.dagger.GlobalRootComponent → com.android.systemui.dagger.SysUIComponent → com.android.systemui.statusbar.phone.dagger.StatusBarComponent → com.android.systemui.statusbar.phone.fragment.dagger.StatusBarFragmentComponent]
+      com.android.systemui.statusbar.phone.fragment.dagger.StatusBarFragmentComponent.getPhoneStatusBarViewController() [com.android.systemui.dagger.GlobalRootComponent → com.android.systemui.dagger.SysUIComponent → com.android.systemui.statusbar.phone.dagger.StatusBarComponent → com.android.systemui.statusbar.phone.fragment.dagger.StatusBarFragmentComponent]
+      com.android.systemui.statusbar.phone.fragment.dagger.StatusBarFragmentComponent.getHeadsUpAppearanceController() [com.android.systemui.dagger.GlobalRootComponent → com.android.systemui.dagger.SysUIComponent → com.android.systemui.statusbar.phone.dagger.StatusBarComponent → com.android.systemui.statusbar.phone.fragment.dagger.StatusBarFragmentComponent]
+warning: /home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/packages/SystemUI/src/com/android/systemui/tv/TvGlobalRootComponent.java:36: warning: [Dagger/DuplicateBindings] com.android.systemui.statusbar.phone.fragment.CollapsedStatusBarFragment is bound multiple times:
+public interface TvGlobalRootComponent extends GlobalRootComponent {
+       ^
+      @Inject com.android.systemui.statusbar.phone.fragment.CollapsedStatusBarFragment(com.android.systemui.statusbar.phone.fragment.dagger.StatusBarFragmentComponent.Factory, com.android.systemui.statusbar.phone.ongoingcall.OngoingCallController, com.android.systemui.statusbar.events.SystemStatusAnimationScheduler, com.android.systemui.statusbar.phone.StatusBarLocationPublisher, com.android.systemui.statusbar.phone.NotificationIconAreaController, com.android.systemui.statusbar.phone.panelstate.PanelExpansionStateManager, com.android.systemui.flags.FeatureFlags, com.android.systemui.statusbar.phone.StatusBarIconController, com.android.systemui.statusbar.phone.StatusBarHideIconsForBouncerManager, com.android.systemui.statusbar.policy.KeyguardStateController, com.android.systemui.statusbar.phone.NotificationPanelViewController, com.android.systemui.statusbar.connectivity.NetworkController, com.android.systemui.plugins.statusbar.StatusBarStateController, com.android.systemui.statusbar.CommandQueue, com.android.systemui.statusbar.phone.fragment.CollapsedStatusBarFragmentLogger, com.android.systemui.statusbar.OperatorNameViewController.Factory, com.android.systemui.util.settings.SecureSettings, @com.android.systemui.dagger.qualifiers.Main java.util.concurrent.Executor) [com.android.systemui.tv.TvGlobalRootComponent → com.android.systemui.tv.TvSysUIComponent → com.android.systemui.statusbar.phone.dagger.StatusBarComponent]
+      com.android.systemui.statusbar.phone.fragment.dagger.StatusBarFragmentComponent.Factory.create(collapsedStatusBarFragment) [com.android.systemui.tv.TvGlobalRootComponent → com.android.systemui.tv.TvSysUIComponent → com.android.systemui.statusbar.phone.dagger.StatusBarComponent → com.android.systemui.statusbar.phone.fragment.dagger.StatusBarFragmentComponent]
+  This condition was never validated before, and will soon be an error. See https://dagger.dev/conflicting-inject.
+      com.android.systemui.statusbar.phone.fragment.CollapsedStatusBarFragment is injected at
+          com.android.systemui.statusbar.phone.fragment.dagger.StatusBarFragmentModule.providePhoneStatusBarView(collapsedStatusBarFragment)
+      @com.android.systemui.dagger.qualifiers.RootView com.android.systemui.statusbar.phone.PhoneStatusBarView is requested at
+          com.android.systemui.statusbar.phone.fragment.dagger.StatusBarFragmentComponent.getPhoneStatusBarView() [com.android.systemui.tv.TvGlobalRootComponent → com.android.systemui.tv.TvSysUIComponent → com.android.systemui.statusbar.phone.dagger.StatusBarComponent → com.android.systemui.statusbar.phone.fragment.dagger.StatusBarFragmentComponent]
+  The following other entry points also depend on it:
+      com.android.systemui.statusbar.phone.fragment.dagger.StatusBarFragmentComponent.getBatteryMeterViewController() [com.android.systemui.tv.TvGlobalRootComponent → com.android.systemui.tv.TvSysUIComponent → com.android.systemui.statusbar.phone.dagger.StatusBarComponent → com.android.systemui.statusbar.phone.fragment.dagger.StatusBarFragmentComponent]
+      com.android.systemui.statusbar.phone.fragment.dagger.StatusBarFragmentComponent.getPhoneStatusBarViewController() [com.android.systemui.tv.TvGlobalRootComponent → com.android.systemui.tv.TvSysUIComponent → com.android.systemui.statusbar.phone.dagger.StatusBarComponent → com.android.systemui.statusbar.phone.fragment.dagger.StatusBarFragmentComponent]
+      com.android.systemui.statusbar.phone.fragment.dagger.StatusBarFragmentComponent.getHeadsUpAppearanceController() [com.android.systemui.tv.TvGlobalRootComponent → com.android.systemui.tv.TvSysUIComponent → com.android.systemui.statusbar.phone.dagger.StatusBarComponent → com.android.systemui.statusbar.phone.fragment.dagger.StatusBarFragmentComponent]
+[ 99% 123694/123798] //packages/apps/Settings:Settings javac [common]
+[ 99% 123695/123798] //external/setupdesign:setupdesign javac [common]
+[ 99% 123696/123798] //external/setupdesign:setupdesign for javac [common]
+[ 99% 123697/123798] //packages/apps/ImsServiceEntitlement:ImsServiceEntitlementLib for javac [common]
+[ 99% 123698/123798] //packages/apps/ImsServiceEntitlement:ImsServiceEntitlement for javac [common]
+[ 99% 123699/123798] Copy: out/target/common/obj/APPS/ImsServiceEntitlement_intermediates/classes.jar
+[ 99% 123700/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/ImsServiceEntitlement_intermediates/classes.jar
+[ 99% 123701/123798] //packages/apps/Settings:Settings-core javac [common]
+warning: Supported source version 'RELEASE_8' from annotation processor 'com.android.settingslib.search.IndexableProcessor' less than -source '9'
+1 warning
+[ 99% 123702/123798] //packages/apps/SetupWizard:LineageSetupWizard for javac [common]
+[ 99% 123703/123798] Copy: out/target/common/obj/APPS/LineageSetupWizard_intermediates/classes.jar
+[ 99% 123704/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/LineageSetupWizard_intermediates/classes.jar
+[ 99% 123705/123798] //packages/apps/ImsServiceEntitlement:ImsServiceEntitlement r8 [common]
+Warning: Missing class com.google.errorprone.annotations.CanIgnoreReturnValue (referenced from: java.lang.Object com.google.common.base.AbstractIterator.endOfData() and 120 other contexts)
+Missing class com.google.errorprone.annotations.CompatibleWith (referenced from: boolean com.google.common.collect.Multimap.containsEntry(java.lang.Object, java.lang.Object) and 1 other context)
+Missing class com.google.errorprone.annotations.DoNotMock (referenced from: com.google.common.collect.ImmutableCollection$Builder and 8 other contexts)
+Missing class com.google.errorprone.annotations.ForOverride (referenced from: boolean com.google.common.base.Equivalence.doEquivalent(java.lang.Object, java.lang.Object) and 2 other contexts)
+Missing class com.google.errorprone.annotations.concurrent.GuardedBy (referenced from: void com.google.common.collect.MapMakerInternalMap$Segment.drainKeyReferenceQueue(java.lang.ref.ReferenceQueue) and 5 other contexts)
+Missing class com.google.errorprone.annotations.concurrent.LazyInit (referenced from: com.google.common.collect.ImmutableSet com.google.common.collect.ImmutableMap.entrySet and 5 other contexts)
+Missing class com.google.firebase.annotations.DeferredApi (referenced from: void com.google.firebase.inject.Deferred$DeferredHandler.handle(com.google.firebase.inject.Provider))
+[ 99% 123706/123798] Copy: out/target/common/obj/APPS/ImsServiceEntitlement_intermediates/proguard_dictionary
+[ 99% 123707/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/ImsServiceEntitlement_intermediates/proguard_dictionary
+[ 99% 123708/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_usage_intermediates/APPS/ImsServiceEntitlement_intermediates/proguard_usage.zip
+[ 99% 123709/123798] //packages/apps/ImsServiceEntitlement:ImsServiceEntitlement align [common]
+[ 99% 123710/123798] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/packages/apps/ImsServiceEntitlement/ImsServiceEntitlement/android_common/ImsServiceEntitlement-unsigned.apk out/soong/.intermediates/packages/apps/ImsServiceEntitlement/ImsServiceEntitlement/android_common/aligned/ImsServiceEntitlement.jar out/soong/.intermediates/packages/apps/ImsServiceEntitlement/ImsServiceEntitlement/android_common/package-res.apk
+[ 99% 123711/123798] //packages/apps/ImsServiceEntitlement:ImsServiceEntitlement signapk [common]
