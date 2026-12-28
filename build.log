@@ -1,569 +1,4 @@
-ption_reporter.cc
-[ 82% 101976/123798] //external/libchrome:libchrome clang++ base/android/jni_android.cc
-[ 82% 101977/123798] //external/libchrome:libchrome clang++ base/android/jni_string.cc
-[ 82% 101978/123798] //external/libchrome:libchrome clang++ base/android/path_utils.cc
-[ 82% 101979/123798] //external/libchrome:libchrome clang++ base/android/scoped_java_ref.cc
-[ 82% 101980/123798] //external/libchrome:libchrome clang++ base/android/jni_array.cc
-[ 82% 101981/123798] //external/libchrome:libchrome clang++ base/android/scoped_hardware_buffer_handle.cc
-[ 82% 101982/123798] //external/libchrome:libchrome clang++ base/android/sys_utils.cc
-[ 82% 101983/123798] //external/libchrome:libchrome clang++ base/base_paths_android.cc
-[ 82% 101984/123798] //external/libchrome:libchrome clang++ base/debug/stack_trace_android.cc
-[ 82% 101985/123798] //external/libchrome:libchrome clang++ base/memory/platform_shared_memory_region_android.cc
-[ 82% 101986/123798] //external/libchrome:libchrome clang++ base/memory/shared_memory_android.cc
-[ 82% 101987/123798] //external/libchrome:libchrome clang++ base/os_compat_android.cc
-[ 82% 101988/123798] //external/libchrome:libchrome clang++ base/memory/shared_memory_handle_android.cc
-[ 82% 101989/123798] //external/libchrome:libchrome clang++ base/time/time_android.cc
-[ 82% 101990/123798] //external/libchrome:libchrome clang++ base/sys_info_android.cc
-[ 82% 101991/123798] //external/libchrome:libchrome clang++ base/at_exit.cc [arm]
-[ 82% 101992/123798] //external/libchrome:libchrome clang++ base/barrier_closure.cc [arm]
-[ 82% 101993/123798] //external/libchrome:libchrome clang++ base/base64.cc [arm]
-[ 82% 101994/123798] //external/libchrome:libchrome clang++ base/base_switches.cc [arm]
-[ 82% 101995/123798] //external/libchrome:libchrome clang++ base/base64url.cc [arm]
-[ 82% 101996/123798] //external/libchrome:libchrome clang++ base/base_paths.cc [arm]
-[ 82% 101997/123798] //external/libchrome:libchrome clang++ base/base_paths_posix.cc [arm]
-[ 82% 101998/123798] //external/libchrome:libchrome clang++ base/big_endian.cc [arm]
-[ 82% 101999/123798] //external/libchrome:libchrome clang++ base/build_time.cc [arm]
-[ 82% 102000/123798] //external/libchrome:libchrome clang++ base/callback_helpers.cc [arm]
-[ 82% 102001/123798] //external/libchrome:libchrome clang++ base/callback_internal.cc [arm]
-[ 82% 102002/123798] //external/libchrome:libchrome clang++ base/cpu.cc [arm]
-[ 82% 102003/123798] //external/libchrome:libchrome clang++ base/debug/alias.cc [arm]
-[ 82% 102004/123798] //external/libchrome:libchrome clang++ base/debug/crash_logging.cc [arm]
-[ 82% 102005/123798] //external/libchrome:libchrome clang++ base/command_line.cc [arm]
-[ 82% 102006/123798] //external/libchrome:libchrome clang++ base/debug/debugger.cc [arm]
-[ 82% 102007/123798] //external/libchrome:libchrome clang++ base/debug/debugger_posix.cc [arm]
-[ 82% 102008/123798] //external/libchrome:libchrome clang++ base/debug/dump_without_crashing.cc [arm]
-[ 82% 102009/123798] //external/libchrome:libchrome clang++ base/debug/profiler.cc [arm]
-[ 82% 102010/123798] //external/libchrome:libchrome clang++ base/debug/proc_maps_linux.cc [arm]
-[ 82% 102011/123798] //external/libchrome:libchrome clang++ base/debug/stack_trace.cc [arm]
-[ 82% 102012/123798] //external/libchrome:libchrome clang++ base/debug/activity_tracker.cc [arm]
-[ 82% 102013/123798] //external/libchrome:libchrome clang++ base/debug/task_annotator.cc [arm]
-[ 82% 102014/123798] //external/libchrome:libchrome clang++ base/environment.cc [arm]
-[ 82% 102015/123798] //external/libchrome:libchrome clang++ base/files/file.cc [arm]
-[ 82% 102016/123798] //external/libchrome:libchrome clang++ base/files/file_enumerator.cc [arm]
-[ 82% 102017/123798] //external/libchrome:libchrome clang++ base/feature_list.cc [arm]
-[ 82% 102018/123798] //external/libchrome:libchrome clang++ base/files/file_descriptor_watcher_posix.cc [arm]
-[ 82% 102019/123798] //external/libchrome:libchrome clang++ base/files/file_path_constants.cc [arm]
-[ 82% 102020/123798] //external/libchrome:libchrome clang++ base/files/file_enumerator_posix.cc [arm]
-[ 82% 102021/123798] //external/libchrome:libchrome clang++ base/files/file_path_watcher.cc [arm]
-[ 82% 102022/123798] //external/libchrome:libchrome clang++ base/files/file_tracing.cc [arm]
-[ 82% 102023/123798] //external/libchrome:libchrome clang++ base/files/file_path.cc [arm]
-[ 82% 102024/123798] //external/libchrome:libchrome clang++ base/files/file_posix.cc [arm]
-[ 82% 102025/123798] //external/libchrome:libchrome clang++ base/files/file_util.cc [arm]
-[ 82% 102026/123798] //external/libchrome:libchrome clang++ base/files/memory_mapped_file.cc [arm]
-[ 82% 102027/123798] //external/libchrome:libchrome clang++ base/files/important_file_writer.cc [arm]
-[ 82% 102028/123798] //external/libchrome:libchrome clang++ base/files/memory_mapped_file_posix.cc [arm]
-[ 82% 102029/123798] //external/libchrome:libchrome clang++ base/files/file_util_posix.cc [arm]
-[ 82% 102030/123798] //external/libchrome:libchrome clang++ base/files/scoped_file.cc [arm]
-[ 82% 102031/123798] //external/libchrome:libchrome clang++ base/guid.cc [arm]
-[ 82% 102032/123798] //external/libchrome:libchrome clang++ base/files/scoped_temp_dir.cc [arm]
-[ 82% 102033/123798] //external/libchrome:libchrome clang++ base/hash.cc [arm]
-[ 82% 102034/123798] //external/libchrome:libchrome clang++ base/json/json_file_value_serializer.cc [arm]
-[ 82% 102035/123798] //external/libchrome:libchrome clang++ base/json/json_reader.cc [arm]
-[ 82% 102036/123798] //external/libchrome:libchrome clang++ base/json/json_string_value_serializer.cc [arm]
-[ 82% 102037/123798] //external/libchrome:libchrome clang++ base/json/json_value_converter.cc [arm]
-[ 82% 102038/123798] //external/libchrome:libchrome clang++ base/json/string_escape.cc [arm]
-[ 82% 102039/123798] //external/libchrome:libchrome clang++ base/json/json_writer.cc [arm]
-[ 82% 102040/123798] //external/libchrome:libchrome clang++ base/lazy_instance_helpers.cc [arm]
-[ 82% 102041/123798] //external/libchrome:libchrome clang++ base/json/json_parser.cc [arm]
-[ 82% 102042/123798] //external/libchrome:libchrome clang++ base/location.cc [arm]
-[ 82% 102043/123798] //external/libchrome:libchrome clang++ base/md5.cc [arm]
-[ 82% 102044/123798] //external/libchrome:libchrome clang++ base/memory/aligned_memory.cc [arm]
-[ 82% 102045/123798] //external/libchrome:libchrome clang++ base/memory/platform_shared_memory_region.cc [arm]
-[ 82% 102046/123798] //external/libchrome:libchrome clang++ base/logging.cc [arm]
-[ 82% 102047/123798] //external/libchrome:libchrome clang++ base/memory/ref_counted.cc [arm]
-[ 82% 102048/123798] //external/libchrome:libchrome clang++ base/memory/read_only_shared_memory_region.cc [arm]
-[ 82% 102049/123798] //external/libchrome:libchrome clang++ base/memory/shared_memory_handle.cc [arm]
-[ 82% 102050/123798] //external/libchrome:libchrome clang++ base/memory/ref_counted_memory.cc [arm]
-[ 82% 102051/123798] //external/libchrome:libchrome clang++ base/memory/shared_memory_helper.cc [arm]
-[ 82% 102052/123798] //external/libchrome:libchrome clang++ base/memory/shared_memory_mapping.cc [arm]
-[ 82% 102053/123798] //external/libchrome:libchrome clang++ base/memory/weak_ptr.cc [arm]
-[ 82% 102054/123798] //external/libchrome:libchrome clang++ base/memory/unsafe_shared_memory_region.cc [arm]
-[ 82% 102055/123798] //external/libchrome:libchrome clang++ base/memory/writable_shared_memory_region.cc [arm]
-[ 82% 102056/123798] //external/libchrome:libchrome clang++ base/message_loop/incoming_task_queue.cc [arm]
-[ 82% 102057/123798] //external/libchrome:libchrome clang++ base/message_loop/message_loop_current.cc [arm]
-[ 82% 102058/123798] //external/libchrome:libchrome clang++ base/message_loop/message_loop_task_runner.cc [arm]
-[ 82% 102059/123798] //external/libchrome:libchrome clang++ base/message_loop/message_loop.cc [arm]
-[ 82% 102060/123798] //external/libchrome:libchrome clang++ base/message_loop/message_pump.cc [arm]
-[ 82% 102061/123798] //external/libchrome:libchrome clang++ base/message_loop/message_pump_default.cc [arm]
-[ 82% 102062/123798] //external/libchrome:libchrome clang++ base/message_loop/message_pump_libevent.cc [arm]
-[ 82% 102063/123798] //external/libchrome:libchrome clang++ base/message_loop/watchable_io_message_pump_posix.cc [arm]
-[ 82% 102064/123798] //external/libchrome:libchrome clang++ base/metrics/bucket_ranges.cc [arm]
-[ 82% 102065/123798] //external/libchrome:libchrome clang++ base/metrics/dummy_histogram.cc [arm]
-[ 82% 102066/123798] //external/libchrome:libchrome clang++ base/metrics/field_trial_param_associator.cc [arm]
-[ 82% 102067/123798] //external/libchrome:libchrome clang++ base/metrics/histogram_base.cc [arm]
-[ 82% 102068/123798] //external/libchrome:libchrome clang++ base/metrics/histogram_functions.cc [arm]
-[ 82% 102069/123798] //external/libchrome:libchrome clang++ base/metrics/histogram.cc [arm]
-[ 82% 102070/123798] //external/libchrome:libchrome clang++ base/metrics/histogram_samples.cc [arm]
-[ 82% 102071/123798] //external/libchrome:libchrome clang++ base/metrics/metrics_hashes.cc [arm]
-[ 82% 102072/123798] //external/libchrome:libchrome clang++ base/metrics/field_trial.cc [arm]
-[ 82% 102073/123798] //external/libchrome:libchrome clang++ base/metrics/histogram_snapshot_manager.cc [arm]
-[ 82% 102074/123798] //external/libchrome:libchrome clang++ base/metrics/persistent_memory_allocator.cc [arm]
-[ 82% 102075/123798] //external/libchrome:libchrome clang++ base/metrics/persistent_sample_map.cc [arm]
-[ 82% 102076/123798] //external/libchrome:libchrome clang++ base/metrics/sample_map.cc [arm]
-[ 82% 102077/123798] //external/libchrome:libchrome clang++ base/metrics/persistent_histogram_allocator.cc [arm]
-[ 82% 102078/123798] //external/libchrome:libchrome clang++ base/native_library.cc [arm]
-[ 82% 102079/123798] //external/libchrome:libchrome clang++ base/metrics/sample_vector.cc [arm]
-[ 82% 102080/123798] //external/libchrome:libchrome clang++ base/metrics/sparse_histogram.cc [arm]
-[ 82% 102081/123798] //external/libchrome:libchrome clang++ base/native_library_posix.cc [arm]
-[ 82% 102082/123798] //external/libchrome:libchrome clang++ base/observer_list_threadsafe.cc [arm]
-[ 82% 102083/123798] //external/libchrome:libchrome clang++ base/pending_task.cc [arm]
-[ 82% 102084/123798] //external/libchrome:libchrome clang++ base/path_service.cc [arm]
-[ 82% 102085/123798] //external/libchrome:libchrome clang++ base/metrics/statistics_recorder.cc [arm]
-[ 82% 102086/123798] //external/libchrome:libchrome clang++ base/posix/file_descriptor_shuffle.cc [arm]
-[ 82% 102087/123798] //external/libchrome:libchrome clang++ base/posix/safe_strerror.cc [arm]
-[ 82% 102088/123798] //external/libchrome:libchrome clang++ base/pickle.cc [arm]
-[ 82% 102089/123798] //external/libchrome:libchrome clang++ base/posix/global_descriptors.cc [arm]
-[ 82% 102090/123798] //external/libchrome:libchrome clang++ base/process/kill.cc [arm]
-[ 82% 102091/123798] //external/libchrome:libchrome clang++ base/process/kill_posix.cc [arm]
-[ 82% 102092/123798] //external/libchrome:libchrome clang++ base/process/launch.cc [arm]
-[ 82% 102093/123798] //external/libchrome:libchrome clang++ base/process/memory.cc [arm]
-[ 82% 102094/123798] //external/libchrome:libchrome clang++ base/process/process_handle.cc [arm]
-[ 82% 102095/123798] //external/libchrome:libchrome clang++ base/process/launch_posix.cc [arm]
-[ 82% 102096/123798] //external/libchrome:libchrome clang++ base/process/process_handle_posix.cc [arm]
-[ 82% 102097/123798] //external/libchrome:libchrome clang++ base/process/process_iterator.cc [arm]
-[ 82% 102098/123798] //external/libchrome:libchrome clang++ base/process/process_metrics.cc [arm]
-[ 82% 102099/123798] //external/libchrome:libchrome clang++ base/process/process_metrics_posix.cc [arm]
-[ 82% 102100/123798] //external/libchrome:libchrome clang++ base/rand_util.cc [arm]
-[ 82% 102101/123798] //external/libchrome:libchrome clang++ base/process/process_posix.cc [arm]
-[ 82% 102102/123798] //external/libchrome:libchrome clang++ base/rand_util_posix.cc [arm]
-[ 82% 102103/123798] //external/libchrome:libchrome clang++ base/scoped_native_library.cc [arm]
-[ 82% 102104/123798] //external/libchrome:libchrome clang++ base/sequence_checker_impl.cc [arm]
-[ 82% 102105/123798] //external/libchrome:libchrome clang++ base/sequence_token.cc [arm]
-[ 82% 102106/123798] //external/libchrome:libchrome clang++ base/sequenced_task_runner.cc [arm]
-[ 82% 102107/123798] //external/libchrome:libchrome clang++ base/run_loop.cc [arm]
-[ 82% 102108/123798] //external/libchrome:libchrome clang++ base/sha1.cc [arm]
-[ 82% 102109/123798] //external/libchrome:libchrome clang++ base/strings/safe_sprintf.cc [arm]
-[ 82% 102110/123798] //external/libchrome:libchrome clang++ base/strings/pattern.cc [arm]
-[ 82% 102111/123798] //external/libchrome:libchrome clang++ base/strings/nullable_string16.cc [arm]
-[ 82% 102112/123798] //external/libchrome:libchrome clang++ base/strings/string16.cc [arm]
-[ 82% 102113/123798] //external/libchrome:libchrome clang++ base/strings/string_number_conversions.cc [arm]
-[ 82% 102114/123798] //external/libchrome:libchrome clang++ base/strings/string_piece.cc [arm]
-[ 82% 102115/123798] //external/libchrome:libchrome clang++ base/strings/string_split.cc [arm]
-[ 82% 102116/123798] //external/libchrome:libchrome clang++ base/strings/string_util_constants.cc [arm]
-[ 82% 102117/123798] //external/libchrome:libchrome clang++ base/strings/utf_string_conversion_utils.cc [arm]
-[ 82% 102118/123798] //external/libchrome:libchrome clang++ base/strings/stringprintf.cc [arm]
-[ 82% 102119/123798] //external/libchrome:libchrome clang++ base/strings/string_util.cc [arm]
-[ 82% 102120/123798] //external/libchrome:libchrome clang++ base/synchronization/atomic_flag.cc [arm]
-[ 82% 102121/123798] //external/libchrome:libchrome clang++ base/strings/utf_string_conversions.cc [arm]
-[ 82% 102122/123798] //external/libchrome:libchrome clang++ base/sync_socket_posix.cc [arm]
-[ 82% 102123/123798] //external/libchrome:libchrome clang++ base/synchronization/lock.cc [arm]
-[ 82% 102124/123798] //external/libchrome:libchrome clang++ base/synchronization/condition_variable_posix.cc [arm]
-[ 82% 102125/123798] //external/libchrome:libchrome clang++ base/synchronization/lock_impl_posix.cc [arm]
-[ 82% 102126/123798] //external/libchrome:libchrome clang++ base/sys_info.cc [arm]
-[ 82% 102127/123798] //external/libchrome:libchrome clang++ base/sys_info_posix.cc [arm]
-[ 82% 102128/123798] //external/libchrome:libchrome clang++ base/synchronization/waitable_event_posix.cc [arm]
-[ 82% 102129/123798] //external/libchrome:libchrome clang++ base/task_runner.cc [arm]
-[ 82% 102130/123798] //external/libchrome:libchrome clang++ base/task_scheduler/scoped_set_task_priority_for_current_thread.cc [arm]
-[ 82% 102131/123798] //external/libchrome:libchrome clang++ base/task/cancelable_task_tracker.cc [arm]
-[ 82% 102132/123798] //external/libchrome:libchrome clang++ base/task_scheduler/scheduler_lock_impl.cc [arm]
-[ 82% 102133/123798] //external/libchrome:libchrome clang++ base/task_scheduler/sequence_sort_key.cc [arm]
-[ 82% 102134/123798] //external/libchrome:libchrome clang base/third_party/dynamic_annotations/dynamic_annotations.c [arm]
-[ 82% 102135/123798] //external/libchrome:libchrome clang++ base/third_party/icu/icu_utf.cc [arm]
-[ 82% 102136/123798] //external/libchrome:libchrome clang++ base/task_scheduler/sequence.cc [arm]
-[ 82% 102137/123798] //external/libchrome:libchrome clang++ base/task_scheduler/task.cc [arm]
-[ 82% 102138/123798] //external/libchrome:libchrome clang++ base/task_scheduler/task_traits.cc [arm]
-[ 82% 102139/123798] //external/libchrome:libchrome clang++ base/third_party/nspr/prtime.cc [arm]
-[ 82% 102140/123798] //external/libchrome:libchrome clang++ base/threading/post_task_and_reply_impl.cc [arm]
-[ 82% 102141/123798] //external/libchrome:libchrome clang++ base/threading/scoped_blocking_call.cc [arm]
-[ 82% 102142/123798] //external/libchrome:libchrome clang++ base/threading/platform_thread_posix.cc [arm]
-[ 82% 102143/123798] //external/libchrome:libchrome clang++ base/threading/sequence_local_storage_slot.cc [arm]
-[ 82% 102144/123798] //external/libchrome:libchrome clang++ base/threading/sequence_local_storage_map.cc [arm]
-[ 82% 102145/123798] //external/libchrome:libchrome clang++ base/threading/sequenced_task_runner_handle.cc [arm]
-[ 82% 102146/123798] //external/libchrome:libchrome clang++ base/threading/simple_thread.cc [arm]
-[ 82% 102147/123798] //external/libchrome:libchrome clang++ base/threading/thread_collision_warner.cc [arm]
-[ 82% 102148/123798] //external/libchrome:libchrome clang++ base/threading/thread_checker_impl.cc [arm]
-[ 82% 102149/123798] //external/libchrome:libchrome clang++ base/threading/thread.cc [arm]
-[ 82% 102150/123798] //external/libchrome:libchrome clang++ base/threading/thread_local_storage_posix.cc [arm]
-[ 82% 102151/123798] //external/libchrome:libchrome clang++ base/threading/thread_restrictions.cc [arm]
-[ 82% 102152/123798] //external/libchrome:libchrome clang++ base/threading/thread_local_storage.cc [arm]
-[ 82% 102153/123798] //external/libchrome:libchrome clang++ base/threading/thread_id_name_manager.cc [arm]
-[ 82% 102154/123798] //external/libchrome:libchrome clang++ base/time/clock.cc [arm]
-[ 82% 102155/123798] //external/libchrome:libchrome clang++ base/time/default_clock.cc [arm]
-[ 82% 102156/123798] //external/libchrome:libchrome clang++ base/time/default_tick_clock.cc [arm]
-[ 82% 102157/123798] //external/libchrome:libchrome clang++ base/threading/thread_task_runner_handle.cc [arm]
-[ 82% 102158/123798] //external/libchrome:libchrome clang++ base/time/tick_clock.cc [arm]
-[ 82% 102159/123798] //external/libchrome:libchrome clang++ base/time/time_conversion_posix.cc [arm]
-[ 82% 102160/123798] //external/libchrome:libchrome clang++ base/time/time.cc [arm]
-[ 82% 102161/123798] //external/libchrome:libchrome clang++ base/time/time_exploded_posix.cc [arm]
-[ 82% 102162/123798] //external/libchrome:libchrome clang++ base/time/time_now_posix.cc [arm]
-[ 82% 102163/123798] //external/libchrome:libchrome clang++ base/time/time_override.cc [arm]
-[ 82% 102164/123798] //external/libchrome:libchrome clang++ base/timer/elapsed_timer.cc [arm]
-[ 82% 102165/123798] //external/libchrome:libchrome clang++ base/timer/timer.cc [arm]
-[ 82% 102166/123798] //external/libchrome:libchrome clang++ base/unguessable_token.cc [arm]
-[ 82% 102167/123798] //external/libchrome:libchrome clang++ base/value_iterators.cc [arm]
-[ 82% 102168/123798] //external/libchrome:libchrome clang++ base/version.cc [arm]
-[ 82% 102169/123798] //external/libchrome:libchrome clang++ base/vlog.cc [arm]
-[ 82% 102170/123798] //external/libchrome:libchrome clang++ device/bluetooth/bluetooth_advertisement.cc [arm]
-[ 82% 102171/123798] //external/libchrome:libchrome clang++ ui/gfx/geometry/insets.cc [arm]
-[ 82% 102172/123798] //external/libchrome:libchrome clang++ device/bluetooth/bluetooth_uuid.cc [arm]
-[ 82% 102173/123798] //external/libchrome:libchrome clang++ ui/gfx/geometry/insets_f.cc [arm]
-[ 82% 102174/123798] //external/libchrome:libchrome clang++ device/bluetooth/bluez/bluetooth_service_attribute_value_bluez.cc [arm]
-[ 82% 102175/123798] //external/libchrome:libchrome clang++ ui/gfx/geometry/point.cc [arm]
-[ 82% 102176/123798] //external/libchrome:libchrome clang++ ui/gfx/geometry/point_conversions.cc [arm]
-[ 82% 102177/123798] //external/libchrome:libchrome clang++ ui/gfx/geometry/point_f.cc [arm]
-[ 82% 102178/123798] //external/libchrome:libchrome clang++ ui/gfx/geometry/rect.cc [arm]
-[ 82% 102179/123798] //external/libchrome:libchrome clang++ ui/gfx/geometry/size.cc [arm]
-[ 82% 102180/123798] //external/libchrome:libchrome clang++ ui/gfx/geometry/rect_f.cc [arm]
-[ 82% 102181/123798] //external/libchrome:libchrome clang++ ui/gfx/geometry/size_conversions.cc [arm]
-[ 82% 102182/123798] //external/libchrome:libchrome clang++ ui/gfx/geometry/size_f.cc [arm]
-[ 82% 102183/123798] //external/libchrome:libchrome clang++ ui/gfx/geometry/vector2d_f.cc [arm]
-[ 82% 102184/123798] //external/libchrome:libchrome clang++ ui/gfx/geometry/vector2d.cc [arm]
-[ 82% 102185/123798] //external/libchrome:libchrome clang++ base/values.cc [arm]
-[ 82% 102186/123798] //external/libchrome:libchrome clang++ ui/gfx/range/range.cc [arm]
-[ 82% 102187/123798] //external/libchrome:libchrome clang++ ui/gfx/range/range_f.cc [arm]
-[ 82% 102188/123798] //external/libchrome:libchrome clang++ base/files/file_util_linux.cc [arm]
-[ 82% 102189/123798] //external/libchrome:libchrome clang++ base/memory/shared_memory_posix.cc [arm]
-[ 82% 102190/123798] //external/libchrome:libchrome clang++ base/posix/unix_domain_socket.cc [arm]
-[ 82% 102191/123798] //external/libchrome:libchrome clang++ base/process/memory_linux.cc [arm]
-[ 82% 102192/123798] //external/libchrome:libchrome clang++ base/process/internal_linux.cc [arm]
-[ 82% 102193/123798] //external/libchrome:libchrome clang++ base/process/process_handle_linux.cc [arm]
-[ 82% 102194/123798] //external/libchrome:libchrome clang++ base/files/file_path_watcher_linux.cc [arm]
-[ 82% 102195/123798] //external/libchrome:libchrome clang++ base/process/process_info_linux.cc [arm]
-[ 82% 102196/123798] //external/libchrome:libchrome clang++ base/process/process_iterator_linux.cc [arm]
-[ 82% 102197/123798] //external/libchrome:libchrome clang++ base/strings/sys_string_conversions_posix.cc [arm]
-[ 82% 102198/123798] //external/libchrome:libchrome clang++ base/process/process_metrics_linux.cc [arm]
-[ 82% 102199/123798] //external/libchrome:libchrome clang++ base/sys_info_linux.cc [arm]
-[ 82% 102200/123798] //external/libchrome:libchrome clang++ base/threading/platform_thread_internal_posix.cc [arm]
-[ 82% 102201/123798] //external/libchrome:libchrome clang++ base/threading/platform_thread_linux.cc [arm]
-[ 82% 102202/123798] //external/libchrome:libchrome clang++ base/android/android_hardware_buffer_compat.cc [arm]
-[ 82% 102203/123798] //external/libchrome:libchrome clang++ base/android/content_uri_utils.cc [arm]
-[ 82% 102204/123798] //external/libchrome:libchrome clang++ base/android/build_info.cc [arm]
-[ 82% 102205/123798] //external/libchrome:libchrome clang++ base/android/java_exception_reporter.cc [arm]
-[ 82% 102206/123798] //external/libchrome:libchrome clang++ base/android/jni_string.cc [arm]
-[ 82% 102207/123798] //external/libchrome:libchrome clang++ base/android/jni_android.cc [arm]
-[ 82% 102208/123798] //external/libchrome:libchrome clang++ base/android/path_utils.cc [arm]
-[ 82% 102209/123798] //external/libchrome:libchrome clang++ base/android/scoped_java_ref.cc [arm]
-[ 82% 102210/123798] //external/libchrome:libchrome clang++ base/android/scoped_hardware_buffer_handle.cc [arm]
-[ 82% 102211/123798] //external/libchrome:libchrome clang++ base/android/jni_array.cc [arm]
-[ 82% 102212/123798] //external/libchrome:libchrome clang++ base/android/sys_utils.cc [arm]
-[ 82% 102213/123798] //external/libchrome:libchrome clang++ base/debug/stack_trace_android.cc [arm]
-[ 82% 102214/123798] //external/libchrome:libchrome clang++ base/base_paths_android.cc [arm]
-[ 82% 102215/123798] //external/libchrome:libchrome clang++ base/memory/platform_shared_memory_region_android.cc [arm]
-[ 82% 102216/123798] //external/libchrome:libchrome clang++ base/memory/shared_memory_android.cc [arm]
-[ 82% 102217/123798] //external/libchrome:libchrome clang++ base/memory/shared_memory_handle_android.cc [arm]
-[ 82% 102218/123798] //external/libchrome:libchrome clang++ base/os_compat_android.cc [arm]
-[ 82% 102219/123798] //external/oj-libjdwp:libdt_socket clang src/solaris/transport/socket/socket_md.c [apex31]
-[ 82% 102220/123798] //external/oj-libjdwp:libdt_socket clang src/share/transport/socket/socketTransport.c [apex31]
-[ 82% 102221/123798] //external/oj-libjdwp:libdt_socket clang src/solaris/transport/socket/socket_md.c [arm apex31]
-[ 82% 102222/123798] //external/oj-libjdwp:libdt_socket clang src/share/transport/socket/socketTransport.c [arm apex31]
-[ 82% 102223/123798] //external/libchrome:libchrome clang++ base/time/time_android.cc [arm]
-[ 82% 102224/123798] //external/iptables/extensions:libext_srcs merge shards
-[ 82% 102225/123798] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_AUDIT.c
-[ 82% 102226/123798] //system/bt/embdrv/g722:libg722codec clang++ g722_decode.cc
-[ 82% 102227/123798] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_CHECKSUM.c
-[ 82% 102228/123798] //system/bt/embdrv/g722:libg722codec clang++ g722_encode.cc
-[ 82% 102229/123798] //external/libchrome:libchrome clang++ base/sys_info_android.cc [arm]
-[ 82% 102230/123798] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_CLASSIFY.c
-[ 82% 102231/123798] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_CONNSECMARK.c
-[ 82% 102232/123798] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_DSCP.c
-[ 82% 102233/123798] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_CONNMARK.c
-[ 82% 102234/123798] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_HMARK.c
-[ 82% 102235/123798] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_IDLETIMER.c
-[ 82% 102236/123798] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_CT.c
-[ 82% 102237/123798] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_LED.c
-[ 82% 102238/123798] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_NFLOG.c
-[ 82% 102239/123798] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_MARK.c
-[ 82% 102240/123798] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_RATEEST.c
-[ 82% 102241/123798] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_NFQUEUE.c
-[ 82% 102242/123798] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_SECMARK.c
-[ 82% 102243/123798] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_TCPMSS.c
-[ 82% 102244/123798] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_SYNPROXY.c
-[ 82% 102245/123798] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_TEE.c
-[ 82% 102246/123798] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_TPROXY.c
-[ 82% 102247/123798] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_TOS.c
-[ 82% 102248/123798] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_TRACE.c
-[ 82% 102249/123798] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_cluster.c
-[ 82% 102250/123798] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_addrtype.c
-[ 82% 102251/123798] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_SET.c
-[ 82% 102252/123798] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_bpf.c
-[ 82% 102253/123798] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_comment.c
-[ 82% 102254/123798] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_connbytes.c
-[ 82% 102255/123798] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_connmark.c
-[ 82% 102256/123798] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_connlimit.c
-[ 82% 102257/123798] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_cpu.c
-[ 82% 102258/123798] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_devgroup.c
-[ 82% 102259/123798] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_dscp.c
-[ 82% 102260/123798] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_ecn.c
-[ 82% 102261/123798] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_esp.c
-[ 82% 102262/123798] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_helper.c
-[ 82% 102263/123798] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_ipcomp.c
-[ 82% 102264/123798] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_length.c
-[ 82% 102265/123798] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_conntrack.c
-[ 82% 102266/123798] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_iprange.c
-[ 82% 102267/123798] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_mac.c
-[ 82% 102268/123798] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_mark.c
-[ 82% 102269/123798] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_limit.c
-[ 82% 102270/123798] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_nfacct.c
-[ 82% 102271/123798] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_hashlimit.c
-[ 82% 102272/123798] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_osf.c
-[ 82% 102273/123798] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_physdev.c
-[ 82% 102274/123798] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_pkttype.c
-[ 82% 102275/123798] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_multiport.c
-[ 82% 102276/123798] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_owner.c
-[ 82% 102277/123798] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_quota.c
-[ 82% 102278/123798] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_quota2.c
-[ 82% 102279/123798] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_policy.c
-[ 82% 102280/123798] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_recent.c
-[ 82% 102281/123798] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_rpfilter.c
-[ 82% 102282/123798] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_rateest.c
-[ 82% 102283/123798] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_standard.c
-[ 82% 102284/123798] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_socket.c
-[ 82% 102285/123798] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_statistic.c
-[ 82% 102286/123798] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_sctp.c
-[ 82% 102287/123798] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_set.c
-[ 82% 102288/123798] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_string.c
-[ 82% 102289/123798] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_tcpmss.c
-[ 82% 102290/123798] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_tos.c
-[ 82% 102291/123798] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_tcp.c
-[ 82% 102292/123798] //system/bt/embdrv/g722:libg722codec static link libg722codec.a
-[ 82% 102293/123798] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_u32.c
-[ 82% 102294/123798] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_udp.c
-[ 82% 102295/123798] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_time.c
-[ 82% 102296/123798] //external/iptables/extensions:libext static link libext.a
-[ 82% 102297/123798] //system/bt/embdrv/g722:libg722codec clang++ g722_decode.cc [arm]
-[ 82% 102298/123798] //system/bt/embdrv/g722:libg722codec clang++ g722_encode.cc [arm]
-[ 82% 102299/123798] //system/bt/embdrv/g722:libg722codec static link libg722codec.a [arm]
-[ 82% 102300/123798] //external/oj-libjdwp:libjdwp clang src/share/back/ClassLoaderReferenceImpl.c [apex31]
-[ 82% 102301/123798] //external/oj-libjdwp:libjdwp clang src/share/back/ArrayTypeImpl.c [apex31]
-[ 82% 102302/123798] //external/oj-libjdwp:libjdwp clang src/share/back/ClassObjectReferenceImpl.c [apex31]
-[ 82% 102303/123798] //external/oj-libjdwp:libjdwp clang src/share/back/ClassTypeImpl.c [apex31]
-[ 82% 102304/123798] //external/oj-libjdwp:libjdwp clang src/share/back/ArrayReferenceImpl.c [apex31]
-[ 82% 102305/123798] //external/oj-libjdwp:libjdwp clang src/share/back/DDMImpl.c [apex31]
-[ 82% 102306/123798] //external/oj-libjdwp:libjdwp clang src/share/back/FieldImpl.c [apex31]
-[ 82% 102307/123798] //external/oj-libjdwp:libjdwp clang src/share/back/EventRequestImpl.c [apex31]
-[ 82% 102308/123798] //external/oj-libjdwp:libjdwp clang src/share/back/FrameID.c [apex31]
-[ 82% 102309/123798] //external/oj-libjdwp:libjdwp clang src/share/back/InterfaceTypeImpl.c [apex31]
-[ 82% 102310/123798] //external/oj-libjdwp:libjdwp clang src/share/back/MethodImpl.c [apex31]
-[ 82% 102311/123798] //external/oj-libjdwp:libjdwp clang src/share/back/ObjectReferenceImpl.c [apex31]
-[ 82% 102312/123798] //external/oj-libjdwp:libjdwp clang src/share/back/ReferenceTypeImpl.c [apex31]
-[ 82% 102313/123798] //external/oj-libjdwp:libjdwp clang src/share/back/StringReferenceImpl.c [apex31]
-[ 82% 102314/123798] //external/oj-libjdwp:libjdwp clang src/share/back/StackFrameImpl.c [apex31]
-[ 82% 102315/123798] //external/oj-libjdwp:libjdwp clang src/share/back/ThreadGroupReferenceImpl.c [apex31]
-[ 82% 102316/123798] //external/oj-libjdwp:libjdwp clang src/share/back/ThreadReferenceImpl.c [apex31]
-[ 82% 102317/123798] //external/oj-libjdwp:libjdwp clang src/share/back/bag.c [apex31]
-[ 82% 102318/123798] //external/oj-libjdwp:libjdwp clang src/share/back/VirtualMachineImpl.c [apex31]
-[ 82% 102319/123798] //external/oj-libjdwp:libjdwp clang src/share/back/SDE.c [apex31]
-[ 82% 102320/123798] //external/oj-libjdwp:libjdwp clang src/share/back/classTrack.c [apex31]
-[ 82% 102321/123798] //external/oj-libjdwp:libjdwp clang src/share/back/debugDispatch.c [apex31]
-[ 82% 102322/123798] //external/oj-libjdwp:libjdwp clang src/share/back/commonRef.c [apex31]
-[ 82% 102323/123798] //external/oj-libjdwp:libjdwp clang src/share/back/debugLoop.c [apex31]
-[ 82% 102324/123798] //external/oj-libjdwp:libjdwp clang src/share/back/error_messages.c [apex31]
-[ 82% 102325/123798] //external/oj-libjdwp:libjdwp clang src/share/back/eventHelper.c [apex31]
-[ 82% 102326/123798] //external/oj-libjdwp:libjdwp clang src/share/back/eventFilter.c [apex31]
-[ 82% 102327/123798] //external/oj-libjdwp:libjdwp clang src/share/back/debugInit.c [apex31]
-[ 82% 102328/123798] //external/oj-libjdwp:libjdwp clang src/share/back/log_messages.c [apex31]
-[ 82% 102329/123798] //external/oj-libjdwp:libjdwp clang src/share/back/eventHandler.c [apex31]
-[ 82% 102330/123798] //external/oj-libjdwp:libjdwp clang src/share/back/inStream.c [apex31]
-[ 82% 102331/123798] //external/oj-libjdwp:libjdwp clang src/share/back/standardHandlers.c [apex31]
-[ 82% 102332/123798] //external/oj-libjdwp:libjdwp clang src/share/back/invoker.c [apex31]
-[ 82% 102333/123798] //external/oj-libjdwp:libjdwp clang src/share/back/outStream.c [apex31]
-[ 82% 102334/123798] //external/oj-libjdwp:libjdwp clang src/share/back/stream.c [apex31]
-[ 82% 102335/123798] //external/oj-libjdwp:libjdwp clang src/share/back/stepControl.c [apex31]
-[ 82% 102336/123798] //external/oj-libjdwp:libjdwp clang src/share/back/transport.c [apex31]
-[ 82% 102337/123798] //external/oj-libjdwp:libjdwp clang src/share/back/vmDebug.c [apex31]
-[ 82% 102338/123798] //external/oj-libjdwp:libjdwp clang src/solaris/back/linker_md.c [apex31]
-[ 82% 102339/123798] //external/oj-libjdwp:libjdwp clang src/solaris/back/exec_md.c [apex31]
-[ 82% 102340/123798] //external/oj-libjdwp:libjdwp clang src/share/back/ArrayTypeImpl.c [arm apex31]
-[ 82% 102341/123798] //external/oj-libjdwp:libjdwp clang src/share/back/ClassLoaderReferenceImpl.c [arm apex31]
-[ 82% 102342/123798] //external/oj-libjdwp:libjdwp clang src/share/back/ArrayReferenceImpl.c [arm apex31]
-[ 82% 102343/123798] //external/oj-libjdwp:libjdwp clang src/share/back/threadControl.c [apex31]
-[ 82% 102344/123798] //external/oj-libjdwp:libjdwp clang src/share/back/ClassObjectReferenceImpl.c [arm apex31]
-[ 82% 102345/123798] //external/oj-libjdwp:libjdwp clang src/share/back/ClassTypeImpl.c [arm apex31]
-[ 82% 102346/123798] //external/oj-libjdwp:libjdwp clang src/share/back/DDMImpl.c [arm apex31]
-[ 82% 102347/123798] //external/oj-libjdwp:libjdwp clang src/share/back/FieldImpl.c [arm apex31]
-[ 82% 102348/123798] //external/oj-libjdwp:libjdwp clang src/share/back/EventRequestImpl.c [arm apex31]
-[ 82% 102349/123798] //external/oj-libjdwp:libjdwp clang src/share/back/FrameID.c [arm apex31]
-[ 82% 102350/123798] //external/oj-libjdwp:libjdwp clang src/share/back/InterfaceTypeImpl.c [arm apex31]
-[ 82% 102351/123798] //external/oj-libjdwp:libjdwp clang src/share/back/util.c [apex31]
-[ 82% 102352/123798] //external/oj-libjdwp:libjdwp clang src/share/back/MethodImpl.c [arm apex31]
-[ 82% 102353/123798] //external/oj-libjdwp:libjdwp clang src/share/back/ObjectReferenceImpl.c [arm apex31]
-[ 82% 102354/123798] //external/oj-libjdwp:libjdwp clang src/share/back/ReferenceTypeImpl.c [arm apex31]
-[ 82% 102355/123798] //external/oj-libjdwp:libjdwp clang src/share/back/StringReferenceImpl.c [arm apex31]
-[ 82% 102356/123798] //external/oj-libjdwp:libjdwp clang src/share/back/StackFrameImpl.c [arm apex31]
-[ 82% 102357/123798] //external/oj-libjdwp:libjdwp clang src/share/back/ThreadGroupReferenceImpl.c [arm apex31]
-[ 82% 102358/123798] //external/oj-libjdwp:libjdwp clang src/share/back/bag.c [arm apex31]
-[ 82% 102359/123798] //external/oj-libjdwp:libjdwp clang src/share/back/ThreadReferenceImpl.c [arm apex31]
-[ 82% 102360/123798] //external/oj-libjdwp:libjdwp clang src/share/back/SDE.c [arm apex31]
-[ 82% 102361/123798] //external/oj-libjdwp:libjdwp clang src/share/back/VirtualMachineImpl.c [arm apex31]
-[ 82% 102362/123798] //external/oj-libjdwp:libjdwp clang src/share/back/classTrack.c [arm apex31]
-[ 82% 102363/123798] //external/oj-libjdwp:libjdwp clang src/share/back/debugDispatch.c [arm apex31]
-[ 82% 102364/123798] //external/oj-libjdwp:libjdwp clang src/share/back/debugLoop.c [arm apex31]
-[ 82% 102365/123798] //external/oj-libjdwp:libjdwp clang src/share/back/commonRef.c [arm apex31]
-[ 82% 102366/123798] //external/oj-libjdwp:libjdwp clang src/share/back/error_messages.c [arm apex31]
-[ 82% 102367/123798] //external/oj-libjdwp:libjdwp clang src/share/back/eventFilter.c [arm apex31]
-[ 82% 102368/123798] //external/oj-libjdwp:libjdwp clang src/share/back/debugInit.c [arm apex31]
-[ 82% 102369/123798] //external/oj-libjdwp:libjdwp clang src/share/back/eventHelper.c [arm apex31]
-[ 82% 102370/123798] //external/oj-libjdwp:libjdwp clang src/share/back/eventHandler.c [arm apex31]
-[ 82% 102371/123798] //external/oj-libjdwp:libjdwp clang src/share/back/log_messages.c [arm apex31]
-[ 82% 102372/123798] //external/oj-libjdwp:libjdwp clang src/share/back/inStream.c [arm apex31]
-[ 82% 102373/123798] //external/oj-libjdwp:libjdwp clang src/share/back/standardHandlers.c [arm apex31]
-[ 82% 102374/123798] //external/oj-libjdwp:libjdwp clang src/share/back/invoker.c [arm apex31]
-[ 82% 102375/123798] //external/oj-libjdwp:libjdwp clang src/share/back/outStream.c [arm apex31]
-[ 82% 102376/123798] //external/oj-libjdwp:libjdwp clang src/share/back/stream.c [arm apex31]
-[ 82% 102377/123798] //external/oj-libjdwp:libjdwp clang src/share/back/stepControl.c [arm apex31]
-[ 82% 102378/123798] //external/oj-libjdwp:libjdwp clang src/share/back/transport.c [arm apex31]
-[ 82% 102379/123798] //external/oj-libjdwp:libjdwp clang src/share/back/vmDebug.c [arm apex31]
-[ 82% 102380/123798] //external/oj-libjdwp:libjdwp clang src/solaris/back/exec_md.c [arm apex31]
-[ 82% 102381/123798] //external/oj-libjdwp:libjdwp clang src/solaris/back/linker_md.c [arm apex31]
-[ 82% 102382/123798] //external/oj-libjdwp:libjdwp clang src/share/back/threadControl.c [arm apex31]
-[ 82% 102383/123798] //external/oj-libjdwp:libjdwp clang src/share/back/util.c [arm apex31]
-[ 82% 102384/123798] //system/nfc/src:libnfc-nci clang++ nfa/ce/nfa_ce_api.cc
-[ 82% 102385/123798] //system/nfc/src:libnfc-nci clang++ nfa/ce/nfa_ce_main.cc
-[ 82% 102386/123798] //system/nfc/src:libnfc-nci clang++ nfa/ce/nfa_ce_act.cc
-[ 82% 102387/123798] //system/nfc/src:libnfc-nci clang++ nfa/dm/nfa_dm_cfg.cc
-[ 82% 102388/123798] //system/nfc/src:libnfc-nci clang++ nfa/dm/nfa_dm_act.cc
-[ 82% 102389/123798] //system/nfc/src:libnfc-nci clang++ nfa/dm/nfa_dm_api.cc
-[ 82% 102390/123798] //system/nfc/src:libnfc-nci clang++ nfa/dm/nfa_dm_main.cc
-[ 82% 102391/123798] //system/nfc/src:libnfc-nci clang++ nfa/dm/nfa_dm_discover.cc
-[ 82% 102392/123798] //system/nfc/src:libnfc-nci clang++ nfa/dm/nfa_dm_ndef.cc
-[ 82% 102393/123798] //system/nfc/src:libnfc-nci clang++ nfa/ee/nfa_ee_api.cc
-[ 82% 102394/123798] //system/nfc/src:libnfc-nci clang++ nfa/ee/nfa_ee_main.cc
-[ 82% 102395/123798] //system/nfc/src:libnfc-nci clang++ nfa/ee/nfa_ee_act.cc
-[ 82% 102396/123798] //system/nfc/src:libnfc-nci clang++ nfa/hci/nfa_hci_act.cc
-[ 82% 102397/123798] //system/nfc/src:libnfc-nci clang++ nfa/hci/nfa_hci_ci.cc
-[ 82% 102398/123798] //system/nfc/src:libnfc-nci clang++ nfa/hci/nfa_hci_api.cc
-[ 82% 102399/123798] //system/nfc/src:libnfc-nci clang++ nfa/hci/nfa_hci_main.cc
-[ 82% 102400/123798] //system/nfc/src:libnfc-nci clang++ nfa/hci/nfa_hci_utils.cc
-[ 82% 102401/123798] //system/nfc/src:libnfc-nci clang++ nfa/p2p/nfa_p2p_act.cc
-[ 82% 102402/123798] //system/nfc/src:libnfc-nci clang++ nfa/p2p/nfa_p2p_api.cc
-[ 82% 102403/123798] //system/nfc/src:libnfc-nci clang++ nfa/p2p/nfa_p2p_main.cc
-[ 82% 102404/123798] //system/nfc/src:libnfc-nci clang++ nfa/rw/nfa_rw_act.cc
-[ 82% 102405/123798] //system/nfc/src:libnfc-nci clang++ nfa/rw/nfa_rw_api.cc
-[ 82% 102406/123798] //system/nfc/src:libnfc-nci clang++ nfa/rw/nfa_rw_main.cc
-[ 82% 102407/123798] //system/nfc/src:libnfc-nci clang++ nfa/sys/nfa_sys_cfg.cc
-[ 82% 102408/123798] //system/nfc/src:libnfc-nci clang++ nfa/sys/nfa_sys_cback.cc
-[ 82% 102409/123798] //system/nfc/src:libnfc-nci clang++ nfa/sys/nfa_sys_main.cc
-[ 82% 102410/123798] //system/nfc/src:libnfc-nci clang++ nfa/sys/nfa_sys_ptim.cc
-[ 82% 102411/123798] //system/nfc/src:libnfc-nci clang++ nfc/llcp/llcp_api.cc
-[ 82% 102412/123798] //system/nfc/src:libnfc-nci clang++ nfc/llcp/llcp_dlc.cc
-[ 82% 102413/123798] //system/nfc/src:libnfc-nci clang++ nfc/llcp/llcp_main.cc
-[ 82% 102414/123798] //system/nfc/src:libnfc-nci clang++ nfc/llcp/llcp_link.cc
-[ 82% 102415/123798] //system/nfc/src:libnfc-nci clang++ nfc/llcp/llcp_sdp.cc
-[ 82% 102416/123798] //system/nfc/src:libnfc-nci clang++ nfc/llcp/llcp_util.cc
-[ 82% 102417/123798] //system/nfc/src:libnfc-nci clang++ nfc/nci/nci_hmsgs.cc
-[ 82% 102418/123798] //system/nfc/src:libnfc-nci clang++ nfc/ndef/ndef_utils.cc
-[ 82% 102419/123798] //system/nfc/src:libnfc-nci clang++ nfc/nci/nci_hrcv.cc
-[ 82% 102420/123798] //system/nfc/src:libnfc-nci clang++ nfc/nfc/nfc_ee.cc
-[ 82% 102421/123798] //system/nfc/src:libnfc-nci clang++ nfc/nfc/nfc_test.cc
-[ 82% 102422/123798] //system/nfc/src:libnfc-nci clang++ nfc/nfc/nfc_main.cc
-[ 82% 102423/123798] //system/nfc/src:libnfc-nci clang++ nfc/nfc/nfc_task.cc
-[ 82% 102424/123798] //system/nfc/src:libnfc-nci clang++ nfc/nfc/nfc_ncif.cc
-[ 82% 102425/123798] //system/nfc/src:libnfc-nci clang++ nfc/nfc/nfc_vs.cc
-[ 82% 102426/123798] //system/nfc/src:libnfc-nci clang++ nfc/nfc/nfc_utils.cc
-[ 82% 102427/123798] //system/nfc/src:libnfc-nci clang++ nfc/tags/ce_main.cc
-[ 82% 102428/123798] //system/nfc/src:libnfc-nci clang++ nfc/tags/ce_t3t.cc
-[ 82% 102429/123798] //system/nfc/src:libnfc-nci clang++ nfc/tags/ce_t4t.cc
-[ 82% 102430/123798] //system/nfc/src:libnfc-nci clang++ nfc/tags/rw_main.cc
-[ 82% 102431/123798] //system/nfc/src:libnfc-nci clang++ nfc/tags/rw_i93.cc
-[ 82% 102432/123798] //system/nfc/src:libnfc-nci clang++ nfc/tags/rw_mfc.cc
-[ 82% 102433/123798] //system/nfc/src:libnfc-nci clang++ nfc/tags/rw_t1t.cc
-[ 82% 102434/123798] //system/nfc/src:libnfc-nci clang++ nfc/tags/rw_t1t_ndef.cc
-[ 82% 102435/123798] //system/nfc/src:libnfc-nci clang++ nfc/tags/rw_t2t.cc
-[ 82% 102436/123798] //system/nfc/src:libnfc-nci clang++ nfc/tags/rw_t2t_ndef.cc
-[ 82% 102437/123798] //system/nfc/src:libnfc-nci clang++ nfc/tags/rw_t3t.cc
-[ 82% 102438/123798] //system/nfc/src:libnfc-nci clang++ nfc/tags/rw_t5t.cc
-[ 82% 102439/123798] //system/nfc/src:libnfc-nci clang++ nfc/tags/tags_int.cc
-[ 82% 102440/123798] //system/nfc/src:libnfc-nci clang++ nfc/tags/rw_t4t.cc
-[ 82% 102441/123798] //system/nfc/src:libnfc-nci clang++ adaptation/CrcChecksum.cc
-[ 82% 102442/123798] //system/nfc/src:libnfc-nci clang++ adaptation/debug_nfcsnoop.cc
-[ 82% 102443/123798] //system/nfc/src:libnfc-nci clang++ adaptation/libmain.cc
-[ 82% 102444/123798] //system/nfc/src:libnfc-nci clang++ gki/common/gki_buffer.cc
-[ 82% 102445/123798] //system/nfc/src:libnfc-nci clang++ gki/common/gki_time.cc
-[ 82% 102446/123798] //system/nfc/src:libnfc-nci clang++ adaptation/nfc_config.cc
-[ 82% 102447/123798] //packages/apps/Nfc/nci/jni:libnfc_nci_jni clang++ CondVar.cpp
-[ 82% 102448/123798] //packages/apps/Nfc/nci/jni:libnfc_nci_jni clang++ DataQueue.cpp
-[ 82% 102449/123798] //system/nfc/src:libnfc-nci clang++ gki/ulinux/gki_ulinux.cc
-[ 82% 102450/123798] //system/nfc/src:libnfc-nci clang++ adaptation/NfcAdaptation.cc
-[ 82% 102451/123798] //packages/apps/Nfc/nci/jni:libnfc_nci_jni clang++ IntervalTimer.cpp
-[ 82% 102452/123798] //packages/apps/Nfc/nci/jni:libnfc_nci_jni clang++ Mutex.cpp
-[ 82% 102453/123798] //packages/apps/Nfc/nci/jni:libnfc_nci_jni clang++ HciEventManager.cpp
-[ 82% 102454/123798] //packages/apps/Nfc/nci/jni:libnfc_nci_jni clang++ NativeLlcpConnectionlessSocket.cpp
-[ 82% 102455/123798] //packages/apps/Nfc/nci/jni:libnfc_nci_jni clang++ NativeLlcpServiceSocket.cpp
-[ 82% 102456/123798] //packages/apps/Nfc/nci/jni:libnfc_nci_jni clang++ NativeLlcpSocket.cpp
-[ 82% 102457/123798] //packages/apps/Nfc/nci/jni:libnfc_nci_jni clang++ NativeP2pDevice.cpp
-[ 82% 102458/123798] //packages/apps/Nfc/nci/jni:libnfc_nci_jni clang++ NfcJniUtil.cpp
-[ 82% 102459/123798] //packages/apps/Nfc/nci/jni:libnfc_nci_jni clang++ NativeNfcTag.cpp
-[ 82% 102460/123798] //packages/apps/Nfc/nci/jni:libnfc_nci_jni clang++ NativeNfcManager.cpp
-[ 82% 102461/123798] //packages/apps/Nfc/nci/jni:libnfc_nci_jni clang++ PowerSwitch.cpp
-[ 82% 102462/123798] //packages/apps/Nfc/nci/jni:libnfc_nci_jni clang++ RouteDataSet.cpp
-[ 82% 102463/123798] //packages/apps/Nfc/nci/jni:libnfc_nci_jni clang++ NfcTag.cpp
-[ 82% 102464/123798] //packages/apps/Nfc/nci/jni:libnfc_nci_jni clang++ PeerToPeer.cpp
-[ 82% 102465/123798] //packages/apps/Nfc/nci/jni:libnfc_nci_jni clang++ extns/pn54x/src/phNxpExtns.cpp
-[ 82% 102466/123798] //packages/apps/Nfc/nci/jni:libnfc_nci_jni clang++ extns/pn54x/src/mifare/phFriNfc_SmtCrdFmt.cpp
-[ 82% 102467/123798] //packages/apps/Nfc/nci/jni:libnfc_nci_jni clang++ extns/pn54x/src/mifare/phFriNfc_MifStdFormat.cpp
-[ 82% 102468/123798] //packages/apps/Nfc/nci/jni:libnfc_nci_jni clang++ RoutingManager.cpp
-[ 82% 102469/123798] //packages/apps/Nfc/nci/jni:libnfc_nci_jni clang++ extns/pn54x/src/mifare/phFriNfc_MifareStdMap.cpp
-[ 82% 102470/123798] //packages/apps/Nfc/nci/jni:libnfc_nci_jni clang++ extns/pn54x/src/mifare/phNxpExtns_MifareStd.cpp
-[ 82% 102471/123798] //system/bt/osi:libosi clang++ src/allocator.cc
-[ 82% 102472/123798] //system/bt/osi:libosi clang++ src/array.cc
-[ 82% 102473/123798] //system/bt/osi:libosi clang++ src/alarm.cc
-[ 82% 102474/123798] //system/bt/osi:libosi clang++ src/allocation_tracker.cc
-[ 82% 102475/123798] //system/bt/osi:libosi clang++ src/compat.cc
-[ 82% 102476/123798] //system/bt/osi:libosi clang++ src/buffer.cc
-[ 82% 102477/123798] //system/bt/osi:libosi clang++ src/fixed_queue.cc
-[ 82% 102478/123798] //system/bt/osi:libosi clang++ src/future.cc
-[ 82% 102479/123798] //system/bt/osi:libosi clang++ src/mutex.cc
-[ 82% 102480/123798] //system/bt/osi:libosi clang++ src/list.cc
-[ 82% 102481/123798] //system/bt/osi:libosi clang++ src/hash_map_utils.cc
-[ 82% 102482/123798] //system/bt/osi:libosi clang++ src/properties.cc
-[ 82% 102483/123798] //system/bt/osi:libosi clang++ src/config.cc
-[ 82% 102484/123798] //system/bt/osi:libosi clang++ src/osi.cc
-[ 82% 102485/123798] //system/bt/osi:libosi clang++ src/ringbuffer.cc
-[ 82% 102486/123798] //system/bt/osi:libosi clang++ src/socket_utils/socket_local_client.cc
-[ 82% 102487/123798] //system/bt/osi:libosi clang++ src/reactor.cc
-[ 82% 102488/123798] //system/bt/osi:libosi clang++ src/socket_utils/socket_local_server.cc
-[ 82% 102489/123798] //system/bt/osi:libosi clang++ src/semaphore.cc
-[ 82% 102490/123798] //system/bt/osi:libosi clang++ src/socket.cc
-[ 82% 102491/123798] //system/bt/osi:libosi clang++ src/thread.cc
-[ 82% 102492/123798] //system/bt/osi:libosi clang++ src/wakelock.cc
-[ 82% 102493/123798] //system/bt/osi:libosi static link libosi.a
-[ 82% 102494/123798] //system/bt/osi:libosi clang++ src/allocator.cc
-[ 82% 102495/123798] //system/bt/osi:libosi clang++ src/allocation_tracker.cc
-[ 82% 102496/123798] //system/bt/osi:libosi clang++ src/compat.cc
-[ 82% 102497/123798] //system/bt/osi:libosi clang++ src/alarm.cc
-[ 82% 102498/123798] //system/bt/osi:libosi clang++ src/buffer.cc
-[ 82% 102499/123798] //system/bt/osi:libosi clang++ src/array.cc
-[ 82% 102500/123798] //system/bt/osi:libosi clang++ src/fixed_queue.cc
-[ 82% 102501/123798] //system/bt/osi:libosi clang++ src/future.cc
-[ 82% 102502/123798] //system/bt/osi:libosi clang++ src/list.cc
-[ 82% 102503/123798] //system/bt/osi:libosi clang++ src/config.cc
-[ 82% 102504/123798] //system/bt/osi:libosi clang++ src/properties.cc
-[ 82% 102505/123798] //system/bt/osi:libosi clang++ src/mutex.cc
-[ 82% 102506/123798] //system/bt/osi:libosi clang++ src/hash_map_utils.cc
-[ 82% 102507/123798] //system/bt/osi:libosi clang++ src/osi.cc
-[ 82% 102508/123798] //system/bt/osi:libosi clang++ src/reactor.cc
-[ 82% 102509/123798] //system/bt/osi:libosi clang++ src/ringbuffer.cc
-[ 82% 102510/123798] //system/bt/osi:libosi clang++ src/socket_utils/socket_local_server.cc
-[ 82% 102511/123798] //system/bt/osi:libosi clang++ src/socket_utils/socket_local_client.cc
-[ 82% 102512/123798] //system/bt/osi:libosi clang++ src/semaphore.cc
-[ 82% 102513/123798] //system/bt/osi:libosi clang++ src/socket.cc
-[ 82% 102514/123798] //system/bt/osi:libosi clang++ src/thread.cc
-[ 82% 102515/123798] //system/bt/osi:libosi clang++ src/wakelock.cc
-[ 82% 102516/123798] //system/bt/osi:libosi static link libosi.a
-[ 82% 102517/123798] //system/bt/osi:libosi clang++ src/allocator.cc [arm]
-[ 82% 102518/123798] //system/bt/osi:libosi clang++ src/allocation_tracker.cc [arm]
-[ 82% 102519/123798] //system/bt/osi:libosi clang++ src/compat.cc [arm]
-[ 82% 102520/123798] //system/bt/osi:libosi clang++ src/alarm.cc [arm]
-[ 82% 102521/123798] //system/bt/osi:libosi clang++ src/array.cc [arm]
-[ 82% 102522/123798] //system/bt/osi:libosi clang++ src/buffer.cc [arm]
-[ 82% 102523/123798] //system/bt/osi:libosi clang++ src/fixed_queue.cc [arm]
-[ 82% 102524/123798] //system/bt/osi:libosi clang++ src/future.cc [arm]
-[ 82% 102525/123798] //system/bt/osi:libosi clang++ src/list.cc [arm]
-[ 82% 102526/123798] //system/bt/osi:libosi clang++ src/hash_map_utils.cc [arm]
-[ 82% 102527/123798] //system/bt/osi:libosi clang++ src/mutex.cc [arm]
-[ 82% 102528/123798] //system/bt/osi:libosi clang++ src/properties.cc [arm]
-[ 82% 102529/123798] //system/bt/osi:libosi clang++ src/config.cc [arm]
-[ 82% 102530/123798] //system/bt/osi:libosi clang++ src/osi.cc [arm]
-[ 82% 102531/123798] //system/bt/osi:libosi clang++ src/ringbuffer.cc [arm]
-[ 82% 102532/123798] //system/bt/osi:libosi clang++ src/socket_utils/socket_local_client.cc [arm]
-[ 82% 102533/123798] //system/bt/osi:libosi clang++ src/semaphore.cc [arm]
-[ 82% 102534/123798] //system/bt/osi:libosi clang++ src/reactor.cc [arm]
-[ 82% 102535/123798] //system/bt/osi:libosi clang++ src/socket_utils/socket_local_server.cc [arm]
-[ 82% 102536/123798] //system/bt/osi:libosi clang++ src/socket.cc [arm]
-[ 82% 102537/123798] //system/bt/osi:libosi clang++ src/thread.cc [arm]
-[ 82% 102538/123798] //system/bt/osi:libosi clang++ src/wakelock.cc [arm]
-[ 82% 102539/123798] //system/bt/osi:libosi static link libosi.a [arm]
-[ 82% 102540/123798] //external/protobuf:libprotobuf-java-micro javac [common]
+ava-micro javac [common]
 [ 82% 102541/123798] //external/libphonenumber:libphonenumber javac [common]
 [ 82% 102542/123798] //external/libphonenumber:libphonenumber for resources [common]
 [ 82% 102543/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/libphonenumber_intermediates/classes.jar
@@ -2962,3 +2397,489 @@ out/soong/.intermediates/external/kotlinx.coroutines/kotlinx_coroutines/android_
 [ 84% 104814/123798] //system/linkerconfig:linkerconfig_modules clang++ modules/configuration.cc [linux_glibc]
 [ 84% 104815/123798] //system/linkerconfig:linkerconfig_modules clang++ modules/link.cc [linux_glibc]
 [ 84% 104816/123798] //system/linkerconfig:linkerconfig_modules clang++ modules/stringutil.cc [linux_glibc]
+[ 84% 104817/123798] //system/linkerconfig:linkerconfig_modules clang++ modules/variables.cc [linux_glibc]
+[ 84% 104818/123798] //system/linkerconfig:linkerconfig_modules clang++ cpp/com_android_apex_enums.cpp [linux_glibc]
+[ 84% 104819/123798] //system/linkerconfig:linkerconfig_modules clang++ modules/namespace.cc [linux_glibc]
+[ 84% 104820/123798] //system/linkerconfig:linkerconfig_modules clang++ cpp/com_android_apex.cpp [linux_glibc]
+[ 84% 104821/123798] //frameworks/proto_logging/stats/enums/stats/connectivity:networkstackprotos turbine [common]
+[ 84% 104822/123798] //frameworks/proto_logging/stats/enums/stats/connectivity:networkstackprotos for turbine [common]
+[ 84% 104823/123798] //system/linkerconfig:linkerconfig_modules clang++ modules/section.cc [linux_glibc]
+[ 84% 104824/123798] //system/linkerconfig:linkerconfig_modules static link linkerconfig_modules.a [linux_glibc]
+[ 84% 104825/123798] //system/linkerconfig:linkerconfig link linkerconfig [linux_glibc]
+[ 84% 104826/123798] //system/linkerconfig:generate_recovery_linker_config generate ld.config.txt
+[ 84% 104827/123798] cp out/soong/.intermediates/system/linkerconfig/ld.config.recovery.txt/android_recovery_arm64_armv8-a_cortex-a53/ld.config.txt
+[ 84% 104828/123798] target Prebuilt: ld.config.recovery.txt (out/target/product/c7ltechn/obj/ETC/ld.config.recovery.txt_intermediates/ld.config.recovery.txt)
+[ 84% 104829/123798] Install: out/target/product/c7ltechn/recovery/root/system/etc/ld.config.txt
+[ 84% 104830/123798] //frameworks/proto_logging/stats/enums/stats/connectivity:networkstackprotos javac [common]
+[ 84% 104831/123798] //frameworks/proto_logging/stats/enums/stats/connectivity:networkstackprotos for javac [common]
+[ 84% 104832/123798] //external/nist-sip:nist-sip turbine [common]
+[ 84% 104833/123798] //external/nist-sip:nist-sip for turbine [common]
+[ 84% 104834/123798] //art/odrefresh:odrefresh clang++ odr_compilation_log.cc [apex31]
+[ 84% 104835/123798] //art/odrefresh:odrefresh clang++ odr_fs_utils.cc [apex31]
+[ 84% 104836/123798] //art/odrefresh:odrefresh clang++ odrefresh.cc [apex31]
+[ 84% 104837/123798] //art/odrefresh:odrefresh clang-tidy odr_compilation_log.cc [apex31]
+warning: macro replacement list should be enclosed in parentheses [bugprone-macro-parentheses]
+[ 84% 104838/123798] //art/odrefresh:odrefresh clang-tidy odr_fs_utils.cc [apex31]
+warning: macro replacement list should be enclosed in parentheses [bugprone-macro-parentheses]
+[ 84% 104839/123798] //art/odrefresh:odrefresh clang++ odr_metrics_record.cc [apex31]
+[ 84% 104840/123798] //art/odrefresh:odrefresh clang++ odr_metrics.cc [apex31]
+[ 84% 104841/123798] //external/nist-sip:nist-sip javac [common]
+[ 84% 104842/123798] //art/odrefresh:odrefresh clang++ cpp/com_android_apex.cpp [apex31]
+[ 84% 104843/123798] //art/odrefresh:odrefresh clang-tidy odr_metrics_record.cc [apex31]
+warning: macro replacement list should be enclosed in parentheses [bugprone-macro-parentheses]
+[ 84% 104844/123798] //art/odrefresh:odrefresh clang++ cpp/com_android_apex_enums.cpp [apex31]
+[ 84% 104845/123798] //art/odrefresh:odrefresh clang-tidy cpp/com_android_apex_enums.cpp [apex31]
+warning: macro replacement list should be enclosed in parentheses [bugprone-macro-parentheses]
+[ 84% 104846/123798] //art/odrefresh:odrefresh clang-tidy odr_metrics.cc [apex31]
+warning: macro replacement list should be enclosed in parentheses [bugprone-macro-parentheses]
+[ 84% 104847/123798] //art/odrefresh:odrefresh clang++ cpp/com_android_art_enums.cpp [apex31]
+[ 84% 104848/123798] //art/odrefresh:odrefresh clang-tidy cpp/com_android_apex.cpp [apex31]
+warning: macro replacement list should be enclosed in parentheses [bugprone-macro-parentheses]
+[ 84% 104849/123798] //art/odrefresh:odrefresh clang-tidy odrefresh.cc [apex31]
+warning: macro replacement list should be enclosed in parentheses [bugprone-macro-parentheses]
+[ 84% 104850/123798] //art/odrefresh:odrefresh clang++ gensrcs/art/odrefresh/odr_metrics.operator_out.cc [apex31]
+[ 84% 104851/123798] //art/odrefresh:odrefresh clang++ cpp/com_android_art.cpp [apex31]
+[ 84% 104852/123798] //art/odrefresh:odrefresh clang-tidy cpp/com_android_art_enums.cpp [apex31]
+warning: macro replacement list should be enclosed in parentheses [bugprone-macro-parentheses]
+[ 84% 104853/123798] //external/okhttp:okhttp turbine [common apex31]
+[ 84% 104854/123798] //external/okhttp:okhttp for turbine [common apex31]
+[ 84% 104855/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/okhttp.com.android.art_intermediates/classes-header.jar
+[ 84% 104856/123798] //frameworks/base/services/core/xsd:platform-compat-config xsdc frameworks/base/services/core/xsd/platform-compat/config/platform-compat-config.xsd
+[ 84% 104857/123798] //frameworks/base/services/core/xsd:platform-compat-overrides xsdc frameworks/base/services/core/xsd/platform-compat/overrides/platform-compat-overrides.xsd
+[ 84% 104858/123798] //art/odrefresh:odrefresh clang-tidy gensrcs/art/odrefresh/odr_metrics.operator_out.cc [apex31]
+warning: macro replacement list should be enclosed in parentheses [bugprone-macro-parentheses]
+[ 84% 104859/123798] //tools/metalava:private-stub-annotations-jar turbine [common]
+[ 84% 104860/123798] //art/odrefresh:odrefresh clang-tidy cpp/com_android_art.cpp [apex31]
+warning: macro replacement list should be enclosed in parentheses [bugprone-macro-parentheses]
+[ 84% 104861/123798] //tools/metalava:private-stub-annotations-jar for turbine [common]
+[ 84% 104862/123798] //tools/metalava:private-stub-annotations-jar javac [common]
+[ 84% 104863/123798] //external/rappor:rappor turbine [common]
+[ 84% 104864/123798] //external/rappor:rappor for turbine [common]
+[ 84% 104865/123798] //packages/modules/Scheduling/service/reboot-stats-parser:reboot-stats-parser xsdc packages/modules/Scheduling/service/reboot-stats-parser/reboot_stats_manifest.xsd
+[ 84% 104866/123798] //lineage-sdk/lib:spn-info xsdc lineage-sdk/lib/SpnInfo.xsd
+[ 84% 104867/123798] //external/rappor:rappor javac [common]
+[ 84% 104868/123798] //external/okhttp:okhttp javac [common apex31]
+[ 84% 104869/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/okhttp.com.android.art_intermediates/classes.jar
+[ 84% 104870/123798] //packages/modules/NetworkStack:statsprotos turbine [common]
+[ 84% 104871/123798] //packages/modules/NetworkStack:statsprotos for turbine [common]
+[ 84% 104872/123798] //system/tools/sysprop:sysprop-library-stub-platform turbine [common]
+[ 84% 104873/123798] //system/tools/sysprop:sysprop-library-stub-platform for turbine [common]
+[ 84% 104874/123798] //system/libsysprop/srcs:PlatformProperties turbine [common]
+[ 84% 104875/123798] //system/libsysprop/srcs:PlatformProperties for turbine [common]
+[ 84% 104876/123798] //packages/modules/NetworkStack:statsprotos javac [common]
+[ 84% 104877/123798] //system/libsysprop/srcs:PlatformProperties_public turbine [common]
+[ 84% 104878/123798] //system/libsysprop/srcs:PlatformProperties_public for turbine [common]
+[ 84% 104879/123798] //external/okhttp:okhttp d8 [common apex31]
+[ 84% 104880/123798] //system/libsysprop/srcs:PlatformProperties javac [common]
+[ 84% 104881/123798] //frameworks/native/services/surfaceflinger/sysprop:SurfaceFlingerProperties turbine [common]
+[ 84% 104882/123798] //frameworks/native/services/surfaceflinger/sysprop:SurfaceFlingerProperties for turbine [common]
+[ 84% 104883/123798] //system/apex/apexd/sysprop:com.android.sysprop.apex turbine [common]
+[ 84% 104884/123798] //system/libsysprop/srcs:PlatformProperties_public javac [common]
+[ 84% 104885/123798] //system/apex/apexd/sysprop:com.android.sysprop.apex for turbine [common]
+[ 84% 104886/123798] //frameworks/native/services/surfaceflinger/sysprop:SurfaceFlingerProperties javac [common]
+[ 84% 104887/123798] //system/core/init/sysprop:com.android.sysprop.init turbine [common]
+[ 84% 104888/123798] //system/core/init/sysprop:com.android.sysprop.init for turbine [common]
+[ 84% 104889/123798] //system/apex/apexd/sysprop:com.android.sysprop.apex javac [common]
+[ 84% 104890/123798] //frameworks/base/core/sysprop:com.android.sysprop.localization turbine [common]
+[ 84% 104891/123798] //frameworks/base/core/sysprop:com.android.sysprop.localization for turbine [common]
+[ 84% 104892/123798] //system/core/init/sysprop:com.android.sysprop.init javac [common]
+[ 84% 104893/123798] //frameworks/base/core/sysprop:com.android.sysprop.localization javac [common]
+[ 84% 104894/123798] //external/okhttp:okhttp align [common apex31]
+[ 84% 104895/123798] //packages/modules/NetworkStack:statsprotos for javac [common]
+[ 84% 104896/123798] //frameworks/base/core/sysprop:com.android.sysprop.watchdog turbine [common]
+[ 84% 104897/123798] //frameworks/base/core/sysprop:com.android.sysprop.watchdog for turbine [common]
+[ 84% 104898/123798] //frameworks/base/core/sysprop:com.android.sysprop.watchdog javac [common]
+[ 84% 104899/123798] //external/tagsoup:tagsoup turbine [common]
+[ 84% 104900/123798] //external/tagsoup:tagsoup for turbine [common]
+[ 84% 104901/123798] //tools/platform-compat/java/android/compat/annotation:unsupportedappusage turbine [common]
+[ 84% 104902/123798] //tools/platform-compat/java/android/compat/annotation:unsupportedappusage for turbine [common]
+[ 84% 104903/123798] //frameworks/base/graphics/proto:updatable-driver-protos turbine [common]
+[ 84% 104904/123798] //external/tagsoup:tagsoup javac [common]
+[ 84% 104905/123798] //external/bouncycastle:bouncycastle turbine [common apex31]
+[ 84% 104906/123798] //external/bouncycastle:bouncycastle for turbine [common apex31]
+[ 84% 104907/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/bouncycastle.com.android.art_intermediates/classes-header.jar
+[ 84% 104908/123798] //external/conscrypt:conscrypt turbine [common apex29]
+[ 84% 104909/123798] //external/conscrypt:conscrypt for turbine [common apex29]
+[ 84% 104910/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/conscrypt.com.android.conscrypt_intermediates/classes-header.jar
+[ 84% 104911/123798] //external/icu/android_icu4j:core-repackaged-icu4j turbine [common]
+[ 84% 104912/123798] //external/icu/android_icu4j:core-repackaged-icu4j for turbine [common]
+[ 84% 104913/123798] //external/conscrypt:conscrypt javac [common apex29]
+[ 84% 104914/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/conscrypt.com.android.conscrypt_intermediates/classes.jar
+[ 84% 104915/123798] //external/icu/android_icu4j:core-icu4j javac [common]
+[ 84% 104916/123798] //external/icu/android_icu4j:stable.i18n.module.platform.api.stubs.source metalava merged [common]
+[ 84% 104917/123798] //external/bouncycastle:bouncycastle javac [common apex31]
+[ 84% 104918/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/bouncycastle.com.android.art_intermediates/classes.jar
+[ 84% 104919/123798] //external/conscrypt:conscrypt d8 [common apex29]
+[ 84% 104920/123798] //external/conscrypt:conscrypt align [common apex29]
+[ 84% 104921/123798] //external/conscrypt/apex:com.android.conscrypt-bootclasspath-fragment modular hiddenapi stub flags [common apex29]
+[ 84% 104922/123798] //external/conscrypt/apex:com.android.conscrypt-bootclasspath-fragment modular hiddenapi annotation flags [common apex29]
+[ 84% 104923/123798] //external/icu/android_icu4j:core-repackaged-icu4j turbine [common apex10000]
+[ 84% 104924/123798] //external/icu/android_icu4j:core-repackaged-icu4j for turbine [common apex10000]
+[ 84% 104925/123798] //external/conscrypt/apex:com.android.conscrypt-bootclasspath-fragment modular hiddenapi all flags [common apex29]
+[ 84% 104926/123798] //external/conscrypt/apex:com.android.conscrypt-bootclasspath-fragment hiddenapi encode dex [common apex29]
+[ 84% 104927/123798] //external/conscrypt/apex:com.android.conscrypt-bootclasspath-fragment align [common apex29]
+[ 84% 104928/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/conscrypt.com.android.conscrypt_intermediates/javalib.jar
+[ 84% 104929/123798] Copy: out/target/product/c7ltechn/obj/JAVA_LIBRARIES/conscrypt.com.android.conscrypt_intermediates/javalib.jar
+[ 84% 104930/123798] Install: out/target/product/c7ltechn/system/apex/com.android.conscrypt/javalib/conscrypt.jar
+[ 84% 104931/123798] //external/icu/android_icu4j:core-icu4j turbine [common apex10000]
+[ 84% 104932/123798] //external/icu/android_icu4j:core-icu4j for turbine [common apex10000]
+[ 84% 104933/123798] //external/icu/android_icu4j:core-icu4j jarjar [common apex10000]
+[ 84% 104934/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/core-icu4j.com.android.i18n_intermediates/classes-header.jar
+[ 84% 104935/123798] //external/icu/android_icu4j:core-icu4j javac [common apex10000]
+[ 84% 104936/123798] //external/libphonenumber:libphonenumber-platform turbine [common]
+[ 84% 104937/123798] //external/libphonenumber:libphonenumber-platform for turbine [common]
+[ 84% 104938/123798] //frameworks/base:ext for turbine [common]
+[ 84% 104939/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/ext_intermediates/classes-header.jar
+[ 84% 104940/123798] //external/bouncycastle:bouncycastle d8 [common apex31]
+[ 84% 104941/123798] //external/bouncycastle:bouncycastle align [common apex31]
+[ 84% 104942/123798] //art/build/boot:art-bootclasspath-fragment modular hiddenapi stub flags [common apex31]
+[ 84% 104943/123798] //external/libphonenumber:libphonenumber-platform javac [common]
+[ 84% 104944/123798] //frameworks/base:ext for javac [common]
+[ 84% 104945/123798] //frameworks/base:ext for resources [common]
+[ 84% 104946/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/ext_intermediates/classes.jar
+[ 84% 104947/123798] //external/icu/android_icu4j:core-repackaged-icu4j javac [common]
+[ 84% 104948/123798] //external/icu/android_icu4j:core-icu4j for javac [common]
+[ 84% 104949/123798] //art/build/boot:art-bootclasspath-fragment modular hiddenapi annotation flags [common apex31]
+[ 84% 104950/123798] //external/icu/android_icu4j:stable.i18n.module.platform.api.stubs turbine [common]
+[ 84% 104951/123798] //external/icu/android_icu4j:stable.i18n.module.platform.api.stubs for turbine [common]
+[ 84% 104952/123798] //libcore/mmodules/core_platform_api:stable.core.platform.api.stubs for turbine [common]
+[ 84% 104953/123798] //art/build/boot:art-bootclasspath-fragment modular hiddenapi all flags [common apex31]
+[ 84% 104954/123798] //art/build/boot:art-bootclasspath-fragment hiddenapi encode dex [common apex31]
+[ 84% 104955/123798] //frameworks/proto_logging/stats/enums/stats/devicepolicy:devicepolicyprotosnano turbine [common]
+[ 84% 104956/123798] //art/build/boot:art-bootclasspath-fragment align [common apex31]
+[ 84% 104957/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/apache-xml.com.android.art_intermediates/javalib.jar
+[ 84% 104958/123798] Copy: out/target/product/c7ltechn/obj/JAVA_LIBRARIES/apache-xml.com.android.art_intermediates/javalib.jar
+[ 84% 104959/123798] Install: out/target/product/c7ltechn/system/apex/com.android.art/javalib/apache-xml.jar
+[ 84% 104960/123798] //art/build/boot:art-bootclasspath-fragment hiddenapi encode dex [common apex31]
+[ 84% 104961/123798] //art/build/boot:art-bootclasspath-fragment align [common apex31]
+[ 84% 104962/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/bouncycastle.com.android.art_intermediates/javalib.jar
+[ 84% 104963/123798] Copy: out/target/product/c7ltechn/obj/JAVA_LIBRARIES/bouncycastle.com.android.art_intermediates/javalib.jar
+[ 84% 104964/123798] //art/build/boot:art-bootclasspath-fragment hiddenapi encode dex [common apex31]
+[ 84% 104965/123798] //art/build/boot:art-bootclasspath-fragment align [common apex31]
+[ 84% 104966/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/core-libart.com.android.art_intermediates/javalib.jar
+[ 84% 104967/123798] Install: out/target/product/c7ltechn/system/apex/com.android.art/javalib/bouncycastle.jar
+[ 84% 104968/123798] Copy: out/target/product/c7ltechn/obj/JAVA_LIBRARIES/core-libart.com.android.art_intermediates/javalib.jar
+[ 84% 104969/123798] Install: out/target/product/c7ltechn/system/apex/com.android.art/javalib/core-libart.jar
+[ 84% 104970/123798] //external/icu/android_icu4j:core-icu4j jarjar [common]
+[ 84% 104971/123798] cp out/soong/c7ltechn/dex_artjars_input/apache-xml.jar
+[ 84% 104972/123798] cp out/soong/c7ltechn/dex_artjars_input/bouncycastle.jar
+[ 84% 104973/123798] cp out/soong/c7ltechn/dex_artjars_input/core-libart.jar
+[ 84% 104974/123798] //art/build/boot:art-bootclasspath-fragment hiddenapi encode dex [common apex31]
+[ 84% 104975/123798] //art/build/boot:art-bootclasspath-fragment align [common apex31]
+[ 84% 104976/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/okhttp.com.android.art_intermediates/javalib.jar
+[ 84% 104977/123798] Copy: out/target/product/c7ltechn/obj/JAVA_LIBRARIES/okhttp.com.android.art_intermediates/javalib.jar
+[ 84% 104978/123798] Install: out/target/product/c7ltechn/system/apex/com.android.art/javalib/okhttp.jar
+[ 84% 104979/123798] cp out/soong/c7ltechn/dex_artjars_input/okhttp.jar
+[ 84% 104980/123798] //frameworks/proto_logging/stats/enums/stats/devicepolicy:devicepolicyprotosnano for turbine [common]
+[ 84% 104981/123798] //art/build/boot:art-bootclasspath-fragment hiddenapi encode dex [common apex31]
+[ 84% 104982/123798] //art/build/boot:art-bootclasspath-fragment align [common apex31]
+[ 84% 104983/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/core-oj.com.android.art_intermediates/javalib.jar
+[ 84% 104984/123798] Copy: out/target/product/c7ltechn/obj/JAVA_LIBRARIES/core-oj.com.android.art_intermediates/javalib.jar
+[ 84% 104985/123798] Install: out/target/product/c7ltechn/system/apex/com.android.art/javalib/core-oj.jar
+[ 84% 104986/123798] cp out/soong/c7ltechn/dex_artjars_input/core-oj.jar
+[ 84% 104987/123798] //art/build/boot:art-bootclasspath-fragment profile boot jars [common apex31]
+[ 84% 104988/123798] //frameworks/proto_logging/stats/enums/stats/devicepolicy:devicepolicyprotosnano jarjar [common]
+[ 84% 104989/123798] //external/icu/android_icu4j:core-repackaged-icu4j javac [common apex10000]
+[ 84% 104990/123798] //external/icu/android_icu4j:core-icu4j for javac [common apex10000]
+[ 84% 104991/123798] //external/icu/android_icu4j:core-icu4j jarjar [common apex10000]
+[ 84% 104992/123798] //external/icu/android_icu4j:core-icu4j for resources [common apex10000]
+[ 84% 104993/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/core-icu4j.com.android.i18n_intermediates/classes.jar
+[ 84% 104994/123798] //art/build/boot:art-bootclasspath-fragment dexpreopt art jars arm [common apex31]
+[ 84% 104995/123798] target Prebuilt: javalib_arm_boot-apache-xml.art.com.android.art (out/target/product/c7ltechn/obj/ETC/javalib_arm_boot-apache-xml.art.com.android.art_intermediates/boot-apache-xml.art)
+[ 84% 104996/123798] Install: out/target/product/c7ltechn/system/apex/com.android.art/javalib/arm/boot-apache-xml.art
+[ 84% 104997/123798] target Prebuilt: javalib_arm_boot-apache-xml.oat.com.android.art (out/target/product/c7ltechn/obj/ETC/javalib_arm_boot-apache-xml.oat.com.android.art_intermediates/boot-apache-xml.oat)
+[ 84% 104998/123798] Install: out/target/product/c7ltechn/system/apex/com.android.art/javalib/arm/boot-apache-xml.oat
+[ 84% 104999/123798] target Prebuilt: javalib_arm_boot-apache-xml.vdex.com.android.art (out/target/product/c7ltechn/obj/ETC/javalib_arm_boot-apache-xml.vdex.com.android.art_intermediates/boot-apache-xml.vdex)
+[ 84% 105000/123798] Install: out/target/product/c7ltechn/system/apex/com.android.art/javalib/arm/boot-apache-xml.vdex
+[ 84% 105001/123798] target Prebuilt: javalib_arm_boot-bouncycastle.art.com.android.art (out/target/product/c7ltechn/obj/ETC/javalib_arm_boot-bouncycastle.art.com.android.art_intermediates/boot-bouncycastle.art)
+[ 84% 105002/123798] Install: out/target/product/c7ltechn/system/apex/com.android.art/javalib/arm/boot-bouncycastle.art
+[ 84% 105003/123798] target Prebuilt: javalib_arm_boot-bouncycastle.oat.com.android.art (out/target/product/c7ltechn/obj/ETC/javalib_arm_boot-bouncycastle.oat.com.android.art_intermediates/boot-bouncycastle.oat)
+[ 84% 105004/123798] Install: out/target/product/c7ltechn/system/apex/com.android.art/javalib/arm/boot-bouncycastle.oat
+[ 84% 105005/123798] target Prebuilt: javalib_arm_boot-bouncycastle.vdex.com.android.art (out/target/product/c7ltechn/obj/ETC/javalib_arm_boot-bouncycastle.vdex.com.android.art_intermediates/boot-bouncycastle.vdex)
+[ 84% 105006/123798] Install: out/target/product/c7ltechn/system/apex/com.android.art/javalib/arm/boot-bouncycastle.vdex
+[ 84% 105007/123798] target Prebuilt: javalib_arm_boot-core-libart.art.com.android.art (out/target/product/c7ltechn/obj/ETC/javalib_arm_boot-core-libart.art.com.android.art_intermediates/boot-core-libart.art)
+[ 84% 105008/123798] Install: out/target/product/c7ltechn/system/apex/com.android.art/javalib/arm/boot-core-libart.art
+[ 84% 105009/123798] target Prebuilt: javalib_arm_boot-core-libart.oat.com.android.art (out/target/product/c7ltechn/obj/ETC/javalib_arm_boot-core-libart.oat.com.android.art_intermediates/boot-core-libart.oat)
+[ 84% 105010/123798] Install: out/target/product/c7ltechn/system/apex/com.android.art/javalib/arm/boot-core-libart.oat
+[ 84% 105011/123798] target Prebuilt: javalib_arm_boot-core-libart.vdex.com.android.art (out/target/product/c7ltechn/obj/ETC/javalib_arm_boot-core-libart.vdex.com.android.art_intermediates/boot-core-libart.vdex)
+[ 84% 105012/123798] Install: out/target/product/c7ltechn/system/apex/com.android.art/javalib/arm/boot-core-libart.vdex
+[ 84% 105013/123798] target Prebuilt: javalib_arm_boot-okhttp.art.com.android.art (out/target/product/c7ltechn/obj/ETC/javalib_arm_boot-okhttp.art.com.android.art_intermediates/boot-okhttp.art)
+[ 84% 105014/123798] Install: out/target/product/c7ltechn/system/apex/com.android.art/javalib/arm/boot-okhttp.art
+[ 84% 105015/123798] target Prebuilt: javalib_arm_boot-okhttp.oat.com.android.art (out/target/product/c7ltechn/obj/ETC/javalib_arm_boot-okhttp.oat.com.android.art_intermediates/boot-okhttp.oat)
+[ 84% 105016/123798] Install: out/target/product/c7ltechn/system/apex/com.android.art/javalib/arm/boot-okhttp.oat
+[ 84% 105017/123798] target Prebuilt: javalib_arm_boot-okhttp.vdex.com.android.art (out/target/product/c7ltechn/obj/ETC/javalib_arm_boot-okhttp.vdex.com.android.art_intermediates/boot-okhttp.vdex)
+[ 84% 105018/123798] Install: out/target/product/c7ltechn/system/apex/com.android.art/javalib/arm/boot-okhttp.vdex
+[ 84% 105019/123798] target Prebuilt: javalib_arm_boot.art.com.android.art (out/target/product/c7ltechn/obj/ETC/javalib_arm_boot.art.com.android.art_intermediates/boot.art)
+[ 84% 105020/123798] Install: out/target/product/c7ltechn/system/apex/com.android.art/javalib/arm/boot.art
+[ 84% 105021/123798] target Prebuilt: javalib_arm_boot.oat.com.android.art (out/target/product/c7ltechn/obj/ETC/javalib_arm_boot.oat.com.android.art_intermediates/boot.oat)
+[ 84% 105022/123798] Install: out/target/product/c7ltechn/system/apex/com.android.art/javalib/arm/boot.oat
+[ 84% 105023/123798] target Prebuilt: javalib_arm_boot.vdex.com.android.art (out/target/product/c7ltechn/obj/ETC/javalib_arm_boot.vdex.com.android.art_intermediates/boot.vdex)
+[ 84% 105024/123798] Install: out/target/product/c7ltechn/system/apex/com.android.art/javalib/arm/boot.vdex
+[ 84% 105025/123798] Copy: out/target/product/c7ltechn/apex/art_boot_images/javalib/arm/boot-apache-xml.art
+[ 84% 105026/123798] Copy: out/target/product/c7ltechn/apex/art_boot_images/javalib/arm/boot-apache-xml.oat
+[ 84% 105027/123798] Copy: out/target/product/c7ltechn/apex/art_boot_images/javalib/arm/boot-bouncycastle.art
+[ 84% 105028/123798] Copy: out/target/product/c7ltechn/apex/art_boot_images/javalib/arm/boot-bouncycastle.oat
+[ 84% 105029/123798] Copy: out/target/product/c7ltechn/apex/art_boot_images/javalib/arm/boot-core-libart.art
+[ 84% 105030/123798] Copy: out/target/product/c7ltechn/apex/art_boot_images/javalib/arm/boot-core-libart.oat
+[ 84% 105031/123798] Copy: out/target/product/c7ltechn/apex/art_boot_images/javalib/arm/boot-okhttp.art
+[ 84% 105032/123798] Copy: out/target/product/c7ltechn/apex/art_boot_images/javalib/arm/boot-okhttp.oat
+[ 84% 105033/123798] Copy: out/target/product/c7ltechn/symbols/apex/art_boot_images/javalib/arm/boot.oat
+[ 84% 105034/123798] Copy: out/target/product/c7ltechn/symbols/apex/art_boot_images/javalib/arm/boot-core-libart.oat
+[ 84% 105035/123798] Copy: out/target/product/c7ltechn/symbols/apex/art_boot_images/javalib/arm/boot-okhttp.oat
+[ 84% 105036/123798] Copy: out/target/product/c7ltechn/symbols/apex/art_boot_images/javalib/arm/boot-bouncycastle.oat
+[ 84% 105037/123798] Copy: out/target/product/c7ltechn/symbols/apex/art_boot_images/javalib/arm/boot-apache-xml.oat
+[ 84% 105038/123798] target Prebuilt: dexpreopt_bootjar.art_arm (out/target/product/c7ltechn/obj/ETC/dexpreopt_bootjar.art_arm_intermediates/boot.art)
+[ 84% 105039/123798] Copy: out/target/product/c7ltechn/apex/art_boot_images/javalib/arm/boot.oat
+[ 84% 105040/123798] //art/build/boot:art-bootclasspath-fragment dexpreopt art jars arm64 [common apex31]
+[ 84% 105041/123798] target Prebuilt: javalib_arm64_boot-apache-xml.art.com.android.art (out/target/product/c7ltechn/obj/ETC/javalib_arm64_boot-apache-xml.art.com.android.art_intermediates/boot-apache-xml.art)
+[ 84% 105042/123798] Install: out/target/product/c7ltechn/system/apex/com.android.art/javalib/arm64/boot-apache-xml.art
+[ 84% 105043/123798] target Prebuilt: javalib_arm64_boot-apache-xml.oat.com.android.art (out/target/product/c7ltechn/obj/ETC/javalib_arm64_boot-apache-xml.oat.com.android.art_intermediates/boot-apache-xml.oat)
+[ 84% 105044/123798] Install: out/target/product/c7ltechn/system/apex/com.android.art/javalib/arm64/boot-apache-xml.oat
+[ 84% 105045/123798] target Prebuilt: javalib_arm64_boot-apache-xml.vdex.com.android.art (out/target/product/c7ltechn/obj/ETC/javalib_arm64_boot-apache-xml.vdex.com.android.art_intermediates/boot-apache-xml.vdex)
+[ 84% 105046/123798] Install: out/target/product/c7ltechn/system/apex/com.android.art/javalib/arm64/boot-apache-xml.vdex
+[ 84% 105047/123798] target Prebuilt: javalib_arm64_boot-bouncycastle.art.com.android.art (out/target/product/c7ltechn/obj/ETC/javalib_arm64_boot-bouncycastle.art.com.android.art_intermediates/boot-bouncycastle.art)
+[ 84% 105048/123798] Install: out/target/product/c7ltechn/system/apex/com.android.art/javalib/arm64/boot-bouncycastle.art
+[ 84% 105049/123798] target Prebuilt: javalib_arm64_boot-bouncycastle.oat.com.android.art (out/target/product/c7ltechn/obj/ETC/javalib_arm64_boot-bouncycastle.oat.com.android.art_intermediates/boot-bouncycastle.oat)
+[ 84% 105050/123798] Install: out/target/product/c7ltechn/system/apex/com.android.art/javalib/arm64/boot-bouncycastle.oat
+[ 84% 105051/123798] target Prebuilt: javalib_arm64_boot-bouncycastle.vdex.com.android.art (out/target/product/c7ltechn/obj/ETC/javalib_arm64_boot-bouncycastle.vdex.com.android.art_intermediates/boot-bouncycastle.vdex)
+[ 84% 105052/123798] Install: out/target/product/c7ltechn/system/apex/com.android.art/javalib/arm64/boot-bouncycastle.vdex
+[ 84% 105053/123798] target Prebuilt: javalib_arm64_boot-core-libart.art.com.android.art (out/target/product/c7ltechn/obj/ETC/javalib_arm64_boot-core-libart.art.com.android.art_intermediates/boot-core-libart.art)
+[ 84% 105054/123798] Install: out/target/product/c7ltechn/system/apex/com.android.art/javalib/arm64/boot-core-libart.art
+[ 84% 105055/123798] target Prebuilt: javalib_arm64_boot-core-libart.oat.com.android.art (out/target/product/c7ltechn/obj/ETC/javalib_arm64_boot-core-libart.oat.com.android.art_intermediates/boot-core-libart.oat)
+[ 84% 105056/123798] Install: out/target/product/c7ltechn/system/apex/com.android.art/javalib/arm64/boot-core-libart.oat
+[ 84% 105057/123798] target Prebuilt: javalib_arm64_boot-core-libart.vdex.com.android.art (out/target/product/c7ltechn/obj/ETC/javalib_arm64_boot-core-libart.vdex.com.android.art_intermediates/boot-core-libart.vdex)
+[ 84% 105058/123798] Install: out/target/product/c7ltechn/system/apex/com.android.art/javalib/arm64/boot-core-libart.vdex
+[ 84% 105059/123798] //frameworks/proto_logging/stats/enums/stats/devicepolicy:devicepolicyprotosnano javac [common]
+[ 84% 105060/123798] target Prebuilt: javalib_arm64_boot-okhttp.art.com.android.art (out/target/product/c7ltechn/obj/ETC/javalib_arm64_boot-okhttp.art.com.android.art_intermediates/boot-okhttp.art)
+[ 84% 105061/123798] Install: out/target/product/c7ltechn/system/apex/com.android.art/javalib/arm64/boot-okhttp.art
+[ 84% 105062/123798] target Prebuilt: javalib_arm64_boot-okhttp.vdex.com.android.art (out/target/product/c7ltechn/obj/ETC/javalib_arm64_boot-okhttp.vdex.com.android.art_intermediates/boot-okhttp.vdex)
+[ 84% 105063/123798] Install: out/target/product/c7ltechn/system/apex/com.android.art/javalib/arm64/boot-okhttp.vdex
+[ 84% 105064/123798] target Prebuilt: javalib_arm64_boot-okhttp.oat.com.android.art (out/target/product/c7ltechn/obj/ETC/javalib_arm64_boot-okhttp.oat.com.android.art_intermediates/boot-okhttp.oat)
+[ 84% 105065/123798] Install: out/target/product/c7ltechn/system/apex/com.android.art/javalib/arm64/boot-okhttp.oat
+[ 84% 105066/123798] target Prebuilt: javalib_arm64_boot.art.com.android.art (out/target/product/c7ltechn/obj/ETC/javalib_arm64_boot.art.com.android.art_intermediates/boot.art)
+[ 84% 105067/123798] target Prebuilt: javalib_arm64_boot.oat.com.android.art (out/target/product/c7ltechn/obj/ETC/javalib_arm64_boot.oat.com.android.art_intermediates/boot.oat)
+[ 84% 105068/123798] Install: out/target/product/c7ltechn/system/apex/com.android.art/javalib/arm64/boot.art
+[ 84% 105069/123798] Install: out/target/product/c7ltechn/system/apex/com.android.art/javalib/arm64/boot.oat
+[ 84% 105070/123798] target Prebuilt: javalib_arm64_boot.vdex.com.android.art (out/target/product/c7ltechn/obj/ETC/javalib_arm64_boot.vdex.com.android.art_intermediates/boot.vdex)
+[ 84% 105071/123798] Copy: out/target/product/c7ltechn/apex/art_boot_images/javalib/boot-apache-xml.vdex
+[ 84% 105072/123798] Install: out/target/product/c7ltechn/system/apex/com.android.art/javalib/arm64/boot.vdex
+[ 84% 105073/123798] Symlink: out/target/product/c7ltechn/apex/art_boot_images/javalib/arm/boot-apache-xml.vdex -> ../boot-apache-xml.vdex
+[ 84% 105074/123798] Copy: out/target/product/c7ltechn/apex/art_boot_images/javalib/boot-bouncycastle.vdex
+[ 84% 105075/123798] Copy: out/target/product/c7ltechn/apex/art_boot_images/javalib/boot-core-libart.vdex
+[ 84% 105076/123798] Symlink: out/target/product/c7ltechn/apex/art_boot_images/javalib/arm/boot-core-libart.vdex -> ../boot-core-libart.vdex
+[ 84% 105077/123798] Copy: out/target/product/c7ltechn/apex/art_boot_images/javalib/boot-okhttp.vdex
+[ 84% 105078/123798] Symlink: out/target/product/c7ltechn/apex/art_boot_images/javalib/arm/boot-okhttp.vdex -> ../boot-okhttp.vdex
+[ 84% 105079/123798] Symlink: out/target/product/c7ltechn/apex/art_boot_images/javalib/arm/boot-bouncycastle.vdex -> ../boot-bouncycastle.vdex
+[ 84% 105080/123798] Copy: out/target/product/c7ltechn/apex/art_boot_images/javalib/arm64/boot-apache-xml.art
+[ 84% 105081/123798] Copy: out/target/product/c7ltechn/apex/art_boot_images/javalib/boot.vdex
+[ 84% 105082/123798] Copy: out/target/product/c7ltechn/apex/art_boot_images/javalib/arm64/boot-apache-xml.oat
+[ 84% 105083/123798] Symlink: out/target/product/c7ltechn/apex/art_boot_images/javalib/arm64/boot-apache-xml.vdex -> ../boot-apache-xml.vdex
+[ 84% 105084/123798] Symlink: out/target/product/c7ltechn/apex/art_boot_images/javalib/arm/boot.vdex -> ../boot.vdex
+[ 84% 105085/123798] Copy: out/target/product/c7ltechn/apex/art_boot_images/javalib/arm64/boot-bouncycastle.oat
+[ 84% 105086/123798] Symlink: out/target/product/c7ltechn/apex/art_boot_images/javalib/arm64/boot-bouncycastle.vdex -> ../boot-bouncycastle.vdex
+[ 84% 105087/123798] Copy: out/target/product/c7ltechn/apex/art_boot_images/javalib/arm64/boot-bouncycastle.art
+[ 84% 105088/123798] Copy: out/target/product/c7ltechn/apex/art_boot_images/javalib/arm64/boot-core-libart.art
+[ 84% 105089/123798] Symlink: out/target/product/c7ltechn/apex/art_boot_images/javalib/arm64/boot-core-libart.vdex -> ../boot-core-libart.vdex
+[ 84% 105090/123798] Copy: out/target/product/c7ltechn/apex/art_boot_images/javalib/arm64/boot-core-libart.oat
+[ 84% 105091/123798] Copy: out/target/product/c7ltechn/apex/art_boot_images/javalib/arm64/boot-okhttp.art
+[ 84% 105092/123798] Copy: out/target/product/c7ltechn/apex/art_boot_images/javalib/arm64/boot-okhttp.oat
+[ 84% 105093/123798] Symlink: out/target/product/c7ltechn/apex/art_boot_images/javalib/arm64/boot-okhttp.vdex -> ../boot-okhttp.vdex
+[ 84% 105094/123798] Copy: out/target/product/c7ltechn/symbols/apex/art_boot_images/javalib/arm64/boot.oat
+[ 84% 105095/123798] Copy: out/target/product/c7ltechn/symbols/apex/art_boot_images/javalib/arm64/boot-core-libart.oat
+[ 84% 105096/123798] Copy: out/target/product/c7ltechn/symbols/apex/art_boot_images/javalib/arm64/boot-bouncycastle.oat
+[ 84% 105097/123798] Copy: out/target/product/c7ltechn/symbols/apex/art_boot_images/javalib/arm64/boot-okhttp.oat
+[ 84% 105098/123798] Copy: out/target/product/c7ltechn/symbols/apex/art_boot_images/javalib/arm64/boot-apache-xml.oat
+[ 84% 105099/123798] Copy: out/target/product/c7ltechn/apex/art_boot_images/javalib/arm64/boot.oat
+[ 84% 105100/123798] target Prebuilt: dexpreopt_bootjar.art_arm64 (out/target/product/c7ltechn/obj/ETC/dexpreopt_bootjar.art_arm64_intermediates/boot.art)
+[ 84% 105101/123798] Symlink: out/target/product/c7ltechn/apex/art_boot_images/javalib/arm64/boot.vdex -> ../boot.vdex
+[ 84% 105102/123798] //frameworks/proto_logging/stats/enums/stats/devicepolicy:devicepolicyprotosnano for javac [common]
+[ 84% 105103/123798] //frameworks/proto_logging/stats/enums/stats/devicepolicy:devicepolicyprotosnano jarjar [common]
+[ 84% 105104/123798] //external/icu/android_icu4j:core-icu4j d8 [common]
+[ 84% 105105/123798] //external/icu/android_icu4j:core-icu4j align [common]
+[ 84% 105106/123798] //external/icu/android_icu4j:core-icu4j for dex resources [common]
+[ 84% 105107/123798] //external/icu/android_icu4j:core-icu4j align [common]
+[ 84% 105108/123798] //frameworks/base:ext d8 [common]
+[ 84% 105109/123798] //frameworks/base:ext align [common]
+[ 84% 105110/123798] //frameworks/base:ext for dex resources [common]
+[ 84% 105111/123798] //libcore/mmodules/core_platform_api:stable-core-platform-api-stubs-system-modules system modules [common]
+[ 84% 105112/123798] //frameworks/base:ext align [common]
+[ 84% 105113/123798] //external/icu/android_icu4j:icu4j-platform-compat-config Extract compat/compat_config.xml and install it [common]
+[ 84% 105114/123798] target Prebuilt: icu4j-platform-compat-config (out/target/product/c7ltechn/obj/ETC/icu4j-platform-compat-config_intermediates/icu4j-platform-compat-config)
+[ 84% 105115/123798] Install: out/target/product/c7ltechn/system/etc/compatconfig/icu4j-platform-compat-config.xml
+[ 84% 105116/123798] //frameworks/base/mime:mimemap turbine [common]
+[ 84% 105117/123798] //frameworks/base/mime:mimemap for turbine [common]
+[ 84% 105118/123798] //frameworks/base/mime:mimemap javac [common]
+[ 84% 105119/123798] //frameworks/base/mime:mimemap for javac [common]
+[ 84% 105120/123798] //packages/providers/TelephonyProvider/proto:telephonyprovider-protos turbine [common]
+[ 84% 105121/123798] //packages/providers/TelephonyProvider/proto:telephonyprovider-protos for turbine [common]
+[ 84% 105122/123798] //packages/providers/TelephonyProvider/proto:telephonyprovider-protos jarjar [common]
+[ 84% 105123/123798] //frameworks/base/graphics/proto:updatable-driver-protos for turbine [common]
+[ 84% 105124/123798] //packages/providers/TelephonyProvider/proto:telephonyprovider-protos javac [common]
+[ 84% 105125/123798] //packages/providers/TelephonyProvider/proto:telephonyprovider-protos for javac [common]
+[ 84% 105126/123798] //frameworks/base/graphics/proto:updatable-driver-protos jarjar [common]
+[ 84% 105127/123798] //packages/providers/TelephonyProvider/proto:telephonyprovider-protos jarjar [common]
+[ 84% 105128/123798] //external/zstd:zstd clang programs/timefn.c
+[ 84% 105129/123798] //external/icu/android_icu4j:stable.i18n.module.platform.api.stubs javac [common]
+[ 84% 105130/123798] //libcore/mmodules/core_platform_api:stable.core.platform.api.stubs for javac [common]
+[ 84% 105131/123798] //external/zstd:zstd clang programs/util.c
+[ 84% 105132/123798] //external/zstd:zstd clang programs/zstdcli.c
+[ 84% 105133/123798] //external/zstd:zstd clang programs/zstdcli_trace.c
+[ 84% 105134/123798] cp out/soong/.intermediates/external/zstd/zstdgrep/android_arm64_armv8-a_cortex-a53/zstdgrep
+[ 84% 105135/123798] target Prebuilt: zstdgrep (out/target/product/c7ltechn/obj/EXECUTABLES/zstdgrep_intermediates/zstdgrep)
+[ 84% 105136/123798] Install: out/target/product/c7ltechn/system/system_ext/bin/zstdgrep
+[ 84% 105137/123798] cp out/soong/.intermediates/external/zstd/zstdless/android_arm64_armv8-a_cortex-a53/zstdless
+[ 84% 105138/123798] target Prebuilt: zstdless (out/target/product/c7ltechn/obj/EXECUTABLES/zstdless_intermediates/zstdless)
+[ 84% 105139/123798] Install: out/target/product/c7ltechn/system/system_ext/bin/zstdless
+[ 84% 105140/123798] //external/zxing/core:zxing-core-1.7 for prebuilts [common]
+[ 84% 105141/123798] write api_levels.json
+[ 84% 105142/123798] //frameworks/base/graphics/proto:updatable-driver-protos javac [common]
+[ 84% 105143/123798] //external/perfetto:heapprofd_client_api generate stubs src/profiling/memory/heapprofd_client_api.map.txt [arm]
+[ 84% 105144/123798] //external/perfetto:heapprofd_client_api clang stub.c [arm]
+[ 84% 105145/123798] //external/perfetto:heapprofd_client_api generate stubs src/profiling/memory/heapprofd_client_api.map.txt
+[ 84% 105146/123798] //external/perfetto:heapprofd_client_api clang stub.c
+[ 84% 105147/123798] //external/perfetto:heapprofd_client_api link heapprofd_client_api.so [arm]
+[ 84% 105148/123798] //external/perfetto:heapprofd_client_api link heapprofd_client_api.so
+[ 84% 105149/123798] //external/perfetto:heapprofd_client_api generate toc heapprofd_client_api.so [arm]
+[ 84% 105150/123798] //external/perfetto:heapprofd_client_api generate toc heapprofd_client_api.so
+[ 84% 105151/123798] //frameworks/native/opengl/libs:libEGL generate stubs libEGL.map.txt
+[ 84% 105152/123798] //frameworks/native/opengl/libs:libEGL clang stub.c
+[ 84% 105153/123798] //frameworks/native/opengl/libs:libEGL link libEGL.so
+[ 84% 105154/123798] //frameworks/native/opengl/libs:libEGL generate toc libEGL.so
+[ 84% 105155/123798] //frameworks/native/opengl/libs:libEGL.ndk generate stubs libEGL.map.txt
+[ 84% 105156/123798] //frameworks/native/opengl/libs:libEGL.ndk clang stub.c
+[ 84% 105157/123798] //frameworks/native/opengl/libs:libEGL.ndk link libEGL.so
+[ 84% 105158/123798] target Prebuilt: libEGL.ndk.21 (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libEGL.ndk.21_intermediates/libEGL.so)
+[ 84% 105159/123798] Install: out/soong/ndk/platforms/android-21/arch-arm64/usr/lib/libEGL.so
+[ 84% 105160/123798] //external/icu/android_icu4j:core-icu4j d8 [common apex10000]
+[ 84% 105161/123798] //external/icu/android_icu4j:core-icu4j align [common apex10000]
+[ 84% 105162/123798] //external/icu/android_icu4j:core-icu4j for dex resources [common apex10000]
+[ 84% 105163/123798] //external/icu/android_icu4j:core-icu4j align [common apex10000]
+[ 84% 105164/123798] //frameworks/native/opengl/libs:libEGL.ndk generate stubs libEGL.map.txt
+[ 84% 105165/123798] //frameworks/native/opengl/libs:libEGL.ndk clang stub.c
+[ 84% 105166/123798] //frameworks/native/opengl/libs:libEGL.ndk link libEGL.so
+[ 84% 105167/123798] target Prebuilt: libEGL.ndk.22 (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libEGL.ndk.22_intermediates/libEGL.so)
+[ 84% 105168/123798] Install: out/soong/ndk/platforms/android-22/arch-arm64/usr/lib/libEGL.so
+[ 84% 105169/123798] //frameworks/native/opengl/libs:libEGL.ndk generate stubs libEGL.map.txt
+[ 84% 105170/123798] //frameworks/native/opengl/libs:libEGL.ndk clang stub.c
+[ 84% 105171/123798] //frameworks/native/opengl/libs:libEGL.ndk link libEGL.so
+[ 84% 105172/123798] target Prebuilt: libEGL.ndk.23 (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libEGL.ndk.23_intermediates/libEGL.so)
+[ 84% 105173/123798] Install: out/soong/ndk/platforms/android-23/arch-arm64/usr/lib/libEGL.so
+[ 84% 105174/123798] //packages/modules/RuntimeI18n/apex:i18n-bootclasspath-fragment modular hiddenapi stub flags [common apex10000]
+[ 84% 105175/123798] //frameworks/native/opengl/libs:libEGL.ndk generate stubs libEGL.map.txt
+[ 84% 105176/123798] //frameworks/native/opengl/libs:libEGL.ndk clang stub.c
+[ 84% 105177/123798] //frameworks/native/opengl/libs:libEGL.ndk link libEGL.so
+[ 84% 105178/123798] target Prebuilt: libEGL.ndk.24 (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libEGL.ndk.24_intermediates/libEGL.so)
+[ 84% 105179/123798] Install: out/soong/ndk/platforms/android-24/arch-arm64/usr/lib/libEGL.so
+[ 84% 105180/123798] //frameworks/native/opengl/libs:libEGL.ndk generate stubs libEGL.map.txt
+[ 84% 105181/123798] //frameworks/native/opengl/libs:libEGL.ndk clang stub.c
+[ 84% 105182/123798] //frameworks/native/opengl/libs:libEGL.ndk link libEGL.so
+[ 84% 105183/123798] target Prebuilt: libEGL.ndk.25 (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libEGL.ndk.25_intermediates/libEGL.so)
+[ 84% 105184/123798] Install: out/soong/ndk/platforms/android-25/arch-arm64/usr/lib/libEGL.so
+[ 84% 105185/123798] //packages/modules/RuntimeI18n/apex:i18n-bootclasspath-fragment modular hiddenapi annotation flags [common apex10000]
+[ 84% 105186/123798] //frameworks/native/opengl/libs:libEGL.ndk generate stubs libEGL.map.txt
+[ 84% 105187/123798] //frameworks/native/opengl/libs:libEGL.ndk generate stubs libEGL.map.txt
+[ 84% 105188/123798] //packages/modules/RuntimeI18n/apex:i18n-bootclasspath-fragment modular hiddenapi all flags [common apex10000]
+[ 84% 105189/123798] //frameworks/native/opengl/libs:libEGL.ndk clang stub.c
+[ 84% 105190/123798] //frameworks/native/opengl/libs:libEGL.ndk link libEGL.so
+[ 84% 105191/123798] //frameworks/native/opengl/libs:libEGL.ndk clang stub.c
+[ 84% 105192/123798] target Prebuilt: libEGL.ndk.27 (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libEGL.ndk.27_intermediates/libEGL.so)
+[ 84% 105193/123798] Install: out/soong/ndk/platforms/android-27/arch-arm64/usr/lib/libEGL.so
+[ 84% 105194/123798] //frameworks/native/opengl/libs:libEGL.ndk link libEGL.so
+[ 84% 105195/123798] target Prebuilt: libEGL.ndk.26 (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libEGL.ndk.26_intermediates/libEGL.so)
+[ 84% 105196/123798] Install: out/soong/ndk/platforms/android-26/arch-arm64/usr/lib/libEGL.so
+[ 84% 105197/123798] //packages/modules/RuntimeI18n/apex:i18n-bootclasspath-fragment hiddenapi encode dex [common apex10000]
+[ 84% 105198/123798] //packages/modules/RuntimeI18n/apex:i18n-bootclasspath-fragment align [common apex10000]
+[ 84% 105199/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/core-icu4j.com.android.i18n_intermediates/javalib.jar
+[ 84% 105200/123798] Copy: out/target/product/c7ltechn/obj/JAVA_LIBRARIES/core-icu4j.com.android.i18n_intermediates/javalib.jar
+[ 84% 105201/123798] Install: out/target/product/c7ltechn/system/apex/com.android.i18n/javalib/core-icu4j.jar
+[ 84% 105202/123798] //frameworks/base:hwbinder-stubs-docs metalava merged [common]
+[ 84% 105203/123798] //frameworks/native/opengl/libs:libEGL.ndk generate stubs libEGL.map.txt
+[ 84% 105204/123798] //frameworks/native/opengl/libs:libEGL.ndk clang stub.c
+[ 84% 105205/123798] //frameworks/native/opengl/libs:libEGL.ndk link libEGL.so
+[ 84% 105206/123798] target Prebuilt: libEGL.ndk.28 (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libEGL.ndk.28_intermediates/libEGL.so)
+[ 84% 105207/123798] //frameworks/native/opengl/libs:libEGL.ndk generate stubs libEGL.map.txt
+[ 84% 105208/123798] Install: out/soong/ndk/platforms/android-28/arch-arm64/usr/lib/libEGL.so
+[ 84% 105209/123798] //frameworks/native/opengl/libs:libEGL.ndk clang stub.c
+[ 84% 105210/123798] //frameworks/native/opengl/libs:libEGL.ndk link libEGL.so
+[ 84% 105211/123798] target Prebuilt: libEGL.ndk.29 (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libEGL.ndk.29_intermediates/libEGL.so)
+[ 84% 105212/123798] Install: out/soong/ndk/platforms/android-29/arch-arm64/usr/lib/libEGL.so
+[ 84% 105213/123798] //frameworks/base:hwbinder.stubs turbine [common]
+[ 84% 105214/123798] //frameworks/base:hwbinder.stubs for turbine [common]
+[ 84% 105215/123798] //frameworks/native/opengl/libs:libEGL.ndk generate stubs libEGL.map.txt
+[ 84% 105216/123798] //hardware/interfaces/audio/common/2.0:android.hardware.audio.common-V2.0-java turbine [common]
+[ 84% 105217/123798] //hardware/interfaces/audio/common/2.0:android.hardware.audio.common-V2.0-java for turbine [common]
+[ 84% 105218/123798] //frameworks/native/opengl/libs:libEGL.ndk generate stubs libEGL.map.txt
+[ 84% 105219/123798] //frameworks/native/opengl/libs:libEGL.ndk generate stubs libEGL.map.txt
+[ 84% 105220/123798] //system/libhidl/transport/base/1.0:android.hidl.base-V1.0-java turbine [common]
+[ 84% 105221/123798] //system/libhidl/transport/base/1.0:android.hidl.base-V1.0-java for turbine [common]
+[ 84% 105222/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/android.hidl.base-V1.0-java_intermediates/classes-header.jar
+[ 84% 105223/123798] //system/libhidl/transport/base/1.0:android.hidl.base-V1.0-java turbine [common apex30]
+[ 84% 105224/123798] //hardware/interfaces/audio/common/2.0:android.hardware.audio.common-V2.0-java javac [common]
+[ 84% 105225/123798] //system/libhidl/transport/base/1.0:android.hidl.base-V1.0-java javac [common]
+[ 84% 105226/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/android.hidl.base-V1.0-java_intermediates/classes.jar
+[ 84% 105227/123798] //hardware/interfaces/authsecret/1.0:android.hardware.authsecret-V1.0-java turbine [common]
+[ 84% 105228/123798] //hardware/interfaces/authsecret/1.0:android.hardware.authsecret-V1.0-java for turbine [common]
+[ 85% 105229/123798] //hardware/interfaces/biometrics/face/1.0:android.hardware.biometrics.face-V1.0-java turbine [common]
+[ 85% 105230/123798] //hardware/interfaces/biometrics/face/1.0:android.hardware.biometrics.face-V1.0-java for turbine [common]
+[ 85% 105231/123798] //hardware/interfaces/authsecret/1.0:android.hardware.authsecret-V1.0-java javac [common]
+[ 85% 105232/123798] //hardware/interfaces/authsecret/1.0:android.hardware.authsecret-V1.0-java for javac [common]
+[ 85% 105233/123798] //hardware/interfaces/biometrics/fingerprint/2.1:android.hardware.biometrics.fingerprint-V2.1-java turbine [common]
+[ 85% 105234/123798] //hardware/interfaces/biometrics/fingerprint/2.1:android.hardware.biometrics.fingerprint-V2.1-java for turbine [common]
+[ 85% 105235/123798] //hardware/interfaces/boot/1.0:android.hardware.boot-V1.0-java turbine [common]
+[ 85% 105236/123798] //hardware/interfaces/biometrics/fingerprint/2.2:android.hardware.biometrics.fingerprint-V2.2-java turbine [common]
+[ 85% 105237/123798] //hardware/interfaces/biometrics/fingerprint/2.2:android.hardware.biometrics.fingerprint-V2.2-java for turbine [common]
+[ 85% 105238/123798] //hardware/interfaces/biometrics/face/1.0:android.hardware.biometrics.face-V1.0-java javac [common]
+[ 85% 105239/123798] //hardware/interfaces/biometrics/face/1.0:android.hardware.biometrics.face-V1.0-java for javac [common]
+[ 85% 105240/123798] //hardware/interfaces/biometrics/fingerprint/2.3:android.hardware.biometrics.fingerprint-V2.3-java turbine [common]
+[ 85% 105241/123798] //hardware/interfaces/biometrics/fingerprint/2.3:android.hardware.biometrics.fingerprint-V2.3-java for turbine [common]
+[ 85% 105242/123798] //hardware/interfaces/boot/1.0:android.hardware.boot-V1.0-java for turbine [common]
+[ 85% 105243/123798] //hardware/interfaces/biometrics/fingerprint/2.1:android.hardware.biometrics.fingerprint-V2.1-java javac [common]
+[ 85% 105244/123798] //hardware/interfaces/biometrics/fingerprint/2.1:android.hardware.biometrics.fingerprint-V2.1-java for javac [common]
+[ 85% 105245/123798] //hardware/interfaces/biometrics/fingerprint/2.2:android.hardware.biometrics.fingerprint-V2.2-java javac [common]
+[ 85% 105246/123798] //hardware/interfaces/biometrics/fingerprint/2.2:android.hardware.biometrics.fingerprint-V2.2-java for javac [common]
+[ 85% 105247/123798] //hardware/interfaces/biometrics/fingerprint/2.3:android.hardware.biometrics.fingerprint-V2.3-java javac [common]
+[ 85% 105248/123798] //hardware/interfaces/biometrics/fingerprint/2.3:android.hardware.biometrics.fingerprint-V2.3-java for javac [common]
+[ 85% 105249/123798] //hardware/interfaces/boot/1.1:android.hardware.boot-V1.1-java turbine [common]
+[ 85% 105250/123798] //hardware/interfaces/boot/1.1:android.hardware.boot-V1.1-java for turbine [common]
+[ 85% 105251/123798] //hardware/interfaces/boot/1.0:android.hardware.boot-V1.0-java javac [common]
+[ 85% 105252/123798] //hardware/interfaces/boot/1.0:android.hardware.boot-V1.0-java for javac [common]
+[ 85% 105253/123798] //hardware/interfaces/boot/1.2:android.hardware.boot-V1.2-java turbine [common]
+[ 85% 105254/123798] //hardware/interfaces/boot/1.2:android.hardware.boot-V1.2-java for turbine [common]
+[ 85% 105255/123798] //hardware/interfaces/broadcastradio/2.0:android.hardware.broadcastradio-V2.0-java turbine [common]
+[ 85% 105256/123798] //hardware/interfaces/broadcastradio/2.0:android.hardware.broadcastradio-V2.0-java for turbine [common]
+[ 85% 105257/123798] //hardware/interfaces/boot/1.1:android.hardware.boot-V1.1-java javac [common]
+[ 85% 105258/123798] //hardware/interfaces/boot/1.1:android.hardware.boot-V1.1-java for javac [common]
+[ 85% 105259/123798] //hardware/interfaces/cas/1.0:android.hardware.cas-V1.0-java turbine [common]
+[ 85% 105260/123798] //hardware/interfaces/cas/1.0:android.hardware.cas-V1.0-java for turbine [common]
+[ 85% 105261/123798] //hardware/interfaces/boot/1.2:android.hardware.boot-V1.2-java javac [common]
+[ 85% 105262/123798] //hardware/interfaces/boot/1.2:android.hardware.boot-V1.2-java for javac [common]
+[ 85% 105263/123798] //hardware/interfaces/cas/1.1:android.hardware.cas-V1.1-java turbine [common]
+[ 85% 105264/123798] //hardware/interfaces/cas/1.1:android.hardware.cas-V1.1-java for turbine [common]
+[ 85% 105265/123798] //hardware/interfaces/cas/1.0:android.hardware.cas-V1.0-java javac [common]
+[ 85% 105266/123798] //hardware/interfaces/cas/1.0:android.hardware.cas-V1.0-java for javac [common]
+[ 85% 105267/123798] //hardware/interfaces/broadcastradio/2.0:android.hardware.broadcastradio-V2.0-java javac [common]
+[ 85% 105268/123798] //hardware/interfaces/broadcastradio/2.0:android.hardware.broadcastradio-V2.0-java for javac [common]
+[ 85% 105269/123798] //hardware/interfaces/cas/1.2:android.hardware.cas-V1.2-java turbine [common]
+[ 85% 105270/123798] //hardware/interfaces/cas/1.2:android.hardware.cas-V1.2-java for turbine [common]
+[ 85% 105271/123798] //hardware/interfaces/cas/1.1:android.hardware.cas-V1.1-java javac [common]
+[ 85% 105272/123798] //hardware/interfaces/cas/1.1:android.hardware.cas-V1.1-java for javac [common]
+[ 85% 105273/123798] //hardware/interfaces/configstore/1.0:android.hardware.configstore-V1.0-java turbine [common]
+[ 85% 105274/123798] //hardware/interfaces/configstore/1.0:android.hardware.configstore-V1.0-java for turbine [common]
+[ 85% 105275/123798] //hardware/interfaces/cas/1.2:android.hardware.cas-V1.2-java javac [common]
+[ 85% 105276/123798] //hardware/interfaces/cas/1.2:android.hardware.cas-V1.2-java for javac [common]
+[ 85% 105277/123798] //hardware/interfaces/contexthub/1.0:android.hardware.contexthub-V1.0-java turbine [common]
+[ 85% 105278/123798] //hardware/interfaces/contexthub/1.0:android.hardware.contexthub-V1.0-java for turbine [common]
+[ 85% 105279/123798] //hardware/interfaces/configstore/1.1:android.hardware.configstore-V1.1-java turbine [common]
+[ 85% 105280/123798] //hardware/interfaces/configstore/1.1:android.hardware.configstore-V1.1-java for turbine [common]
+[ 85% 105281/123798] //hardware/interfaces/configstore/1.0:android.hardware.configstore-V1.0-java javac [common]
+[ 85% 105282/123798] //hardware/interfaces/configstore/1.0:android.hardware.configstore-V1.0-java for javac [common]
+[ 85% 105283/123798] //hardware/interfaces/contexthub/1.1:android.hardware.contexthub-V1.1-java turbine [common]
+[ 85% 105284/123798] //hardware/interfaces/contexthub/1.1:android.hardware.contexthub-V1.1-java for turbine [common]
+[ 85% 105285/123798] //hardware/interfaces/configstore/1.1:android.hardware.configstore-V1.1-java javac [common]
+[ 85% 105286/123798] //hardware/interfaces/configstore/1.1:android.hardware.configstore-V1.1-java for javac [common]
+[ 85% 105287/123798] //hardware/interfaces/contexthub/1.0:android.hardware.contexthub-V1.0-java javac [common]
+[ 85% 105288/123798] //hardware/interfaces/contexthub/1.1:android.hardware.contexthub-V1.1-java javac [common]
+[ 85% 105289/123798] //hardware/interfaces/contexthub/1.0:android.hardware.contexthub-V1.0-java for javac [common]
+[ 85% 105290/123798] //hardware/interfaces/contexthub/1.1:android.hardware.contexthub-V1.1-java for javac [common]
+[ 85% 105291/123798] //hardware/interfaces/contexthub/1.2:android.hardware.contexthub-V1.2-java turbine [common]
+[ 85% 105292/123798] //hardware/interfaces/contexthub/1.2:android.hardware.contexthub-V1.2-java for turbine [common]
