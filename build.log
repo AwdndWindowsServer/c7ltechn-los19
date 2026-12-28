@@ -1,129 +1,4 @@
-rary com.android.sysprop.watchdog check api
-[ 75% 93512/123798] //system/tools/sysprop:sysprop_cpp protoc sysprop.proto [linux_glibc]
-[ 75% 93513/123798] //system/tools/sysprop:sysprop_cpp clang++ proto/system/tools/sysprop/sysprop.pb.cc [linux_glibc]
-[ 75% 93514/123798] //system/tools/sysprop:sysprop_cpp clang++ Common.cpp [linux_glibc]
-[ 75% 93515/123798] //frameworks/base/core/res:framework-res aapt2 compile vendor/lineage/overlay/common/frameworks/base/core/res/res [common]
-[ 75% 93516/123798] //system/tools/sysprop:sysprop_cpp clang++ CodeWriter.cpp [linux_glibc]
-[ 75% 93517/123798] //system/tools/sysprop:sysprop_cpp clang++ CppMain.cpp [linux_glibc]
-[ 75% 93518/123798] //system/tools/sysprop:sysprop_java protoc sysprop.proto [linux_glibc]
-[ 75% 93519/123798] //system/tools/sysprop:sysprop_java clang++ proto/system/tools/sysprop/sysprop.pb.cc [linux_glibc]
-[ 75% 93520/123798] //system/tools/sysprop:sysprop_cpp clang++ CppGen.cpp [linux_glibc]
-[ 75% 93521/123798] //system/tools/sysprop:sysprop_cpp link sysprop_cpp [linux_glibc]
-[ 75% 93522/123798] //system/tools/sysprop:sysprop_cpp install sysprop_cpp [linux_glibc]
-[ 75% 93523/123798] //frameworks/native/services/inputflinger/sysprop:libInputFlingerProperties sysprop InputFlingerProperties.sysprop
-[ 75% 93524/123798] //frameworks/native/services/inputflinger/sysprop:libInputFlingerProperties clang++ sysprop/InputFlingerProperties.sysprop.cpp
-[ 75% 93525/123798] //frameworks/native/services/inputflinger/sysprop:libInputFlingerProperties sysprop InputFlingerProperties.sysprop [arm]
-[ 75% 93526/123798] //frameworks/native/services/inputflinger/sysprop:libInputFlingerProperties clang++ sysprop/InputFlingerProperties.sysprop.cpp [arm]
-[ 75% 93527/123798] //frameworks/native/libs/gui/sysprop:libLibGuiProperties sysprop LibGuiProperties.sysprop
-[ 75% 93528/123798] //frameworks/native/libs/gui/sysprop:libLibGuiProperties clang++ sysprop/LibGuiProperties.sysprop.cpp
-[ 75% 93529/123798] //frameworks/native/libs/gui/sysprop:libLibGuiProperties sysprop LibGuiProperties.sysprop [apex29]
-[ 75% 93530/123798] //frameworks/native/libs/gui/sysprop:libLibGuiProperties clang++ sysprop/LibGuiProperties.sysprop.cpp [apex29]
-[ 75% 93531/123798] //frameworks/native/libs/gui/sysprop:libLibGuiProperties sysprop LibGuiProperties.sysprop
-[ 75% 93532/123798] //system/tools/sysprop:sysprop_java clang++ Common.cpp [linux_glibc]
-[ 75% 93533/123798] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 47 [common]
-[ 75% 93534/123798] //frameworks/base/cmds/app_process:app_process clang++ app_main.cpp
-[ 75% 93535/123798] //frameworks/base/cmds/bootanimation:bootanimation clang++ BootAnimationUtil.cpp
-[ 75% 93536/123798] //frameworks/base/cmds/bootanimation:bootanimation clang++ audioplay.cpp
-[ 75% 93537/123798] //frameworks/base/cmds/bootanimation:bootanimation clang++ bootanimation_main.cpp
-[ 75% 93538/123798] //frameworks/base/core/res:framework-res resource file list [common]
-[ 75% 93539/123798] //frameworks/native/libs/gui/sysprop:libLibGuiProperties sysprop LibGuiProperties.sysprop [arm]
-[ 75% 93540/123798] //frameworks/native/libs/gui/sysprop:libLibGuiProperties clang++ sysprop/LibGuiProperties.sysprop.cpp
-[ 75% 93541/123798] //frameworks/native/libs/gui/sysprop:libLibGuiProperties static link libLibGuiProperties.a
-[ 75% 93542/123798] //frameworks/base/cmds/app_process:app_process clang++ app_main.cpp [arm]
-[ 75% 93543/123798] //frameworks/native/libs/gui/sysprop:libLibGuiProperties clang++ sysprop/LibGuiProperties.sysprop.cpp [arm]
-[ 75% 93544/123798] //frameworks/native/libs/gui/sysprop:libLibGuiProperties static link libLibGuiProperties.a [arm]
-[ 75% 93545/123798] //frameworks/av/camera/cameraserver:cameraserver clang++ main_cameraserver.cpp
-[ 75% 93546/123798] //frameworks/wilhelm/src:libOpenMAXAL clang++ assert.cpp
-[ 75% 93547/123798] //frameworks/wilhelm/src:libOpenMAXAL header-abi-dumper assert.cpp
-[ 75% 93548/123798] //frameworks/wilhelm/src:libOpenMAXAL clang++ xa_entry.cpp
-[ 75% 93549/123798] //frameworks/wilhelm/src:libOpenMAXAL clang++ xa_iid.cpp
-[ 75% 93550/123798] //frameworks/wilhelm/src:libOpenMAXAL clang++ xa_entry.cpp [arm]
-[ 75% 93551/123798] //frameworks/wilhelm/src:libOpenMAXAL header-abi-dumper xa_entry.cpp
-[ 75% 93552/123798] //frameworks/wilhelm/src:libOpenMAXAL header-abi-dumper xa_iid.cpp
-[ 75% 93553/123798] //frameworks/wilhelm/src:libOpenMAXAL clang++ assert.cpp [arm]
-[ 75% 93554/123798] //frameworks/wilhelm/src:libOpenMAXAL header-abi-dumper assert.cpp [arm]
-[ 75% 93555/123798] //frameworks/wilhelm/src:libOpenMAXAL header-abi-dumper xa_entry.cpp [arm]
-[ 75% 93556/123798] //frameworks/wilhelm/src:libOpenMAXAL clang++ xa_iid.cpp [arm]
-[ 75% 93557/123798] //frameworks/wilhelm/src:libOpenSLES clang++ sl_entry.cpp
-[ 75% 93558/123798] //frameworks/wilhelm/src:libOpenSLES clang++ sl_iid.cpp
-[ 75% 93559/123798] //frameworks/wilhelm/src:libOpenMAXAL header-abi-dumper xa_iid.cpp [arm]
-[ 75% 93560/123798] //frameworks/wilhelm/src:libOpenSLES clang++ assert.cpp
-[ 75% 93561/123798] //frameworks/wilhelm/src:libOpenSLES header-abi-dumper assert.cpp
-[ 75% 93562/123798] //frameworks/wilhelm/src:libOpenSLES header-abi-dumper sl_entry.cpp
-[ 75% 93563/123798] //frameworks/wilhelm/src:libOpenSLES header-abi-dumper sl_iid.cpp
-[ 75% 93564/123798] //frameworks/wilhelm/src:libOpenSLES clang++ assert.cpp [arm]
-[ 75% 93565/123798] //frameworks/wilhelm/src:libOpenSLES header-abi-dumper assert.cpp [arm]
-[ 75% 93566/123798] //system/libsysprop/srcs:libPlatformProperties sysprop android/sysprop/AdbProperties.sysprop [apex31]
-[ 75% 93567/123798] //system/libsysprop/srcs:libPlatformProperties sysprop android/sysprop/ApkVerityProperties.sysprop [apex31]
-[ 75% 93568/123798] //system/libsysprop/srcs:libPlatformProperties sysprop android/sysprop/CarProperties.sysprop [apex31]
-[ 75% 93569/123798] //system/libsysprop/srcs:libPlatformProperties sysprop android/sysprop/ContactsProperties.sysprop [apex31]
-[ 75% 93570/123798] //system/libsysprop/srcs:libPlatformProperties sysprop android/sysprop/CryptoProperties.sysprop [apex31]
-[ 75% 93571/123798] //system/libsysprop/srcs:libPlatformProperties sysprop android/sysprop/DeviceProperties.sysprop [apex31]
-[ 75% 93572/123798] //system/libsysprop/srcs:libPlatformProperties sysprop android/sysprop/DisplayProperties.sysprop [apex31]
-[ 75% 93573/123798] //system/libsysprop/srcs:libPlatformProperties sysprop android/sysprop/HdmiProperties.sysprop [apex31]
-[ 75% 93574/123798] //system/libsysprop/srcs:libPlatformProperties sysprop android/sysprop/MediaProperties.sysprop [apex31]
-[ 75% 93575/123798] //system/libsysprop/srcs:libPlatformProperties sysprop android/sysprop/NetworkProperties.sysprop [apex31]
-[ 75% 93576/123798] //system/libsysprop/srcs:libPlatformProperties sysprop android/sysprop/OtaProperties.sysprop [apex31]
-[ 75% 93577/123798] //system/libsysprop/srcs:libPlatformProperties sysprop android/sysprop/PowerProperties.sysprop [apex31]
-[ 75% 93578/123798] //system/libsysprop/srcs:libPlatformProperties sysprop android/sysprop/SetupWizardProperties.sysprop [apex31]
-[ 75% 93579/123798] //system/libsysprop/srcs:libPlatformProperties sysprop android/sysprop/SocProperties.sysprop [apex31]
-[ 75% 93580/123798] //system/libsysprop/srcs:libPlatformProperties sysprop android/sysprop/TelephonyProperties.sysprop [apex31]
-[ 75% 93581/123798] //system/libsysprop/srcs:libPlatformProperties sysprop android/sysprop/TraceProperties.sysprop [apex31]
-[ 75% 93582/123798] //system/libsysprop/srcs:libPlatformProperties sysprop android/sysprop/VndkProperties.sysprop [apex31]
-[ 75% 93583/123798] //system/libsysprop/srcs:libPlatformProperties sysprop android/sysprop/VoldProperties.sysprop [apex31]
-[ 75% 93584/123798] //system/libsysprop/srcs:libPlatformProperties sysprop android/sysprop/WifiProperties.sysprop [apex31]
-[ 75% 93585/123798] //frameworks/wilhelm/src:libOpenSLES clang++ sl_entry.cpp [arm]
-[ 75% 93586/123798] //system/libsysprop/srcs:libPlatformProperties clang++ sysprop/android/sysprop/AdbProperties.sysprop.cpp [apex31]
-[ 75% 93587/123798] //system/libsysprop/srcs:libPlatformProperties header-abi-dumper sysprop/android/sysprop/AdbProperties.sysprop.cpp [apex31]
-[ 75% 93588/123798] //system/libsysprop/srcs:libPlatformProperties clang++ sysprop/android/sysprop/ApkVerityProperties.sysprop.cpp [apex31]
-[ 75% 93589/123798] //frameworks/wilhelm/src:libOpenSLES clang++ sl_iid.cpp [arm]
-[ 75% 93590/123798] //system/libsysprop/srcs:libPlatformProperties header-abi-dumper sysprop/android/sysprop/ApkVerityProperties.sysprop.cpp [apex31]
-[ 75% 93591/123798] //system/libsysprop/srcs:libPlatformProperties clang++ sysprop/android/sysprop/CarProperties.sysprop.cpp [apex31]
-[ 75% 93592/123798] //system/libsysprop/srcs:libPlatformProperties header-abi-dumper sysprop/android/sysprop/CarProperties.sysprop.cpp [apex31]
-[ 75% 93593/123798] //system/libsysprop/srcs:libPlatformProperties clang++ sysprop/android/sysprop/ContactsProperties.sysprop.cpp [apex31]
-[ 75% 93594/123798] //system/libsysprop/srcs:libPlatformProperties header-abi-dumper sysprop/android/sysprop/ContactsProperties.sysprop.cpp [apex31]
-[ 75% 93595/123798] //system/libsysprop/srcs:libPlatformProperties clang++ sysprop/android/sysprop/CryptoProperties.sysprop.cpp [apex31]
-[ 75% 93596/123798] //system/libsysprop/srcs:libPlatformProperties header-abi-dumper sysprop/android/sysprop/CryptoProperties.sysprop.cpp [apex31]
-[ 75% 93597/123798] //system/libsysprop/srcs:libPlatformProperties clang++ sysprop/android/sysprop/DeviceProperties.sysprop.cpp [apex31]
-[ 75% 93598/123798] //frameworks/wilhelm/src:libOpenSLES header-abi-dumper sl_entry.cpp [arm]
-[ 75% 93599/123798] //system/libsysprop/srcs:libPlatformProperties clang++ sysprop/android/sysprop/DisplayProperties.sysprop.cpp [apex31]
-[ 75% 93600/123798] //system/libsysprop/srcs:libPlatformProperties header-abi-dumper sysprop/android/sysprop/DeviceProperties.sysprop.cpp [apex31]
-[ 75% 93601/123798] //system/libsysprop/srcs:libPlatformProperties clang++ sysprop/android/sysprop/HdmiProperties.sysprop.cpp [apex31]
-[ 75% 93602/123798] //system/libsysprop/srcs:libPlatformProperties header-abi-dumper sysprop/android/sysprop/DisplayProperties.sysprop.cpp [apex31]
-[ 75% 93603/123798] //frameworks/wilhelm/src:libOpenSLES header-abi-dumper sl_iid.cpp [arm]
-[ 75% 93604/123798] //system/libsysprop/srcs:libPlatformProperties clang++ sysprop/android/sysprop/NetworkProperties.sysprop.cpp [apex31]
-[ 75% 93605/123798] //system/libsysprop/srcs:libPlatformProperties clang++ sysprop/android/sysprop/MediaProperties.sysprop.cpp [apex31]
-[ 75% 93606/123798] //system/libsysprop/srcs:libPlatformProperties header-abi-dumper sysprop/android/sysprop/HdmiProperties.sysprop.cpp [apex31]
-[ 75% 93607/123798] //system/libsysprop/srcs:libPlatformProperties header-abi-dumper sysprop/android/sysprop/MediaProperties.sysprop.cpp [apex31]
-[ 75% 93608/123798] //system/libsysprop/srcs:libPlatformProperties clang++ sysprop/android/sysprop/OtaProperties.sysprop.cpp [apex31]
-[ 75% 93609/123798] //system/libsysprop/srcs:libPlatformProperties header-abi-dumper sysprop/android/sysprop/NetworkProperties.sysprop.cpp [apex31]
-[ 75% 93610/123798] //system/libsysprop/srcs:libPlatformProperties clang++ sysprop/android/sysprop/PowerProperties.sysprop.cpp [apex31]
-[ 75% 93611/123798] //system/libsysprop/srcs:libPlatformProperties header-abi-dumper sysprop/android/sysprop/OtaProperties.sysprop.cpp [apex31]
-[ 75% 93612/123798] //system/libsysprop/srcs:libPlatformProperties clang++ sysprop/android/sysprop/SetupWizardProperties.sysprop.cpp [apex31]
-[ 75% 93613/123798] //system/libsysprop/srcs:libPlatformProperties header-abi-dumper sysprop/android/sysprop/PowerProperties.sysprop.cpp [apex31]
-[ 75% 93614/123798] //system/libsysprop/srcs:libPlatformProperties clang++ sysprop/android/sysprop/SocProperties.sysprop.cpp [apex31]
-[ 75% 93615/123798] //system/libsysprop/srcs:libPlatformProperties clang++ sysprop/android/sysprop/TelephonyProperties.sysprop.cpp [apex31]
-[ 75% 93616/123798] //system/libsysprop/srcs:libPlatformProperties header-abi-dumper sysprop/android/sysprop/SetupWizardProperties.sysprop.cpp [apex31]
-[ 75% 93617/123798] //system/libsysprop/srcs:libPlatformProperties header-abi-dumper sysprop/android/sysprop/SocProperties.sysprop.cpp [apex31]
-[ 75% 93618/123798] //system/libsysprop/srcs:libPlatformProperties clang++ sysprop/android/sysprop/TraceProperties.sysprop.cpp [apex31]
-[ 75% 93619/123798] //system/libsysprop/srcs:libPlatformProperties clang++ sysprop/android/sysprop/VndkProperties.sysprop.cpp [apex31]
-[ 75% 93620/123798] //system/libsysprop/srcs:libPlatformProperties header-abi-dumper sysprop/android/sysprop/TelephonyProperties.sysprop.cpp [apex31]
-[ 75% 93621/123798] //system/libsysprop/srcs:libPlatformProperties clang++ sysprop/android/sysprop/VoldProperties.sysprop.cpp [apex31]
-[ 75% 93622/123798] //system/libsysprop/srcs:libPlatformProperties header-abi-dumper sysprop/android/sysprop/VndkProperties.sysprop.cpp [apex31]
-[ 75% 93623/123798] //system/libsysprop/srcs:libPlatformProperties header-abi-dumper sysprop/android/sysprop/TraceProperties.sysprop.cpp [apex31]
-[ 75% 93624/123798] //system/libsysprop/srcs:libPlatformProperties sysprop android/sysprop/AdbProperties.sysprop [arm apex31]
-[ 75% 93625/123798] //system/libsysprop/srcs:libPlatformProperties sysprop android/sysprop/ApkVerityProperties.sysprop [arm apex31]
-[ 75% 93626/123798] //system/libsysprop/srcs:libPlatformProperties sysprop android/sysprop/CarProperties.sysprop [arm apex31]
-[ 75% 93627/123798] //system/libsysprop/srcs:libPlatformProperties sysprop android/sysprop/ContactsProperties.sysprop [arm apex31]
-[ 75% 93628/123798] //system/libsysprop/srcs:libPlatformProperties sysprop android/sysprop/CryptoProperties.sysprop [arm apex31]
-[ 75% 93629/123798] //system/libsysprop/srcs:libPlatformProperties sysprop android/sysprop/DeviceProperties.sysprop [arm apex31]
-[ 75% 93630/123798] //system/libsysprop/srcs:libPlatformProperties sysprop android/sysprop/DisplayProperties.sysprop [arm apex31]
-[ 75% 93631/123798] //system/libsysprop/srcs:libPlatformProperties sysprop android/sysprop/HdmiProperties.sysprop [arm apex31]
-[ 75% 93632/123798] //system/libsysprop/srcs:libPlatformProperties sysprop android/sysprop/MediaProperties.sysprop [arm apex31]
-[ 75% 93633/123798] //system/libsysprop/srcs:libPlatformProperties sysprop android/sysprop/NetworkProperties.sysprop [arm apex31]
-[ 75% 93634/123798] //system/libsysprop/srcs:libPlatformProperties sysprop android/sysprop/OtaProperties.sysprop [arm apex31]
-[ 75% 93635/123798] //system/libsysprop/srcs:libPlatformProperties sysprop android/sysprop/PowerProperties.sysprop [arm apex31]
-[ 75% 93636/123798] //system/libsysprop/srcs:libPlatformProperties sysprop android/sysprop/SetupWizardProperties.sysprop [arm apex31]
+WizardProperties.sysprop [arm apex31]
 [ 75% 93637/123798] //system/libsysprop/srcs:libPlatformProperties sysprop android/sysprop/SocProperties.sysprop [arm apex31]
 [ 75% 93638/123798] //system/libsysprop/srcs:libPlatformProperties sysprop android/sysprop/TelephonyProperties.sysprop [arm apex31]
 [ 75% 93639/123798] //system/libsysprop/srcs:libPlatformProperties sysprop android/sysprop/TraceProperties.sysprop [arm apex31]
@@ -2874,3 +2749,159 @@ int t3540f109 = TEMP_FAILURE_RETRY(open("file179", O_RDONLY|O_LARGEFILE));
 [ 77% 95808/123798] //frameworks/native/vulkan/libvulkan:libvulkan header-abi-dumper driver.cpp
 [ 77% 95809/123798] //frameworks/native/vulkan/libvulkan:libvulkan header-abi-dumper layers_extensions.cpp
 [ 77% 95810/123798] //frameworks/native/vulkan/libvulkan:libvulkan clang++ api.cpp [arm]
+[ 77% 95811/123798] //frameworks/native/vulkan/libvulkan:libvulkan clang++ swapchain.cpp
+[ 77% 95812/123798] //frameworks/native/vulkan/libvulkan:libvulkan clang++ api_gen.cpp [arm]
+[ 77% 95813/123798] //frameworks/native/vulkan/libvulkan:libvulkan header-abi-dumper api.cpp [arm]
+[ 77% 95814/123798] //frameworks/native/vulkan/libvulkan:libvulkan header-abi-dumper api_gen.cpp [arm]
+[ 77% 95815/123798] //frameworks/native/vulkan/libvulkan:libvulkan clang++ debug_report.cpp [arm]
+[ 77% 95816/123798] //frameworks/native/vulkan/libvulkan:libvulkan header-abi-dumper swapchain.cpp
+[ 77% 95817/123798] //frameworks/native/vulkan/libvulkan:libvulkan header-abi-dumper debug_report.cpp [arm]
+[ 77% 95818/123798] //frameworks/native/vulkan/libvulkan:libvulkan clang++ driver_gen.cpp [arm]
+[ 77% 95819/123798] //frameworks/native/vulkan/libvulkan:libvulkan clang++ driver.cpp [arm]
+[ 77% 95820/123798] //frameworks/native/vulkan/libvulkan:libvulkan header-abi-dumper driver_gen.cpp [arm]
+[ 77% 95821/123798] //frameworks/native/vulkan/libvulkan:libvulkan clang++ stubhal.cpp [arm]
+[ 77% 95822/123798] //frameworks/native/vulkan/libvulkan:libvulkan clang++ layers_extensions.cpp [arm]
+[ 77% 95823/123798] //frameworks/native/vulkan/libvulkan:libvulkan header-abi-dumper stubhal.cpp [arm]
+[ 77% 95824/123798] //frameworks/native/vulkan/libvulkan:libvulkan header-abi-dumper driver.cpp [arm]
+[ 77% 95825/123798] //frameworks/native/vulkan/libvulkan:libvulkan header-abi-dumper layers_extensions.cpp [arm]
+[ 77% 95826/123798] //frameworks/base/native/webview/plat_support:libwebviewchromium_plat_support clang++ draw_functor.cpp
+[ 77% 95827/123798] //frameworks/base/native/webview/plat_support:libwebviewchromium_plat_support clang++ draw_gl_functor.cpp
+[ 77% 95828/123798] //frameworks/base/native/webview/plat_support:libwebviewchromium_plat_support clang++ functor_utils.cpp
+[ 77% 95829/123798] //frameworks/base/native/webview/plat_support:libwebviewchromium_plat_support clang++ jni_entry_point.cpp
+[ 77% 95830/123798] //frameworks/native/vulkan/libvulkan:libvulkan clang++ swapchain.cpp [arm]
+[ 77% 95831/123798] //frameworks/av/media/extractors/wav:libwavextractor clang++ WAVExtractor.cpp [apex29]
+[ 77% 95832/123798] //frameworks/base/native/webview/plat_support:libwebviewchromium_plat_support clang++ graphic_buffer_impl.cpp
+[ 77% 95833/123798] //frameworks/native/vulkan/libvulkan:libvulkan header-abi-dumper swapchain.cpp [arm]
+[ 77% 95834/123798] //frameworks/base/native/webview/plat_support:libwebviewchromium_plat_support clang++ draw_functor.cpp [arm]
+[ 77% 95835/123798] //frameworks/base/native/webview/plat_support:libwebviewchromium_plat_support clang++ functor_utils.cpp [arm]
+[ 77% 95836/123798] //frameworks/base/native/webview/plat_support:libwebviewchromium_plat_support clang++ jni_entry_point.cpp [arm]
+[ 77% 95837/123798] //frameworks/base/native/webview/plat_support:libwebviewchromium_plat_support clang++ draw_gl_functor.cpp [arm]
+[ 77% 95838/123798] //frameworks/base/native/webview/plat_support:libwebviewchromium_plat_support clang++ graphics_utils.cpp
+[ 77% 95839/123798] //frameworks/wilhelm/src:libwilhelm clang++ OpenSLES_IID.cpp
+[ 77% 95840/123798] //frameworks/wilhelm/src:libwilhelm clang++ assert.cpp
+[ 77% 95841/123798] //frameworks/base/native/webview/plat_support:libwebviewchromium_plat_support clang++ graphic_buffer_impl.cpp [arm]
+[ 77% 95842/123798] //frameworks/base/native/webview/plat_support:libwebviewchromium_plat_support clang++ graphics_utils.cpp [arm]
+[ 77% 95843/123798] //frameworks/wilhelm/src:libwilhelm clang++ classes.cpp
+[ 77% 95844/123798] //frameworks/wilhelm/src:libwilhelm clang++ devices.cpp
+[ 77% 95845/123798] //frameworks/wilhelm/src:libwilhelm clang++ data.cpp
+[ 77% 95846/123798] //frameworks/wilhelm/src:libwilhelm clang++ entry.cpp
+[ 77% 95847/123798] //frameworks/wilhelm/src:libwilhelm clang++ trace.cpp
+[ 77% 95848/123798] //frameworks/wilhelm/src:libwilhelm clang++ handler_bodies.cpp
+[ 77% 95849/123798] //frameworks/wilhelm/src:libwilhelm clang++ locks.cpp
+[ 77% 95850/123798] //frameworks/wilhelm/src:libwilhelm clang++ sles.cpp
+[ 77% 95851/123798] //frameworks/wilhelm/src:libwilhelm clang++ sl_iid.cpp
+[ 77% 95852/123798] //frameworks/wilhelm/src:libwilhelm clang++ sllog.cpp
+[ 77% 95853/123798] //frameworks/wilhelm/src:libwilhelm clang++ ThreadPool.cpp
+[ 77% 95854/123798] //frameworks/wilhelm/src:libwilhelm clang++ android/AudioRecorder_to_android.cpp
+[ 77% 95855/123798] //frameworks/wilhelm/src:libwilhelm clang++ android/AudioPlayer_to_android.cpp
+[ 77% 95856/123798] //frameworks/wilhelm/src:libwilhelm clang++ android/MediaPlayer_to_android.cpp
+[ 77% 95857/123798] //frameworks/wilhelm/src:libwilhelm clang++ android/OutputMix_to_android.cpp
+[ 77% 95858/123798] //frameworks/wilhelm/src:libwilhelm clang++ android/CallbackProtector.cpp
+[ 77% 95859/123798] //frameworks/wilhelm/src:libwilhelm clang++ android/VideoCodec_to_android.cpp
+[ 77% 95860/123798] //frameworks/wilhelm/src:libwilhelm clang++ android/BufferQueueSource.cpp
+[ 77% 95861/123798] //frameworks/wilhelm/src:libwilhelm clang++ android/android_AudioSfDecoder.cpp
+[ 77% 95862/123798] //frameworks/wilhelm/src:libwilhelm clang++ android/AacBqToPcmCbRenderer.cpp
+[ 77% 95863/123798] //frameworks/wilhelm/src:libwilhelm clang++ android/android_AudioToCbRenderer.cpp
+[ 77% 95864/123798] //frameworks/wilhelm/src:libwilhelm clang++ android/android_GenericPlayer.cpp
+[ 77% 95865/123798] //frameworks/wilhelm/src:libwilhelm clang++ android/android_GenericMediaPlayer.cpp
+[ 77% 95866/123798] //frameworks/wilhelm/src:libwilhelm clang++ android/android_LocAVPlayer.cpp
+[ 77% 95867/123798] //frameworks/wilhelm/src:libwilhelm clang++ android/util/AacAdtsExtractor.cpp
+[ 77% 95868/123798] //frameworks/wilhelm/src:libwilhelm clang++ android/android_Effect.cpp
+[ 77% 95869/123798] //frameworks/wilhelm/src:libwilhelm clang++ autogen/IID_to_MPH.cpp
+[ 77% 95870/123798] //frameworks/wilhelm/src:libwilhelm clang++ android/android_StreamPlayer.cpp
+[ 77% 95871/123798] //frameworks/wilhelm/src:libwilhelm clang++ android/channels.cpp
+[ 77% 95872/123798] //frameworks/wilhelm/src:libwilhelm clang++ objects/C3DGroup.cpp
+[ 77% 95873/123798] //frameworks/wilhelm/src:libwilhelm clang++ objects/CAudioPlayer.cpp
+[ 77% 95874/123798] //frameworks/wilhelm/src:libwilhelm clang++ objects/CAudioRecorder.cpp
+[ 77% 95875/123798] //frameworks/wilhelm/src:libwilhelm clang++ objects/CEngine.cpp
+[ 77% 95876/123798] //frameworks/wilhelm/src:libwilhelm clang++ itf/IAndroidBufferQueue.cpp
+[ 77% 95877/123798] //frameworks/wilhelm/src:libwilhelm clang++ objects/COutputMix.cpp
+[ 77% 95878/123798] //frameworks/wilhelm/src:libwilhelm clang++ objects/CMediaPlayer.cpp
+[ 77% 95879/123798] //frameworks/wilhelm/src:libwilhelm clang++ itf/IAndroidConfiguration.cpp
+[ 77% 95880/123798] //frameworks/wilhelm/src:libwilhelm clang++ itf/IAndroidEffect.cpp
+[ 77% 95881/123798] //frameworks/wilhelm/src:libwilhelm clang++ itf/IAndroidEffectCapabilities.cpp
+[ 77% 95882/123798] //frameworks/wilhelm/src:libwilhelm clang++ itf/IAndroidEffectSend.cpp
+[ 77% 95883/123798] //frameworks/wilhelm/src:libwilhelm clang++ itf/IAcousticEchoCancellation.cpp
+[ 77% 95884/123798] //frameworks/wilhelm/src:libwilhelm clang++ itf/IBassBoost.cpp
+[ 77% 95885/123798] //frameworks/wilhelm/src:libwilhelm clang++ itf/IAutomaticGainControl.cpp
+[ 77% 95886/123798] //frameworks/wilhelm/src:libwilhelm clang++ itf/IBufferQueue.cpp
+[ 77% 95887/123798] //frameworks/wilhelm/src:libwilhelm clang++ itf/IEffectSend.cpp
+[ 77% 95888/123798] //frameworks/wilhelm/src:libwilhelm clang++ itf/IDynamicInterfaceManagement.cpp
+[ 77% 95889/123798] //frameworks/wilhelm/src:libwilhelm clang++ itf/IEngineCapabilities.cpp
+[ 77% 95890/123798] //frameworks/wilhelm/src:libwilhelm clang++ itf/IEngine.cpp
+[ 77% 95891/123798] //frameworks/wilhelm/src:libwilhelm clang++ itf/IEqualizer.cpp
+[ 77% 95892/123798] //frameworks/wilhelm/src:libwilhelm clang++ itf/IEnvironmentalReverb.cpp
+[ 77% 95893/123798] //frameworks/wilhelm/src:libwilhelm clang++ itf/IMetadataExtraction.cpp
+[ 77% 95894/123798] //frameworks/wilhelm/src:libwilhelm clang++ itf/INoiseSuppression.cpp
+[ 77% 95895/123798] //frameworks/wilhelm/src:libwilhelm clang++ itf/IMuteSolo.cpp
+[ 77% 95896/123798] //frameworks/wilhelm/src:libwilhelm clang++ itf/IObject.cpp
+[ 77% 95897/123798] //frameworks/wilhelm/src:libwilhelm clang++ itf/IOutputMix.cpp
+[ 77% 95898/123798] //frameworks/wilhelm/src:libwilhelm clang++ itf/IPlaybackRate.cpp
+[ 77% 95899/123798] //frameworks/wilhelm/src:libwilhelm clang++ itf/IPlay.cpp
+[ 77% 95900/123798] //frameworks/wilhelm/src:libwilhelm clang++ itf/IPrefetchStatus.cpp
+[ 77% 95901/123798] //frameworks/wilhelm/src:libwilhelm clang++ itf/IPresetReverb.cpp
+[ 77% 95902/123798] //frameworks/wilhelm/src:libwilhelm clang++ itf/IRecord.cpp
+[ 77% 95903/123798] //frameworks/wilhelm/src:libwilhelm clang++ itf/ISeek.cpp
+[ 77% 95904/123798] //frameworks/wilhelm/src:libwilhelm clang++ itf/IStreamInformation.cpp
+[ 77% 95905/123798] //frameworks/wilhelm/src:libwilhelm clang++ itf/IVideoDecoderCapabilities.cpp
+[ 77% 95906/123798] //frameworks/wilhelm/src:libwilhelm clang++ OpenSLES_IID.cpp [arm]
+[ 77% 95907/123798] //frameworks/wilhelm/src:libwilhelm clang++ assert.cpp [arm]
+[ 77% 95908/123798] //frameworks/wilhelm/src:libwilhelm clang++ itf/IVirtualizer.cpp
+[ 77% 95909/123798] //frameworks/wilhelm/src:libwilhelm clang++ itf/IVolume.cpp
+[ 77% 95910/123798] //frameworks/wilhelm/src:libwilhelm clang++ classes.cpp [arm]
+[ 77% 95911/123798] //frameworks/wilhelm/src:libwilhelm clang++ data.cpp [arm]
+[ 77% 95912/123798] //frameworks/wilhelm/src:libwilhelm clang++ devices.cpp [arm]
+[ 77% 95913/123798] //frameworks/wilhelm/src:libwilhelm clang++ entry.cpp [arm]
+[ 77% 95914/123798] //frameworks/wilhelm/src:libwilhelm clang++ handler_bodies.cpp [arm]
+[ 77% 95915/123798] //frameworks/wilhelm/src:libwilhelm clang++ trace.cpp [arm]
+[ 77% 95916/123798] //frameworks/wilhelm/src:libwilhelm clang++ locks.cpp [arm]
+[ 77% 95917/123798] //frameworks/wilhelm/src:libwilhelm clang++ sl_iid.cpp [arm]
+[ 77% 95918/123798] //frameworks/wilhelm/src:libwilhelm clang++ sles.cpp [arm]
+[ 77% 95919/123798] //frameworks/wilhelm/src:libwilhelm clang++ sllog.cpp [arm]
+[ 77% 95920/123798] //frameworks/wilhelm/src:libwilhelm clang++ ThreadPool.cpp [arm]
+[ 77% 95921/123798] //frameworks/wilhelm/src:libwilhelm clang++ android/AudioPlayer_to_android.cpp [arm]
+[ 77% 95922/123798] //frameworks/wilhelm/src:libwilhelm clang++ android/AudioRecorder_to_android.cpp [arm]
+[ 77% 95923/123798] //frameworks/wilhelm/src:libwilhelm clang++ android/MediaPlayer_to_android.cpp [arm]
+[ 77% 95924/123798] //frameworks/wilhelm/src:libwilhelm clang++ android/VideoCodec_to_android.cpp [arm]
+[ 77% 95925/123798] //frameworks/wilhelm/src:libwilhelm clang++ android/CallbackProtector.cpp [arm]
+[ 77% 95926/123798] //frameworks/wilhelm/src:libwilhelm clang++ android/OutputMix_to_android.cpp [arm]
+[ 77% 95927/123798] //frameworks/wilhelm/src:libwilhelm clang++ android/AacBqToPcmCbRenderer.cpp [arm]
+[ 77% 95928/123798] //frameworks/wilhelm/src:libwilhelm clang++ android/BufferQueueSource.cpp [arm]
+[ 77% 95929/123798] //frameworks/wilhelm/src:libwilhelm clang++ android/android_AudioSfDecoder.cpp [arm]
+[ 77% 95930/123798] //frameworks/wilhelm/src:libwilhelm clang++ android/android_AudioToCbRenderer.cpp [arm]
+[ 77% 95931/123798] //frameworks/wilhelm/src:libwilhelm clang++ android/android_GenericMediaPlayer.cpp [arm]
+[ 77% 95932/123798] //frameworks/wilhelm/src:libwilhelm clang++ android/android_GenericPlayer.cpp [arm]
+[ 77% 95933/123798] //frameworks/wilhelm/src:libwilhelm clang++ android/android_LocAVPlayer.cpp [arm]
+[ 77% 95934/123798] //frameworks/wilhelm/src:libwilhelm clang++ android/util/AacAdtsExtractor.cpp [arm]
+[ 77% 95935/123798] //frameworks/wilhelm/src:libwilhelm clang++ android/android_StreamPlayer.cpp [arm]
+[ 77% 95936/123798] //frameworks/wilhelm/src:libwilhelm clang++ autogen/IID_to_MPH.cpp [arm]
+[ 77% 95937/123798] //frameworks/wilhelm/src:libwilhelm clang++ android/android_Effect.cpp [arm]
+[ 77% 95938/123798] //frameworks/wilhelm/src:libwilhelm clang++ android/channels.cpp [arm]
+[ 77% 95939/123798] //frameworks/wilhelm/src:libwilhelm clang++ objects/C3DGroup.cpp [arm]
+[ 77% 95940/123798] //frameworks/wilhelm/src:libwilhelm clang++ objects/CAudioRecorder.cpp [arm]
+[ 77% 95941/123798] //frameworks/wilhelm/src:libwilhelm clang++ objects/CAudioPlayer.cpp [arm]
+[ 77% 95942/123798] //frameworks/wilhelm/src:libwilhelm clang++ objects/COutputMix.cpp [arm]
+[ 77% 95943/123798] //frameworks/wilhelm/src:libwilhelm clang++ objects/CEngine.cpp [arm]
+[ 77% 95944/123798] //frameworks/wilhelm/src:libwilhelm clang++ objects/CMediaPlayer.cpp [arm]
+[ 77% 95945/123798] //frameworks/wilhelm/src:libwilhelm clang++ itf/IAndroidConfiguration.cpp [arm]
+[ 77% 95946/123798] //frameworks/wilhelm/src:libwilhelm clang++ itf/IAndroidBufferQueue.cpp [arm]
+[ 77% 95947/123798] //frameworks/wilhelm/src:libwilhelm clang++ itf/IAndroidEffect.cpp [arm]
+[ 77% 95948/123798] //frameworks/wilhelm/src:libwilhelm clang++ itf/IAndroidEffectCapabilities.cpp [arm]
+[ 77% 95949/123798] //frameworks/wilhelm/src:libwilhelm clang++ itf/IAndroidEffectSend.cpp [arm]
+[ 77% 95950/123798] //frameworks/wilhelm/src:libwilhelm clang++ itf/IBassBoost.cpp [arm]
+[ 77% 95951/123798] //frameworks/wilhelm/src:libwilhelm clang++ itf/IAcousticEchoCancellation.cpp [arm]
+[ 77% 95952/123798] //frameworks/wilhelm/src:libwilhelm clang++ itf/IAutomaticGainControl.cpp [arm]
+[ 77% 95953/123798] //frameworks/wilhelm/src:libwilhelm clang++ itf/IBufferQueue.cpp [arm]
+[ 77% 95954/123798] //frameworks/wilhelm/src:libwilhelm clang++ itf/IDynamicInterfaceManagement.cpp [arm]
+[ 77% 95955/123798] //frameworks/wilhelm/src:libwilhelm clang++ itf/IEffectSend.cpp [arm]
+[ 77% 95956/123798] //frameworks/wilhelm/src:libwilhelm clang++ itf/IEngine.cpp [arm]
+[ 77% 95957/123798] //frameworks/wilhelm/src:libwilhelm clang++ itf/IEngineCapabilities.cpp [arm]
+[ 77% 95958/123798] //frameworks/wilhelm/src:libwilhelm clang++ itf/IEnvironmentalReverb.cpp [arm]
+[ 77% 95959/123798] //frameworks/wilhelm/src:libwilhelm clang++ itf/IEqualizer.cpp [arm]
+[ 77% 95960/123798] //frameworks/wilhelm/src:libwilhelm clang++ itf/IMetadataExtraction.cpp [arm]
+[ 77% 95961/123798] //frameworks/wilhelm/src:libwilhelm clang++ itf/INoiseSuppression.cpp [arm]
+[ 77% 95962/123798] //frameworks/wilhelm/src:libwilhelm clang++ itf/IMuteSolo.cpp [arm]
+[ 77% 95963/123798] //frameworks/wilhelm/src:libwilhelm clang++ itf/IOutputMix.cpp [arm]
+[ 77% 95964/123798] //frameworks/wilhelm/src:libwilhelm clang++ itf/IObject.cpp [arm]
+[ 77% 95965/123798] //frameworks/wilhelm/src:libwilhelm clang++ itf/IPlaybackRate.cpp [arm]
+[ 77% 95966/123798] //frameworks/wilhelm/src:libwilhelm clang++ itf/IPlay.cpp [arm]
