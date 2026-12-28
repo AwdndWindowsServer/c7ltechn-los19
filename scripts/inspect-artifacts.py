@@ -8,6 +8,7 @@ import struct
 import subprocess
 import sys
 import tempfile
+import zipfile
 import zlib
 
 REQUIRED_RAMDISK = ['init']
@@ -147,6 +148,28 @@ def debugfs(img, cmd, timeout=600):
     return rc, out
 
 
+def inspect_webview(raw, sysprefix, work, out):
+    # The build repacks and signs the APK; the source LFS digest no longer applies.
+    path = sysprefix + '/product/app/webview/webview.apk'
+    with tempfile.TemporaryDirectory(dir=work) as tmp:
+        apk = os.path.join(tmp, 'webview.apk')
+        rc, _ = debugfs(raw, 'dump %s "%s"' % (path, apk))
+        if rc or not os.path.isfile(apk):
+            out.append('ERROR: cannot extract ' + path)
+            return
+        try:
+            with zipfile.ZipFile(apk) as z:
+                if z.getinfo('AndroidManifest.xml').file_size == 0:
+                    raise ValueError('empty AndroidManifest.xml')
+                bad = z.testzip()
+                if bad is not None:
+                    raise ValueError('CRC failure: ' + bad)
+                out.append('- %s: manifest present, ZIP CRC passed (%d bytes)' %
+                           (path, os.path.getsize(apk)))
+        except (KeyError, ValueError, zipfile.BadZipFile, RuntimeError, zlib.error) as exc:
+            out.append('ERROR: invalid installed WebView APK: %s' % exc)
+
+
 def inspect_system(gzpath, work, out):
     out.append('## system image')
     raw = os.path.join(work, 'system.raw')
@@ -209,6 +232,7 @@ def inspect_system(gzpath, work, out):
     rc, sbuild = debugfs(raw, 'stat /system/build.prop')
     sysprefix = '/system' if 'Inode:' in sbuild else ''
     out.append('- image prefix: %r' % sysprefix)
+    inspect_webview(raw, sysprefix, work, out)
     buildprop = sysprefix + '/build.prop'
     rc, bp = debugfs(raw, 'cat ' + buildprop)
     out.append('### build.prop keys')
