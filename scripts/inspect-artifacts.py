@@ -161,7 +161,7 @@ def inspect_system(gzpath, work, out):
         magic = f.read(4)
     out.append('- raw magic: %s' % magic.hex())
     if magic == bytes.fromhex('3aff26ed'):
-        out.append('- WARNING: system image is STILL sparse, converting')
+        out.append('ERROR: sparse image is unsafe for raw flashing; converting only for diagnostics')
         raw2 = raw + '.raw2'
         rc, txt = run(['simg2img', raw, raw2])
         if rc != 0:
@@ -177,6 +177,11 @@ def inspect_system(gzpath, work, out):
         if f.read(2) != b'\x53\xef':
             out.append('ERROR: system image has no ext filesystem superblock')
             return
+    rc, txt = run(['e2fsck', '-fn', raw])
+    out.append('- read-only e2fsck exit: %d' % rc)
+    if rc != 0:
+        out.append('ERROR: filesystem check failed: ' + txt[-2000:])
+        return
     rc, txt = run(['file', raw])
     out.append('- file: %s' % txt.strip())
     rc, txt = run(['dumpe2fs', '-h', raw])
@@ -225,11 +230,15 @@ def inspect_system(gzpath, work, out):
             '/etc/init/hw/init.rc',
             '/vendor/etc/init/hw/init.qcom.rc', '/vendor/etc/fstab.qcom',
             '/vendor/ueventd.rc', '/apex/com.android.runtime.apex']
+    required = {'/build.prop', '/bin/init', '/bin/app_process64', '/etc/init/hw/init.rc',
+                '/vendor/etc/init/hw/init.qcom.rc', '/vendor/etc/fstab.qcom'}
     for rel in rels:
         f = sysprefix + rel
         rc, statout = debugfs(raw, 'stat ' + f)
         ok = 'File not found' not in statout and 'Inode:' in statout
         out.append('- %-80s %s' % (f, 'PRESENT' if ok else 'missing'))
+        if not ok and rel in required:
+            out.append('ERROR: missing required system file ' + f)
     for rel in ['/vendor/etc/fstab.qcom', '/vendor/etc/init/hw/init.qcom.rc']:
         f = sysprefix + rel
         rc, txt = debugfs(raw, 'cat ' + f)
