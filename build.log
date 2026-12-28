@@ -1,173 +1,4 @@
-_genc++_headers/gen/android/hardware/gnss/measurement_corrections/1.1/IMeasurementCorrections.h'
-[ 57% 71382/123809] HIDL c++-sources: hardware/interfaces/gnss/visibility_control/1.0/IGnssVisibilityControl.hal hardware/interfaces/gnss/visibility_control/1.0/IGnssVisibilityControlCallback.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/gnss/visibility_control/1.0/android.hardware.gnss.visibility_control@1.0_genc++/gen/android/hardware/gnss/visibility_control/1.0/GnssVisibilityControlAll.cpp'
-[ 57% 71383/123809] HIDL c++-headers: hardware/interfaces/gnss/visibility_control/1.0/IGnssVisibilityControl.hal hardware/interfaces/gnss/visibility_control/1.0/IGnssVisibilityControlCallback.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/gnss/visibility_control/1.0/android.hardware.gnss.visibility_control@1.0_genc++_headers/gen/android/hardware/gnss/visibility_control/1.0/IGnssVisibilityControl.h'
-[ 57% 71384/123809] HIDL inheritance hierarchy: android.hardware.gnss@1.0::IAGnss => 'out/soong/.intermediates/hardware/interfaces/gnss/1.0/android.hardware.gnss@1.0-inheritance-hierarchy/gen/IAGnss_inheritance_hierarchy.json'
-[ 57% 71385/123809] HIDL inheritance hierarchy: android.hardware.gnss@1.0::IAGnssRil => 'out/soong/.intermediates/hardware/interfaces/gnss/1.0/android.hardware.gnss@1.0-inheritance-hierarchy/gen/IAGnssRil_inheritance_hierarchy.json'
-[ 57% 71386/123809] HIDL inheritance hierarchy: android.hardware.gnss@1.0::IAGnssCallback => 'out/soong/.intermediates/hardware/interfaces/gnss/1.0/android.hardware.gnss@1.0-inheritance-hierarchy/gen/IAGnssCallback_inheritance_hierarchy.json'
-[ 57% 71387/123809] HIDL inheritance hierarchy: android.hardware.gnss@1.0::IGnss => 'out/soong/.intermediates/hardware/interfaces/gnss/1.0/android.hardware.gnss@1.0-inheritance-hierarchy/gen/IGnss_inheritance_hierarchy.json'
-[ 57% 71388/123809] HIDL inheritance hierarchy: android.hardware.gnss@1.0::IGnssBatching => 'out/soong/.intermediates/hardware/interfaces/gnss/1.0/android.hardware.gnss@1.0-inheritance-hierarchy/gen/IGnssBatching_inheritance_hierarchy.json'
-[ 57% 71389/123809] HIDL inheritance hierarchy: android.hardware.gnss@1.0::IAGnssRilCallback => 'out/soong/.intermediates/hardware/interfaces/gnss/1.0/android.hardware.gnss@1.0-inheritance-hierarchy/gen/IAGnssRilCallback_inheritance_hierarchy.json'
-[ 57% 71390/123809] HIDL inheritance hierarchy: android.hardware.gnss@1.0::IGnssCallback => 'out/soong/.intermediates/hardware/interfaces/gnss/1.0/android.hardware.gnss@1.0-inheritance-hierarchy/gen/IGnssCallback_inheritance_hierarchy.json'
-[ 57% 71391/123809] HIDL inheritance hierarchy: android.hardware.gnss@1.0::IGnssBatchingCallback => 'out/soong/.intermediates/hardware/interfaces/gnss/1.0/android.hardware.gnss@1.0-inheritance-hierarchy/gen/IGnssBatchingCallback_inheritance_hierarchy.json'
-[ 57% 71392/123809] HIDL inheritance hierarchy: android.hardware.gnss@1.0::IGnssConfiguration => 'out/soong/.intermediates/hardware/interfaces/gnss/1.0/android.hardware.gnss@1.0-inheritance-hierarchy/gen/IGnssConfiguration_inheritance_hierarchy.json'
-[ 57% 71393/123809] HIDL inheritance hierarchy: android.hardware.gnss@1.0::IGnssDebug => 'out/soong/.intermediates/hardware/interfaces/gnss/1.0/android.hardware.gnss@1.0-inheritance-hierarchy/gen/IGnssDebug_inheritance_hierarchy.json'
-[ 57% 71394/123809] HIDL inheritance hierarchy: android.hardware.gnss@1.0::IGnssGeofenceCallback => 'out/soong/.intermediates/hardware/interfaces/gnss/1.0/android.hardware.gnss@1.0-inheritance-hierarchy/gen/IGnssGeofenceCallback_inheritance_hierarchy.json'
-[ 57% 71395/123809] HIDL inheritance hierarchy: android.hardware.gnss@1.0::IGnssGeofencing => 'out/soong/.intermediates/hardware/interfaces/gnss/1.0/android.hardware.gnss@1.0-inheritance-hierarchy/gen/IGnssGeofencing_inheritance_hierarchy.json'
-[ 57% 71396/123809] HIDL inheritance hierarchy: android.hardware.gnss@1.0::IGnssMeasurement => 'out/soong/.intermediates/hardware/interfaces/gnss/1.0/android.hardware.gnss@1.0-inheritance-hierarchy/gen/IGnssMeasurement_inheritance_hierarchy.json'
-[ 57% 71397/123809] HIDL inheritance hierarchy: android.hardware.gnss@1.0::IGnssMeasurementCallback => 'out/soong/.intermediates/hardware/interfaces/gnss/1.0/android.hardware.gnss@1.0-inheritance-hierarchy/gen/IGnssMeasurementCallback_inheritance_hierarchy.json'
-[ 57% 71398/123809] HIDL inheritance hierarchy: android.hardware.gnss@1.0::IGnssNavigationMessage => 'out/soong/.intermediates/hardware/interfaces/gnss/1.0/android.hardware.gnss@1.0-inheritance-hierarchy/gen/IGnssNavigationMessage_inheritance_hierarchy.json'
-[ 57% 71399/123809] HIDL inheritance hierarchy: android.hardware.gnss@1.0::IGnssNavigationMessageCallback => 'out/soong/.intermediates/hardware/interfaces/gnss/1.0/android.hardware.gnss@1.0-inheritance-hierarchy/gen/IGnssNavigationMessageCallback_inheritance_hierarchy.json'
-[ 57% 71400/123809] HIDL inheritance hierarchy: android.hardware.gnss@1.0::IGnssNi => 'out/soong/.intermediates/hardware/interfaces/gnss/1.0/android.hardware.gnss@1.0-inheritance-hierarchy/gen/IGnssNi_inheritance_hierarchy.json'
-[ 57% 71401/123809] HIDL inheritance hierarchy: android.hardware.gnss@1.0::IGnssNiCallback => 'out/soong/.intermediates/hardware/interfaces/gnss/1.0/android.hardware.gnss@1.0-inheritance-hierarchy/gen/IGnssNiCallback_inheritance_hierarchy.json'
-[ 57% 71402/123809] //external/rust/crates/bindgen:bindgen rustc src/main.rs [linux_glibc]
-[ 57% 71403/123809] HIDL inheritance hierarchy: android.hardware.gnss@1.0::IGnssXtra => 'out/soong/.intermediates/hardware/interfaces/gnss/1.0/android.hardware.gnss@1.0-inheritance-hierarchy/gen/IGnssXtra_inheritance_hierarchy.json'
-[ 57% 71404/123809] HIDL inheritance hierarchy: android.hardware.gnss@1.0::IGnssXtraCallback => 'out/soong/.intermediates/hardware/interfaces/gnss/1.0/android.hardware.gnss@1.0-inheritance-hierarchy/gen/IGnssXtraCallback_inheritance_hierarchy.json'
-[ 57% 71405/123809] HIDL c++-sources: hardware/interfaces/gnss/1.0/types.hal hardware/interfaces/gnss/1.0/IAGnss.hal hardware/interfaces/gnss/1.0/IAGnssCallback.hal hardware/interfaces/gnss/1.0/IAGnssRil.hal hardware/interfaces/gnss/1.0/IAGnssRilCallback.hal hardware/interfaces/gnss/1.0/IGnss.hal hardware/interfaces/gnss/1.0/IGnssBatching.hal hardware/interfaces/gnss/1.0/IGnssBatchingCallback.hal hardware/interfaces/gnss/1.0/IGnssCallback.hal hardware/interfaces/gnss/1.0/IGnssConfiguration.hal hardware/interfaces/gnss/1.0/IGnssDebug.hal hardware/interfaces/gnss/1.0/IGnssGeofenceCallback.hal hardware/interfaces/gnss/1.0/IGnssGeofencing.hal hardware/interfaces/gnss/1.0/IGnssMeasurement.hal hardware/interfaces/gnss/1.0/IGnssMeasurementCallback.hal hardware/interfaces/gnss/1.0/IGnssNavigationMessage.hal hardware/interfaces/gnss/1.0/IGnssNavigationMessageCallback.hal hardware/interfaces/gnss/1.0/IGnssNi.hal hardware/interfaces/gnss/1.0/IGnssNiCallback.hal hardware/interfaces/gnss/1.0/IGnssXtra.hal hardware/interfaces/gnss/1.0/IGnssXtraCallback.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/gnss/1.0/android.hardware.gnss@1.0_genc++/gen/android/hardware/gnss/1.0/AGnssAll.cpp'
-[ 57% 71406/123809] HIDL inheritance hierarchy: android.hardware.gnss@1.1::IGnss => 'out/soong/.intermediates/hardware/interfaces/gnss/1.1/android.hardware.gnss@1.1-inheritance-hierarchy/gen/IGnss_inheritance_hierarchy.json'
-[ 57% 71407/123809] HIDL inheritance hierarchy: android.hardware.gnss@1.1::IGnssCallback => 'out/soong/.intermediates/hardware/interfaces/gnss/1.1/android.hardware.gnss@1.1-inheritance-hierarchy/gen/IGnssCallback_inheritance_hierarchy.json'
-[ 57% 71408/123809] HIDL c++-headers: hardware/interfaces/gnss/1.0/types.hal hardware/interfaces/gnss/1.0/IAGnss.hal hardware/interfaces/gnss/1.0/IAGnssCallback.hal hardware/interfaces/gnss/1.0/IAGnssRil.hal hardware/interfaces/gnss/1.0/IAGnssRilCallback.hal hardware/interfaces/gnss/1.0/IGnss.hal hardware/interfaces/gnss/1.0/IGnssBatching.hal hardware/interfaces/gnss/1.0/IGnssBatchingCallback.hal hardware/interfaces/gnss/1.0/IGnssCallback.hal hardware/interfaces/gnss/1.0/IGnssConfiguration.hal hardware/interfaces/gnss/1.0/IGnssDebug.hal hardware/interfaces/gnss/1.0/IGnssGeofenceCallback.hal hardware/interfaces/gnss/1.0/IGnssGeofencing.hal hardware/interfaces/gnss/1.0/IGnssMeasurement.hal hardware/interfaces/gnss/1.0/IGnssMeasurementCallback.hal hardware/interfaces/gnss/1.0/IGnssNavigationMessage.hal hardware/interfaces/gnss/1.0/IGnssNavigationMessageCallback.hal hardware/interfaces/gnss/1.0/IGnssNi.hal hardware/interfaces/gnss/1.0/IGnssNiCallback.hal hardware/interfaces/gnss/1.0/IGnssXtra.hal hardware/interfaces/gnss/1.0/IGnssXtraCallback.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/gnss/1.0/android.hardware.gnss@1.0_genc++_headers/gen/android/hardware/gnss/1.0/IAGnss.h'
-[ 57% 71409/123809] HIDL inheritance hierarchy: android.hardware.gnss@1.1::IGnssConfiguration => 'out/soong/.intermediates/hardware/interfaces/gnss/1.1/android.hardware.gnss@1.1-inheritance-hierarchy/gen/IGnssConfiguration_inheritance_hierarchy.json'
-[ 57% 71410/123809] HIDL inheritance hierarchy: android.hardware.gnss@1.1::IGnssMeasurement => 'out/soong/.intermediates/hardware/interfaces/gnss/1.1/android.hardware.gnss@1.1-inheritance-hierarchy/gen/IGnssMeasurement_inheritance_hierarchy.json'
-[ 57% 71411/123809] HIDL inheritance hierarchy: android.hardware.gnss@1.1::IGnssMeasurementCallback => 'out/soong/.intermediates/hardware/interfaces/gnss/1.1/android.hardware.gnss@1.1-inheritance-hierarchy/gen/IGnssMeasurementCallback_inheritance_hierarchy.json'
-[ 57% 71412/123809] HIDL c++-sources: hardware/interfaces/gnss/1.1/IGnss.hal hardware/interfaces/gnss/1.1/IGnssCallback.hal hardware/interfaces/gnss/1.1/IGnssConfiguration.hal hardware/interfaces/gnss/1.1/IGnssMeasurement.hal hardware/interfaces/gnss/1.1/IGnssMeasurementCallback.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/gnss/1.1/android.hardware.gnss@1.1_genc++/gen/android/hardware/gnss/1.1/GnssAll.cpp'
-[ 57% 71413/123809] HIDL c++-headers: hardware/interfaces/gnss/1.1/IGnss.hal hardware/interfaces/gnss/1.1/IGnssCallback.hal hardware/interfaces/gnss/1.1/IGnssConfiguration.hal hardware/interfaces/gnss/1.1/IGnssMeasurement.hal hardware/interfaces/gnss/1.1/IGnssMeasurementCallback.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/gnss/1.1/android.hardware.gnss@1.1_genc++_headers/gen/android/hardware/gnss/1.1/IGnss.h'
-[ 57% 71414/123809] HIDL inheritance hierarchy: android.hardware.gnss@2.0::IAGnss => 'out/soong/.intermediates/hardware/interfaces/gnss/2.0/android.hardware.gnss@2.0-inheritance-hierarchy/gen/IAGnss_inheritance_hierarchy.json'
-[ 57% 71415/123809] HIDL inheritance hierarchy: android.hardware.gnss@2.0::IAGnssCallback => 'out/soong/.intermediates/hardware/interfaces/gnss/2.0/android.hardware.gnss@2.0-inheritance-hierarchy/gen/IAGnssCallback_inheritance_hierarchy.json'
-[ 57% 71416/123809] HIDL inheritance hierarchy: android.hardware.gnss@2.0::IGnss => 'out/soong/.intermediates/hardware/interfaces/gnss/2.0/android.hardware.gnss@2.0-inheritance-hierarchy/gen/IGnss_inheritance_hierarchy.json'
-[ 57% 71417/123809] HIDL inheritance hierarchy: android.hardware.gnss@2.0::IAGnssRil => 'out/soong/.intermediates/hardware/interfaces/gnss/2.0/android.hardware.gnss@2.0-inheritance-hierarchy/gen/IAGnssRil_inheritance_hierarchy.json'
-[ 57% 71418/123809] HIDL inheritance hierarchy: android.hardware.gnss@2.0::IGnssBatching => 'out/soong/.intermediates/hardware/interfaces/gnss/2.0/android.hardware.gnss@2.0-inheritance-hierarchy/gen/IGnssBatching_inheritance_hierarchy.json'
-[ 57% 71419/123809] HIDL inheritance hierarchy: android.hardware.gnss@2.0::IGnssBatchingCallback => 'out/soong/.intermediates/hardware/interfaces/gnss/2.0/android.hardware.gnss@2.0-inheritance-hierarchy/gen/IGnssBatchingCallback_inheritance_hierarchy.json'
-[ 57% 71420/123809] HIDL inheritance hierarchy: android.hardware.gnss@2.0::IGnssCallback => 'out/soong/.intermediates/hardware/interfaces/gnss/2.0/android.hardware.gnss@2.0-inheritance-hierarchy/gen/IGnssCallback_inheritance_hierarchy.json'
-[ 57% 71421/123809] HIDL inheritance hierarchy: android.hardware.gnss@2.0::IGnssConfiguration => 'out/soong/.intermediates/hardware/interfaces/gnss/2.0/android.hardware.gnss@2.0-inheritance-hierarchy/gen/IGnssConfiguration_inheritance_hierarchy.json'
-[ 57% 71422/123809] HIDL inheritance hierarchy: android.hardware.gnss@2.0::IGnssDebug => 'out/soong/.intermediates/hardware/interfaces/gnss/2.0/android.hardware.gnss@2.0-inheritance-hierarchy/gen/IGnssDebug_inheritance_hierarchy.json'
-[ 57% 71423/123809] HIDL inheritance hierarchy: android.hardware.gnss@2.0::IGnssMeasurement => 'out/soong/.intermediates/hardware/interfaces/gnss/2.0/android.hardware.gnss@2.0-inheritance-hierarchy/gen/IGnssMeasurement_inheritance_hierarchy.json'
-[ 57% 71424/123809] HIDL inheritance hierarchy: android.hardware.gnss@2.0::IGnssMeasurementCallback => 'out/soong/.intermediates/hardware/interfaces/gnss/2.0/android.hardware.gnss@2.0-inheritance-hierarchy/gen/IGnssMeasurementCallback_inheritance_hierarchy.json'
-[ 57% 71425/123809] HIDL c++-sources: hardware/interfaces/gnss/2.0/types.hal hardware/interfaces/gnss/2.0/IAGnss.hal hardware/interfaces/gnss/2.0/IAGnssCallback.hal hardware/interfaces/gnss/2.0/IAGnssRil.hal hardware/interfaces/gnss/2.0/IGnss.hal hardware/interfaces/gnss/2.0/IGnssBatching.hal hardware/interfaces/gnss/2.0/IGnssBatchingCallback.hal hardware/interfaces/gnss/2.0/IGnssCallback.hal hardware/interfaces/gnss/2.0/IGnssConfiguration.hal hardware/interfaces/gnss/2.0/IGnssDebug.hal hardware/interfaces/gnss/2.0/IGnssMeasurement.hal hardware/interfaces/gnss/2.0/IGnssMeasurementCallback.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/gnss/2.0/android.hardware.gnss@2.0_genc++/gen/android/hardware/gnss/2.0/AGnssAll.cpp'
-[ 57% 71426/123809] HIDL inheritance hierarchy: android.hardware.gnss@2.1::IGnss => 'out/soong/.intermediates/hardware/interfaces/gnss/2.1/android.hardware.gnss@2.1-inheritance-hierarchy/gen/IGnss_inheritance_hierarchy.json'
-[ 57% 71427/123809] HIDL c++-headers: hardware/interfaces/gnss/2.0/types.hal hardware/interfaces/gnss/2.0/IAGnss.hal hardware/interfaces/gnss/2.0/IAGnssCallback.hal hardware/interfaces/gnss/2.0/IAGnssRil.hal hardware/interfaces/gnss/2.0/IGnss.hal hardware/interfaces/gnss/2.0/IGnssBatching.hal hardware/interfaces/gnss/2.0/IGnssBatchingCallback.hal hardware/interfaces/gnss/2.0/IGnssCallback.hal hardware/interfaces/gnss/2.0/IGnssConfiguration.hal hardware/interfaces/gnss/2.0/IGnssDebug.hal hardware/interfaces/gnss/2.0/IGnssMeasurement.hal hardware/interfaces/gnss/2.0/IGnssMeasurementCallback.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/gnss/2.0/android.hardware.gnss@2.0_genc++_headers/gen/android/hardware/gnss/2.0/IAGnss.h'
-[ 57% 71428/123809] HIDL inheritance hierarchy: android.hardware.gnss@2.1::IGnssAntennaInfo => 'out/soong/.intermediates/hardware/interfaces/gnss/2.1/android.hardware.gnss@2.1-inheritance-hierarchy/gen/IGnssAntennaInfo_inheritance_hierarchy.json'
-[ 57% 71429/123809] HIDL inheritance hierarchy: android.hardware.gnss@2.1::IGnssAntennaInfoCallback => 'out/soong/.intermediates/hardware/interfaces/gnss/2.1/android.hardware.gnss@2.1-inheritance-hierarchy/gen/IGnssAntennaInfoCallback_inheritance_hierarchy.json'
-[ 57% 71430/123809] HIDL inheritance hierarchy: android.hardware.gnss@2.1::IGnssCallback => 'out/soong/.intermediates/hardware/interfaces/gnss/2.1/android.hardware.gnss@2.1-inheritance-hierarchy/gen/IGnssCallback_inheritance_hierarchy.json'
-[ 57% 71431/123809] HIDL inheritance hierarchy: android.hardware.gnss@2.1::IGnssConfiguration => 'out/soong/.intermediates/hardware/interfaces/gnss/2.1/android.hardware.gnss@2.1-inheritance-hierarchy/gen/IGnssConfiguration_inheritance_hierarchy.json'
-[ 57% 71432/123809] HIDL inheritance hierarchy: android.hardware.gnss@2.1::IGnssMeasurement => 'out/soong/.intermediates/hardware/interfaces/gnss/2.1/android.hardware.gnss@2.1-inheritance-hierarchy/gen/IGnssMeasurement_inheritance_hierarchy.json'
-[ 57% 71433/123809] HIDL inheritance hierarchy: android.hardware.gnss@2.1::IGnssMeasurementCallback => 'out/soong/.intermediates/hardware/interfaces/gnss/2.1/android.hardware.gnss@2.1-inheritance-hierarchy/gen/IGnssMeasurementCallback_inheritance_hierarchy.json'
-[ 57% 71434/123809] HIDL c++-sources: hardware/interfaces/gnss/2.1/types.hal hardware/interfaces/gnss/2.1/IGnss.hal hardware/interfaces/gnss/2.1/IGnssAntennaInfo.hal hardware/interfaces/gnss/2.1/IGnssAntennaInfoCallback.hal hardware/interfaces/gnss/2.1/IGnssCallback.hal hardware/interfaces/gnss/2.1/IGnssConfiguration.hal hardware/interfaces/gnss/2.1/IGnssMeasurement.hal hardware/interfaces/gnss/2.1/IGnssMeasurementCallback.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/gnss/2.1/android.hardware.gnss@2.1_genc++/gen/android/hardware/gnss/2.1/GnssAll.cpp'
-[ 57% 71435/123809] HIDL c++-headers: hardware/interfaces/gnss/2.1/types.hal hardware/interfaces/gnss/2.1/IGnss.hal hardware/interfaces/gnss/2.1/IGnssAntennaInfo.hal hardware/interfaces/gnss/2.1/IGnssAntennaInfoCallback.hal hardware/interfaces/gnss/2.1/IGnssCallback.hal hardware/interfaces/gnss/2.1/IGnssConfiguration.hal hardware/interfaces/gnss/2.1/IGnssMeasurement.hal hardware/interfaces/gnss/2.1/IGnssMeasurementCallback.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/gnss/2.1/android.hardware.gnss@2.1_genc++_headers/gen/android/hardware/gnss/2.1/IGnss.h'
-[ 57% 71436/123809] HIDL inheritance hierarchy: android.hardware.graphics.allocator@2.0::IAllocator => 'out/soong/.intermediates/hardware/interfaces/graphics/allocator/2.0/android.hardware.graphics.allocator@2.0-inheritance-hierarchy/gen/IAllocator_inheritance_hierarchy.json'
-[ 57% 71437/123809] HIDL c++-sources: hardware/interfaces/graphics/allocator/2.0/IAllocator.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/graphics/allocator/2.0/android.hardware.graphics.allocator@2.0_genc++/gen/android/hardware/graphics/allocator/2.0/AllocatorAll.cpp'
-[ 57% 71438/123809] HIDL c++-headers: hardware/interfaces/graphics/allocator/2.0/IAllocator.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/graphics/allocator/2.0/android.hardware.graphics.allocator@2.0_genc++_headers/gen/android/hardware/graphics/allocator/2.0/IAllocator.h'
-[ 57% 71439/123809] HIDL inheritance hierarchy: android.hardware.graphics.allocator@3.0::IAllocator => 'out/soong/.intermediates/hardware/interfaces/graphics/allocator/3.0/android.hardware.graphics.allocator@3.0-inheritance-hierarchy/gen/IAllocator_inheritance_hierarchy.json'
-[ 57% 71440/123809] HIDL c++-sources: hardware/interfaces/graphics/allocator/3.0/IAllocator.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/graphics/allocator/3.0/android.hardware.graphics.allocator@3.0_genc++/gen/android/hardware/graphics/allocator/3.0/AllocatorAll.cpp'
-[ 57% 71441/123809] HIDL c++-headers: hardware/interfaces/graphics/allocator/3.0/IAllocator.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/graphics/allocator/3.0/android.hardware.graphics.allocator@3.0_genc++_headers/gen/android/hardware/graphics/allocator/3.0/IAllocator.h'
-[ 57% 71442/123809] HIDL inheritance hierarchy: android.hardware.graphics.allocator@4.0::IAllocator => 'out/soong/.intermediates/hardware/interfaces/graphics/allocator/4.0/android.hardware.graphics.allocator@4.0-inheritance-hierarchy/gen/IAllocator_inheritance_hierarchy.json'
-[ 57% 71443/123809] HIDL c++-sources: hardware/interfaces/graphics/allocator/4.0/IAllocator.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/graphics/allocator/4.0/android.hardware.graphics.allocator@4.0_genc++/gen/android/hardware/graphics/allocator/4.0/AllocatorAll.cpp'
-[ 57% 71444/123809] HIDL c++-headers: hardware/interfaces/graphics/allocator/4.0/IAllocator.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/graphics/allocator/4.0/android.hardware.graphics.allocator@4.0_genc++_headers/gen/android/hardware/graphics/allocator/4.0/IAllocator.h'
-[ 57% 71445/123809] HIDL inheritance hierarchy: android.hardware.graphics.bufferqueue@1.0::IGraphicBufferProducer => 'out/soong/.intermediates/hardware/interfaces/graphics/bufferqueue/1.0/android.hardware.graphics.bufferqueue@1.0-inheritance-hierarchy/gen/IGraphicBufferProducer_inheritance_hierarchy.json'
-[ 57% 71446/123809] HIDL inheritance hierarchy: android.hardware.graphics.bufferqueue@1.0::IProducerListener => 'out/soong/.intermediates/hardware/interfaces/graphics/bufferqueue/1.0/android.hardware.graphics.bufferqueue@1.0-inheritance-hierarchy/gen/IProducerListener_inheritance_hierarchy.json'
-[ 57% 71447/123809] HIDL c++-sources: hardware/interfaces/graphics/bufferqueue/1.0/IGraphicBufferProducer.hal hardware/interfaces/graphics/bufferqueue/1.0/IProducerListener.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/graphics/bufferqueue/1.0/android.hardware.graphics.bufferqueue@1.0_genc++/gen/android/hardware/graphics/bufferqueue/1.0/GraphicBufferProducerAll.cpp'
-[ 57% 71448/123809] HIDL c++-headers: hardware/interfaces/graphics/bufferqueue/1.0/IGraphicBufferProducer.hal hardware/interfaces/graphics/bufferqueue/1.0/IProducerListener.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/graphics/bufferqueue/1.0/android.hardware.graphics.bufferqueue@1.0_genc++_headers/gen/android/hardware/graphics/bufferqueue/1.0/IGraphicBufferProducer.h'
-[ 57% 71449/123809] HIDL inheritance hierarchy: android.hardware.graphics.bufferqueue@2.0::IGraphicBufferProducer => 'out/soong/.intermediates/hardware/interfaces/graphics/bufferqueue/2.0/android.hardware.graphics.bufferqueue@2.0-inheritance-hierarchy/gen/IGraphicBufferProducer_inheritance_hierarchy.json'
-[ 57% 71450/123809] HIDL inheritance hierarchy: android.hardware.graphics.bufferqueue@2.0::IProducerListener => 'out/soong/.intermediates/hardware/interfaces/graphics/bufferqueue/2.0/android.hardware.graphics.bufferqueue@2.0-inheritance-hierarchy/gen/IProducerListener_inheritance_hierarchy.json'
-[ 57% 71451/123809] HIDL c++-sources: hardware/interfaces/graphics/bufferqueue/2.0/types.hal hardware/interfaces/graphics/bufferqueue/2.0/IGraphicBufferProducer.hal hardware/interfaces/graphics/bufferqueue/2.0/IProducerListener.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/graphics/bufferqueue/2.0/android.hardware.graphics.bufferqueue@2.0_genc++/gen/android/hardware/graphics/bufferqueue/2.0/GraphicBufferProducerAll.cpp'
-[ 57% 71452/123809] HIDL c++-headers: hardware/interfaces/graphics/bufferqueue/2.0/types.hal hardware/interfaces/graphics/bufferqueue/2.0/IGraphicBufferProducer.hal hardware/interfaces/graphics/bufferqueue/2.0/IProducerListener.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/graphics/bufferqueue/2.0/android.hardware.graphics.bufferqueue@2.0_genc++_headers/gen/android/hardware/graphics/bufferqueue/2.0/IGraphicBufferProducer.h'
-[ 57% 71453/123809] HIDL c++-sources: hardware/interfaces/graphics/common/1.0/types.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/graphics/common/1.0/android.hardware.graphics.common@1.0_genc++/gen/android/hardware/graphics/common/1.0/types.cpp'
-[ 57% 71454/123809] HIDL c++-headers: hardware/interfaces/graphics/common/1.0/types.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/graphics/common/1.0/android.hardware.graphics.common@1.0_genc++_headers/gen/android/hardware/graphics/common/1.0/types.h'
-[ 57% 71455/123809] HIDL c++-sources: hardware/interfaces/graphics/common/1.1/types.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/graphics/common/1.1/android.hardware.graphics.common@1.1_genc++/gen/android/hardware/graphics/common/1.1/types.cpp'
-[ 57% 71456/123809] HIDL c++-headers: hardware/interfaces/graphics/common/1.1/types.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/graphics/common/1.1/android.hardware.graphics.common@1.1_genc++_headers/gen/android/hardware/graphics/common/1.1/types.h'
-[ 57% 71457/123809] HIDL c++-sources: hardware/interfaces/graphics/common/1.2/types.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/graphics/common/1.2/android.hardware.graphics.common@1.2_genc++/gen/android/hardware/graphics/common/1.2/types.cpp'
-[ 57% 71458/123809] HIDL inheritance hierarchy: android.hardware.graphics.composer@2.1::IComposerCallback => 'out/soong/.intermediates/hardware/interfaces/graphics/composer/2.1/android.hardware.graphics.composer@2.1-inheritance-hierarchy/gen/IComposerCallback_inheritance_hierarchy.json'
-[ 57% 71459/123809] HIDL inheritance hierarchy: android.hardware.graphics.composer@2.1::IComposerClient => 'out/soong/.intermediates/hardware/interfaces/graphics/composer/2.1/android.hardware.graphics.composer@2.1-inheritance-hierarchy/gen/IComposerClient_inheritance_hierarchy.json'
-[ 57% 71460/123809] HIDL inheritance hierarchy: android.hardware.graphics.composer@2.1::IComposer => 'out/soong/.intermediates/hardware/interfaces/graphics/composer/2.1/android.hardware.graphics.composer@2.1-inheritance-hierarchy/gen/IComposer_inheritance_hierarchy.json'
-[ 57% 71461/123809] HIDL c++-headers: hardware/interfaces/graphics/common/1.2/types.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/graphics/common/1.2/android.hardware.graphics.common@1.2_genc++_headers/gen/android/hardware/graphics/common/1.2/types.h'
-[ 57% 71462/123809] HIDL c++-sources: hardware/interfaces/graphics/composer/2.1/types.hal hardware/interfaces/graphics/composer/2.1/IComposer.hal hardware/interfaces/graphics/composer/2.1/IComposerCallback.hal hardware/interfaces/graphics/composer/2.1/IComposerClient.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/graphics/composer/2.1/android.hardware.graphics.composer@2.1_genc++/gen/android/hardware/graphics/composer/2.1/ComposerAll.cpp'
-[ 57% 71463/123809] HIDL c++-headers: hardware/interfaces/graphics/composer/2.1/types.hal hardware/interfaces/graphics/composer/2.1/IComposer.hal hardware/interfaces/graphics/composer/2.1/IComposerCallback.hal hardware/interfaces/graphics/composer/2.1/IComposerClient.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/graphics/composer/2.1/android.hardware.graphics.composer@2.1_genc++_headers/gen/android/hardware/graphics/composer/2.1/IComposer.h'
-[ 57% 71464/123809] HIDL inheritance hierarchy: android.hardware.graphics.composer@2.2::IComposer => 'out/soong/.intermediates/hardware/interfaces/graphics/composer/2.2/android.hardware.graphics.composer@2.2-inheritance-hierarchy/gen/IComposer_inheritance_hierarchy.json'
-[ 57% 71465/123809] HIDL inheritance hierarchy: android.hardware.graphics.composer@2.2::IComposerClient => 'out/soong/.intermediates/hardware/interfaces/graphics/composer/2.2/android.hardware.graphics.composer@2.2-inheritance-hierarchy/gen/IComposerClient_inheritance_hierarchy.json'
-[ 57% 71466/123809] HIDL c++-sources: hardware/interfaces/graphics/composer/2.2/IComposer.hal hardware/interfaces/graphics/composer/2.2/IComposerClient.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/graphics/composer/2.2/android.hardware.graphics.composer@2.2_genc++/gen/android/hardware/graphics/composer/2.2/ComposerAll.cpp'
-[ 57% 71467/123809] HIDL c++-headers: hardware/interfaces/graphics/composer/2.2/IComposer.hal hardware/interfaces/graphics/composer/2.2/IComposerClient.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/graphics/composer/2.2/android.hardware.graphics.composer@2.2_genc++_headers/gen/android/hardware/graphics/composer/2.2/IComposer.h'
-[ 57% 71468/123809] HIDL inheritance hierarchy: android.hardware.graphics.composer@2.3::IComposerClient => 'out/soong/.intermediates/hardware/interfaces/graphics/composer/2.3/android.hardware.graphics.composer@2.3-inheritance-hierarchy/gen/IComposerClient_inheritance_hierarchy.json'
-[ 57% 71469/123809] HIDL inheritance hierarchy: android.hardware.graphics.composer@2.3::IComposer => 'out/soong/.intermediates/hardware/interfaces/graphics/composer/2.3/android.hardware.graphics.composer@2.3-inheritance-hierarchy/gen/IComposer_inheritance_hierarchy.json'
-[ 57% 71470/123809] HIDL c++-sources: hardware/interfaces/graphics/composer/2.3/IComposer.hal hardware/interfaces/graphics/composer/2.3/IComposerClient.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/graphics/composer/2.3/android.hardware.graphics.composer@2.3_genc++/gen/android/hardware/graphics/composer/2.3/ComposerAll.cpp'
-[ 57% 71471/123809] HIDL c++-headers: hardware/interfaces/graphics/composer/2.3/IComposer.hal hardware/interfaces/graphics/composer/2.3/IComposerClient.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/graphics/composer/2.3/android.hardware.graphics.composer@2.3_genc++_headers/gen/android/hardware/graphics/composer/2.3/IComposer.h'
-[ 57% 71472/123809] HIDL inheritance hierarchy: android.hardware.graphics.composer@2.4::IComposer => 'out/soong/.intermediates/hardware/interfaces/graphics/composer/2.4/android.hardware.graphics.composer@2.4-inheritance-hierarchy/gen/IComposer_inheritance_hierarchy.json'
-[ 57% 71473/123809] HIDL inheritance hierarchy: android.hardware.graphics.composer@2.4::IComposerCallback => 'out/soong/.intermediates/hardware/interfaces/graphics/composer/2.4/android.hardware.graphics.composer@2.4-inheritance-hierarchy/gen/IComposerCallback_inheritance_hierarchy.json'
-[ 57% 71474/123809] HIDL inheritance hierarchy: android.hardware.graphics.mapper@2.0::IMapper => 'out/soong/.intermediates/hardware/interfaces/graphics/mapper/2.0/android.hardware.graphics.mapper@2.0-inheritance-hierarchy/gen/IMapper_inheritance_hierarchy.json'
-[ 57% 71475/123809] HIDL inheritance hierarchy: android.hardware.graphics.composer@2.4::IComposerClient => 'out/soong/.intermediates/hardware/interfaces/graphics/composer/2.4/android.hardware.graphics.composer@2.4-inheritance-hierarchy/gen/IComposerClient_inheritance_hierarchy.json'
-[ 57% 71476/123809] HIDL c++-sources: hardware/interfaces/graphics/composer/2.4/types.hal hardware/interfaces/graphics/composer/2.4/IComposer.hal hardware/interfaces/graphics/composer/2.4/IComposerCallback.hal hardware/interfaces/graphics/composer/2.4/IComposerClient.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/graphics/composer/2.4/android.hardware.graphics.composer@2.4_genc++/gen/android/hardware/graphics/composer/2.4/ComposerAll.cpp'
-[ 57% 71477/123809] HIDL c++-headers: hardware/interfaces/graphics/composer/2.4/types.hal hardware/interfaces/graphics/composer/2.4/IComposer.hal hardware/interfaces/graphics/composer/2.4/IComposerCallback.hal hardware/interfaces/graphics/composer/2.4/IComposerClient.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/graphics/composer/2.4/android.hardware.graphics.composer@2.4_genc++_headers/gen/android/hardware/graphics/composer/2.4/IComposer.h'
-[ 57% 71478/123809] HIDL c++-sources: hardware/interfaces/graphics/mapper/2.0/types.hal hardware/interfaces/graphics/mapper/2.0/IMapper.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/graphics/mapper/2.0/android.hardware.graphics.mapper@2.0_genc++/gen/android/hardware/graphics/mapper/2.0/MapperAll.cpp'
-[ 57% 71479/123809] HIDL c++-headers: hardware/interfaces/graphics/mapper/2.0/types.hal hardware/interfaces/graphics/mapper/2.0/IMapper.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/graphics/mapper/2.0/android.hardware.graphics.mapper@2.0_genc++_headers/gen/android/hardware/graphics/mapper/2.0/IMapper.h'
-[ 57% 71480/123809] HIDL inheritance hierarchy: android.hardware.graphics.mapper@2.1::IMapper => 'out/soong/.intermediates/hardware/interfaces/graphics/mapper/2.1/android.hardware.graphics.mapper@2.1-inheritance-hierarchy/gen/IMapper_inheritance_hierarchy.json'
-[ 57% 71481/123809] HIDL c++-sources: hardware/interfaces/graphics/mapper/2.1/IMapper.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/graphics/mapper/2.1/android.hardware.graphics.mapper@2.1_genc++/gen/android/hardware/graphics/mapper/2.1/MapperAll.cpp'
-[ 57% 71482/123809] HIDL c++-headers: hardware/interfaces/graphics/mapper/2.1/IMapper.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/graphics/mapper/2.1/android.hardware.graphics.mapper@2.1_genc++_headers/gen/android/hardware/graphics/mapper/2.1/IMapper.h'
-[ 57% 71483/123809] HIDL inheritance hierarchy: android.hardware.graphics.mapper@3.0::IMapper => 'out/soong/.intermediates/hardware/interfaces/graphics/mapper/3.0/android.hardware.graphics.mapper@3.0-inheritance-hierarchy/gen/IMapper_inheritance_hierarchy.json'
-[ 57% 71484/123809] HIDL c++-sources: hardware/interfaces/graphics/mapper/3.0/types.hal hardware/interfaces/graphics/mapper/3.0/IMapper.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/graphics/mapper/3.0/android.hardware.graphics.mapper@3.0_genc++/gen/android/hardware/graphics/mapper/3.0/MapperAll.cpp'
-[ 57% 71485/123809] HIDL c++-headers: hardware/interfaces/graphics/mapper/3.0/types.hal hardware/interfaces/graphics/mapper/3.0/IMapper.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/graphics/mapper/3.0/android.hardware.graphics.mapper@3.0_genc++_headers/gen/android/hardware/graphics/mapper/3.0/IMapper.h'
-[ 57% 71486/123809] HIDL inheritance hierarchy: android.hardware.graphics.mapper@4.0::IMapper => 'out/soong/.intermediates/hardware/interfaces/graphics/mapper/4.0/android.hardware.graphics.mapper@4.0-inheritance-hierarchy/gen/IMapper_inheritance_hierarchy.json'
-[ 57% 71487/123809] HIDL java-constants: hardware/interfaces/health/1.0/types.hal hardware/interfaces/current.txt => out/soong/.intermediates/hardware/interfaces/health/1.0/android.hardware.health-V1.0-java-constants_gen_java/gen/android/hardware/health/V1_0/Constants.java
-[ 57% 71488/123809] HIDL c++-sources: hardware/interfaces/graphics/mapper/4.0/types.hal hardware/interfaces/graphics/mapper/4.0/IMapper.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/graphics/mapper/4.0/android.hardware.graphics.mapper@4.0_genc++/gen/android/hardware/graphics/mapper/4.0/MapperAll.cpp'
-[ 57% 71489/123809] HIDL c++-headers: hardware/interfaces/graphics/mapper/4.0/types.hal hardware/interfaces/graphics/mapper/4.0/IMapper.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/graphics/mapper/4.0/android.hardware.graphics.mapper@4.0_genc++_headers/gen/android/hardware/graphics/mapper/4.0/IMapper.h'
-[ 57% 71490/123809] HIDL inheritance hierarchy: android.hardware.health.storage@1.0::IGarbageCollectCallback => 'out/soong/.intermediates/hardware/interfaces/health/storage/1.0/android.hardware.health.storage@1.0-inheritance-hierarchy/gen/IGarbageCollectCallback_inheritance_hierarchy.json'
-[ 57% 71491/123809] HIDL inheritance hierarchy: android.hardware.health.storage@1.0::IStorage => 'out/soong/.intermediates/hardware/interfaces/health/storage/1.0/android.hardware.health.storage@1.0-inheritance-hierarchy/gen/IStorage_inheritance_hierarchy.json'
-[ 57% 71492/123809] HIDL c++-sources: hardware/interfaces/health/storage/1.0/types.hal hardware/interfaces/health/storage/1.0/IGarbageCollectCallback.hal hardware/interfaces/health/storage/1.0/IStorage.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/health/storage/1.0/android.hardware.health.storage@1.0_genc++/gen/android/hardware/health/storage/1.0/GarbageCollectCallbackAll.cpp'
-[ 57% 71493/123809] HIDL c++-headers: hardware/interfaces/health/storage/1.0/types.hal hardware/interfaces/health/storage/1.0/IGarbageCollectCallback.hal hardware/interfaces/health/storage/1.0/IStorage.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/health/storage/1.0/android.hardware.health.storage@1.0_genc++_headers/gen/android/hardware/health/storage/1.0/IGarbageCollectCallback.h'
-[ 57% 71494/123809] HIDL c++-sources: hardware/interfaces/health/1.0/types.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/health/1.0/android.hardware.health@1.0_genc++/gen/android/hardware/health/1.0/types.cpp'
-[ 57% 71495/123809] HIDL c++-headers: hardware/interfaces/health/1.0/types.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/health/1.0/android.hardware.health@1.0_genc++_headers/gen/android/hardware/health/1.0/types.h'
-[ 57% 71496/123809] HIDL inheritance hierarchy: android.hardware.health@2.0::IHealth => 'out/soong/.intermediates/hardware/interfaces/health/2.0/android.hardware.health@2.0-inheritance-hierarchy/gen/IHealth_inheritance_hierarchy.json'
-[ 57% 71497/123809] HIDL inheritance hierarchy: android.hardware.health@2.0::IHealthInfoCallback => 'out/soong/.intermediates/hardware/interfaces/health/2.0/android.hardware.health@2.0-inheritance-hierarchy/gen/IHealthInfoCallback_inheritance_hierarchy.json'
-[ 57% 71498/123809] HIDL c++-sources: hardware/interfaces/health/2.0/types.hal hardware/interfaces/health/2.0/IHealth.hal hardware/interfaces/health/2.0/IHealthInfoCallback.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/health/2.0/android.hardware.health@2.0_genc++/gen/android/hardware/health/2.0/HealthAll.cpp'
-[ 57% 71499/123809] HIDL c++-headers: hardware/interfaces/health/2.0/types.hal hardware/interfaces/health/2.0/IHealth.hal hardware/interfaces/health/2.0/IHealthInfoCallback.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/health/2.0/android.hardware.health@2.0_genc++_headers/gen/android/hardware/health/2.0/IHealth.h'
-[ 57% 71500/123809] HIDL inheritance hierarchy: android.hardware.health@2.1::IHealth => 'out/soong/.intermediates/hardware/interfaces/health/2.1/android.hardware.health@2.1-inheritance-hierarchy/gen/IHealth_inheritance_hierarchy.json'
-[ 57% 71501/123809] HIDL inheritance hierarchy: android.hardware.health@2.1::IHealthInfoCallback => 'out/soong/.intermediates/hardware/interfaces/health/2.1/android.hardware.health@2.1-inheritance-hierarchy/gen/IHealthInfoCallback_inheritance_hierarchy.json'
-[ 57% 71502/123809] HIDL c++-sources: hardware/interfaces/health/2.1/types.hal hardware/interfaces/health/2.1/IHealth.hal hardware/interfaces/health/2.1/IHealthInfoCallback.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/health/2.1/android.hardware.health@2.1_genc++/gen/android/hardware/health/2.1/HealthAll.cpp'
-[ 57% 71503/123809] HIDL c++-headers: hardware/interfaces/health/2.1/types.hal hardware/interfaces/health/2.1/IHealth.hal hardware/interfaces/health/2.1/IHealthInfoCallback.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/health/2.1/android.hardware.health@2.1_genc++_headers/gen/android/hardware/health/2.1/IHealth.h'
-[ 57% 71504/123809] HIDL inheritance hierarchy: android.hardware.input.classifier@1.0::IInputClassifier => 'out/soong/.intermediates/hardware/interfaces/input/classifier/1.0/android.hardware.input.classifier@1.0-inheritance-hierarchy/gen/IInputClassifier_inheritance_hierarchy.json'
-[ 57% 71505/123809] HIDL c++-sources: hardware/interfaces/input/classifier/1.0/IInputClassifier.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/input/classifier/1.0/android.hardware.input.classifier@1.0_genc++/gen/android/hardware/input/classifier/1.0/InputClassifierAll.cpp'
-[ 57% 71506/123809] HIDL c++-headers: hardware/interfaces/input/classifier/1.0/IInputClassifier.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/input/classifier/1.0/android.hardware.input.classifier@1.0_genc++_headers/gen/android/hardware/input/classifier/1.0/IInputClassifier.h'
-[ 57% 71507/123809] HIDL c++-sources: hardware/interfaces/input/common/1.0/types.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/input/common/1.0/android.hardware.input.common@1.0_genc++/gen/android/hardware/input/common/1.0/types.cpp'
-[ 57% 71508/123809] HIDL inheritance hierarchy: android.hardware.ir@1.0::IConsumerIr => 'out/soong/.intermediates/hardware/interfaces/ir/1.0/android.hardware.ir@1.0-inheritance-hierarchy/gen/IConsumerIr_inheritance_hierarchy.json'
-[ 57% 71509/123809] HIDL c++-headers: hardware/interfaces/input/common/1.0/types.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/input/common/1.0/android.hardware.input.common@1.0_genc++_headers/gen/android/hardware/input/common/1.0/types.h'
-[ 57% 71510/123809] HIDL c++-sources: hardware/interfaces/ir/1.0/types.hal hardware/interfaces/ir/1.0/IConsumerIr.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/ir/1.0/android.hardware.ir@1.0_genc++/gen/android/hardware/ir/1.0/ConsumerIrAll.cpp'
-[ 57% 71511/123809] HIDL c++-headers: hardware/interfaces/ir/1.0/types.hal hardware/interfaces/ir/1.0/IConsumerIr.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/ir/1.0/android.hardware.ir@1.0_genc++_headers/gen/android/hardware/ir/1.0/IConsumerIr.h'
-[ 57% 71512/123809] HIDL inheritance hierarchy: android.hardware.keymaster@3.0::IKeymasterDevice => 'out/soong/.intermediates/hardware/interfaces/keymaster/3.0/android.hardware.keymaster@3.0-inheritance-hierarchy/gen/IKeymasterDevice_inheritance_hierarchy.json'
-[ 57% 71513/123809] HIDL c++-sources: hardware/interfaces/keymaster/3.0/types.hal hardware/interfaces/keymaster/3.0/IKeymasterDevice.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/keymaster/3.0/android.hardware.keymaster@3.0_genc++/gen/android/hardware/keymaster/3.0/KeymasterDeviceAll.cpp'
-[ 57% 71514/123809] HIDL c++-headers: hardware/interfaces/keymaster/3.0/types.hal hardware/interfaces/keymaster/3.0/IKeymasterDevice.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/keymaster/3.0/android.hardware.keymaster@3.0_genc++_headers/gen/android/hardware/keymaster/3.0/IKeymasterDevice.h'
-[ 57% 71515/123809] HIDL inheritance hierarchy: android.hardware.keymaster@4.0::IKeymasterDevice => 'out/soong/.intermediates/hardware/interfaces/keymaster/4.0/android.hardware.keymaster@4.0-inheritance-hierarchy/gen/IKeymasterDevice_inheritance_hierarchy.json'
-[ 57% 71516/123809] HIDL c++-headers: hardware/interfaces/keymaster/4.0/types.hal hardware/interfaces/keymaster/4.0/IKeymasterDevice.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/keymaster/4.0/android.hardware.keymaster@4.0_genc++_headers/gen/android/hardware/keymaster/4.0/IKeymasterDevice.h'
-[ 57% 71517/123809] HIDL c++-sources: hardware/interfaces/keymaster/4.0/types.hal hardware/interfaces/keymaster/4.0/IKeymasterDevice.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/keymaster/4.0/android.hardware.keymaster@4.0_genc++/gen/android/hardware/keymaster/4.0/KeymasterDeviceAll.cpp'
-[ 57% 71518/123809] HIDL inheritance hierarchy: android.hardware.keymaster@4.1::IKeymasterDevice => 'out/soong/.intermediates/hardware/interfaces/keymaster/4.1/android.hardware.keymaster@4.1-inheritance-hierarchy/gen/IKeymasterDevice_inheritance_hierarchy.json'
-[ 57% 71519/123809] HIDL c++-sources: hardware/interfaces/keymaster/4.1/types.hal hardware/interfaces/keymaster/4.1/IKeymasterDevice.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/keymaster/4.1/android.hardware.keymaster@4.1_genc++/gen/android/hardware/keymaster/4.1/KeymasterDeviceAll.cpp'
-[ 57% 71520/123809] HIDL inheritance hierarchy: android.hardware.light@2.0::ILight => 'out/soong/.intermediates/hardware/interfaces/light/2.0/android.hardware.light@2.0-inheritance-hierarchy/gen/ILight_inheritance_hierarchy.json'
-[ 57% 71521/123809] HIDL c++-headers: hardware/interfaces/keymaster/4.1/types.hal hardware/interfaces/keymaster/4.1/IKeymasterDevice.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/keymaster/4.1/android.hardware.keymaster@4.1_genc++_headers/gen/android/hardware/keymaster/4.1/IKeymasterDevice.h'
-[ 57% 71522/123809] HIDL c++-headers: hardware/interfaces/light/2.0/types.hal hardware/interfaces/light/2.0/ILight.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/light/2.0/android.hardware.light@2.0_genc++_headers/gen/android/hardware/light/2.0/ILight.h'
-[ 57% 71523/123809] HIDL c++-sources: hardware/interfaces/light/2.0/types.hal hardware/interfaces/light/2.0/ILight.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/light/2.0/android.hardware.light@2.0_genc++/gen/android/hardware/light/2.0/LightAll.cpp'
-[ 57% 71524/123809] HIDL inheritance hierarchy: android.hardware.media.bufferpool@1.0::IAccessor => 'out/soong/.intermediates/hardware/interfaces/media/bufferpool/1.0/android.hardware.media.bufferpool@1.0-inheritance-hierarchy/gen/IAccessor_inheritance_hierarchy.json'
-[ 57% 71525/123809] HIDL inheritance hierarchy: android.hardware.media.bufferpool@1.0::IClientManager => 'out/soong/.intermediates/hardware/interfaces/media/bufferpool/1.0/android.hardware.media.bufferpool@1.0-inheritance-hierarchy/gen/IClientManager_inheritance_hierarchy.json'
-[ 57% 71526/123809] HIDL inheritance hierarchy: android.hardware.media.bufferpool@1.0::IConnection => 'out/soong/.intermediates/hardware/interfaces/media/bufferpool/1.0/android.hardware.media.bufferpool@1.0-inheritance-hierarchy/gen/IConnection_inheritance_hierarchy.json'
-[ 57% 71527/123809] HIDL inheritance hierarchy: android.hardware.media.bufferpool@2.0::IAccessor => 'out/soong/.intermediates/hardware/interfaces/media/bufferpool/2.0/android.hardware.media.bufferpool@2.0-inheritance-hierarchy/gen/IAccessor_inheritance_hierarchy.json'
-[ 57% 71528/123809] HIDL inheritance hierarchy: android.hardware.media.bufferpool@2.0::IClientManager => 'out/soong/.intermediates/hardware/interfaces/media/bufferpool/2.0/android.hardware.media.bufferpool@2.0-inheritance-hierarchy/gen/IClientManager_inheritance_hierarchy.json'
-[ 57% 71529/123809] HIDL inheritance hierarchy: android.hardware.media.bufferpool@2.0::IConnection => 'out/soong/.intermediates/hardware/interfaces/media/bufferpool/2.0/android.hardware.media.bufferpool@2.0-inheritance-hierarchy/gen/IConnection_inheritance_hierarchy.json'
-[ 57% 71530/123809] HIDL inheritance hierarchy: android.hardware.media.bufferpool@2.0::IObserver => 'out/soong/.intermediates/hardware/interfaces/media/bufferpool/2.0/android.hardware.media.bufferpool@2.0-inheritance-hierarchy/gen/IObserver_inheritance_hierarchy.json'
-[ 57% 71531/123809] HIDL c++-sources: hardware/interfaces/media/bufferpool/2.0/types.hal hardware/interfaces/media/bufferpool/2.0/IAccessor.hal hardware/interfaces/media/bufferpool/2.0/IClientManager.hal hardware/interfaces/media/bufferpool/2.0/IConnection.hal hardware/interfaces/media/bufferpool/2.0/IObserver.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/media/bufferpool/2.0/android.hardware.media.bufferpool@2.0_genc++/gen/android/hardware/media/bufferpool/2.0/AccessorAll.cpp'
-[ 57% 71532/123809] HIDL c++-headers: hardware/interfaces/media/bufferpool/2.0/types.hal hardware/interfaces/media/bufferpool/2.0/IAccessor.hal hardware/interfaces/media/bufferpool/2.0/IClientManager.hal hardware/interfaces/media/bufferpool/2.0/IConnection.hal hardware/interfaces/media/bufferpool/2.0/IObserver.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/media/bufferpool/2.0/android.hardware.media.bufferpool@2.0_genc++_headers/gen/android/hardware/media/bufferpool/2.0/IAccessor.h'
-[ 57% 71533/123809] HIDL inheritance hierarchy: android.hardware.media.c2@1.0::IComponent => 'out/soong/.intermediates/hardware/interfaces/media/c2/1.0/android.hardware.media.c2@1.0-inheritance-hierarchy/gen/IComponent_inheritance_hierarchy.json'
-[ 57% 71534/123809] HIDL inheritance hierarchy: android.hardware.media.c2@1.0::IComponentInterface => 'out/soong/.intermediates/hardware/interfaces/media/c2/1.0/android.hardware.media.c2@1.0-inheritance-hierarchy/gen/IComponentInterface_inheritance_hierarchy.json'
-[ 57% 71535/123809] HIDL inheritance hierarchy: android.hardware.media.c2@1.0::IComponentListener => 'out/soong/.intermediates/hardware/interfaces/media/c2/1.0/android.hardware.media.c2@1.0-inheritance-hierarchy/gen/IComponentListener_inheritance_hierarchy.json'
-[ 57% 71536/123809] HIDL inheritance hierarchy: android.hardware.media.c2@1.0::IComponentStore => 'out/soong/.intermediates/hardware/interfaces/media/c2/1.0/android.hardware.media.c2@1.0-inheritance-hierarchy/gen/IComponentStore_inheritance_hierarchy.json'
-[ 57% 71537/123809] HIDL inheritance hierarchy: android.hardware.media.c2@1.0::IConfigurable => 'out/soong/.intermediates/hardware/interfaces/media/c2/1.0/android.hardware.media.c2@1.0-inheritance-hierarchy/gen/IConfigurable_inheritance_hierarchy.json'
-[ 57% 71538/123809] HIDL inheritance hierarchy: android.hardware.media.c2@1.0::IInputSink => 'out/soong/.intermediates/hardware/interfaces/media/c2/1.0/android.hardware.media.c2@1.0-inheritance-hierarchy/gen/IInputSink_inheritance_hierarchy.json'
-[ 57% 71539/123809] HIDL inheritance hierarchy: android.hardware.media.c2@1.0::IInputSurface => 'out/soong/.intermediates/hardware/interfaces/media/c2/1.0/android.hardware.media.c2@1.0-inheritance-hierarchy/gen/IInputSurface_inheritance_hierarchy.json'
-[ 57% 71540/123809] HIDL inheritance hierarchy: android.hardware.media.c2@1.0::IInputSurfaceConnection => 'out/soong/.intermediates/hardware/interfaces/media/c2/1.0/android.hardware.media.c2@1.0-inheritance-hierarchy/gen/IInputSurfaceConnection_inheritance_hierarchy.json'
-[ 57% 71541/123809] HIDL c++-sources: hardware/interfaces/media/c2/1.0/types.hal hardware/interfaces/media/c2/1.0/IComponent.hal hardware/interfaces/media/c2/1.0/IComponentInterface.hal hardware/interfaces/media/c2/1.0/IComponentListener.hal hardware/interfaces/media/c2/1.0/IComponentStore.hal hardware/interfaces/media/c2/1.0/IConfigurable.hal hardware/interfaces/media/c2/1.0/IInputSink.hal hardware/interfaces/media/c2/1.0/IInputSurface.hal hardware/interfaces/media/c2/1.0/IInputSurfaceConnection.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/media/c2/1.0/android.hardware.media.c2@1.0_genc++/gen/android/hardware/media/c2/1.0/ComponentAll.cpp'
-[ 57% 71542/123809] HIDL inheritance hierarchy: android.hardware.media.c2@1.1::IComponent => 'out/soong/.intermediates/hardware/interfaces/media/c2/1.1/android.hardware.media.c2@1.1-inheritance-hierarchy/gen/IComponent_inheritance_hierarchy.json'
-[ 57% 71543/123809] HIDL inheritance hierarchy: android.hardware.media.c2@1.1::IComponentStore => 'out/soong/.intermediates/hardware/interfaces/media/c2/1.1/android.hardware.media.c2@1.1-inheritance-hierarchy/gen/IComponentStore_inheritance_hierarchy.json'
-[ 57% 71544/123809] HIDL c++-headers: hardware/interfaces/media/c2/1.0/types.hal hardware/interfaces/media/c2/1.0/IComponent.hal hardware/interfaces/media/c2/1.0/IComponentInterface.hal hardware/interfaces/media/c2/1.0/IComponentListener.hal hardware/interfaces/media/c2/1.0/IComponentStore.hal hardware/interfaces/media/c2/1.0/IConfigurable.hal hardware/interfaces/media/c2/1.0/IInputSink.hal hardware/interfaces/media/c2/1.0/IInputSurface.hal hardware/interfaces/media/c2/1.0/IInputSurfaceConnection.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/media/c2/1.0/android.hardware.media.c2@1.0_genc++_headers/gen/android/hardware/media/c2/1.0/IComponent.h'
-[ 57% 71545/123809] HIDL c++-sources: hardware/interfaces/media/c2/1.1/IComponent.hal hardware/interfaces/media/c2/1.1/IComponentStore.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/media/c2/1.1/android.hardware.media.c2@1.1_genc++/gen/android/hardware/media/c2/1.1/ComponentAll.cpp'
-[ 57% 71546/123809] HIDL c++-headers: hardware/interfaces/media/c2/1.1/IComponent.hal hardware/interfaces/media/c2/1.1/IComponentStore.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/media/c2/1.1/android.hardware.media.c2@1.1_genc++_headers/gen/android/hardware/media/c2/1.1/IComponent.h'
-[ 57% 71547/123809] HIDL inheritance hierarchy: android.hardware.media.c2@1.2::IComponent => 'out/soong/.intermediates/hardware/interfaces/media/c2/1.2/android.hardware.media.c2@1.2-inheritance-hierarchy/gen/IComponent_inheritance_hierarchy.json'
-[ 57% 71548/123809] HIDL c++-sources: hardware/interfaces/media/c2/1.2/types.hal hardware/interfaces/media/c2/1.2/IComponent.hal hardware/interfaces/media/c2/1.2/IComponentStore.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/media/c2/1.2/android.hardware.media.c2@1.2_genc++/gen/android/hardware/media/c2/1.2/ComponentAll.cpp'
-[ 57% 71549/123809] HIDL inheritance hierarchy: android.hardware.media.c2@1.2::IComponentStore => 'out/soong/.intermediates/hardware/interfaces/media/c2/1.2/android.hardware.media.c2@1.2-inheritance-hierarchy/gen/IComponentStore_inheritance_hierarchy.json'
-[ 57% 71550/123809] HIDL c++-headers: hardware/interfaces/media/c2/1.2/types.hal hardware/interfaces/media/c2/1.2/IComponent.hal hardware/interfaces/media/c2/1.2/IComponentStore.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/media/c2/1.2/android.hardware.media.c2@1.2_genc++_headers/gen/android/hardware/media/c2/1.2/IComponent.h'
+dia/c2/1.2/types.hal hardware/interfaces/media/c2/1.2/IComponent.hal hardware/interfaces/media/c2/1.2/IComponentStore.hal hardware/interfaces/current.txt => 'out/soong/.intermediates/hardware/interfaces/media/c2/1.2/android.hardware.media.c2@1.2_genc++_headers/gen/android/hardware/media/c2/1.2/IComponent.h'
 [ 57% 71551/123809] HIDL inheritance hierarchy: android.hardware.media.omx@1.0::IOmx => 'out/soong/.intermediates/hardware/interfaces/media/omx/1.0/android.hardware.media.omx@1.0-inheritance-hierarchy/gen/IOmx_inheritance_hierarchy.json'
 [ 57% 71552/123809] HIDL inheritance hierarchy: android.hardware.media.omx@1.0::IGraphicBufferSource => 'out/soong/.intermediates/hardware/interfaces/media/omx/1.0/android.hardware.media.omx@1.0-inheritance-hierarchy/gen/IGraphicBufferSource_inheritance_hierarchy.json'
 [ 57% 71553/123809] HIDL inheritance hierarchy: android.hardware.media.omx@1.0::IOmxBufferSource => 'out/soong/.intermediates/hardware/interfaces/media/omx/1.0/android.hardware.media.omx@1.0-inheritance-hierarchy/gen/IOmxBufferSource_inheritance_hierarchy.json'
@@ -1509,3 +1340,432 @@ void audio_extn_utils_release_snd_device(snd_device_t snd_device)
 [ 58% 72885/123809] //hardware/interfaces/neuralnetworks/1.3:android.hardware.neuralnetworks@1.3 clang++ android/hardware/neuralnetworks/1.3/PreparedModelCallbackAll.cpp [apex30]
 [ 58% 72886/123809] //hardware/interfaces/neuralnetworks/1.3:android.hardware.neuralnetworks@1.3 header-abi-dumper android/hardware/neuralnetworks/1.3/DeviceAll.cpp [apex30]
 [ 58% 72887/123809] //hardware/interfaces/neuralnetworks/1.3:android.hardware.neuralnetworks@1.3 static link android.hardware.neuralnetworks@1.3.a [apex30]
+[ 58% 72888/123809] //hardware/interfaces/neuralnetworks/1.3:android.hardware.neuralnetworks@1.3 header-abi-dumper android/hardware/neuralnetworks/1.3/PreparedModelAll.cpp [apex30]
+[ 58% 72889/123809] //hardware/interfaces/neuralnetworks/1.3:android.hardware.neuralnetworks@1.3 clang++ android/hardware/neuralnetworks/1.3/BufferAll.cpp [arm apex30]
+[ 58% 72890/123809] //hardware/interfaces/neuralnetworks/1.3:android.hardware.neuralnetworks@1.3 header-abi-dumper android/hardware/neuralnetworks/1.3/PreparedModelCallbackAll.cpp [apex30]
+[ 58% 72891/123809] //hardware/interfaces/neuralnetworks/1.3:android.hardware.neuralnetworks@1.3 header-abi-dumper android/hardware/neuralnetworks/1.3/BufferAll.cpp [arm apex30]
+[ 58% 72892/123809] //hardware/interfaces/neuralnetworks/1.3:android.hardware.neuralnetworks@1.3 clang++ android/hardware/neuralnetworks/1.3/ExecutionCallbackAll.cpp [arm apex30]
+[ 58% 72893/123809] //hardware/interfaces/neuralnetworks/1.3:android.hardware.neuralnetworks@1.3 clang++ android/hardware/neuralnetworks/1.3/FencedExecutionCallbackAll.cpp [arm apex30]
+[ 58% 72894/123809] //hardware/interfaces/neuralnetworks/1.3:android.hardware.neuralnetworks@1.3 header-abi-dumper android/hardware/neuralnetworks/1.3/ExecutionCallbackAll.cpp [arm apex30]
+[ 58% 72895/123809] //hardware/interfaces/neuralnetworks/1.3:android.hardware.neuralnetworks@1.3 header-abi-dumper android/hardware/neuralnetworks/1.3/FencedExecutionCallbackAll.cpp [arm apex30]
+[ 58% 72896/123809] //hardware/interfaces/neuralnetworks/1.3:android.hardware.neuralnetworks@1.3 clang++ android/hardware/neuralnetworks/1.3/DeviceAll.cpp [arm apex30]
+[ 58% 72897/123809] //hardware/interfaces/neuralnetworks/1.3:android.hardware.neuralnetworks@1.3 clang++ android/hardware/neuralnetworks/1.3/types.cpp [arm apex30]
+[ 58% 72898/123809] //hardware/interfaces/neuralnetworks/1.3:android.hardware.neuralnetworks@1.3 clang++ android/hardware/neuralnetworks/1.3/PreparedModelAll.cpp [arm apex30]
+[ 58% 72899/123809] //hardware/interfaces/neuralnetworks/1.3:android.hardware.neuralnetworks@1.3 header-abi-dumper android/hardware/neuralnetworks/1.3/types.cpp [arm apex30]
+[ 58% 72900/123809] //system/libhidl/transport/memory/1.0:android.hidl.memory@1.0 static link android.hidl.memory@1.0.a [arm apex30]
+[ 58% 72901/123809] //system/libhidl/transport/safe_union/1.0:android.hidl.safe_union@1.0 clang++ android/hidl/safe_union/1.0/types.cpp
+[ 58% 72902/123809] //hardware/interfaces/neuralnetworks/1.3:android.hardware.neuralnetworks@1.3 header-abi-dumper android/hardware/neuralnetworks/1.3/DeviceAll.cpp [arm apex30]
+[ 58% 72903/123809] //system/libhidl/transport/safe_union/1.0:android.hidl.safe_union@1.0 clang++ android/hidl/safe_union/1.0/types.cpp [apex29]
+[ 58% 72904/123809] HIDL inheritance hierarchy: android.hidl.token@1.0::ITokenManager => 'out/soong/.intermediates/system/libhidl/transport/token/1.0/android.hidl.token@1.0-inheritance-hierarchy/gen/ITokenManager_inheritance_hierarchy.json'
+[ 58% 72905/123809] HIDL c++-sources: system/libhidl/transport/token/1.0/ITokenManager.hal system/libhidl/transport/current.txt => 'out/soong/.intermediates/system/libhidl/transport/token/1.0/android.hidl.token@1.0_genc++/gen/android/hidl/token/1.0/TokenManagerAll.cpp'
+[ 58% 72906/123809] HIDL c++-headers: system/libhidl/transport/token/1.0/ITokenManager.hal system/libhidl/transport/current.txt => 'out/soong/.intermediates/system/libhidl/transport/token/1.0/android.hidl.token@1.0_genc++_headers/gen/android/hidl/token/1.0/ITokenManager.h'
+[ 58% 72907/123809] //hardware/interfaces/neuralnetworks/1.3:android.hardware.neuralnetworks@1.3 header-abi-dumper android/hardware/neuralnetworks/1.3/PreparedModelAll.cpp [arm apex30]
+[ 58% 72908/123809] //hardware/interfaces/neuralnetworks/1.3:android.hardware.neuralnetworks@1.3 clang++ android/hardware/neuralnetworks/1.3/PreparedModelCallbackAll.cpp [arm apex30]
+[ 58% 72909/123809] //system/libhidl/transport/safe_union/1.0:android.hidl.safe_union@1.0 clang++ android/hidl/safe_union/1.0/types.cpp [arm]
+[ 58% 72910/123809] //hardware/interfaces/neuralnetworks/1.3:android.hardware.neuralnetworks@1.3 static link android.hardware.neuralnetworks@1.3.a [arm apex30]
+[ 58% 72911/123809] //hardware/interfaces/neuralnetworks/1.3:android.hardware.neuralnetworks@1.3 header-abi-dumper android/hardware/neuralnetworks/1.3/PreparedModelCallbackAll.cpp [arm apex30]
+[ 58% 72912/123809] //system/libhidl/transport/token/1.0:android.hidl.token@1.0 clang++ android/hidl/token/1.0/TokenManagerAll.cpp
+[ 58% 72913/123809] //system/libhidl/transport/token/1.0:android.hidl.token@1.0 clang++ android/hidl/token/1.0/TokenManagerAll.cpp [apex29]
+[ 58% 72914/123809] //system/libhidl/transport/token/1.0:android.hidl.token@1.0 clang++ android/hidl/token/1.0/TokenManagerAll.cpp [apex29]
+[ 58% 72915/123809] //system/libhidl/transport/token/1.0:android.hidl.token@1.0 static link android.hidl.token@1.0.a [apex29]
+[ 58% 72916/123809] //system/libhidl/transport/token/1.0/utils:android.hidl.token@1.0-utils clang++ HybridInterface.cpp
+[ 58% 72917/123809] //system/libhidl/transport/token/1.0/utils:android.hidl.token@1.0-utils clang++ HybridInterface.cpp [apex29]
+[ 58% 72918/123809] HIDL inheritance hierarchy: android.system.net.netd@1.0::INetd => 'out/soong/.intermediates/system/hardware/interfaces/net/netd/1.0/android.system.net.netd@1.0-inheritance-hierarchy/gen/INetd_inheritance_hierarchy.json'
+[ 58% 72919/123809] //system/libhidl/transport/token/1.0/utils:android.hidl.token@1.0-utils clang++ HybridInterface.cpp [apex29]
+[ 58% 72920/123809] HIDL c++-sources: system/hardware/interfaces/net/netd/1.0/INetd.hal system/hardware/interfaces/current.txt => 'out/soong/.intermediates/system/hardware/interfaces/net/netd/1.0/android.system.net.netd@1.0_genc++/gen/android/system/net/netd/1.0/NetdAll.cpp'
+[ 58% 72921/123809] //system/libhidl/transport/token/1.0/utils:android.hidl.token@1.0-utils static link android.hidl.token@1.0-utils.a [apex29]
+[ 58% 72922/123809] HIDL c++-headers: system/hardware/interfaces/net/netd/1.0/INetd.hal system/hardware/interfaces/current.txt => 'out/soong/.intermediates/system/hardware/interfaces/net/netd/1.0/android.system.net.netd@1.0_genc++_headers/gen/android/system/net/netd/1.0/INetd.h'
+[ 58% 72923/123809] HIDL inheritance hierarchy: android.system.net.netd@1.1::INetd => 'out/soong/.intermediates/system/hardware/interfaces/net/netd/1.1/android.system.net.netd@1.1-inheritance-hierarchy/gen/INetd_inheritance_hierarchy.json'
+[ 58% 72924/123809] HIDL c++-sources: system/hardware/interfaces/net/netd/1.1/INetd.hal system/hardware/interfaces/current.txt => 'out/soong/.intermediates/system/hardware/interfaces/net/netd/1.1/android.system.net.netd@1.1_genc++/gen/android/system/net/netd/1.1/NetdAll.cpp'
+[ 58% 72925/123809] HIDL c++-headers: system/hardware/interfaces/net/netd/1.1/INetd.hal system/hardware/interfaces/current.txt => 'out/soong/.intermediates/system/hardware/interfaces/net/netd/1.1/android.system.net.netd@1.1_genc++_headers/gen/android/system/net/netd/1.1/INetd.h'
+[ 58% 72926/123809] //system/libhidl/transport/token/1.0/utils:android.hidl.token@1.0-utils clang++ HybridInterface.cpp [arm]
+[ 58% 72927/123809] HIDL inheritance hierarchy: android.system.suspend@1.0::ISystemSuspend => 'out/soong/.intermediates/system/hardware/interfaces/suspend/1.0/android.system.suspend@1.0-inheritance-hierarchy/gen/ISystemSuspend_inheritance_hierarchy.json'
+[ 58% 72928/123809] HIDL inheritance hierarchy: android.system.suspend@1.0::IWakeLock => 'out/soong/.intermediates/system/hardware/interfaces/suspend/1.0/android.system.suspend@1.0-inheritance-hierarchy/gen/IWakeLock_inheritance_hierarchy.json'
+[ 58% 72929/123809] HIDL c++-sources: system/hardware/interfaces/suspend/1.0/types.hal system/hardware/interfaces/suspend/1.0/ISystemSuspend.hal system/hardware/interfaces/suspend/1.0/IWakeLock.hal system/hardware/interfaces/current.txt => 'out/soong/.intermediates/system/hardware/interfaces/suspend/1.0/android.system.suspend@1.0_genc++/gen/android/system/suspend/1.0/SystemSuspendAll.cpp'
+[ 58% 72930/123809] HIDL c++-headers: system/hardware/interfaces/suspend/1.0/types.hal system/hardware/interfaces/suspend/1.0/ISystemSuspend.hal system/hardware/interfaces/suspend/1.0/IWakeLock.hal system/hardware/interfaces/current.txt => 'out/soong/.intermediates/system/hardware/interfaces/suspend/1.0/android.system.suspend@1.0_genc++_headers/gen/android/system/suspend/1.0/ISystemSuspend.h'
+[ 58% 72931/123809] //system/libhidl/transport/token/1.0:android.hidl.token@1.0 clang++ android/hidl/token/1.0/TokenManagerAll.cpp [arm]
+[ 58% 72932/123809] //system/hardware/interfaces/net/netd/1.0:android.system.net.netd@1.0 clang++ android/system/net/netd/1.0/NetdAll.cpp
+[ 58% 72933/123809] //system/hardware/interfaces/net/netd/1.1:android.system.net.netd@1.1 clang++ android/system/net/netd/1.1/NetdAll.cpp
+[ 58% 72934/123809] //system/hardware/interfaces/suspend/1.0:android.system.suspend@1.0 clang++ android/system/suspend/1.0/SystemSuspendAll.cpp
+[ 58% 72935/123809] //system/hardware/interfaces/suspend/1.0:android.system.suspend@1.0 clang++ android/system/suspend/1.0/types.cpp
+[ 58% 72936/123809] //system/hardware/interfaces/suspend/1.0:android.system.suspend@1.0 clang++ android/system/suspend/1.0/types.cpp [arm]
+[ 58% 72937/123809] HIDL inheritance hierarchy: android.system.wifi.keystore@1.0::IKeystore => 'out/soong/.intermediates/system/hardware/interfaces/wifi/keystore/1.0/android.system.wifi.keystore@1.0-inheritance-hierarchy/gen/IKeystore_inheritance_hierarchy.json'
+[ 58% 72938/123809] HIDL c++-sources: system/hardware/interfaces/wifi/keystore/1.0/IKeystore.hal system/hardware/interfaces/current.txt => 'out/soong/.intermediates/system/hardware/interfaces/wifi/keystore/1.0/android.system.wifi.keystore@1.0_genc++/gen/android/system/wifi/keystore/1.0/KeystoreAll.cpp'
+[ 58% 72939/123809] //system/hardware/interfaces/suspend/1.0:android.system.suspend@1.0 clang++ android/system/suspend/1.0/WakeLockAll.cpp
+[ 58% 72940/123809] HIDL c++-headers: system/hardware/interfaces/wifi/keystore/1.0/IKeystore.hal system/hardware/interfaces/current.txt => 'out/soong/.intermediates/system/hardware/interfaces/wifi/keystore/1.0/android.system.wifi.keystore@1.0_genc++_headers/gen/android/system/wifi/keystore/1.0/IKeystore.h'
+[ 58% 72941/123809] //system/hardware/interfaces/suspend/1.0:android.system.suspend@1.0 clang++ android/system/suspend/1.0/SystemSuspendAll.cpp [arm]
+[ 58% 72942/123809] HIDL inheritance hierarchy: binderthreadstateutilstest@1.0::IHidlStuff => 'out/soong/.intermediates/frameworks/native/libs/binderthreadstate/1.0/binderthreadstateutilstest@1.0-inheritance-hierarchy/gen/IHidlStuff_inheritance_hierarchy.json'
+[ 58% 72943/123809] //external/rust/crates/bindgen:bindgen install bindgen [linux_glibc]
+[ 58% 72944/123809] //system/hardware/interfaces/suspend/1.0:android.system.suspend@1.0 clang++ android/system/suspend/1.0/WakeLockAll.cpp [arm]
+[ 58% 72945/123809] HIDL inheritance hierarchy: com.dsi.ant@1.0::IAnt => 'out/soong/.intermediates/external/ant-wireless/hidl/interfaces/ant/1.0/com.dsi.ant@1.0-inheritance-hierarchy/gen/IAnt_inheritance_hierarchy.json'
+[ 58% 72946/123809] HIDL inheritance hierarchy: com.dsi.ant@1.0::IAntCallbacks => 'out/soong/.intermediates/external/ant-wireless/hidl/interfaces/ant/1.0/com.dsi.ant@1.0-inheritance-hierarchy/gen/IAntCallbacks_inheritance_hierarchy.json'
+[ 58% 72947/123809] HIDL inheritance hierarchy: com.qualcomm.qti.bluetooth_audio@1.0::IBluetoothAudio => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/bluetooth_audio/1.0/com.qualcomm.qti.bluetooth_audio@1.0-inheritance-hierarchy/gen/IBluetoothAudio_inheritance_hierarchy.json'
+[ 58% 72948/123809] HIDL inheritance hierarchy: com.qualcomm.qti.bluetooth_audio@1.0::IBluetoothAudioCallbacks => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/bluetooth_audio/1.0/com.qualcomm.qti.bluetooth_audio@1.0-inheritance-hierarchy/gen/IBluetoothAudioCallbacks_inheritance_hierarchy.json'
+[ 58% 72949/123809] //frameworks/native/cmds/atrace:atrace clang++ atrace.cpp
+[ 58% 72950/123809] //hardware/interfaces/light/utils:blank_screen clang++ main.cpp
+[ 58% 72951/123809] //system/security/identity:credstore clang++ CredentialStore.cpp
+[ 58% 72952/123809] //system/hardware/interfaces/wifi/keystore/1.0:android.system.wifi.keystore@1.0 clang++ android/system/wifi/keystore/1.0/KeystoreAll.cpp
+[ 58% 72953/123809] //system/security/identity:credstore clang++ main.cpp
+[ 58% 72954/123809] //system/security/identity:credstore clang++ CredentialStoreFactory.cpp
+[ 58% 72955/123809] //system/security/identity:credstore clang++ Util.cpp
+[ 58% 72956/123809] HIDL inheritance hierarchy: device.google.atv.audio_proxy@5.0::IAudioProxyDevicesManager => 'out/soong/.intermediates/device/google/atv/audio_proxy/interfaces/5.0/device.google.atv.audio_proxy@5.0-inheritance-hierarchy/gen/IAudioProxyDevicesManager_inheritance_hierarchy.json'
+[ 58% 72957/123809] //system/security/identity:credstore clang++ WritableCredential.cpp
+[ 58% 72958/123809] HIDL inheritance hierarchy: device.google.atv.audio_proxy@5.0::IBusDevice => 'out/soong/.intermediates/device/google/atv/audio_proxy/interfaces/5.0/device.google.atv.audio_proxy@5.0-inheritance-hierarchy/gen/IBusDevice_inheritance_hierarchy.json'
+[ 58% 72959/123809] //system/security/identity:credstore clang++ CredentialData.cpp
+[ 58% 72960/123809] //system/security/identity:credstore clang++ Credential.cpp
+[ 58% 72961/123809] HIDL inheritance hierarchy: device.google.atv.audio_proxy@5.1::IAudioProxyDevicesManager => 'out/soong/.intermediates/device/google/atv/audio_proxy/interfaces/5.1/device.google.atv.audio_proxy@5.1-inheritance-hierarchy/gen/IAudioProxyDevicesManager_inheritance_hierarchy.json'
+[ 58% 72962/123809] HIDL inheritance hierarchy: device.google.atv.audio_proxy@5.1::IAudioProxyStreamOut => 'out/soong/.intermediates/device/google/atv/audio_proxy/interfaces/5.1/device.google.atv.audio_proxy@5.1-inheritance-hierarchy/gen/IAudioProxyStreamOut_inheritance_hierarchy.json'
+[ 58% 72963/123809] HIDL inheritance hierarchy: device.google.atv.audio_proxy@5.1::IBusDevice => 'out/soong/.intermediates/device/google/atv/audio_proxy/interfaces/5.1/device.google.atv.audio_proxy@5.1-inheritance-hierarchy/gen/IBusDevice_inheritance_hierarchy.json'
+[ 58% 72964/123809] HIDL inheritance hierarchy: hidl.tests.vendor.android@1.0::IVendor => 'out/soong/.intermediates/system/tools/hidl/test/vendor/android/1.0/hidl.tests.vendor.android@1.0-inheritance-hierarchy/gen/IVendor_inheritance_hierarchy.json'
+[ 58% 72965/123809] HIDL inheritance hierarchy: hidl.tests.vendor@1.0::IVendor => 'out/soong/.intermediates/system/tools/hidl/test/vendor/1.0/hidl.tests.vendor@1.0-inheritance-hierarchy/gen/IVendor_inheritance_hierarchy.json'
+[ 58% 72966/123809] HIDL inheritance hierarchy: hidl.tests.vendor@1.1::IVendor => 'out/soong/.intermediates/system/tools/hidl/test/vendor/1.1/hidl.tests.vendor@1.1-inheritance-hierarchy/gen/IVendor_inheritance_hierarchy.json'
+[ 58% 72967/123809] HIDL inheritance hierarchy: hidl2aidl.test@1.0::IFoo => 'out/soong/.intermediates/system/tools/hidl/hidl2aidl/test/1.0/hidl2aidl.test@1.0-inheritance-hierarchy/gen/IFoo_inheritance_hierarchy.json'
+[ 58% 72968/123809] HIDL inheritance hierarchy: hidl2aidl.test.extension@1.2::IFoo => 'out/soong/.intermediates/system/tools/hidl/hidl2aidl/test/extension/1.2/hidl2aidl.test.extension@1.2-inheritance-hierarchy/gen/IFoo_inheritance_hierarchy.json'
+[ 58% 72969/123809] HIDL inheritance hierarchy: hidl2aidl.test@1.0::IBar => 'out/soong/.intermediates/system/tools/hidl/hidl2aidl/test/1.0/hidl2aidl.test@1.0-inheritance-hierarchy/gen/IBar_inheritance_hierarchy.json'
+[ 58% 72970/123809] HIDL inheritance hierarchy: hidl2aidl.test@1.1::IFoo => 'out/soong/.intermediates/system/tools/hidl/hidl2aidl/test/1.1/hidl2aidl.test@1.1-inheritance-hierarchy/gen/IFoo_inheritance_hierarchy.json'
+[ 58% 72971/123809] HIDL inheritance hierarchy: hidl2aidl.test@3.0::IFoo => 'out/soong/.intermediates/system/tools/hidl/hidl2aidl/test/3.0/hidl2aidl.test@3.0-inheritance-hierarchy/gen/IFoo_inheritance_hierarchy.json'
+[ 58% 72972/123809] HIDL inheritance hierarchy: hidl2aidl.test@1.2::IFoo => 'out/soong/.intermediates/system/tools/hidl/hidl2aidl/test/1.2/hidl2aidl.test@1.2-inheritance-hierarchy/gen/IFoo_inheritance_hierarchy.json'
+[ 58% 72973/123809] HIDL inheritance hierarchy: device.google.atv.audio_proxy@5.1::IStreamEventListener => 'out/soong/.intermediates/device/google/atv/audio_proxy/interfaces/5.1/device.google.atv.audio_proxy@5.1-inheritance-hierarchy/gen/IStreamEventListener_inheritance_hierarchy.json'
+[ 58% 72974/123809] HIDL inheritance hierarchy: hidl_test_product@2.0::IFoo => 'out/soong/.intermediates/system/tools/hidl/test/build_variants/2.0/hidl_test_product@2.0-inheritance-hierarchy/gen/IFoo_inheritance_hierarchy.json'
+[ 58% 72975/123809] HIDL inheritance hierarchy: hidl_format_test_pkg@1.0::IBar => 'out/soong/.intermediates/system/tools/hidl/test/format_test/1.0/hidl_format_test_pkg@1.0-inheritance-hierarchy/gen/IBar_inheritance_hierarchy.json'
+[ 58% 72976/123809] HIDL inheritance hierarchy: hidl_format_test_pkg@1.0::IFoo => 'out/soong/.intermediates/system/tools/hidl/test/format_test/1.0/hidl_format_test_pkg@1.0-inheritance-hierarchy/gen/IFoo_inheritance_hierarchy.json'
+[ 58% 72977/123809] HIDL inheritance hierarchy: hidl_test_system_ext@1.0::IFoo => 'out/soong/.intermediates/system/tools/hidl/test/build_variants/1.0/hidl_test_system_ext@1.0-inheritance-hierarchy/gen/IFoo_inheritance_hierarchy.json'
+[ 58% 72978/123809] //system/hwservicemanager:hwservicemanager clang++ service.cpp
+[ 58% 72979/123809] //system/core/gatekeeperd:gatekeeperd clang++ gatekeeperd.cpp
+[ 58% 72980/123809] //frameworks/rs:libRS clang++ rsFallbackAdaptation.cpp
+[ 58% 72981/123809] //frameworks/rs:libRS clang++ rsApiStubs.cpp
+[ 58% 72982/123809] //frameworks/native/cmds/idlcli:idlcli clang++ main.cpp
+[ 58% 72983/123809] //frameworks/rs:libRS clang++ rsFallbackAdaptation.cpp [arm]
+[ 58% 72984/123809] //frameworks/rs:libRS clang++ rsApiStubs.cpp [arm]
+[ 58% 72985/123809] //frameworks/av/media/libaudiohal:libaudiohal clang++ DevicesFactoryHalInterface.cpp
+[ 58% 72986/123809] //frameworks/rs:libRS clang++ rsHidlAdaptation.cpp
+[ 58% 72987/123809] //frameworks/av/media/libaudiohal:libaudiohal clang++ EffectsFactoryHalInterface.cpp
+[ 58% 72988/123809] //frameworks/rs:libRS clang++ rsHidlAdaptation.cpp [arm]
+[ 58% 72989/123809] //frameworks/av/media/libaudiohal:libaudiohal clang++ FactoryHalHidl.cpp
+[ 58% 72990/123809] //frameworks/av/media/libaudiohal:libaudiohal_deathhandler clang++ HalDeathHandlerHidl.cpp
+[ 58% 72991/123809] //system/core/healthd:libbatterymonitor clang++ BatteryMonitor.cpp
+[ 58% 72992/123809] //system/core/healthd:libbatterymonitor static link libbatterymonitor.a
+[ 58% 72993/123809] //system/core/healthd:libbatterymonitor clang++ BatteryMonitor.cpp
+[ 58% 72994/123809] //system/core/healthd:libbatterymonitor static link libbatterymonitor.a
+[ 58% 72995/123809] //frameworks/native/libs/binder/rust:libbinder_ndk_bindgen bindgen sys/BinderBindings.hpp
+[ 58% 72996/123809] //system/bt/gd/rust/hal:libbt_hidl_hal_cxx clang++ hidl_hal_generated.cc
+[ 58% 72997/123809] //system/bt/gd/rust/hal:libbt_hidl_hal_cxx clang++ src/ffi/hidl.cc
+[ 58% 72998/123809] //frameworks/native/libs/binder/rust:libbinder_ndk_sys cp out
+[ 58% 72999/123809] //frameworks/native/libs/binder/rust:libbinder_ndk_sys cp out
+[ 58% 73000/123809] //system/bt/gd/rust/hal:libbt_hidl_hal_cxx static link libbt_hidl_hal_cxx.a
+[ 58% 73001/123809] //system/bt/gd/rust/hal:libbt_hidl_hal_cxx clang++ hidl_hal_generated.cc [arm]
+[ 58% 73002/123809] //system/bt/gd/rust/hal:libbt_hidl_hal_cxx clang++ src/ffi/hidl.cc [arm]
+[ 58% 73003/123809] //system/bt/gd/rust/hal:libbt_hidl_hal_cxx static link libbt_hidl_hal_cxx.a [arm]
+[ 58% 73004/123809] //frameworks/native/libs/vr/libbufferhub:libbufferhub clang++ ion_buffer.cpp
+[ 58% 73005/123809] //frameworks/native/libs/vr/libbufferhub:libbufferhub clang++ buffer_hub_rpc.cpp
+[ 58% 73006/123809] //frameworks/native/libs/vr/libbufferhub:libbufferhub clang++ consumer_buffer.cpp
+[ 58% 73007/123809] //frameworks/native/libs/vr/libbufferhub:libbufferhub clang++ buffer_hub_base.cpp
+[ 58% 73008/123809] //frameworks/native/libs/vr/libbufferhub:libbufferhub clang++ buffer_hub_rpc.cpp [arm]
+[ 58% 73009/123809] //frameworks/native/libs/vr/libbufferhub:libbufferhub clang++ producer_buffer.cpp
+[ 58% 73010/123809] //frameworks/native/libs/vr/libbufferhub:libbufferhub static link libbufferhub.a
+[ 58% 73011/123809] //frameworks/native/libs/vr/libbufferhub:libbufferhub clang++ buffer_hub_base.cpp [arm]
+[ 58% 73012/123809] //frameworks/native/libs/vr/libbufferhub:libbufferhub clang++ consumer_buffer.cpp [arm]
+[ 58% 73013/123809] //frameworks/native/libs/vr/libbufferhub:libbufferhub clang++ ion_buffer.cpp [arm]
+[ 58% 73014/123809] //frameworks/native/libs/vr/libbufferhubqueue:libbufferhubqueue clang++ buffer_hub_queue_parcelable.cpp
+[ 58% 73015/123809] //frameworks/native/libs/vr/libbufferhubqueue:libbufferhubqueue clang++ buffer_hub_queue_parcelable.cpp [arm]
+[ 58% 73016/123809] //frameworks/native/libs/vr/libbufferhub:libbufferhub clang++ producer_buffer.cpp [arm]
+[ 58% 73017/123809] //frameworks/native/libs/vr/libbufferhub:libbufferhub static link libbufferhub.a [arm]
+[ 58% 73018/123809] //frameworks/av/media/codec2/hidl/1.0/utils:libcodec2_hidl@1.0 clang++ ComponentInterface.cpp
+[ 58% 73019/123809] //frameworks/native/libs/vr/libbufferhubqueue:libbufferhubqueue clang++ buffer_hub_queue_client.cpp
+[ 58% 73020/123809] //frameworks/native/libs/vr/libbufferhubqueue:libbufferhubqueue clang++ buffer_hub_queue_client.cpp [arm]
+[ 58% 73021/123809] //frameworks/av/media/codec2/hidl/1.0/utils:libcodec2_hidl@1.0 clang++ Component.cpp
+[ 58% 73022/123809] //frameworks/av/media/codec2/hidl/1.0/utils:libcodec2_hidl@1.0 clang++ Configurable.cpp
+[ 58% 73023/123809] //frameworks/av/media/codec2/hidl/1.0/utils:libcodec2_hidl@1.0 clang++ ComponentStore.cpp
+[ 58% 73024/123809] //frameworks/av/media/codec2/hidl/1.0/utils:libcodec2_hidl@1.0 clang++ InputBufferManager.cpp
+[ 58% 73025/123809] //frameworks/av/media/codec2/hidl/1.0/utils:libcodec2_hidl@1.0 clang++ InputSurface.cpp
+[ 58% 73026/123809] //frameworks/av/media/codec2/hidl/1.0/utils:libcodec2_hidl@1.0 clang++ InputSurfaceConnection.cpp
+[ 58% 73027/123809] //frameworks/av/media/codec2/hidl/1.0/utils:libcodec2_hidl@1.0 clang++ ComponentInterface.cpp [com.android.media.swcodec]
+[ 58% 73028/123809] //frameworks/av/media/codec2/hidl/1.0/utils:libcodec2_hidl@1.0 clang++ Component.cpp [com.android.media.swcodec]
+[ 58% 73029/123809] //frameworks/av/media/codec2/hidl/1.0/utils:libcodec2_hidl@1.0 clang++ Configurable.cpp [com.android.media.swcodec]
+[ 58% 73030/123809] //frameworks/av/media/codec2/hidl/1.0/utils:libcodec2_hidl@1.0 clang++ types.cpp
+[ 58% 73031/123809] //frameworks/av/media/codec2/hidl/1.0/utils:libcodec2_hidl@1.0 clang++ ComponentStore.cpp [com.android.media.swcodec]
+[ 58% 73032/123809] //frameworks/av/media/codec2/hidl/1.0/utils:libcodec2_hidl@1.0 clang++ InputBufferManager.cpp [com.android.media.swcodec]
+[ 58% 73033/123809] //frameworks/av/media/codec2/hidl/1.0/utils:libcodec2_hidl@1.0 clang++ InputSurface.cpp [com.android.media.swcodec]
+[ 58% 73034/123809] //frameworks/av/media/codec2/hidl/1.0/utils:libcodec2_hidl@1.0 clang++ InputSurfaceConnection.cpp [com.android.media.swcodec]
+[ 58% 73035/123809] //frameworks/av/media/codec2/hidl/1.1/utils:libcodec2_hidl@1.1 clang++ ComponentInterface.cpp
+[ 58% 73036/123809] //frameworks/av/media/codec2/hidl/1.1/utils:libcodec2_hidl@1.1 clang++ Component.cpp
+[ 58% 73037/123809] //frameworks/av/media/codec2/hidl/1.1/utils:libcodec2_hidl@1.1 clang++ Configurable.cpp
+[ 58% 73038/123809] //frameworks/av/media/codec2/hidl/1.1/utils:libcodec2_hidl@1.1 clang++ InputBufferManager.cpp
+[ 58% 73039/123809] //frameworks/av/media/codec2/hidl/1.0/utils:libcodec2_hidl@1.0 clang++ types.cpp [com.android.media.swcodec]
+[ 58% 73040/123809] //frameworks/av/media/codec2/hidl/1.1/utils:libcodec2_hidl@1.1 clang++ ComponentStore.cpp
+[ 58% 73041/123809] //frameworks/av/media/codec2/hidl/1.1/utils:libcodec2_hidl@1.1 clang++ types.cpp
+[ 58% 73042/123809] //frameworks/av/media/codec2/hidl/1.1/utils:libcodec2_hidl@1.1 clang++ InputSurfaceConnection.cpp
+[ 58% 73043/123809] //frameworks/av/media/codec2/hidl/1.1/utils:libcodec2_hidl@1.1 clang++ InputSurface.cpp
+[ 58% 73044/123809] //frameworks/av/media/codec2/hidl/1.1/utils:libcodec2_hidl@1.1 clang++ ComponentInterface.cpp [com.android.media.swcodec]
+[ 58% 73045/123809] //frameworks/av/media/codec2/hidl/1.1/utils:libcodec2_hidl@1.1 clang++ Configurable.cpp [com.android.media.swcodec]
+[ 58% 73046/123809] //frameworks/av/media/codec2/hidl/1.1/utils:libcodec2_hidl@1.1 clang++ Component.cpp [com.android.media.swcodec]
+[ 58% 73047/123809] //frameworks/av/media/codec2/hidl/1.1/utils:libcodec2_hidl@1.1 clang++ InputBufferManager.cpp [com.android.media.swcodec]
+[ 59% 73048/123809] //frameworks/av/media/codec2/hidl/1.1/utils:libcodec2_hidl@1.1 clang++ ComponentStore.cpp [com.android.media.swcodec]
+[ 59% 73049/123809] //frameworks/av/media/codec2/hidl/1.1/utils:libcodec2_hidl@1.1 clang++ InputSurface.cpp [com.android.media.swcodec]
+[ 59% 73050/123809] //frameworks/av/media/codec2/hidl/1.1/utils:libcodec2_hidl@1.1 clang++ types.cpp [com.android.media.swcodec]
+[ 59% 73051/123809] //frameworks/av/media/codec2/hidl/1.1/utils:libcodec2_hidl@1.1 clang++ InputSurfaceConnection.cpp [com.android.media.swcodec]
+[ 59% 73052/123809] //frameworks/av/media/codec2/hidl/1.2/utils:libcodec2_hidl@1.2 clang++ ComponentInterface.cpp
+[ 59% 73053/123809] //frameworks/av/media/codec2/hidl/1.2/utils:libcodec2_hidl@1.2 clang++ Configurable.cpp
+[ 59% 73054/123809] //frameworks/av/media/codec2/hidl/1.2/utils:libcodec2_hidl@1.2 clang++ InputBufferManager.cpp
+[ 59% 73055/123809] //frameworks/av/media/codec2/hidl/1.2/utils:libcodec2_hidl@1.2 clang++ Component.cpp
+[ 59% 73056/123809] //frameworks/av/media/codec2/hidl/1.2/utils:libcodec2_hidl@1.2 clang++ ComponentStore.cpp
+[ 59% 73057/123809] //frameworks/av/media/codec2/hidl/1.2/utils:libcodec2_hidl@1.2 clang++ InputSurface.cpp
+[ 59% 73058/123809] //frameworks/av/media/codec2/hidl/1.2/utils:libcodec2_hidl@1.2 clang++ types.cpp
+[ 59% 73059/123809] //frameworks/av/media/codec2/hidl/1.2/utils:libcodec2_hidl@1.2 clang++ InputSurfaceConnection.cpp
+[ 59% 73060/123809] //frameworks/av/media/codec2/hidl/1.2/utils:libcodec2_hidl@1.2 clang++ ComponentInterface.cpp [com.android.media.swcodec]
+[ 59% 73061/123809] //frameworks/av/media/codec2/hidl/1.2/utils:libcodec2_hidl@1.2 clang++ Configurable.cpp [com.android.media.swcodec]
+[ 59% 73062/123809] //frameworks/av/media/codec2/hidl/1.2/utils:libcodec2_hidl@1.2 clang++ Component.cpp [com.android.media.swcodec]
+[ 59% 73063/123809] //frameworks/av/media/codec2/hidl/1.2/utils:libcodec2_hidl@1.2 clang++ InputBufferManager.cpp [com.android.media.swcodec]
+[ 59% 73064/123809] //frameworks/av/media/codec2/hidl/1.2/utils:libcodec2_hidl@1.2 clang++ ComponentStore.cpp [com.android.media.swcodec]
+[ 59% 73065/123809] //frameworks/av/media/codec2/hidl/1.2/utils:libcodec2_hidl@1.2 clang++ types.cpp [com.android.media.swcodec]
+[ 59% 73066/123809] //frameworks/av/media/codec2/hidl/1.2/utils:libcodec2_hidl@1.2 clang++ InputSurface.cpp [com.android.media.swcodec]
+[ 59% 73067/123809] //frameworks/av/media/codec2/hidl/1.2/utils:libcodec2_hidl@1.2 clang++ InputSurfaceConnection.cpp [com.android.media.swcodec]
+[ 59% 73068/123809] //frameworks/av/media/codec2/hidl/plugin:libcodec2_hidl_plugin_stub clang++ DefaultFilterPlugin.cpp
+[ 59% 73069/123809] //frameworks/av/media/codec2/components/aac:libcodec2_soft_aacdec clang++ DrcPresModeWrap.cpp
+[ 59% 73070/123809] //frameworks/av/media/codec2/hidl/plugin:libcodec2_hidl_plugin_stub clang++ FilterWrapperStub.cpp
+[ 59% 73071/123809] //frameworks/av/media/codec2/components/amr_nb_wb:libcodec2_soft_amrnbenc clang++ C2SoftAmrNbEnc.cpp
+[ 59% 73072/123809] //frameworks/av/media/codec2/components/amr_nb_wb:libcodec2_soft_amrnbdec clang++ C2SoftAmrDec.cpp
+[ 59% 73073/123809] //frameworks/av/media/codec2/components/aac:libcodec2_soft_aacenc clang++ C2SoftAacEnc.cpp
+[ 59% 73074/123809] //frameworks/av/media/codec2/components/amr_nb_wb:libcodec2_soft_amrwbdec clang++ C2SoftAmrDec.cpp
+[ 59% 73075/123809] //frameworks/av/media/codec2/components/amr_nb_wb:libcodec2_soft_amrwbenc clang++ C2SoftAmrWbEnc.cpp
+[ 59% 73076/123809] //frameworks/av/media/codec2/components/aac:libcodec2_soft_aacdec clang++ C2SoftAacDec.cpp
+[ 59% 73077/123809] //frameworks/av/media/codec2/components/base:libcodec2_soft_common clang++ SimpleC2Component.cpp
+[ 59% 73078/123809] //frameworks/av/media/codec2/components/gav1:libcodec2_soft_av1dec_gav1 clang++ C2SoftGav1Dec.cpp
+[ 59% 73079/123809] //frameworks/av/media/codec2/components/avc:libcodec2_soft_avcdec clang++ C2SoftAvcDec.cpp
+[ 59% 73080/123809] //frameworks/av/media/codec2/components/avc:libcodec2_soft_avcenc clang++ C2SoftAvcEnc.cpp
+[ 59% 73081/123809] //frameworks/av/media/codec2/components/flac:libcodec2_soft_flacdec clang++ C2SoftFlacDec.cpp
+[ 59% 73082/123809] //frameworks/av/media/codec2/components/flac:libcodec2_soft_flacenc clang++ C2SoftFlacEnc.cpp
+[ 59% 73083/123809] //frameworks/av/media/codec2/components/g711:libcodec2_soft_g711alawdec clang++ C2SoftG711Dec.cpp
+[ 59% 73084/123809] //frameworks/av/media/codec2/components/g711:libcodec2_soft_g711mlawdec clang++ C2SoftG711Dec.cpp
+[ 59% 73085/123809] //frameworks/av/media/codec2/components/gsm:libcodec2_soft_gsmdec clang++ C2SoftGsmDec.cpp
+[ 59% 73086/123809] //frameworks/av/media/codec2/components/base:libcodec2_soft_common clang++ SimpleC2Interface.cpp
+[ 59% 73087/123809] //frameworks/av/media/codec2/components/mpeg4_h263:libcodec2_soft_h263enc clang++ C2SoftMpeg4Enc.cpp
+[ 59% 73088/123809] //frameworks/av/media/codec2/components/mpeg4_h263:libcodec2_soft_h263dec clang++ C2SoftMpeg4Dec.cpp
+[ 59% 73089/123809] //frameworks/av/media/codec2/components/hevc:libcodec2_soft_hevcdec clang++ C2SoftHevcDec.cpp
+[ 59% 73090/123809] //frameworks/av/media/codec2/components/mp3:libcodec2_soft_mp3dec clang++ C2SoftMp3Dec.cpp
+[ 59% 73091/123809] //frameworks/av/media/codec2/components/hevc:libcodec2_soft_hevcenc clang++ C2SoftHevcEnc.cpp
+[ 59% 73092/123809] //frameworks/av/media/codec2/components/mpeg2:libcodec2_soft_mpeg2dec clang++ C2SoftMpeg2Dec.cpp
+[ 59% 73093/123809] //frameworks/av/media/codec2/components/mpeg4_h263:libcodec2_soft_mpeg4dec clang++ C2SoftMpeg4Dec.cpp
+[ 59% 73094/123809] //frameworks/av/media/codec2/components/mpeg4_h263:libcodec2_soft_mpeg4enc clang++ C2SoftMpeg4Enc.cpp
+[ 59% 73095/123809] //frameworks/av/media/codec2/components/opus:libcodec2_soft_opusdec clang++ C2SoftOpusDec.cpp
+[ 59% 73096/123809] //frameworks/av/media/codec2/components/vorbis:libcodec2_soft_vorbisdec clang++ C2SoftVorbisDec.cpp
+[ 59% 73097/123809] //frameworks/av/media/codec2/components/opus:libcodec2_soft_opusenc clang++ C2SoftOpusEnc.cpp
+[ 59% 73098/123809] //frameworks/av/media/codec2/components/raw:libcodec2_soft_rawdec clang++ C2SoftRawDec.cpp
+[ 59% 73099/123809] //frameworks/av/media/codec2/components/vpx:libcodec2_soft_vp8dec clang++ C2SoftVpxDec.cpp
+[ 59% 73100/123809] //frameworks/av/media/codec2/components/vpx:libcodec2_soft_vp8enc clang++ C2SoftVpxEnc.cpp
+[ 59% 73101/123809] //frameworks/av/media/codec2/components/vpx:libcodec2_soft_vp8enc clang++ C2SoftVp8Enc.cpp
+[ 59% 73102/123809] //frameworks/av/media/codec2/components/vpx:libcodec2_soft_vp9dec clang++ C2SoftVpxDec.cpp
+[ 59% 73103/123809] //frameworks/av/media/codec2/components/vpx:libcodec2_soft_vp9enc clang++ C2SoftVpxEnc.cpp
+[ 59% 73104/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2AllocatorBlob.cpp
+[ 59% 73105/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2AllocatorIon.cpp
+[ 59% 73106/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2AllocatorGralloc.cpp
+[ 59% 73107/123809] //frameworks/av/media/codec2/components/vpx:libcodec2_soft_vp9enc clang++ C2SoftVp9Enc.cpp
+[ 59% 73108/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2Fence.cpp
+[ 59% 73109/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2DmaBufAllocator.cpp
+[ 59% 73110/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2Config.cpp
+[ 59% 73111/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2PlatformStorePluginLoader.cpp
+[ 59% 73112/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2Buffer.cpp
+[ 59% 73113/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ platform/C2SurfaceSyncObj.cpp
+[ 59% 73114/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ types.cpp
+[ 59% 73115/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ util/C2Debug.cpp
+[ 59% 73116/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ platform/C2BqBuffer.cpp
+[ 59% 73117/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ util/C2ParamUtils.cpp
+[ 59% 73118/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2AllocatorBlob.cpp [com.android.media.swcodec]
+[ 59% 73119/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ util/C2InterfaceHelper.cpp
+[ 59% 73120/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2Store.cpp
+[ 59% 73121/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2AllocatorIon.cpp [com.android.media.swcodec]
+[ 59% 73122/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2AllocatorGralloc.cpp [com.android.media.swcodec]
+[ 59% 73123/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2Config.cpp [com.android.media.swcodec]
+[ 59% 73124/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ util/C2InterfaceUtils.cpp
+[ 59% 73125/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2DmaBufAllocator.cpp [com.android.media.swcodec]
+[ 59% 73126/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2Fence.cpp [com.android.media.swcodec]
+[ 59% 73127/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2PlatformStorePluginLoader.cpp [com.android.media.swcodec]
+[ 59% 73128/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2Buffer.cpp [com.android.media.swcodec]
+[ 59% 73129/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ platform/C2SurfaceSyncObj.cpp [com.android.media.swcodec]
+[ 59% 73130/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ types.cpp [com.android.media.swcodec]
+[ 59% 73131/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ util/C2Debug.cpp [com.android.media.swcodec]
+[ 59% 73132/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ platform/C2BqBuffer.cpp [com.android.media.swcodec]
+[ 59% 73133/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ util/C2ParamUtils.cpp [com.android.media.swcodec]
+[ 59% 73134/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2AllocatorBlob.cpp [arm]
+[ 59% 73135/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ util/C2InterfaceHelper.cpp [com.android.media.swcodec]
+[ 59% 73136/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2Store.cpp [com.android.media.swcodec]
+[ 59% 73137/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2AllocatorIon.cpp [arm]
+[ 59% 73138/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2AllocatorGralloc.cpp [arm]
+[ 59% 73139/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2DmaBufAllocator.cpp [arm]
+[ 59% 73140/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ util/C2InterfaceUtils.cpp [com.android.media.swcodec]
+[ 59% 73141/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2Fence.cpp [arm]
+[ 59% 73142/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2Config.cpp [arm]
+[ 59% 73143/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2PlatformStorePluginLoader.cpp [arm]
+[ 59% 73144/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2Buffer.cpp [arm]
+[ 59% 73145/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ platform/C2SurfaceSyncObj.cpp [arm]
+[ 59% 73146/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ types.cpp [arm]
+[ 59% 73147/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ util/C2Debug.cpp [arm]
+[ 59% 73148/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ platform/C2BqBuffer.cpp [arm]
+[ 59% 73149/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ util/C2ParamUtils.cpp [arm]
+[ 59% 73150/123809] //system/core/libcutils:libcutils_bindgen bindgen rust/cutils.h
+system/core/libcutils/rust/cutils.h:1:9: warning: #pragma once in main file [-Wpragma-once-outside-header], err: false
+[ 59% 73151/123809] //frameworks/av/media/libdatasource:libdatasource clang++ DataSourceFactory.cpp
+[ 59% 73152/123809] //frameworks/av/media/libdatasource:libdatasource clang++ DataURISource.cpp
+[ 59% 73153/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ util/C2InterfaceHelper.cpp [arm]
+[ 59% 73154/123809] //frameworks/av/media/libdatasource:libdatasource clang++ FileSource.cpp
+[ 59% 73155/123809] //frameworks/av/media/libdatasource:libdatasource clang++ HTTPBase.cpp
+[ 59% 73156/123809] //frameworks/av/media/libdatasource:libdatasource clang++ MediaHTTP.cpp
+[ 59% 73157/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2Store.cpp [arm]
+[ 59% 73158/123809] //frameworks/av/media/libdatasource:libdatasource clang++ DataSourceFactory.cpp [arm]
+[ 59% 73159/123809] //frameworks/av/media/libdatasource:libdatasource clang++ NuCachedSource2.cpp
+[ 59% 73160/123809] //frameworks/av/media/libdatasource:libdatasource clang++ DataURISource.cpp [arm]
+[ 59% 73161/123809] //frameworks/av/media/libdatasource:libdatasource clang++ FileSource.cpp [arm]
+[ 59% 73162/123809] //frameworks/av/media/libdatasource:libdatasource clang++ HTTPBase.cpp [arm]
+[ 59% 73163/123809] //frameworks/av/media/libdatasource:libdatasource clang++ MediaHTTP.cpp [arm]
+[ 59% 73164/123809] //frameworks/av/media/libdatasource:libdatasource clang++ NuCachedSource2.cpp [arm]
+[ 59% 73165/123809] //frameworks/native/libs/dumputils:libdumputils clang++ dump_utils.cpp
+[ 59% 73166/123809] //frameworks/native/libs/gralloc/types:libgralloctypes clang++ Gralloc4.cpp
+[ 59% 73167/123809] //system/core/libgrallocusage:libgrallocusage clang++ GrallocUsageConversion.cpp
+[ 59% 73168/123809] //system/core/libgrallocusage:libgrallocusage header-abi-dumper GrallocUsageConversion.cpp
+[ 59% 73169/123809] //system/core/libgrallocusage:libgrallocusage static link libgrallocusage.a
+[ 59% 73170/123809] //system/core/libgrallocusage:libgrallocusage clang++ GrallocUsageConversion.cpp [apex29]
+[ 59% 73171/123809] //system/core/libgrallocusage:libgrallocusage static link libgrallocusage.a [apex29]
+[ 59% 73172/123809] //system/core/libgrallocusage:libgrallocusage clang++ GrallocUsageConversion.cpp
+[ 59% 73173/123809] //system/core/libgrallocusage:libgrallocusage header-abi-dumper GrallocUsageConversion.cpp
+[ 59% 73174/123809] //frameworks/native/libs/gralloc/types:libgralloctypes clang++ Gralloc4.cpp [com.android.media.swcodec]
+[ 59% 73175/123809] //system/core/libgrallocusage:libgrallocusage static link libgrallocusage.a
+[ 59% 73176/123809] //system/core/libgrallocusage:libgrallocusage clang++ GrallocUsageConversion.cpp [arm]
+[ 59% 73177/123809] //system/core/libgrallocusage:libgrallocusage header-abi-dumper GrallocUsageConversion.cpp [arm]
+[ 59% 73178/123809] //system/core/libgrallocusage:libgrallocusage static link libgrallocusage.a [arm]
+[ 59% 73179/123809] //frameworks/native/libs/gralloc/types:libgralloctypes clang++ Gralloc4.cpp [arm]
+[ 59% 73180/123809] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ util/C2InterfaceUtils.cpp [arm]
+[ 59% 73181/123809] //external/rust/crates/grpcio-sys:libgrpc_bindgen bindgen android/bindgen_wrapper.hpp
+[ 59% 73182/123809] //external/rust/crates/grpcio-sys:libgrpc_bindgen bindgen android/bindgen_wrapper.hpp [arm]
+[ 59% 73183/123809] //external/rust/crates/grpcio-sys:libgrpcio_sys cp out
+[ 59% 73184/123809] //external/rust/crates/grpcio-sys:libgrpcio_sys cp out [arm]
+[ 59% 73185/123809] //frameworks/native/libs/gui:libgui_aidl_static clang++ android/gui/IFpsListener.cpp
+[ 59% 73186/123809] //frameworks/native/libs/gui:libgui_aidl_static clang++ android/gui/DisplayBrightness.cpp
+[ 59% 73187/123809] //frameworks/native/libs/gui:libgui_aidl_static clang++ android/gui/IHdrLayerInfoListener.cpp
+[ 59% 73188/123809] //frameworks/native/libs/gui:libgui_aidl_static clang++ android/gui/ScreenCaptureResults.cpp
+[ 59% 73189/123809] //frameworks/native/libs/gui:libgui_aidl_static clang++ android/gui/ITransactionTraceListener.cpp
+[ 59% 73190/123809] //frameworks/native/libs/gui:libgui_aidl_static clang++ android/gui/ITunnelModeEnabledListener.cpp
+[ 59% 73191/123809] //frameworks/native/libs/gui:libgui_aidl_static clang++ android/gui/IScreenCaptureListener.cpp
+[ 59% 73192/123809] //frameworks/native/libs/gui:libgui_aidl_static static link libgui_aidl_static.a
+[ 59% 73193/123809] //frameworks/native/libs/gui:libgui_aidl_static clang++ android/gui/IHdrLayerInfoListener.cpp [arm]
+[ 59% 73194/123809] //frameworks/native/libs/gui:libgui_aidl_static clang++ android/gui/DisplayBrightness.cpp [arm]
+[ 59% 73195/123809] //frameworks/native/libs/gui:libgui_aidl_static clang++ android/gui/IFpsListener.cpp [arm]
+[ 59% 73196/123809] //frameworks/native/libs/gui:libgui_aidl_static clang++ android/gui/ScreenCaptureResults.cpp [arm]
+[ 59% 73197/123809] //frameworks/native/libs/gui:libgui_aidl_static clang++ android/gui/ITransactionTraceListener.cpp [arm]
+[ 59% 73198/123809] //hardware/libhardware_legacy:libhardware_legacy clang uevent.c
+[ 59% 73199/123809] //frameworks/native/libs/gui:libgui_aidl_static clang++ android/gui/ITunnelModeEnabledListener.cpp [arm]
+[ 59% 73200/123809] //hardware/libhardware_legacy:libhardware_legacy clang uevent.c [arm]
+[ 59% 73201/123809] //hardware/libhardware_legacy:libhardware_legacy clang++ power.cpp
+[ 59% 73202/123809] //frameworks/native/libs/gui:libgui_aidl_static clang++ android/gui/IScreenCaptureListener.cpp [arm]
+[ 59% 73203/123809] //frameworks/native/libs/gui:libgui_aidl_static static link libgui_aidl_static.a [arm]
+[ 59% 73204/123809] //hardware/libhardware_legacy:libhardware_legacy clang++ power.cpp [arm]
+[ 59% 73205/123809] //hardware/interfaces/health/utils/libhealth2impl:libhealth2impl clang++ HalHealthLoop.cpp
+[ 59% 73206/123809] //hardware/interfaces/health/utils/libhealth2impl:libhealth2impl clang++ BinderHealth.cpp
+[ 59% 73207/123809] //hardware/interfaces/health/utils/libhealth2impl:libhealth2impl clang++ BinderHealth.cpp
+[ 59% 73208/123809] //hardware/interfaces/health/utils/libhealth2impl:libhealth2impl clang++ Health.cpp
+[ 59% 73209/123809] //hardware/interfaces/health/utils/libhealth2impl:libhealth2impl static link libhealth2impl.a
+[ 59% 73210/123809] //hardware/interfaces/health/utils/libhealth2impl:libhealth2impl clang++ HalHealthLoop.cpp
+[ 59% 73211/123809] //system/core/healthd:libhealthd_charger_nops clang++ healthd_mode_charger_nops.cpp
+[ 59% 73212/123809] //system/core/healthd:libhealthd_charger_nops static link libhealthd_charger_nops.a
+[ 59% 73213/123809] //system/core/healthd:libhealthd_charger_nops clang++ healthd_mode_charger_nops.cpp
+[ 59% 73214/123809] //system/core/healthd:libhealthd_charger_nops static link libhealthd_charger_nops.a
+[ 59% 73215/123809] //hardware/interfaces/health/2.0/utils/libhealthhalutils:libhealthhalutils clang++ HealthHalUtils.cpp
+[ 59% 73216/123809] //hardware/interfaces/health/2.0/utils/libhealthhalutils:libhealthhalutils static link libhealthhalutils.a
+[ 59% 73217/123809] //hardware/interfaces/health/2.0/utils/libhealthhalutils:libhealthhalutils clang++ HealthHalUtils.cpp
+[ 59% 73218/123809] //hardware/interfaces/health/2.0/utils/libhealthhalutils:libhealthhalutils static link libhealthhalutils.a
+[ 59% 73219/123809] //hardware/interfaces/health/utils/libhealth2impl:libhealth2impl clang++ Health.cpp
+[ 59% 73220/123809] //hardware/interfaces/health/utils/libhealth2impl:libhealth2impl static link libhealth2impl.a
+[ 59% 73221/123809] //hardware/interfaces/health/2.0/utils/libhealthhalutils:libhealthhalutils clang++ HealthHalUtils.cpp
+[ 59% 73222/123809] //hardware/interfaces/health/2.0/utils/libhealthhalutils:libhealthhalutils static link libhealthhalutils.a
+[ 59% 73223/123809] //hardware/interfaces/health/2.0/utils/libhealthstoragedefault:libhealthstoragedefault clang++ StorageHealthDefault.cpp
+[ 59% 73224/123809] //hardware/interfaces/health/2.0/utils/libhealthstoragedefault:libhealthstoragedefault static link libhealthstoragedefault.a
+[ 59% 73225/123809] //system/libhidl/transport/allocator/1.0/utils:libhidlallocatorutils clang++ FrameworkUtils.cpp
+[ 59% 73226/123809] //system/libhidl/transport/allocator/1.0/utils:libhidlallocatorutils clang++ FrameworkUtils.cpp [arm]
+[ 59% 73227/123809] //system/libhidl:libhidlbase clang++ base/HidlSupport.cpp
+[ 59% 73228/123809] //system/libhidl:libhidlbase clang++ base/Status.cpp
+[ 59% 73229/123809] //system/libhidl:libhidlbase clang++ base/TaskRunner.cpp
+[ 59% 73230/123809] //system/libhidl:libhidlbase clang++ transport/HidlBinderSupport.cpp
+[ 59% 73231/123809] //system/libhidl:libhidlbase clang++ transport/HidlLazyUtils.cpp
+[ 59% 73232/123809] //system/libhidl:libhidlbase clang++ transport/HidlPassthroughSupport.cpp
+[ 59% 73233/123809] //system/libhidl:libhidlbase clang++ transport/HidlTransportUtils.cpp
+[ 59% 73234/123809] //system/libhidl:libhidlbase clang++ transport/LegacySupport.cpp
+[ 59% 73235/123809] //system/libhidl:libhidlbase clang++ transport/HidlTransportSupport.cpp
+[ 59% 73236/123809] //system/libhidl:libhidlbase clang++ base/HidlInternal.cpp
+[ 59% 73237/123809] //system/libhidl:libhidlbase clang++ transport/Static.cpp
+[ 59% 73238/123809] //system/libhidl:libhidlbase clang++ android/hidl/manager/1.0/ServiceNotificationAll.cpp
+[ 59% 73239/123809] //system/libhidl:libhidlbase clang++ android/hidl/manager/1.1/ServiceManagerAll.cpp
+[ 59% 73240/123809] //system/libhidl:libhidlbase clang++ android/hidl/manager/1.0/ServiceManagerAll.cpp
+[ 59% 73241/123809] //system/libhidl:libhidlbase clang++ transport/ServiceManagement.cpp
+[ 59% 73242/123809] //system/libhidl:libhidlbase clang++ android/hidl/base/1.0/types.cpp
+[ 59% 73243/123809] //system/libhidl:libhidlbase clang++ android/hidl/manager/1.2/ClientCallbackAll.cpp
+[ 59% 73244/123809] //system/libhidl:libhidlbase clang++ base/HidlSupport.cpp [apex29]
+[ 59% 73245/123809] //system/libhidl:libhidlbase clang++ base/Status.cpp [apex29]
+[ 59% 73246/123809] //system/libhidl:libhidlbase clang++ base/TaskRunner.cpp [apex29]
+[ 59% 73247/123809] //system/libhidl:libhidlbase clang++ android/hidl/manager/1.2/ServiceManagerAll.cpp
+[ 59% 73248/123809] //system/libhidl:libhidlbase clang++ android/hidl/base/1.0/BaseAll.cpp
+[ 59% 73249/123809] //system/libhidl:libhidlbase clang++ base/HidlInternal.cpp [apex29]
+[ 59% 73250/123809] //system/libhidl:libhidlbase clang++ transport/HidlPassthroughSupport.cpp [apex29]
+[ 59% 73251/123809] //system/libhidl:libhidlbase clang++ transport/HidlBinderSupport.cpp [apex29]
+[ 59% 73252/123809] //system/libhidl:libhidlbase clang++ transport/HidlLazyUtils.cpp [apex29]
+[ 59% 73253/123809] //system/libhidl:libhidlbase clang++ transport/HidlTransportSupport.cpp [apex29]
+[ 59% 73254/123809] //system/libhidl:libhidlbase clang++ transport/HidlTransportUtils.cpp [apex29]
+[ 59% 73255/123809] //system/libhidl:libhidlbase clang++ transport/LegacySupport.cpp [apex29]
+[ 59% 73256/123809] //system/libhidl:libhidlbase clang++ transport/Static.cpp [apex29]
+[ 59% 73257/123809] //system/libhidl:libhidlbase clang++ android/hidl/manager/1.0/ServiceNotificationAll.cpp [apex29]
+[ 59% 73258/123809] //system/libhidl:libhidlbase clang++ android/hidl/manager/1.1/ServiceManagerAll.cpp [apex29]
+[ 59% 73259/123809] //system/libhidl:libhidlbase clang++ android/hidl/manager/1.0/ServiceManagerAll.cpp [apex29]
+[ 59% 73260/123809] //system/libhidl:libhidlbase clang++ transport/ServiceManagement.cpp [apex29]
+[ 59% 73261/123809] //system/libhidl:libhidlbase clang++ android/hidl/base/1.0/types.cpp [apex29]
+[ 59% 73262/123809] //system/libhidl:libhidlbase clang++ android/hidl/manager/1.2/ClientCallbackAll.cpp [apex29]
+[ 59% 73263/123809] //system/libhidl:libhidlbase clang++ base/HidlSupport.cpp [apex30]
+[ 59% 73264/123809] //system/libhidl:libhidlbase header-abi-dumper base/HidlSupport.cpp [apex30]
+[ 59% 73265/123809] //system/libhidl:libhidlbase clang++ base/Status.cpp [apex30]
+[ 59% 73266/123809] //system/libhidl:libhidlbase clang++ android/hidl/manager/1.2/ServiceManagerAll.cpp [apex29]
+[ 59% 73267/123809] //system/libhidl:libhidlbase clang++ android/hidl/base/1.0/BaseAll.cpp [apex29]
+[ 59% 73268/123809] //system/libhidl:libhidlbase clang++ base/HidlInternal.cpp [apex30]
+[ 59% 73269/123809] //system/libhidl:libhidlbase header-abi-dumper base/Status.cpp [apex30]
+[ 59% 73270/123809] //system/libhidl:libhidlbase clang++ base/TaskRunner.cpp [apex30]
+[ 59% 73271/123809] //system/libhidl:libhidlbase header-abi-dumper base/HidlInternal.cpp [apex30]
+[ 59% 73272/123809] //system/libhidl:libhidlbase header-abi-dumper base/TaskRunner.cpp [apex30]
+[ 59% 73273/123809] //system/libhidl:libhidlbase clang++ transport/HidlBinderSupport.cpp [apex30]
+[ 59% 73274/123809] //system/libhidl:libhidlbase clang++ transport/HidlLazyUtils.cpp [apex30]
+[ 59% 73275/123809] //system/libhidl:libhidlbase clang++ transport/HidlPassthroughSupport.cpp [apex30]
+[ 59% 73276/123809] //system/libhidl:libhidlbase header-abi-dumper transport/HidlBinderSupport.cpp [apex30]
+[ 59% 73277/123809] //system/libhidl:libhidlbase header-abi-dumper transport/HidlLazyUtils.cpp [apex30]
+[ 59% 73278/123809] //system/libhidl:libhidlbase clang++ transport/HidlTransportSupport.cpp [apex30]
+[ 59% 73279/123809] //system/libhidl:libhidlbase header-abi-dumper transport/HidlPassthroughSupport.cpp [apex30]
+[ 59% 73280/123809] //system/libhidl:libhidlbase clang++ transport/HidlTransportUtils.cpp [apex30]
+[ 59% 73281/123809] //system/libhidl:libhidlbase clang++ transport/LegacySupport.cpp [apex30]
+[ 59% 73282/123809] //system/libhidl:libhidlbase header-abi-dumper transport/HidlTransportSupport.cpp [apex30]
+[ 59% 73283/123809] //system/libhidl:libhidlbase header-abi-dumper transport/HidlTransportUtils.cpp [apex30]
+[ 59% 73284/123809] //system/libhidl:libhidlbase clang++ transport/Static.cpp [apex30]
+[ 59% 73285/123809] //system/libhidl:libhidlbase header-abi-dumper transport/LegacySupport.cpp [apex30]
+[ 59% 73286/123809] //system/libhidl:libhidlbase header-abi-dumper transport/Static.cpp [apex30]
+[ 59% 73287/123809] //system/libhidl:libhidlbase clang++ android/hidl/manager/1.0/ServiceNotificationAll.cpp [apex30]
+[ 59% 73288/123809] //system/libhidl:libhidlbase clang++ transport/ServiceManagement.cpp [apex30]
+[ 59% 73289/123809] //system/libhidl:libhidlbase clang++ android/hidl/manager/1.1/ServiceManagerAll.cpp [apex30]
+[ 59% 73290/123809] //system/libhidl:libhidlbase header-abi-dumper android/hidl/manager/1.0/ServiceNotificationAll.cpp [apex30]
+[ 59% 73291/123809] //system/libhidl:libhidlbase clang++ android/hidl/manager/1.0/ServiceManagerAll.cpp [apex30]
+[ 59% 73292/123809] //system/libhidl:libhidlbase header-abi-dumper android/hidl/manager/1.1/ServiceManagerAll.cpp [apex30]
+[ 59% 73293/123809] //system/libhidl:libhidlbase header-abi-dumper transport/ServiceManagement.cpp [apex30]
+[ 59% 73294/123809] //system/libhidl:libhidlbase header-abi-dumper android/hidl/manager/1.0/ServiceManagerAll.cpp [apex30]
+[ 59% 73295/123809] //system/libhidl:libhidlbase clang++ android/hidl/base/1.0/types.cpp [apex30]
+[ 59% 73296/123809] //system/libhidl:libhidlbase clang++ android/hidl/manager/1.2/ClientCallbackAll.cpp [apex30]
+[ 59% 73297/123809] //system/libhidl:libhidlbase header-abi-dumper android/hidl/base/1.0/types.cpp [apex30]
+[ 59% 73298/123809] //system/libhidl:libhidlbase header-abi-dumper android/hidl/manager/1.2/ClientCallbackAll.cpp [apex30]
+[ 59% 73299/123809] //system/libhidl:libhidlbase clang++ base/HidlSupport.cpp [apex29]
+[ 59% 73300/123809] //system/libhidl:libhidlbase clang++ android/hidl/base/1.0/BaseAll.cpp [apex30]
+[ 59% 73301/123809] //system/libhidl:libhidlbase clang++ android/hidl/manager/1.2/ServiceManagerAll.cpp [apex30]
+[ 59% 73302/123809] //system/libhidl:libhidlbase clang++ base/Status.cpp [apex29]
+[ 59% 73303/123809] //system/libhidl:libhidlbase static link libhidlbase.a [apex30]
+[ 59% 73304/123809] //system/libhidl:libhidlbase clang++ base/HidlInternal.cpp [apex29]
+[ 59% 73305/123809] //system/libhidl:libhidlbase clang++ base/TaskRunner.cpp [apex29]
+[ 59% 73306/123809] //system/libhidl:libhidlbase clang++ transport/HidlBinderSupport.cpp [apex29]
+[ 59% 73307/123809] //system/libhidl:libhidlbase header-abi-dumper android/hidl/base/1.0/BaseAll.cpp [apex30]
+[ 59% 73308/123809] //system/libhidl:libhidlbase header-abi-dumper android/hidl/manager/1.2/ServiceManagerAll.cpp [apex30]
+[ 59% 73309/123809] //system/libhidl:libhidlbase clang++ transport/HidlLazyUtils.cpp [apex29]
+[ 59% 73310/123809] //system/libhidl:libhidlbase clang++ transport/HidlPassthroughSupport.cpp [apex29]
+[ 59% 73311/123809] //system/libhidl:libhidlbase clang++ transport/HidlTransportUtils.cpp [apex29]
+[ 59% 73312/123809] //system/libhidl:libhidlbase clang++ transport/LegacySupport.cpp [apex29]
+[ 59% 73313/123809] //system/libhidl:libhidlbase clang++ transport/HidlTransportSupport.cpp [apex29]
+[ 59% 73314/123809] //system/libhidl:libhidlbase clang++ transport/Static.cpp [apex29]
+[ 59% 73315/123809] //system/libhidl:libhidlbase clang++ android/hidl/manager/1.0/ServiceNotificationAll.cpp [apex29]
