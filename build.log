@@ -1,187 +1,4 @@
-ndk_platform clang++ android/hardware/graphics/common/PlaneLayoutComponent.cpp [arm com.android.neuralnetworks]
-[ 54% 66953/123809] //hardware/interfaces/graphics/common/aidl:android.hardware.graphics.common-V2-ndk_platform header-abi-dumper android/hardware/graphics/common/PlaneLayout.cpp [arm com.android.neuralnetworks]
-[ 54% 66954/123809] //hardware/interfaces/graphics/common/aidl:android.hardware.graphics.common-V2-ndk_platform clang-tidy android/hardware/graphics/common/HardwareBufferDescription.cpp [arm com.android.neuralnetworks]
-[ 54% 66955/123809] //hardware/interfaces/graphics/common/aidl:android.hardware.graphics.common-V2-ndk_platform header-abi-dumper android/hardware/graphics/common/PlaneLayoutComponent.cpp [arm com.android.neuralnetworks]
-[ 54% 66956/123809] //hardware/interfaces/graphics/common/aidl:android.hardware.graphics.common-V2-ndk_platform clang++ android/hardware/graphics/common/PlaneLayoutComponentType.cpp [arm com.android.neuralnetworks]
-[ 54% 66957/123809] //hardware/interfaces/graphics/common/aidl:android.hardware.graphics.common-V2-ndk_platform clang-tidy android/hardware/graphics/common/PlaneLayoutComponentType.cpp [arm com.android.neuralnetworks]
-[ 54% 66958/123809] //hardware/interfaces/graphics/common/aidl:android.hardware.graphics.common-V2-ndk_platform header-abi-dumper android/hardware/graphics/common/PlaneLayoutComponentType.cpp [arm com.android.neuralnetworks]
-[ 54% 66959/123809] //hardware/interfaces/graphics/common/aidl:android.hardware.graphics.common-V2-ndk_platform clang++ android/hardware/graphics/common/Rect.cpp [arm com.android.neuralnetworks]
-[ 54% 66960/123809] //hardware/interfaces/graphics/common/aidl:android.hardware.graphics.common-V2-ndk_platform clang-tidy android/hardware/graphics/common/PlaneLayout.cpp [arm com.android.neuralnetworks]
-[ 54% 66961/123809] //hardware/interfaces/graphics/common/aidl:android.hardware.graphics.common-V2-ndk_platform clang-tidy android/hardware/graphics/common/PlaneLayoutComponent.cpp [arm com.android.neuralnetworks]
-[ 54% 66962/123809] //hardware/interfaces/graphics/common/aidl:android.hardware.graphics.common-V2-ndk_platform header-abi-dumper android/hardware/graphics/common/Rect.cpp [arm com.android.neuralnetworks]
-[ 54% 66963/123809] //hardware/interfaces/graphics/common/aidl:android.hardware.graphics.common-V2-ndk_platform clang-tidy android/hardware/graphics/common/Rect.cpp [arm com.android.neuralnetworks]
-[ 54% 66964/123809] //hardware/interfaces/graphics/common/aidl:android.hardware.graphics.common-V2-ndk_platform clang++ android/hardware/graphics/common/StandardMetadataType.cpp [arm com.android.neuralnetworks]
-[ 54% 66965/123809] //hardware/interfaces/graphics/common/aidl:android.hardware.graphics.common-V2-ndk_platform clang-tidy android/hardware/graphics/common/StandardMetadataType.cpp [arm com.android.neuralnetworks]
-[ 54% 66966/123809] //hardware/interfaces/graphics/common/aidl:android.hardware.graphics.common-V2-ndk_platform header-abi-dumper android/hardware/graphics/common/StandardMetadataType.cpp [arm com.android.neuralnetworks]
-[ 54% 66967/123809] rm -rf "out/soong/.intermediates/hardware/interfaces/health/storage/aidl/android.hardware.health.storage-api/dump" && mkdir -p "out/soong/.intermediates/hardware/interfaces/health/storage/aidl/android.hardware.health.storage-api/dump" && out/soong/host/linux-x86/bin/aidl --dumpapi --structured -Ihardware/interfaces/health/storage/aidl -Ihardware/interfaces/health/storage/aidl --stability vintf --out out/soong/.intermediates/hardware/interfaces/health/storage/aidl/android.hardware.health.storage-api/dump hardware/interfaces/health/storage/aidl/android/hardware/health/storage/IGarbageCollectCallback.aidl hardware/interfaces/health/storage/aidl/android/hardware/health/storage/IStorage.aidl hardware/interfaces/health/storage/aidl/android/hardware/health/storage/Result.aidl && (cd out/soong/.intermediates/hardware/interfaces/health/storage/aidl/android.hardware.health.storage-api/dump && find ./ -name "*.aidl" -print0 | LC_ALL=C sort -z | xargs -0 sha1sum && echo 1) | sha1sum | cut -d " " -f 1 > out/soong/.intermediates/hardware/interfaces/health/storage/aidl/android.hardware.health.storage-api/dump/.hash 
-[ 54% 66968/123809] AIDL CHECK API: out/soong/.intermediates/hardware/interfaces/health/storage/aidl/android.hardware.health.storage-api/dump against hardware/interfaces/health/storage/aidl/aidl_api/android.hardware.health.storage/current
-[ 54% 66969/123809] AIDL CHECK API: hardware/interfaces/health/storage/aidl/aidl_api/android.hardware.health.storage/current against hardware/interfaces/health/storage/aidl/aidl_api/android.hardware.health.storage/1
-[ 54% 66970/123809] create out/soong/.intermediates/hardware/interfaces/health/storage/aidl/android.hardware.health.storage-V1-ndk_platform-source/gen/timestamp
-[ 54% 66971/123809] AIDL ndk hardware/interfaces/health/storage/aidl/aidl_api/android.hardware.health.storage/1/android/hardware/health/storage/IGarbageCollectCallback.aidl
-[ 54% 66972/123809] AIDL ndk hardware/interfaces/health/storage/aidl/aidl_api/android.hardware.health.storage/1/android/hardware/health/storage/IStorage.aidl
-[ 54% 66973/123809] AIDL ndk hardware/interfaces/health/storage/aidl/aidl_api/android.hardware.health.storage/1/android/hardware/health/storage/Result.aidl
-[ 54% 66974/123809] //hardware/interfaces/graphics/common/aidl:android.hardware.graphics.common-V2-ndk_platform clang++ android/hardware/graphics/common/Smpte2086.cpp [arm com.android.neuralnetworks]
-[ 54% 66975/123809] //hardware/interfaces/graphics/common/aidl:android.hardware.graphics.common-V2-ndk_platform clang++ android/hardware/graphics/common/XyColor.cpp [arm com.android.neuralnetworks]
-[ 54% 66976/123809] //hardware/interfaces/health/storage/aidl:android.hardware.health.storage-V1-ndk_platform clang++ android/hardware/health/storage/IGarbageCollectCallback.cpp
-[ 54% 66977/123809] //hardware/interfaces/graphics/common/aidl:android.hardware.graphics.common-V2-ndk_platform header-abi-dumper android/hardware/graphics/common/Smpte2086.cpp [arm com.android.neuralnetworks]
-[ 54% 66978/123809] //hardware/interfaces/graphics/common/aidl:android.hardware.graphics.common-V2-ndk_platform header-abi-dumper android/hardware/graphics/common/XyColor.cpp [arm com.android.neuralnetworks]
-[ 54% 66979/123809] //hardware/interfaces/graphics/common/aidl:android.hardware.graphics.common-V2-ndk_platform clang-tidy android/hardware/graphics/common/Smpte2086.cpp [arm com.android.neuralnetworks]
-[ 54% 66980/123809] //hardware/interfaces/graphics/common/aidl:android.hardware.graphics.common-V2-ndk_platform clang-tidy android/hardware/graphics/common/XyColor.cpp [arm com.android.neuralnetworks]
-[ 54% 66981/123809] //hardware/interfaces/graphics/common/aidl:android.hardware.graphics.common-V2-ndk_platform static link android.hardware.graphics.common-V2-ndk_platform.a [arm com.android.neuralnetworks]
-[ 54% 66982/123809] //hardware/interfaces/health/storage/aidl:android.hardware.health.storage-V1-ndk_platform clang++ android/hardware/health/storage/Result.cpp
-[ 54% 66983/123809] //hardware/interfaces/health/storage/aidl:android.hardware.health.storage-V1-ndk_platform clang-tidy android/hardware/health/storage/Result.cpp
-[ 54% 66984/123809] rm -rf "out/soong/.intermediates/hardware/interfaces/identity/aidl/android.hardware.identity-api/dump" && mkdir -p "out/soong/.intermediates/hardware/interfaces/identity/aidl/android.hardware.identity-api/dump" && out/soong/host/linux-x86/bin/aidl --dumpapi --structured -Ihardware/interfaces/identity/aidl -Ihardware/interfaces/keymaster/aidl -Ihardware/interfaces/identity/aidl --stability vintf --out out/soong/.intermediates/hardware/interfaces/identity/aidl/android.hardware.identity-api/dump hardware/interfaces/identity/aidl/android/hardware/identity/Certificate.aidl hardware/interfaces/identity/aidl/android/hardware/identity/CipherSuite.aidl hardware/interfaces/identity/aidl/android/hardware/identity/HardwareInformation.aidl hardware/interfaces/identity/aidl/android/hardware/identity/IIdentityCredential.aidl hardware/interfaces/identity/aidl/android/hardware/identity/IIdentityCredentialStore.aidl hardware/interfaces/identity/aidl/android/hardware/identity/IWritableIdentityCredential.aidl hardware/interfaces/identity/aidl/android/hardware/identity/RequestDataItem.aidl hardware/interfaces/identity/aidl/android/hardware/identity/RequestNamespace.aidl hardware/interfaces/identity/aidl/android/hardware/identity/SecureAccessControlProfile.aidl && (cd out/soong/.intermediates/hardware/interfaces/identity/aidl/android.hardware.identity-api/dump && find ./ -name "*.aidl" -print0 | LC_ALL=C sort -z | xargs -0 sha1sum && echo 3) | sha1sum | cut -d " " -f 1 > out/soong/.intermediates/hardware/interfaces/identity/aidl/android.hardware.identity-api/dump/.hash 
-[ 54% 66985/123809] AIDL CHECK API: out/soong/.intermediates/hardware/interfaces/identity/aidl/android.hardware.identity-api/dump against hardware/interfaces/identity/aidl/aidl_api/android.hardware.identity/current
-[ 54% 66986/123809] AIDL CHECK API: hardware/interfaces/identity/aidl/aidl_api/android.hardware.identity/2 against hardware/interfaces/identity/aidl/aidl_api/android.hardware.identity/1
-[ 54% 66987/123809] AIDL CHECK API: hardware/interfaces/identity/aidl/aidl_api/android.hardware.identity/3 against hardware/interfaces/identity/aidl/aidl_api/android.hardware.identity/2
-[ 54% 66988/123809] AIDL CHECK API: hardware/interfaces/identity/aidl/aidl_api/android.hardware.identity/current against hardware/interfaces/identity/aidl/aidl_api/android.hardware.identity/3
-[ 54% 66989/123809] create out/soong/.intermediates/hardware/interfaces/identity/aidl/android.hardware.identity-V3-cpp-source/gen/timestamp
-[ 54% 66990/123809] AIDL cpp hardware/interfaces/identity/aidl/aidl_api/android.hardware.identity/3/android/hardware/identity/Certificate.aidl
-[ 54% 66991/123809] AIDL cpp hardware/interfaces/identity/aidl/aidl_api/android.hardware.identity/3/android/hardware/identity/CipherSuite.aidl
-[ 54% 66992/123809] AIDL cpp hardware/interfaces/identity/aidl/aidl_api/android.hardware.identity/3/android/hardware/identity/HardwareInformation.aidl
-[ 54% 66993/123809] AIDL cpp hardware/interfaces/identity/aidl/aidl_api/android.hardware.identity/3/android/hardware/identity/IIdentityCredential.aidl
-[ 54% 66994/123809] AIDL cpp hardware/interfaces/identity/aidl/aidl_api/android.hardware.identity/3/android/hardware/identity/IIdentityCredentialStore.aidl
-[ 54% 66995/123809] AIDL cpp hardware/interfaces/identity/aidl/aidl_api/android.hardware.identity/3/android/hardware/identity/IWritableIdentityCredential.aidl
-[ 54% 66996/123809] AIDL cpp hardware/interfaces/identity/aidl/aidl_api/android.hardware.identity/3/android/hardware/identity/RequestDataItem.aidl
-[ 54% 66997/123809] AIDL cpp hardware/interfaces/identity/aidl/aidl_api/android.hardware.identity/3/android/hardware/identity/RequestNamespace.aidl
-[ 54% 66998/123809] AIDL cpp hardware/interfaces/identity/aidl/aidl_api/android.hardware.identity/3/android/hardware/identity/SecureAccessControlProfile.aidl
-[ 54% 66999/123809] rm -rf "out/soong/.intermediates/hardware/interfaces/keymaster/aidl/android.hardware.keymaster-api/dump" && mkdir -p "out/soong/.intermediates/hardware/interfaces/keymaster/aidl/android.hardware.keymaster-api/dump" && out/soong/host/linux-x86/bin/aidl --dumpapi --structured -Ihardware/interfaces/keymaster/aidl -Ihardware/interfaces/keymaster/aidl --stability vintf --out out/soong/.intermediates/hardware/interfaces/keymaster/aidl/android.hardware.keymaster-api/dump hardware/interfaces/keymaster/aidl/android/hardware/keymaster/HardwareAuthToken.aidl hardware/interfaces/keymaster/aidl/android/hardware/keymaster/HardwareAuthenticatorType.aidl hardware/interfaces/keymaster/aidl/android/hardware/keymaster/SecurityLevel.aidl hardware/interfaces/keymaster/aidl/android/hardware/keymaster/Timestamp.aidl hardware/interfaces/keymaster/aidl/android/hardware/keymaster/VerificationToken.aidl && (cd out/soong/.intermediates/hardware/interfaces/keymaster/aidl/android.hardware.keymaster-api/dump && find ./ -name "*.aidl" -print0 | LC_ALL=C sort -z | xargs -0 sha1sum && echo 3) | sha1sum | cut -d " " -f 1 > out/soong/.intermediates/hardware/interfaces/keymaster/aidl/android.hardware.keymaster-api/dump/.hash 
-[ 54% 67000/123809] AIDL CHECK API: out/soong/.intermediates/hardware/interfaces/keymaster/aidl/android.hardware.keymaster-api/dump against hardware/interfaces/keymaster/aidl/aidl_api/android.hardware.keymaster/current
-[ 54% 67001/123809] AIDL CHECK API: hardware/interfaces/keymaster/aidl/aidl_api/android.hardware.keymaster/2 against hardware/interfaces/keymaster/aidl/aidl_api/android.hardware.keymaster/1
-[ 54% 67002/123809] AIDL CHECK API: hardware/interfaces/keymaster/aidl/aidl_api/android.hardware.keymaster/3 against hardware/interfaces/keymaster/aidl/aidl_api/android.hardware.keymaster/2
-[ 54% 67003/123809] AIDL CHECK API: hardware/interfaces/keymaster/aidl/aidl_api/android.hardware.keymaster/current against hardware/interfaces/keymaster/aidl/aidl_api/android.hardware.keymaster/3
-[ 54% 67004/123809] create out/soong/.intermediates/hardware/interfaces/keymaster/aidl/android.hardware.keymaster-V3-cpp-source/gen/timestamp
-[ 54% 67005/123809] AIDL cpp hardware/interfaces/keymaster/aidl/aidl_api/android.hardware.keymaster/3/android/hardware/keymaster/HardwareAuthToken.aidl
-[ 54% 67006/123809] AIDL cpp hardware/interfaces/keymaster/aidl/aidl_api/android.hardware.keymaster/3/android/hardware/keymaster/HardwareAuthenticatorType.aidl
-[ 54% 67007/123809] AIDL cpp hardware/interfaces/keymaster/aidl/aidl_api/android.hardware.keymaster/3/android/hardware/keymaster/SecurityLevel.aidl
-[ 54% 67008/123809] AIDL cpp hardware/interfaces/keymaster/aidl/aidl_api/android.hardware.keymaster/3/android/hardware/keymaster/Timestamp.aidl
-[ 54% 67009/123809] AIDL cpp hardware/interfaces/keymaster/aidl/aidl_api/android.hardware.keymaster/3/android/hardware/keymaster/VerificationToken.aidl
-[ 54% 67010/123809] create out/soong/.intermediates/hardware/interfaces/keymaster/aidl/android.hardware.keymaster-V3-java-source/gen/timestamp
-[ 54% 67011/123809] AIDL Java hardware/interfaces/keymaster/aidl/aidl_api/android.hardware.keymaster/3/android/hardware/keymaster/HardwareAuthToken.aidl
-[ 54% 67012/123809] AIDL Java hardware/interfaces/keymaster/aidl/aidl_api/android.hardware.keymaster/3/android/hardware/keymaster/HardwareAuthenticatorType.aidl
-[ 54% 67013/123809] AIDL Java hardware/interfaces/keymaster/aidl/aidl_api/android.hardware.keymaster/3/android/hardware/keymaster/SecurityLevel.aidl
-[ 54% 67014/123809] AIDL Java hardware/interfaces/keymaster/aidl/aidl_api/android.hardware.keymaster/3/android/hardware/keymaster/Timestamp.aidl
-[ 54% 67015/123809] AIDL Java hardware/interfaces/keymaster/aidl/aidl_api/android.hardware.keymaster/3/android/hardware/keymaster/VerificationToken.aidl
-[ 54% 67016/123809] rm -rf "out/soong/.intermediates/hardware/interfaces/light/aidl/android.hardware.light-api/dump" && mkdir -p "out/soong/.intermediates/hardware/interfaces/light/aidl/android.hardware.light-api/dump" && out/soong/host/linux-x86/bin/aidl --dumpapi --structured -Ihardware/interfaces/light/aidl -Ihardware/interfaces/light/aidl --stability vintf --out out/soong/.intermediates/hardware/interfaces/light/aidl/android.hardware.light-api/dump hardware/interfaces/light/aidl/android/hardware/light/BrightnessMode.aidl hardware/interfaces/light/aidl/android/hardware/light/FlashMode.aidl hardware/interfaces/light/aidl/android/hardware/light/HwLight.aidl hardware/interfaces/light/aidl/android/hardware/light/HwLightState.aidl hardware/interfaces/light/aidl/android/hardware/light/ILights.aidl hardware/interfaces/light/aidl/android/hardware/light/LightType.aidl && (cd out/soong/.intermediates/hardware/interfaces/light/aidl/android.hardware.light-api/dump && find ./ -name "*.aidl" -print0 | LC_ALL=C sort -z | xargs -0 sha1sum && echo 1) | sha1sum | cut -d " " -f 1 > out/soong/.intermediates/hardware/interfaces/light/aidl/android.hardware.light-api/dump/.hash 
-[ 54% 67017/123809] AIDL CHECK API: out/soong/.intermediates/hardware/interfaces/light/aidl/android.hardware.light-api/dump against hardware/interfaces/light/aidl/aidl_api/android.hardware.light/current
-[ 54% 67018/123809] AIDL CHECK API: hardware/interfaces/light/aidl/aidl_api/android.hardware.light/current against hardware/interfaces/light/aidl/aidl_api/android.hardware.light/1
-[ 54% 67019/123809] create out/soong/.intermediates/hardware/interfaces/light/aidl/android.hardware.light-V1-cpp-source/gen/timestamp
-[ 54% 67020/123809] AIDL cpp hardware/interfaces/light/aidl/aidl_api/android.hardware.light/1/android/hardware/light/BrightnessMode.aidl
-[ 54% 67021/123809] AIDL cpp hardware/interfaces/light/aidl/aidl_api/android.hardware.light/1/android/hardware/light/FlashMode.aidl
-[ 54% 67022/123809] AIDL cpp hardware/interfaces/light/aidl/aidl_api/android.hardware.light/1/android/hardware/light/HwLight.aidl
-[ 54% 67023/123809] AIDL cpp hardware/interfaces/light/aidl/aidl_api/android.hardware.light/1/android/hardware/light/HwLightState.aidl
-[ 54% 67024/123809] AIDL cpp hardware/interfaces/light/aidl/aidl_api/android.hardware.light/1/android/hardware/light/ILights.aidl
-[ 54% 67025/123809] //hardware/interfaces/health/storage/aidl:android.hardware.health.storage-V1-ndk_platform clang++ android/hardware/health/storage/IStorage.cpp
-[ 54% 67026/123809] AIDL cpp hardware/interfaces/light/aidl/aidl_api/android.hardware.light/1/android/hardware/light/LightType.aidl
-[ 54% 67027/123809] create out/soong/.intermediates/hardware/interfaces/light/aidl/android.hardware.light-V1-java-source/gen/timestamp
-[ 54% 67028/123809] AIDL Java hardware/interfaces/light/aidl/aidl_api/android.hardware.light/1/android/hardware/light/BrightnessMode.aidl
-[ 54% 67029/123809] AIDL Java hardware/interfaces/light/aidl/aidl_api/android.hardware.light/1/android/hardware/light/FlashMode.aidl
-[ 54% 67030/123809] AIDL Java hardware/interfaces/light/aidl/aidl_api/android.hardware.light/1/android/hardware/light/HwLight.aidl
-[ 54% 67031/123809] AIDL Java hardware/interfaces/light/aidl/aidl_api/android.hardware.light/1/android/hardware/light/HwLightState.aidl
-[ 54% 67032/123809] AIDL Java hardware/interfaces/light/aidl/aidl_api/android.hardware.light/1/android/hardware/light/ILights.aidl
-[ 54% 67033/123809] AIDL Java hardware/interfaces/light/aidl/aidl_api/android.hardware.light/1/android/hardware/light/LightType.aidl
-[ 54% 67034/123809] rm -rf "out/soong/.intermediates/hardware/interfaces/memtrack/aidl/android.hardware.memtrack-api/dump" && mkdir -p "out/soong/.intermediates/hardware/interfaces/memtrack/aidl/android.hardware.memtrack-api/dump" && out/soong/host/linux-x86/bin/aidl --dumpapi --structured -Ihardware/interfaces/memtrack/aidl -Ihardware/interfaces/memtrack/aidl --stability vintf --out out/soong/.intermediates/hardware/interfaces/memtrack/aidl/android.hardware.memtrack-api/dump hardware/interfaces/memtrack/aidl/android/hardware/memtrack/DeviceInfo.aidl hardware/interfaces/memtrack/aidl/android/hardware/memtrack/IMemtrack.aidl hardware/interfaces/memtrack/aidl/android/hardware/memtrack/MemtrackRecord.aidl hardware/interfaces/memtrack/aidl/android/hardware/memtrack/MemtrackType.aidl && (cd out/soong/.intermediates/hardware/interfaces/memtrack/aidl/android.hardware.memtrack-api/dump && find ./ -name "*.aidl" -print0 | LC_ALL=C sort -z | xargs -0 sha1sum && echo 1) | sha1sum | cut -d " " -f 1 > out/soong/.intermediates/hardware/interfaces/memtrack/aidl/android.hardware.memtrack-api/dump/.hash 
-[ 54% 67035/123809] AIDL CHECK API: out/soong/.intermediates/hardware/interfaces/memtrack/aidl/android.hardware.memtrack-api/dump against hardware/interfaces/memtrack/aidl/aidl_api/android.hardware.memtrack/current
-[ 54% 67036/123809] AIDL CHECK API: hardware/interfaces/memtrack/aidl/aidl_api/android.hardware.memtrack/current against hardware/interfaces/memtrack/aidl/aidl_api/android.hardware.memtrack/1
-[ 54% 67037/123809] create out/soong/.intermediates/hardware/interfaces/memtrack/aidl/android.hardware.memtrack-V1-ndk_platform-source/gen/timestamp
-[ 54% 67038/123809] AIDL ndk hardware/interfaces/memtrack/aidl/aidl_api/android.hardware.memtrack/1/android/hardware/memtrack/DeviceInfo.aidl
-[ 54% 67039/123809] AIDL ndk hardware/interfaces/memtrack/aidl/aidl_api/android.hardware.memtrack/1/android/hardware/memtrack/IMemtrack.aidl
-[ 54% 67040/123809] AIDL ndk hardware/interfaces/memtrack/aidl/aidl_api/android.hardware.memtrack/1/android/hardware/memtrack/MemtrackRecord.aidl
-[ 54% 67041/123809] AIDL ndk hardware/interfaces/memtrack/aidl/aidl_api/android.hardware.memtrack/1/android/hardware/memtrack/MemtrackType.aidl
-[ 54% 67042/123809] //hardware/interfaces/health/storage/aidl:android.hardware.health.storage-V1-ndk_platform clang-tidy android/hardware/health/storage/IGarbageCollectCallback.cpp
-[ 54% 67043/123809] //hardware/interfaces/memtrack/aidl:android.hardware.memtrack-V1-ndk_platform clang++ android/hardware/memtrack/DeviceInfo.cpp
-[ 54% 67044/123809] //hardware/interfaces/memtrack/aidl:android.hardware.memtrack-V1-ndk_platform clang++ android/hardware/memtrack/IMemtrack.cpp
-[ 54% 67045/123809] //hardware/interfaces/health/storage/aidl:android.hardware.health.storage-V1-ndk_platform clang-tidy android/hardware/health/storage/IStorage.cpp
-[ 54% 67046/123809] //hardware/interfaces/memtrack/aidl:android.hardware.memtrack-V1-ndk_platform clang++ android/hardware/memtrack/MemtrackRecord.cpp
-[ 54% 67047/123809] //hardware/interfaces/memtrack/aidl:android.hardware.memtrack-V1-ndk_platform clang-tidy android/hardware/memtrack/DeviceInfo.cpp
-[ 54% 67048/123809] //hardware/interfaces/memtrack/aidl:android.hardware.memtrack-V1-ndk_platform clang++ android/hardware/memtrack/MemtrackType.cpp
-[ 54% 67049/123809] //hardware/interfaces/memtrack/aidl:android.hardware.memtrack-V1-ndk_platform clang-tidy android/hardware/memtrack/MemtrackType.cpp
-[ 54% 67050/123809] //hardware/interfaces/memtrack/aidl:android.hardware.memtrack-V1-ndk_platform clang++ android/hardware/memtrack/DeviceInfo.cpp [arm]
-[ 54% 67051/123809] //hardware/interfaces/memtrack/aidl:android.hardware.memtrack-V1-ndk_platform clang-tidy android/hardware/memtrack/IMemtrack.cpp
-[ 54% 67052/123809] //hardware/interfaces/memtrack/aidl:android.hardware.memtrack-V1-ndk_platform clang-tidy android/hardware/memtrack/DeviceInfo.cpp [arm]
-[ 54% 67053/123809] //hardware/interfaces/memtrack/aidl:android.hardware.memtrack-V1-ndk_platform clang-tidy android/hardware/memtrack/MemtrackRecord.cpp
-[ 54% 67054/123809] //hardware/interfaces/memtrack/aidl:android.hardware.memtrack-V1-ndk_platform clang++ android/hardware/memtrack/IMemtrack.cpp [arm]
-[ 54% 67055/123809] //hardware/interfaces/memtrack/aidl:android.hardware.memtrack-V1-ndk_platform clang++ android/hardware/memtrack/MemtrackType.cpp [arm]
-[ 54% 67056/123809] //hardware/interfaces/memtrack/aidl:android.hardware.memtrack-V1-ndk_platform clang-tidy android/hardware/memtrack/MemtrackType.cpp [arm]
-[ 54% 67057/123809] rm -rf "out/soong/.intermediates/hardware/interfaces/neuralnetworks/aidl/android.hardware.neuralnetworks-api/dump" && mkdir -p "out/soong/.intermediates/hardware/interfaces/neuralnetworks/aidl/android.hardware.neuralnetworks-api/dump" && out/soong/host/linux-x86/bin/aidl --dumpapi --structured -Ihardware/interfaces/neuralnetworks/aidl -Ihardware/interfaces/common/aidl -Ihardware/interfaces/graphics/common/aidl -Ihardware/interfaces/neuralnetworks/aidl --stability vintf --out out/soong/.intermediates/hardware/interfaces/neuralnetworks/aidl/android.hardware.neuralnetworks-api/dump hardware/interfaces/neuralnetworks/aidl/android/hardware/neuralnetworks/BufferDesc.aidl hardware/interfaces/neuralnetworks/aidl/android/hardware/neuralnetworks/BufferRole.aidl hardware/interfaces/neuralnetworks/aidl/android/hardware/neuralnetworks/Capabilities.aidl hardware/interfaces/neuralnetworks/aidl/android/hardware/neuralnetworks/DataLocation.aidl hardware/interfaces/neuralnetworks/aidl/android/hardware/neuralnetworks/DeviceBuffer.aidl hardware/interfaces/neuralnetworks/aidl/android/hardware/neuralnetworks/DeviceType.aidl hardware/interfaces/neuralnetworks/aidl/android/hardware/neuralnetworks/ErrorStatus.aidl hardware/interfaces/neuralnetworks/aidl/android/hardware/neuralnetworks/ExecutionPreference.aidl hardware/interfaces/neuralnetworks/aidl/android/hardware/neuralnetworks/ExecutionResult.aidl hardware/interfaces/neuralnetworks/aidl/android/hardware/neuralnetworks/Extension.aidl hardware/interfaces/neuralnetworks/aidl/android/hardware/neuralnetworks/ExtensionNameAndPrefix.aidl hardware/interfaces/neuralnetworks/aidl/android/hardware/neuralnetworks/ExtensionOperandTypeInformation.aidl hardware/interfaces/neuralnetworks/aidl/android/hardware/neuralnetworks/FencedExecutionResult.aidl hardware/interfaces/neuralnetworks/aidl/android/hardware/neuralnetworks/FusedActivationFunc.aidl hardware/interfaces/neuralnetworks/aidl/android/hardware/neuralnetworks/IBuffer.aidl hardware/interfaces/neuralnetworks/aidl/android/hardware/neuralnetworks/IBurst.aidl hardware/interfaces/neuralnetworks/aidl/android/hardware/neuralnetworks/IDevice.aidl hardware/interfaces/neuralnetworks/aidl/android/hardware/neuralnetworks/IFencedExecutionCallback.aidl hardware/interfaces/neuralnetworks/aidl/android/hardware/neuralnetworks/IPreparedModel.aidl hardware/interfaces/neuralnetworks/aidl/android/hardware/neuralnetworks/IPreparedModelCallback.aidl hardware/interfaces/neuralnetworks/aidl/android/hardware/neuralnetworks/IPreparedModelParcel.aidl hardware/interfaces/neuralnetworks/aidl/android/hardware/neuralnetworks/Memory.aidl hardware/interfaces/neuralnetworks/aidl/android/hardware/neuralnetworks/Model.aidl hardware/interfaces/neuralnetworks/aidl/android/hardware/neuralnetworks/NumberOfCacheFiles.aidl hardware/interfaces/neuralnetworks/aidl/android/hardware/neuralnetworks/Operand.aidl hardware/interfaces/neuralnetworks/aidl/android/hardware/neuralnetworks/OperandExtraParams.aidl hardware/interfaces/neuralnetworks/aidl/android/hardware/neuralnetworks/OperandLifeTime.aidl hardware/interfaces/neuralnetworks/aidl/android/hardware/neuralnetworks/OperandPerformance.aidl hardware/interfaces/neuralnetworks/aidl/android/hardware/neuralnetworks/OperandType.aidl hardware/interfaces/neuralnetworks/aidl/android/hardware/neuralnetworks/Operation.aidl hardware/interfaces/neuralnetworks/aidl/android/hardware/neuralnetworks/OperationType.aidl hardware/interfaces/neuralnetworks/aidl/android/hardware/neuralnetworks/OutputShape.aidl hardware/interfaces/neuralnetworks/aidl/android/hardware/neuralnetworks/PerformanceInfo.aidl hardware/interfaces/neuralnetworks/aidl/android/hardware/neuralnetworks/Priority.aidl hardware/interfaces/neuralnetworks/aidl/android/hardware/neuralnetworks/Request.aidl hardware/interfaces/neuralnetworks/aidl/android/hardware/neuralnetworks/RequestArgument.aidl hardware/interfaces/neuralnetworks/aidl/android/hardware/neuralnetworks/RequestMemoryPool.aidl hardware/interfaces/neuralnetworks/aidl/android/hardware/neuralnetworks/Subgraph.aidl hardware/interfaces/neuralnetworks/aidl/android/hardware/neuralnetworks/SymmPerChannelQuantParams.aidl hardware/interfaces/neuralnetworks/aidl/android/hardware/neuralnetworks/Timing.aidl && (cd out/soong/.intermediates/hardware/interfaces/neuralnetworks/aidl/android.hardware.neuralnetworks-api/dump && find ./ -name "*.aidl" -print0 | LC_ALL=C sort -z | xargs -0 sha1sum && echo 1) | sha1sum | cut -d " " -f 1 > out/soong/.intermediates/hardware/interfaces/neuralnetworks/aidl/android.hardware.neuralnetworks-api/dump/.hash 
-[ 54% 67058/123809] AIDL CHECK API: out/soong/.intermediates/hardware/interfaces/neuralnetworks/aidl/android.hardware.neuralnetworks-api/dump against hardware/interfaces/neuralnetworks/aidl/aidl_api/android.hardware.neuralnetworks/current
-[ 54% 67059/123809] AIDL CHECK API: hardware/interfaces/neuralnetworks/aidl/aidl_api/android.hardware.neuralnetworks/current against hardware/interfaces/neuralnetworks/aidl/aidl_api/android.hardware.neuralnetworks/1
-[ 54% 67060/123809] create out/soong/.intermediates/hardware/interfaces/neuralnetworks/aidl/android.hardware.neuralnetworks-V1-ndk_platform-source/gen/timestamp
-[ 54% 67061/123809] AIDL ndk hardware/interfaces/neuralnetworks/aidl/aidl_api/android.hardware.neuralnetworks/1/android/hardware/neuralnetworks/BufferDesc.aidl
-[ 54% 67062/123809] AIDL ndk hardware/interfaces/neuralnetworks/aidl/aidl_api/android.hardware.neuralnetworks/1/android/hardware/neuralnetworks/BufferRole.aidl
-[ 54% 67063/123809] AIDL ndk hardware/interfaces/neuralnetworks/aidl/aidl_api/android.hardware.neuralnetworks/1/android/hardware/neuralnetworks/Capabilities.aidl
-[ 54% 67064/123809] AIDL ndk hardware/interfaces/neuralnetworks/aidl/aidl_api/android.hardware.neuralnetworks/1/android/hardware/neuralnetworks/DataLocation.aidl
-[ 54% 67065/123809] AIDL ndk hardware/interfaces/neuralnetworks/aidl/aidl_api/android.hardware.neuralnetworks/1/android/hardware/neuralnetworks/DeviceBuffer.aidl
-[ 54% 67066/123809] AIDL ndk hardware/interfaces/neuralnetworks/aidl/aidl_api/android.hardware.neuralnetworks/1/android/hardware/neuralnetworks/DeviceType.aidl
-[ 54% 67067/123809] AIDL ndk hardware/interfaces/neuralnetworks/aidl/aidl_api/android.hardware.neuralnetworks/1/android/hardware/neuralnetworks/ErrorStatus.aidl
-[ 54% 67068/123809] AIDL ndk hardware/interfaces/neuralnetworks/aidl/aidl_api/android.hardware.neuralnetworks/1/android/hardware/neuralnetworks/ExecutionPreference.aidl
-[ 54% 67069/123809] AIDL ndk hardware/interfaces/neuralnetworks/aidl/aidl_api/android.hardware.neuralnetworks/1/android/hardware/neuralnetworks/ExecutionResult.aidl
-[ 54% 67070/123809] AIDL ndk hardware/interfaces/neuralnetworks/aidl/aidl_api/android.hardware.neuralnetworks/1/android/hardware/neuralnetworks/Extension.aidl
-[ 54% 67071/123809] AIDL ndk hardware/interfaces/neuralnetworks/aidl/aidl_api/android.hardware.neuralnetworks/1/android/hardware/neuralnetworks/ExtensionNameAndPrefix.aidl
-[ 54% 67072/123809] AIDL ndk hardware/interfaces/neuralnetworks/aidl/aidl_api/android.hardware.neuralnetworks/1/android/hardware/neuralnetworks/ExtensionOperandTypeInformation.aidl
-[ 54% 67073/123809] AIDL ndk hardware/interfaces/neuralnetworks/aidl/aidl_api/android.hardware.neuralnetworks/1/android/hardware/neuralnetworks/FencedExecutionResult.aidl
-[ 54% 67074/123809] AIDL ndk hardware/interfaces/neuralnetworks/aidl/aidl_api/android.hardware.neuralnetworks/1/android/hardware/neuralnetworks/FusedActivationFunc.aidl
-[ 54% 67075/123809] AIDL ndk hardware/interfaces/neuralnetworks/aidl/aidl_api/android.hardware.neuralnetworks/1/android/hardware/neuralnetworks/IBuffer.aidl
-[ 54% 67076/123809] AIDL ndk hardware/interfaces/neuralnetworks/aidl/aidl_api/android.hardware.neuralnetworks/1/android/hardware/neuralnetworks/IBurst.aidl
-[ 54% 67077/123809] AIDL ndk hardware/interfaces/neuralnetworks/aidl/aidl_api/android.hardware.neuralnetworks/1/android/hardware/neuralnetworks/IDevice.aidl
-[ 54% 67078/123809] AIDL ndk hardware/interfaces/neuralnetworks/aidl/aidl_api/android.hardware.neuralnetworks/1/android/hardware/neuralnetworks/IFencedExecutionCallback.aidl
-[ 54% 67079/123809] AIDL ndk hardware/interfaces/neuralnetworks/aidl/aidl_api/android.hardware.neuralnetworks/1/android/hardware/neuralnetworks/IPreparedModel.aidl
-[ 54% 67080/123809] AIDL ndk hardware/interfaces/neuralnetworks/aidl/aidl_api/android.hardware.neuralnetworks/1/android/hardware/neuralnetworks/IPreparedModelCallback.aidl
-[ 54% 67081/123809] AIDL ndk hardware/interfaces/neuralnetworks/aidl/aidl_api/android.hardware.neuralnetworks/1/android/hardware/neuralnetworks/IPreparedModelParcel.aidl
-[ 54% 67082/123809] AIDL ndk hardware/interfaces/neuralnetworks/aidl/aidl_api/android.hardware.neuralnetworks/1/android/hardware/neuralnetworks/Memory.aidl
-[ 54% 67083/123809] AIDL ndk hardware/interfaces/neuralnetworks/aidl/aidl_api/android.hardware.neuralnetworks/1/android/hardware/neuralnetworks/Model.aidl
-[ 54% 67084/123809] AIDL ndk hardware/interfaces/neuralnetworks/aidl/aidl_api/android.hardware.neuralnetworks/1/android/hardware/neuralnetworks/NumberOfCacheFiles.aidl
-[ 54% 67085/123809] AIDL ndk hardware/interfaces/neuralnetworks/aidl/aidl_api/android.hardware.neuralnetworks/1/android/hardware/neuralnetworks/Operand.aidl
-[ 54% 67086/123809] AIDL ndk hardware/interfaces/neuralnetworks/aidl/aidl_api/android.hardware.neuralnetworks/1/android/hardware/neuralnetworks/OperandExtraParams.aidl
-[ 54% 67087/123809] AIDL ndk hardware/interfaces/neuralnetworks/aidl/aidl_api/android.hardware.neuralnetworks/1/android/hardware/neuralnetworks/OperandLifeTime.aidl
-[ 54% 67088/123809] AIDL ndk hardware/interfaces/neuralnetworks/aidl/aidl_api/android.hardware.neuralnetworks/1/android/hardware/neuralnetworks/OperandPerformance.aidl
-[ 54% 67089/123809] AIDL ndk hardware/interfaces/neuralnetworks/aidl/aidl_api/android.hardware.neuralnetworks/1/android/hardware/neuralnetworks/OperandType.aidl
-[ 54% 67090/123809] AIDL ndk hardware/interfaces/neuralnetworks/aidl/aidl_api/android.hardware.neuralnetworks/1/android/hardware/neuralnetworks/Operation.aidl
-[ 54% 67091/123809] AIDL ndk hardware/interfaces/neuralnetworks/aidl/aidl_api/android.hardware.neuralnetworks/1/android/hardware/neuralnetworks/OperationType.aidl
-[ 54% 67092/123809] AIDL ndk hardware/interfaces/neuralnetworks/aidl/aidl_api/android.hardware.neuralnetworks/1/android/hardware/neuralnetworks/OutputShape.aidl
-[ 54% 67093/123809] AIDL ndk hardware/interfaces/neuralnetworks/aidl/aidl_api/android.hardware.neuralnetworks/1/android/hardware/neuralnetworks/PerformanceInfo.aidl
-[ 54% 67094/123809] AIDL ndk hardware/interfaces/neuralnetworks/aidl/aidl_api/android.hardware.neuralnetworks/1/android/hardware/neuralnetworks/Priority.aidl
-[ 54% 67095/123809] AIDL ndk hardware/interfaces/neuralnetworks/aidl/aidl_api/android.hardware.neuralnetworks/1/android/hardware/neuralnetworks/Request.aidl
-[ 54% 67096/123809] AIDL ndk hardware/interfaces/neuralnetworks/aidl/aidl_api/android.hardware.neuralnetworks/1/android/hardware/neuralnetworks/RequestArgument.aidl
-[ 54% 67097/123809] AIDL ndk hardware/interfaces/neuralnetworks/aidl/aidl_api/android.hardware.neuralnetworks/1/android/hardware/neuralnetworks/RequestMemoryPool.aidl
-[ 54% 67098/123809] AIDL ndk hardware/interfaces/neuralnetworks/aidl/aidl_api/android.hardware.neuralnetworks/1/android/hardware/neuralnetworks/Subgraph.aidl
-[ 54% 67099/123809] AIDL ndk hardware/interfaces/neuralnetworks/aidl/aidl_api/android.hardware.neuralnetworks/1/android/hardware/neuralnetworks/SymmPerChannelQuantParams.aidl
-[ 54% 67100/123809] AIDL ndk hardware/interfaces/neuralnetworks/aidl/aidl_api/android.hardware.neuralnetworks/1/android/hardware/neuralnetworks/Timing.aidl
-[ 54% 67101/123809] //hardware/interfaces/memtrack/aidl:android.hardware.memtrack-V1-ndk_platform clang++ android/hardware/memtrack/MemtrackRecord.cpp [arm]
-[ 54% 67102/123809] //hardware/interfaces/neuralnetworks/aidl:android.hardware.neuralnetworks-V1-ndk_platform clang++ android/hardware/neuralnetworks/BufferDesc.cpp [com.android.neuralnetworks]
-[ 54% 67103/123809] //hardware/interfaces/memtrack/aidl:android.hardware.memtrack-V1-ndk_platform clang-tidy android/hardware/memtrack/IMemtrack.cpp [arm]
-[ 54% 67104/123809] //hardware/interfaces/neuralnetworks/aidl:android.hardware.neuralnetworks-V1-ndk_platform header-abi-dumper android/hardware/neuralnetworks/BufferDesc.cpp [com.android.neuralnetworks]
-[ 54% 67105/123809] //hardware/interfaces/neuralnetworks/aidl:android.hardware.neuralnetworks-V1-ndk_platform clang++ android/hardware/neuralnetworks/BufferRole.cpp [com.android.neuralnetworks]
-[ 54% 67106/123809] //hardware/interfaces/memtrack/aidl:android.hardware.memtrack-V1-ndk_platform clang-tidy android/hardware/memtrack/MemtrackRecord.cpp [arm]
-[ 54% 67107/123809] //hardware/interfaces/neuralnetworks/aidl:android.hardware.neuralnetworks-V1-ndk_platform clang-tidy android/hardware/neuralnetworks/BufferDesc.cpp [com.android.neuralnetworks]
-[ 54% 67108/123809] //hardware/interfaces/neuralnetworks/aidl:android.hardware.neuralnetworks-V1-ndk_platform header-abi-dumper android/hardware/neuralnetworks/BufferRole.cpp [com.android.neuralnetworks]
-[ 54% 67109/123809] //hardware/interfaces/neuralnetworks/aidl:android.hardware.neuralnetworks-V1-ndk_platform clang++ android/hardware/neuralnetworks/Capabilities.cpp [com.android.neuralnetworks]
-[ 54% 67110/123809] //hardware/interfaces/neuralnetworks/aidl:android.hardware.neuralnetworks-V1-ndk_platform clang++ android/hardware/neuralnetworks/DataLocation.cpp [com.android.neuralnetworks]
-[ 54% 67111/123809] //hardware/interfaces/neuralnetworks/aidl:android.hardware.neuralnetworks-V1-ndk_platform clang-tidy android/hardware/neuralnetworks/BufferRole.cpp [com.android.neuralnetworks]
-[ 54% 67112/123809] //hardware/interfaces/neuralnetworks/aidl:android.hardware.neuralnetworks-V1-ndk_platform header-abi-dumper android/hardware/neuralnetworks/Capabilities.cpp [com.android.neuralnetworks]
-[ 54% 67113/123809] //hardware/interfaces/neuralnetworks/aidl:android.hardware.neuralnetworks-V1-ndk_platform header-abi-dumper android/hardware/neuralnetworks/DataLocation.cpp [com.android.neuralnetworks]
-[ 54% 67114/123809] //hardware/interfaces/neuralnetworks/aidl:android.hardware.neuralnetworks-V1-ndk_platform clang++ android/hardware/neuralnetworks/DeviceBuffer.cpp [com.android.neuralnetworks]
-[ 54% 67115/123809] //hardware/interfaces/neuralnetworks/aidl:android.hardware.neuralnetworks-V1-ndk_platform clang-tidy android/hardware/neuralnetworks/DataLocation.cpp [com.android.neuralnetworks]
-[ 54% 67116/123809] //hardware/interfaces/neuralnetworks/aidl:android.hardware.neuralnetworks-V1-ndk_platform clang-tidy android/hardware/neuralnetworks/Capabilities.cpp [com.android.neuralnetworks]
-[ 54% 67117/123809] //hardware/interfaces/neuralnetworks/aidl:android.hardware.neuralnetworks-V1-ndk_platform clang++ android/hardware/neuralnetworks/DeviceType.cpp [com.android.neuralnetworks]
-[ 54% 67118/123809] //hardware/interfaces/neuralnetworks/aidl:android.hardware.neuralnetworks-V1-ndk_platform clang-tidy android/hardware/neuralnetworks/DeviceType.cpp [com.android.neuralnetworks]
-[ 54% 67119/123809] //hardware/interfaces/neuralnetworks/aidl:android.hardware.neuralnetworks-V1-ndk_platform header-abi-dumper android/hardware/neuralnetworks/DeviceType.cpp [com.android.neuralnetworks]
-[ 54% 67120/123809] //hardware/interfaces/neuralnetworks/aidl:android.hardware.neuralnetworks-V1-ndk_platform clang++ android/hardware/neuralnetworks/ErrorStatus.cpp [com.android.neuralnetworks]
-[ 54% 67121/123809] //hardware/interfaces/neuralnetworks/aidl:android.hardware.neuralnetworks-V1-ndk_platform clang-tidy android/hardware/neuralnetworks/ErrorStatus.cpp [com.android.neuralnetworks]
-[ 54% 67122/123809] //hardware/interfaces/neuralnetworks/aidl:android.hardware.neuralnetworks-V1-ndk_platform header-abi-dumper android/hardware/neuralnetworks/ErrorStatus.cpp [com.android.neuralnetworks]
-[ 54% 67123/123809] //hardware/interfaces/neuralnetworks/aidl:android.hardware.neuralnetworks-V1-ndk_platform clang++ android/hardware/neuralnetworks/ExecutionPreference.cpp [com.android.neuralnetworks]
-[ 54% 67124/123809] //hardware/interfaces/neuralnetworks/aidl:android.hardware.neuralnetworks-V1-ndk_platform clang-tidy android/hardware/neuralnetworks/ExecutionPreference.cpp [com.android.neuralnetworks]
-[ 54% 67125/123809] //hardware/interfaces/neuralnetworks/aidl:android.hardware.neuralnetworks-V1-ndk_platform header-abi-dumper android/hardware/neuralnetworks/ExecutionPreference.cpp [com.android.neuralnetworks]
-[ 54% 67126/123809] //hardware/interfaces/neuralnetworks/aidl:android.hardware.neuralnetworks-V1-ndk_platform header-abi-dumper android/hardware/neuralnetworks/DeviceBuffer.cpp [com.android.neuralnetworks]
-[ 54% 67127/123809] //hardware/interfaces/neuralnetworks/aidl:android.hardware.neuralnetworks-V1-ndk_platform clang++ android/hardware/neuralnetworks/ExecutionResult.cpp [com.android.neuralnetworks]
-[ 54% 67128/123809] //hardware/interfaces/neuralnetworks/aidl:android.hardware.neuralnetworks-V1-ndk_platform clang++ android/hardware/neuralnetworks/Extension.cpp [com.android.neuralnetworks]
-[ 54% 67129/123809] //hardware/interfaces/neuralnetworks/aidl:android.hardware.neuralnetworks-V1-ndk_platform header-abi-dumper android/hardware/neuralnetworks/ExecutionResult.cpp [com.android.neuralnetworks]
-[ 54% 67130/123809] //hardware/interfaces/neuralnetworks/aidl:android.hardware.neuralnetworks-V1-ndk_platform clang-tidy android/hardware/neuralnetworks/DeviceBuffer.cpp [com.android.neuralnetworks]
-[ 54% 67131/123809] //hardware/interfaces/neuralnetworks/aidl:android.hardware.neuralnetworks-V1-ndk_platform header-abi-dumper android/hardware/neuralnetworks/Extension.cpp [com.android.neuralnetworks]
-[ 54% 67132/123809] //hardware/interfaces/neuralnetworks/aidl:android.hardware.neuralnetworks-V1-ndk_platform clang++ android/hardware/neuralnetworks/ExtensionNameAndPrefix.cpp [com.android.neuralnetworks]
-[ 54% 67133/123809] //hardware/interfaces/neuralnetworks/aidl:android.hardware.neuralnetworks-V1-ndk_platform clang-tidy android/hardware/neuralnetworks/ExecutionResult.cpp [com.android.neuralnetworks]
-[ 54% 67134/123809] //hardware/interfaces/neuralnetworks/aidl:android.hardware.neuralnetworks-V1-ndk_platform header-abi-dumper android/hardware/neuralnetworks/ExtensionNameAndPrefix.cpp [com.android.neuralnetworks]
-[ 54% 67135/123809] //hardware/interfaces/neuralnetworks/aidl:android.hardware.neuralnetworks-V1-ndk_platform clang-tidy android/hardware/neuralnetworks/Extension.cpp [com.android.neuralnetworks]
+.hardware.neuralnetworks-V1-ndk_platform clang-tidy android/hardware/neuralnetworks/Extension.cpp [com.android.neuralnetworks]
 [ 54% 67136/123809] //hardware/interfaces/neuralnetworks/aidl:android.hardware.neuralnetworks-V1-ndk_platform clang++ android/hardware/neuralnetworks/ExtensionOperandTypeInformation.cpp [com.android.neuralnetworks]
 [ 54% 67137/123809] //hardware/interfaces/neuralnetworks/aidl:android.hardware.neuralnetworks-V1-ndk_platform clang++ android/hardware/neuralnetworks/FencedExecutionResult.cpp [com.android.neuralnetworks]
 [ 54% 67138/123809] //hardware/interfaces/neuralnetworks/aidl:android.hardware.neuralnetworks-V1-ndk_platform clang-tidy android/hardware/neuralnetworks/ExtensionNameAndPrefix.cpp [com.android.neuralnetworks]
@@ -1638,3 +1455,326 @@ WARNING: system/gsid/aidl/android/gsi/IGsiService.aidl:26.1-10: The interface 'I
 [ 55% 68493/123809] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-cpp clang++ android/hardware/security/keymint/KeyPurpose.cpp
 [ 55% 68494/123809] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-cpp clang-tidy android/hardware/security/keymint/KeyPurpose.cpp
 [ 55% 68495/123809] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-cpp clang++ android/hardware/security/keymint/KeyParameterValue.cpp
+[ 55% 68496/123809] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-cpp clang++ android/hardware/security/keymint/KeyParameter.cpp
+[ 55% 68497/123809] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-cpp clang++ android/hardware/security/keymint/MacedPublicKey.cpp
+[ 55% 68498/123809] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-cpp clang-tidy android/hardware/security/keymint/MacedPublicKey.cpp
+[ 55% 68499/123809] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-cpp clang++ android/hardware/security/keymint/PaddingMode.cpp
+[ 55% 68500/123809] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-cpp clang-tidy android/hardware/security/keymint/PaddingMode.cpp
+[ 55% 68501/123809] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-cpp clang++ android/hardware/security/keymint/ProtectedData.cpp
+[ 55% 68502/123809] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-cpp clang-tidy android/hardware/security/keymint/KeyParameterValue.cpp
+[ 55% 68503/123809] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-cpp clang-tidy android/hardware/security/keymint/KeyParameter.cpp
+[ 55% 68504/123809] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-cpp clang++ android/hardware/security/keymint/SecurityLevel.cpp
+[ 55% 68505/123809] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-cpp clang-tidy android/hardware/security/keymint/SecurityLevel.cpp
+[ 55% 68506/123809] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-cpp clang++ android/hardware/security/keymint/Tag.cpp
+[ 55% 68507/123809] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-cpp clang-tidy android/hardware/security/keymint/Tag.cpp
+[ 55% 68508/123809] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-cpp clang++ android/hardware/security/keymint/TagType.cpp
+[ 55% 68509/123809] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-cpp clang-tidy android/hardware/security/keymint/TagType.cpp
+[ 55% 68510/123809] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-cpp clang++ android/hardware/security/keymint/RpcHardwareInfo.cpp
+[ 55% 68511/123809] //hardware/interfaces/security/secureclock/aidl:android.hardware.security.secureclock-V1-cpp clang++ android/hardware/security/secureclock/ISecureClock.cpp
+[ 55% 68512/123809] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-cpp clang-tidy android/hardware/security/keymint/ProtectedData.cpp
+[ 55% 68513/123809] //hardware/interfaces/security/secureclock/aidl:android.hardware.security.secureclock-V1-cpp clang++ android/hardware/security/secureclock/TimeStampToken.cpp
+[ 55% 68514/123809] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-cpp clang-tidy android/hardware/security/keymint/RpcHardwareInfo.cpp
+[ 55% 68515/123809] //hardware/interfaces/security/secureclock/aidl:android.hardware.security.secureclock-V1-cpp clang-tidy android/hardware/security/secureclock/ISecureClock.cpp
+[ 55% 68516/123809] //hardware/interfaces/security/secureclock/aidl:android.hardware.security.secureclock-V1-cpp clang++ android/hardware/security/secureclock/Timestamp.cpp
+[ 55% 68517/123809] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/ActivePwle.cpp
+[ 55% 68518/123809] //hardware/interfaces/security/secureclock/aidl:android.hardware.security.secureclock-V1-cpp clang-tidy android/hardware/security/secureclock/TimeStampToken.cpp
+[ 55% 68519/123809] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/Braking.cpp
+[ 55% 68520/123809] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang-tidy android/hardware/vibrator/Braking.cpp
+[ 55% 68521/123809] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/BrakingPwle.cpp
+[ 55% 68522/123809] //hardware/interfaces/security/secureclock/aidl:android.hardware.security.secureclock-V1-cpp clang-tidy android/hardware/security/secureclock/Timestamp.cpp
+[ 55% 68523/123809] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/CompositeEffect.cpp
+[ 55% 68524/123809] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang-tidy android/hardware/vibrator/ActivePwle.cpp
+[ 55% 68525/123809] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/CompositePrimitive.cpp
+[ 55% 68526/123809] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang-tidy android/hardware/vibrator/CompositePrimitive.cpp
+[ 55% 68527/123809] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/Effect.cpp
+[ 55% 68528/123809] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang-tidy android/hardware/vibrator/Effect.cpp
+[ 55% 68529/123809] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/EffectStrength.cpp
+[ 55% 68530/123809] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang-tidy android/hardware/vibrator/EffectStrength.cpp
+[ 55% 68531/123809] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang-tidy android/hardware/vibrator/BrakingPwle.cpp
+[ 55% 68532/123809] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/IVibratorCallback.cpp
+[ 55% 68533/123809] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/IVibrator.cpp
+[ 55% 68534/123809] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang-tidy android/hardware/vibrator/CompositeEffect.cpp
+[ 55% 68535/123809] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang-tidy android/hardware/vibrator/IVibratorCallback.cpp
+[ 55% 68536/123809] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/IVibratorManager.cpp
+[ 55% 68537/123809] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/PrimitivePwle.cpp
+[ 55% 68538/123809] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang-tidy android/hardware/vibrator/IVibrator.cpp
+[ 55% 68539/123809] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-cpp clang++ android/system/keystore2/AuthenticatorSpec.cpp
+[ 55% 68540/123809] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang-tidy android/hardware/vibrator/PrimitivePwle.cpp
+[ 55% 68541/123809] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang-tidy android/hardware/vibrator/IVibratorManager.cpp
+[ 55% 68542/123809] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-cpp clang++ android/system/keystore2/Authorization.cpp
+[ 55% 68543/123809] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-cpp clang-tidy android/system/keystore2/AuthenticatorSpec.cpp
+[ 55% 68544/123809] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-cpp clang++ android/system/keystore2/Domain.cpp
+[ 55% 68545/123809] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-cpp clang-tidy android/system/keystore2/Domain.cpp
+[ 55% 68546/123809] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-cpp clang++ android/system/keystore2/CreateOperationResponse.cpp
+[ 55% 68547/123809] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-cpp clang++ android/system/keystore2/EphemeralStorageKeyResponse.cpp
+[ 55% 68548/123809] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-cpp clang-tidy android/system/keystore2/Authorization.cpp
+[ 55% 68549/123809] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-cpp clang-tidy android/system/keystore2/CreateOperationResponse.cpp
+[ 55% 68550/123809] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-cpp clang-tidy android/system/keystore2/EphemeralStorageKeyResponse.cpp
+[ 55% 68551/123809] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-cpp clang++ android/system/keystore2/IKeystoreOperation.cpp
+[ 55% 68552/123809] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-cpp clang++ android/system/keystore2/IKeystoreService.cpp
+[ 55% 68553/123809] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-cpp clang++ android/system/keystore2/IKeystoreSecurityLevel.cpp
+[ 55% 68554/123809] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-cpp clang-tidy android/system/keystore2/IKeystoreOperation.cpp
+[ 55% 68555/123809] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-cpp clang++ android/system/keystore2/KeyDescriptor.cpp
+[ 55% 68556/123809] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-cpp clang-tidy android/system/keystore2/IKeystoreService.cpp
+[ 55% 68557/123809] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-cpp clang-tidy android/system/keystore2/IKeystoreSecurityLevel.cpp
+[ 55% 68558/123809] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-cpp clang++ android/system/keystore2/KeyEntryResponse.cpp
+[ 55% 68559/123809] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-cpp clang-tidy android/system/keystore2/KeyDescriptor.cpp
+[ 55% 68560/123809] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-cpp clang++ android/system/keystore2/KeyMetadata.cpp
+[ 55% 68561/123809] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-cpp clang++ android/system/keystore2/KeyParameters.cpp
+[ 55% 68562/123809] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-cpp clang-tidy android/system/keystore2/KeyEntryResponse.cpp
+[ 55% 68563/123809] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-cpp clang++ android/system/keystore2/KeyPermission.cpp
+[ 55% 68564/123809] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-cpp clang-tidy android/system/keystore2/KeyPermission.cpp
+[ 55% 68565/123809] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-cpp clang++ android/system/keystore2/OperationChallenge.cpp
+[ 55% 68566/123809] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-cpp clang-tidy android/system/keystore2/KeyMetadata.cpp
+[ 55% 68567/123809] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-cpp clang++ android/system/keystore2/ResponseCode.cpp
+[ 55% 68568/123809] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-cpp clang-tidy android/system/keystore2/ResponseCode.cpp
+[ 55% 68569/123809] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-cpp clang-tidy android/system/keystore2/OperationChallenge.cpp
+[ 55% 68570/123809] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-cpp clang-tidy android/system/keystore2/KeyParameters.cpp
+[ 55% 68571/123809] //system/hardware/interfaces/suspend/aidl:android.system.suspend.control-V1-cpp clang++ android/system/suspend/ISuspendCallback.cpp
+[ 55% 68572/123809] //system/hardware/interfaces/suspend/aidl:android.system.suspend.control-V1-cpp clang++ android/system/suspend/ISuspendControlService.cpp
+[ 55% 68573/123809] //system/hardware/interfaces/suspend/aidl:android.system.suspend.control-V1-cpp clang++ android/system/suspend/IWakelockCallback.cpp
+[ 55% 68574/123809] //system/hardware/interfaces/suspend/aidl:android.system.suspend.control-V1-cpp clang-tidy android/system/suspend/IWakelockCallback.cpp
+[ 55% 68575/123809] //system/hardware/interfaces/suspend/aidl:android.system.suspend.control-V1-cpp clang-tidy android/system/suspend/ISuspendCallback.cpp
+[ 55% 68576/123809] //system/hardware/interfaces/suspend/aidl:android.system.suspend.control-V1-cpp clang-tidy android/system/suspend/ISuspendControlService.cpp
+[ 55% 68577/123809] //system/hardware/interfaces/suspend/aidl:android.system.suspend.control.internal-cpp clang++ android/system/suspend/internal/ISuspendControlServiceInternal.cpp
+[ 55% 68578/123809] //system/hardware/interfaces/suspend/aidl:android.system.suspend.control.internal-cpp clang++ android/system/suspend/internal/SuspendInfo.cpp
+[ 55% 68579/123809] //system/hardware/interfaces/suspend/aidl:android.system.suspend.control.internal-cpp clang++ android/system/suspend/internal/WakeLockInfo.cpp
+[ 55% 68580/123809] //system/hardware/interfaces/suspend/aidl:android.system.suspend.control.internal-cpp clang-tidy android/system/suspend/internal/WakeLockInfo.cpp
+[ 55% 68581/123809] //system/hardware/interfaces/suspend/aidl:android.system.suspend.control.internal-cpp clang-tidy android/system/suspend/internal/SuspendInfo.cpp
+[ 55% 68582/123809] //system/hardware/interfaces/suspend/aidl:android.system.suspend.control.internal-cpp clang-tidy android/system/suspend/internal/ISuspendControlServiceInternal.cpp
+[ 55% 68583/123809] //system/hardware/interfaces/suspend/aidl:android.system.suspend.control.internal-cpp clang++ android/system/suspend/internal/WakeupInfo.cpp
+[ 55% 68584/123809] //system/apex/apexd:apex_aidl_interface-cpp clang++ android/apex/ApexInfo.cpp
+[ 55% 68585/123809] //system/apex/apexd:apex_aidl_interface-cpp clang++ android/apex/ApexInfoList.cpp
+[ 55% 68586/123809] //system/apex/apexd:apex_aidl_interface-cpp clang-tidy android/apex/ApexInfo.cpp
+[ 55% 68587/123809] //system/apex/apexd:apex_aidl_interface-cpp clang++ android/apex/ApexSessionInfo.cpp
+[ 55% 68588/123809] //system/hardware/interfaces/suspend/aidl:android.system.suspend.control.internal-cpp clang-tidy android/system/suspend/internal/WakeupInfo.cpp
+[ 55% 68589/123809] //system/apex/apexd:apex_aidl_interface-cpp clang-tidy android/apex/ApexInfoList.cpp
+[ 55% 68590/123809] //system/apex/apexd:apex_aidl_interface-cpp clang++ android/apex/ApexSessionParams.cpp
+[ 55% 68591/123809] //system/apex/apexd:apex_aidl_interface-cpp clang++ android/apex/CompressedApexInfo.cpp
+[ 55% 68592/123809] //system/apex/apexd:apex_aidl_interface-cpp clang-tidy android/apex/ApexSessionInfo.cpp
+[ 55% 68593/123809] //system/apex/apexd:apex_aidl_interface-cpp clang-tidy android/apex/CompressedApexInfo.cpp
+[ 55% 68594/123809] //system/apex/apexd:apex_aidl_interface-cpp clang++ android/apex/CompressedApexInfoList.cpp
+[ 55% 68595/123809] //system/apex/apexd:apex_aidl_interface-cpp clang-tidy android/apex/ApexSessionParams.cpp
+[ 55% 68596/123809] //frameworks/base/media:audio_common-aidl-cpp clang++ android/media/audio/common/AudioChannelMask.cpp
+[ 55% 68597/123809] //frameworks/base/media:audio_common-aidl-cpp clang-tidy android/media/audio/common/AudioChannelMask.cpp
+[ 55% 68598/123809] //system/apex/apexd:apex_aidl_interface-cpp clang++ android/apex/IApexService.cpp
+[ 55% 68599/123809] //frameworks/base/media:audio_common-aidl-cpp clang++ android/media/audio/common/AudioConfig.cpp
+[ 55% 68600/123809] //system/apex/apexd:apex_aidl_interface-cpp clang-tidy android/apex/CompressedApexInfoList.cpp
+[ 55% 68601/123809] //frameworks/base/media:audio_common-aidl-cpp clang++ android/media/audio/common/AudioFormat.cpp
+[ 55% 68602/123809] //frameworks/base/media:audio_common-aidl-cpp clang-tidy android/media/audio/common/AudioFormat.cpp
+[ 55% 68603/123809] //frameworks/base/media:audio_common-aidl-cpp clang++ android/media/audio/common/AudioOffloadInfo.cpp
+[ 55% 68604/123809] //frameworks/base/media:audio_common-aidl-cpp clang-tidy android/media/audio/common/AudioConfig.cpp
+[ 55% 68605/123809] //frameworks/base/media:audio_common-aidl-cpp clang++ android/media/audio/common/AudioStreamType.cpp
+[ 55% 68606/123809] //frameworks/base/media:audio_common-aidl-cpp clang-tidy android/media/audio/common/AudioStreamType.cpp
+[ 55% 68607/123809] //frameworks/base/media:audio_common-aidl-cpp clang++ android/media/audio/common/AudioUsage.cpp
+[ 55% 68608/123809] //frameworks/base/media:audio_common-aidl-cpp clang-tidy android/media/audio/common/AudioUsage.cpp
+[ 55% 68609/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang++ android/media/AudioAttributesInternal.cpp
+[ 55% 68610/123809] //system/apex/apexd:apex_aidl_interface-cpp clang-tidy android/apex/IApexService.cpp
+[ 55% 68611/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang++ android/media/AudioClient.cpp
+[ 55% 68612/123809] //frameworks/base/media:audio_common-aidl-cpp clang-tidy android/media/audio/common/AudioOffloadInfo.cpp
+[ 55% 68613/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang-tidy android/media/AudioAttributesInternal.cpp
+[ 55% 68614/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang++ android/media/AudioConfigBase.cpp
+[ 55% 68615/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang++ android/media/AudioConfig.cpp
+[ 55% 68616/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang-tidy android/media/AudioClient.cpp
+[ 55% 68617/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang++ android/media/AudioContentType.cpp
+[ 55% 68618/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang-tidy android/media/AudioContentType.cpp
+[ 55% 68619/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang++ android/media/AudioDevice.cpp
+[ 55% 68620/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang-tidy android/media/AudioConfigBase.cpp
+[ 55% 68621/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang++ android/media/AudioDualMonoMode.cpp
+[ 55% 68622/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang-tidy android/media/AudioDualMonoMode.cpp
+[ 55% 68623/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang++ android/media/AudioEncapsulationMode.cpp
+[ 55% 68624/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang-tidy android/media/AudioEncapsulationMode.cpp
+[ 55% 68625/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang++ android/media/AudioEncapsulationMetadataType.cpp
+[ 55% 68626/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang-tidy android/media/AudioEncapsulationMetadataType.cpp
+[ 55% 68627/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang++ android/media/AudioEncapsulationType.cpp
+[ 55% 68628/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang-tidy android/media/AudioEncapsulationType.cpp
+[ 55% 68629/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang++ android/media/AudioFlag.cpp
+[ 55% 68630/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang-tidy android/media/AudioFlag.cpp
+[ 55% 68631/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang-tidy android/media/AudioConfig.cpp
+[ 55% 68632/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang++ android/media/AudioGain.cpp
+[ 55% 68633/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang++ android/media/AudioGainConfig.cpp
+[ 55% 68634/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang-tidy android/media/AudioDevice.cpp
+[ 55% 68635/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang++ android/media/AudioGainMode.cpp
+[ 55% 68636/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang-tidy android/media/AudioGainMode.cpp
+[ 55% 68637/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang++ android/media/AudioInputFlags.cpp
+[ 55% 68638/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang-tidy android/media/AudioInputFlags.cpp
+[ 55% 68639/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang++ android/media/AudioIoConfigEvent.cpp
+[ 55% 68640/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang-tidy android/media/AudioIoConfigEvent.cpp
+[ 55% 68641/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang++ android/media/AudioIoDescriptor.cpp
+[ 55% 68642/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang-tidy android/media/AudioGain.cpp
+[ 55% 68643/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang++ android/media/AudioIoFlags.cpp
+[ 55% 68644/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang-tidy android/media/AudioGainConfig.cpp
+[ 55% 68645/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang++ android/media/AudioMixLatencyClass.cpp
+[ 55% 68646/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang-tidy android/media/AudioMixLatencyClass.cpp
+[ 55% 68647/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang++ android/media/AudioMode.cpp
+[ 55% 68648/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang-tidy android/media/AudioMode.cpp
+[ 55% 68649/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang++ android/media/AudioOffloadInfo.cpp
+[ 55% 68650/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang-tidy android/media/AudioIoDescriptor.cpp
+[ 55% 68651/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang++ android/media/AudioOutputFlags.cpp
+[ 55% 68652/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang-tidy android/media/AudioOutputFlags.cpp
+[ 55% 68653/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang-tidy android/media/AudioIoFlags.cpp
+[ 55% 68654/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang++ android/media/AudioPatch.cpp
+[ 55% 68655/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang-tidy android/media/AudioOffloadInfo.cpp
+[ 55% 68656/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang++ android/media/AudioPlaybackRate.cpp
+[ 55% 68657/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang++ android/media/AudioPort.cpp
+[ 55% 68658/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang-tidy android/media/AudioPlaybackRate.cpp
+[ 55% 68659/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang-tidy android/media/AudioPatch.cpp
+[ 55% 68660/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang++ android/media/AudioPortConfigType.cpp
+[ 55% 68661/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang-tidy android/media/AudioPortConfigType.cpp
+[ 55% 68662/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang++ android/media/AudioPortConfig.cpp
+[ 55% 68663/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang++ android/media/AudioPortConfigDeviceExt.cpp
+[ 55% 68664/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang-tidy android/media/AudioPort.cpp
+[ 55% 68665/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang-tidy android/media/AudioPortConfigDeviceExt.cpp
+[ 55% 68666/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang++ android/media/AudioPortConfigExt.cpp
+[ 55% 68667/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang-tidy android/media/AudioPortConfig.cpp
+[ 55% 68668/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang++ android/media/AudioPortConfigMixExtUseCase.cpp
+[ 55% 68669/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang++ android/media/AudioPortConfigMixExt.cpp
+[ 55% 68670/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang-tidy android/media/AudioPortConfigMixExtUseCase.cpp
+[ 55% 68671/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang++ android/media/AudioPortConfigSessionExt.cpp
+[ 55% 68672/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang-tidy android/media/AudioPortConfigExt.cpp
+[ 55% 68673/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang-tidy android/media/AudioPortConfigMixExt.cpp
+[ 55% 68674/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang++ android/media/AudioPortDeviceExt.cpp
+[ 55% 68675/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang++ android/media/AudioPortExt.cpp
+[ 55% 68676/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang-tidy android/media/AudioPortConfigSessionExt.cpp
+[ 55% 68677/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang++ android/media/AudioPortMixExt.cpp
+[ 55% 68678/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang-tidy android/media/AudioPortMixExt.cpp
+[ 55% 68679/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang++ android/media/AudioPortRole.cpp
+[ 55% 68680/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang-tidy android/media/AudioPortDeviceExt.cpp
+[ 55% 68681/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang-tidy android/media/AudioPortRole.cpp
+[ 55% 68682/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang++ android/media/AudioPortType.cpp
+[ 55% 68683/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang-tidy android/media/AudioPortType.cpp
+[ 55% 68684/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang++ android/media/AudioPortSessionExt.cpp
+[ 55% 68685/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang++ android/media/AudioProfile.cpp
+[ 55% 68686/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang-tidy android/media/AudioPortExt.cpp
+[ 55% 68687/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang++ android/media/AudioSourceType.cpp
+[ 55% 68688/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang-tidy android/media/AudioSourceType.cpp
+[ 55% 68689/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang++ android/media/AudioStandard.cpp
+[ 55% 68690/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang-tidy android/media/AudioStandard.cpp
+[ 55% 68691/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang++ android/media/AudioStreamType.cpp
+[ 55% 68692/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang-tidy android/media/AudioStreamType.cpp
+[ 55% 68693/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang++ android/media/AudioTimestampInternal.cpp
+[ 55% 68694/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang-tidy android/media/AudioPortSessionExt.cpp
+[ 55% 68695/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang++ android/media/AudioUniqueIdUse.cpp
+[ 55% 68696/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang-tidy android/media/AudioUniqueIdUse.cpp
+[ 55% 68697/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang++ android/media/AudioUsage.cpp
+[ 55% 68698/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang-tidy android/media/AudioUsage.cpp
+[ 55% 68699/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang++ android/media/AudioUuid.cpp
+[ 55% 68700/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang-tidy android/media/AudioProfile.cpp
+[ 55% 68701/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang-tidy android/media/AudioTimestampInternal.cpp
+[ 55% 68702/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang++ android/media/AudioVibratorInfo.cpp
+[ 55% 68703/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang++ android/media/EffectDescriptor.cpp
+[ 55% 68704/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang-tidy android/media/AudioUuid.cpp
+[ 55% 68705/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang++ android/media/ExtraAudioDescriptor.cpp
+[ 55% 68706/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang-tidy android/media/AudioVibratorInfo.cpp
+[ 55% 68707/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang-tidy android/media/EffectDescriptor.cpp
+[ 55% 68708/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang++ android/media/TrackSecondaryOutputInfo.cpp
+[ 55% 68709/123809] //frameworks/av/media/libaudioclient:audiopolicy-types-aidl-cpp clang++ android/media/AudioAttributesEx.cpp
+[ 55% 68710/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang-tidy android/media/ExtraAudioDescriptor.cpp
+[ 55% 68711/123809] //frameworks/av/media/libaudioclient:audiopolicy-types-aidl-cpp clang++ android/media/AudioMix.cpp
+[ 55% 68712/123809] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp clang-tidy android/media/TrackSecondaryOutputInfo.cpp
+[ 55% 68713/123809] //frameworks/av/media/libaudioclient:audiopolicy-types-aidl-cpp clang++ android/media/AudioMixCallbackFlag.cpp
+[ 55% 68714/123809] //frameworks/av/media/libaudioclient:audiopolicy-types-aidl-cpp clang-tidy android/media/AudioMixCallbackFlag.cpp
+[ 55% 68715/123809] //frameworks/av/media/libaudioclient:audiopolicy-types-aidl-cpp clang-tidy android/media/AudioAttributesEx.cpp
+[ 55% 68716/123809] //frameworks/av/media/libaudioclient:audiopolicy-types-aidl-cpp clang++ android/media/AudioMixMatchCriterion.cpp
+[ 55% 68717/123809] //frameworks/av/media/libaudioclient:audiopolicy-types-aidl-cpp clang++ android/media/AudioMixMatchCriterionValue.cpp
+[ 55% 68718/123809] //frameworks/av/media/libaudioclient:audiopolicy-types-aidl-cpp clang-tidy android/media/AudioMix.cpp
+[ 55% 68719/123809] //frameworks/av/media/libaudioclient:audiopolicy-types-aidl-cpp clang++ android/media/AudioMixRouteFlag.cpp
+[ 55% 68720/123809] //frameworks/av/media/libaudioclient:audiopolicy-types-aidl-cpp clang-tidy android/media/AudioMixRouteFlag.cpp
+[ 55% 68721/123809] //frameworks/av/media/libaudioclient:audiopolicy-types-aidl-cpp clang++ android/media/AudioMixType.cpp
+[ 55% 68722/123809] //frameworks/av/media/libaudioclient:audiopolicy-types-aidl-cpp clang-tidy android/media/AudioMixType.cpp
+[ 55% 68723/123809] //frameworks/av/media/libaudioclient:audiopolicy-types-aidl-cpp clang++ android/media/AudioOffloadMode.cpp
+[ 55% 68724/123809] //frameworks/av/media/libaudioclient:audiopolicy-types-aidl-cpp clang-tidy android/media/AudioOffloadMode.cpp
+[ 55% 68725/123809] //frameworks/av/media/libaudioclient:audiopolicy-types-aidl-cpp clang++ android/media/AudioPolicyDeviceState.cpp
+[ 55% 68726/123809] //frameworks/av/media/libaudioclient:audiopolicy-types-aidl-cpp clang-tidy android/media/AudioPolicyDeviceState.cpp
+[ 55% 68727/123809] //frameworks/av/media/libaudioclient:audiopolicy-types-aidl-cpp clang++ android/media/AudioPolicyForceUse.cpp
+[ 55% 68728/123809] //frameworks/av/media/libaudioclient:audiopolicy-types-aidl-cpp clang-tidy android/media/AudioPolicyForceUse.cpp
+[ 55% 68729/123809] //frameworks/av/media/libaudioclient:audiopolicy-types-aidl-cpp clang++ android/media/AudioPolicyForcedConfig.cpp
+[ 55% 68730/123809] //frameworks/av/media/libaudioclient:audiopolicy-types-aidl-cpp clang-tidy android/media/AudioPolicyForcedConfig.cpp
+[ 55% 68731/123809] //frameworks/av/media/libaudioclient:audiopolicy-types-aidl-cpp clang++ android/media/AudioProductStrategy.cpp
+[ 55% 68732/123809] //frameworks/av/media/libaudioclient:audiopolicy-types-aidl-cpp clang-tidy android/media/AudioMixMatchCriterionValue.cpp
+[ 55% 68733/123809] //frameworks/av/media/libaudioclient:audiopolicy-types-aidl-cpp clang-tidy android/media/AudioMixMatchCriterion.cpp
+[ 55% 68734/123809] //frameworks/av/media/libaudioclient:audiopolicy-types-aidl-cpp clang++ android/media/DeviceRole.cpp
+[ 55% 68735/123809] //frameworks/av/media/libaudioclient:audiopolicy-types-aidl-cpp clang-tidy android/media/DeviceRole.cpp
+[ 55% 68736/123809] //frameworks/av/media/libaudioclient:audiopolicy-types-aidl-cpp clang++ android/media/AudioVolumeGroup.cpp
+[ 55% 68737/123809] //frameworks/av/media/libaudioclient:audiopolicy-types-aidl-cpp clang++ android/media/SoundTriggerSession.cpp
+[ 55% 68738/123809] //frameworks/av/media/libaudioclient:audiopolicy-types-aidl-cpp clang-tidy android/media/AudioProductStrategy.cpp
+[ 55% 68739/123809] //frameworks/av/media/libaudioclient:audiopolicy-types-aidl-cpp clang++ android/media/SpatializationLevel.cpp
+[ 55% 68740/123809] //frameworks/av/media/libaudioclient:audiopolicy-types-aidl-cpp clang-tidy android/media/SpatializationLevel.cpp
+[ 55% 68741/123809] //frameworks/av/media/libaudioclient:audiopolicy-types-aidl-cpp clang++ android/media/SpatializationMode.cpp
+[ 55% 68742/123809] //frameworks/av/media/libaudioclient:audiopolicy-types-aidl-cpp clang-tidy android/media/SpatializationMode.cpp
+[ 55% 68743/123809] //frameworks/av/media/libaudioclient:audiopolicy-types-aidl-cpp clang++ android/media/SpatializerHeadTrackingMode.cpp
+[ 55% 68744/123809] //frameworks/av/media/libaudioclient:audiopolicy-types-aidl-cpp clang-tidy android/media/SpatializerHeadTrackingMode.cpp
+[ 55% 68745/123809] //frameworks/av:av-types-aidl-cpp clang++ android/media/InterpolatorConfig.cpp
+[ 55% 68746/123809] //frameworks/av/media/libaudioclient:audiopolicy-types-aidl-cpp clang-tidy android/media/SoundTriggerSession.cpp
+[ 55% 68747/123809] //frameworks/av:av-types-aidl-cpp clang++ android/media/InterpolatorType.cpp
+[ 55% 68748/123809] //frameworks/av:av-types-aidl-cpp clang-tidy android/media/InterpolatorType.cpp
+[ 55% 68749/123809] //frameworks/av/media/libaudioclient:audiopolicy-types-aidl-cpp clang-tidy android/media/AudioVolumeGroup.cpp
+[ 55% 68750/123809] //frameworks/av:av-types-aidl-cpp clang++ android/media/MicrophoneInfoData.cpp
+[ 55% 68751/123809] //frameworks/av:av-types-aidl-cpp clang++ android/media/VolumeShaperConfiguration.cpp
+[ 55% 68752/123809] //frameworks/av:av-types-aidl-cpp clang-tidy android/media/InterpolatorConfig.cpp
+[ 55% 68753/123809] //frameworks/av:av-types-aidl-cpp clang++ android/media/VolumeShaperConfigurationOptionFlag.cpp
+[ 55% 68754/123809] //frameworks/av:av-types-aidl-cpp clang-tidy android/media/VolumeShaperConfigurationOptionFlag.cpp
+[ 55% 68755/123809] //frameworks/av:av-types-aidl-cpp clang++ android/media/VolumeShaperConfigurationType.cpp
+[ 55% 68756/123809] //frameworks/av:av-types-aidl-cpp clang-tidy android/media/VolumeShaperConfigurationType.cpp
+[ 55% 68757/123809] //frameworks/av:av-types-aidl-cpp clang++ android/media/VolumeShaperOperation.cpp
+[ 55% 68758/123809] //frameworks/av:av-types-aidl-cpp clang-tidy android/media/MicrophoneInfoData.cpp
+[ 55% 68759/123809] //frameworks/av:av-types-aidl-cpp clang++ android/media/VolumeShaperOperationFlag.cpp
+[ 55% 68760/123809] //frameworks/av:av-types-aidl-cpp clang-tidy android/media/VolumeShaperOperationFlag.cpp
+[ 55% 68761/123809] //frameworks/av:av-types-aidl-cpp clang-tidy android/media/VolumeShaperConfiguration.cpp
+[ 55% 68762/123809] //frameworks/av/media/libaudioclient:capture_state_listener-aidl-cpp clang++ android/media/ICaptureStateListener.cpp
+[ 55% 68763/123809] //frameworks/av:av-types-aidl-cpp clang++ android/media/VolumeShaperState.cpp
+[ 55% 68764/123809] //frameworks/av:av-types-aidl-cpp clang-tidy android/media/VolumeShaperOperation.cpp
+[ 55% 68765/123809] //system/core/fs_mgr:clean_scratch_files clang++ clean_scratch_files.cpp
+[ 55% 68766/123809] //frameworks/native/cmds/cmd:cmd clang++ main.cpp
+[ 55% 68767/123809] //frameworks/av:av-types-aidl-cpp clang-tidy android/media/VolumeShaperState.cpp
+[ 55% 68768/123809] //frameworks/native/cmds/dumpsys:dumpsys clang++ main.cpp
+[ 55% 68769/123809] //frameworks/native/cmds/dumpsys:dumpsys clang++ dumpsys.cpp
+[ 55% 68770/123809] //frameworks/av/media/libaudioclient:capture_state_listener-aidl-cpp clang-tidy android/media/ICaptureStateListener.cpp
+[ 55% 68771/123809] //frameworks/native/cmds/dumpsys:dumpsys_vendor clang++ main.cpp
+[ 55% 68772/123809] //frameworks/native/cmds/dumpsys:dumpsys_vendor clang++ dumpsys.cpp
+[ 55% 68773/123809] //frameworks/native/libs/permission:framework-permission-aidl-cpp clang++ android/content/AttributionSourceState.cpp
+[ 55% 68774/123809] //frameworks/native/libs/permission:framework-permission-aidl-cpp clang++ android/permission/IPermissionChecker.cpp
+[ 55% 68775/123809] //frameworks/native/libs/permission:framework-permission-aidl-cpp clang++ android/content/AttributionSourceState.cpp
+[ 55% 68776/123809] //frameworks/native/libs/permission:framework-permission-aidl-cpp clang-tidy android/content/AttributionSourceState.cpp
+[ 55% 68777/123809] //frameworks/native/libs/permission:framework-permission-aidl-cpp clang++ android/permission/IPermissionChecker.cpp
+[ 55% 68778/123809] //frameworks/native/libs/permission:framework-permission-aidl-cpp clang-tidy android/permission/IPermissionChecker.cpp
+[ 55% 68779/123809] //frameworks/native/libs/permission:framework-permission-aidl-cpp static link framework-permission-aidl-cpp.a
+[ 55% 68780/123809] //frameworks/native/services/gpuservice:gpuservice clang++ main_gpuservice.cpp
+[ 55% 68781/123809] //frameworks/native/libs/permission:framework-permission-aidl-cpp clang-tidy android/content/AttributionSourceState.cpp
+[ 55% 68782/123809] //system/gsid:gsi_aidl_interface-cpp clang++ android/gsi/GsiProgress.cpp
+[ 55% 68783/123809] //system/gsid:gsi_aidl_interface-cpp clang++ android/gsi/AvbPublicKey.cpp
+[ 55% 68784/123809] //frameworks/native/libs/permission:framework-permission-aidl-cpp clang-tidy android/permission/IPermissionChecker.cpp
+[ 55% 68785/123809] //frameworks/native/libs/permission:framework-permission-aidl-cpp static link framework-permission-aidl-cpp.a
+[ 55% 68786/123809] //system/gsid:gsi_aidl_interface-cpp clang++ android/gsi/IGsiService.cpp
+[ 55% 68787/123809] //system/gsid:gsi_aidl_interface-cpp clang-tidy android/gsi/AvbPublicKey.cpp
+[ 55% 68788/123809] //system/gsid:gsi_aidl_interface-cpp clang++ android/gsi/IGsiServiceCallback.cpp
+[ 55% 68789/123809] //system/gsid:gsi_aidl_interface-cpp clang-tidy android/gsi/GsiProgress.cpp
+[ 55% 68790/123809] //system/gsid:gsi_aidl_interface-cpp clang++ android/gsi/IImageService.cpp
+[ 55% 68791/123809] //system/gsid:gsi_aidl_interface-cpp clang-tidy android/gsi/IGsiService.cpp
+[ 55% 68792/123809] //system/gsid:gsi_aidl_interface-cpp clang-tidy android/gsi/IGsiServiceCallback.cpp
+[ 55% 68793/123809] //system/gsid:gsi_aidl_interface-cpp clang++ android/gsi/IProgressCallback.cpp
+[ 55% 68794/123809] //system/gsid:gsi_aidl_interface-cpp clang++ android/gsi/MappedImage.cpp
+[ 55% 68795/123809] //system/gsid:gsi_aidl_interface-cpp clang-tidy android/gsi/IImageService.cpp
+[ 55% 68796/123809] //system/gsid:gsi_aidl_interface-cpp clang-tidy android/gsi/IProgressCallback.cpp
+[ 55% 68797/123809] //frameworks/native/cmds/installd:installd clang++ CacheItem.cpp
+[ 55% 68798/123809] //system/gsid:gsi_tool clang++ gsi_tool.cpp
+[ 55% 68799/123809] //system/gsid:gsi_aidl_interface-cpp clang-tidy android/gsi/MappedImage.cpp
+[ 55% 68800/123809] //system/gsid:gsi_aidl_interface-cpp static link gsi_aidl_interface-cpp.a
+[ 55% 68801/123809] //frameworks/native/cmds/installd:installd clang++ CacheTracker.cpp
+[ 55% 68802/123809] //frameworks/native/cmds/installd:installd clang++ CrateManager.cpp
+[ 55% 68803/123809] //frameworks/native/cmds/installd:installd clang-tidy CrateManager.cpp
+[ 55% 68804/123809] //frameworks/native/cmds/installd:installd clang-tidy CacheItem.cpp
+[ 55% 68805/123809] //frameworks/native/cmds/installd:installd clang++ QuotaUtils.cpp
+[ 55% 68806/123809] //frameworks/native/cmds/installd:installd clang-tidy CacheTracker.cpp
+[ 55% 68807/123809] //frameworks/native/cmds/installd:installd clang++ InstalldNativeService.cpp
+[ 55% 68808/123809] //frameworks/native/cmds/installd:installd clang++ dexopt.cpp
+[ 55% 68809/123809] //frameworks/native/cmds/installd:installd clang-tidy QuotaUtils.cpp
+[ 55% 68810/123809] //frameworks/native/cmds/installd:installd clang++ execv_helper.cpp
+[ 55% 68811/123809] //frameworks/native/cmds/installd:installd clang-tidy execv_helper.cpp
+[ 55% 68812/123809] //frameworks/native/cmds/installd:installd clang++ globals.cpp
+[ 55% 68813/123809] //frameworks/native/cmds/installd:installd clang-tidy globals.cpp
+[ 55% 68814/123809] //frameworks/native/cmds/installd:installd clang++ run_dex2oat.cpp
+[ 55% 68815/123809] //frameworks/native/cmds/installd:installd clang-tidy run_dex2oat.cpp
+[ 55% 68816/123809] //frameworks/native/cmds/installd:installd clang++ unique_file.cpp
+[ 55% 68817/123809] //frameworks/native/cmds/installd:installd clang-tidy unique_file.cpp
+[ 55% 68818/123809] //frameworks/native/cmds/installd:installd clang++ utils.cpp
