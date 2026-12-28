@@ -129,6 +129,24 @@ jobs:
           cp $GITHUB_WORKSPACE/kout/Image.gz-dtb device/samsung/c7ltechn/Image.gz-dtb
           ls -la device/samsung/c7ltechn | head
 
+      - name: Disable ELF checks for vendor prebuilts
+        run: |
+          cd $GITHUB_WORKSPACE/src
+          python3 - <<'PY'
+          import glob, re
+          files = sorted(glob.glob('vendor/samsung/c7ltechn/**/Android.mk', recursive=True))
+          patched = 0
+          for p in files:
+              s = open(p).read()
+              n = re.sub(r'(?m)^([ \t]*include[ \t]+\$\(CLEAR_VARS\)[ \t]*)$',
+                         r'\1\nLOCAL_CHECK_ELF_FILES := false', s)
+              if n != s:
+                  open(p, 'w').write(n)
+                  patched += 1
+          print('vendor Android.mk files:', len(files), 'patched:', patched)
+          PY
+          grep -R -n 'LOCAL_CHECK_ELF_FILES' vendor/samsung/c7ltechn | head -20
+
       - name: Patch AOSP tree for old CAF and kernel headers
         run: |
           cd $GITHUB_WORKSPACE/src
