@@ -1,376 +1,4 @@
-ecoder:libbt-sbc-decoder clang srce/decoder-private.c
-[ 81% 101243/123809] //system/bt/hci:libbt-hci clang++ src/hci_layer.cc [arm]
-[ 81% 101244/123809] //system/bt/embdrv/sbc/decoder:libbt-sbc-decoder clang srce/decoder-sbc.c
-[ 81% 101245/123809] //system/bt/embdrv/sbc/decoder:libbt-sbc-decoder clang srce/dequant.c
-[ 81% 101246/123809] //system/bt/embdrv/sbc/decoder:libbt-sbc-decoder clang srce/framing-sbc.c
-[ 81% 101247/123809] //system/bt/embdrv/sbc/decoder:libbt-sbc-decoder clang srce/framing.c
-[ 81% 101248/123809] //system/bt/embdrv/sbc/decoder:libbt-sbc-decoder clang srce/oi_codec_version.c
-[ 81% 101249/123809] //system/bt/embdrv/sbc/decoder:libbt-sbc-decoder clang srce/synthesis-dct8.c
-[ 81% 101250/123809] //system/bt/embdrv/sbc/decoder:libbt-sbc-decoder clang srce/synthesis-8-generated.c
-[ 81% 101251/123809] //system/bt/embdrv/sbc/decoder:libbt-sbc-decoder clang srce/synthesis-sbc.c
-[ 81% 101252/123809] //system/bt/embdrv/sbc/decoder:libbt-sbc-decoder static link libbt-sbc-decoder.a
-[ 81% 101253/123809] //system/bt/embdrv/sbc/decoder:libbt-sbc-decoder clang srce/alloc.c [arm]
-[ 81% 101254/123809] //system/bt/embdrv/sbc/decoder:libbt-sbc-decoder clang srce/bitalloc-sbc.c [arm]
-[ 81% 101255/123809] //system/bt/embdrv/sbc/decoder:libbt-sbc-decoder clang srce/bitalloc.c [arm]
-[ 81% 101256/123809] //system/bt/embdrv/sbc/decoder:libbt-sbc-decoder clang srce/decoder-oina.c [arm]
-[ 81% 101257/123809] //system/bt/embdrv/sbc/decoder:libbt-sbc-decoder clang srce/bitstream-decode.c [arm]
-[ 81% 101258/123809] //system/bt/embdrv/sbc/decoder:libbt-sbc-decoder clang srce/decoder-private.c [arm]
-[ 81% 101259/123809] //system/bt/embdrv/sbc/decoder:libbt-sbc-decoder clang srce/decoder-sbc.c [arm]
-[ 81% 101260/123809] //system/bt/embdrv/sbc/decoder:libbt-sbc-decoder clang srce/dequant.c [arm]
-[ 81% 101261/123809] //system/bt/embdrv/sbc/decoder:libbt-sbc-decoder clang srce/framing-sbc.c [arm]
-[ 81% 101262/123809] //system/bt/hci:libbt-hci clang++ src/packet_fragmenter.cc [arm]
-[ 81% 101263/123809] //system/bt/embdrv/sbc/decoder:libbt-sbc-decoder clang srce/framing.c [arm]
-[ 81% 101264/123809] //system/bt/hci:libbt-hci static link libbt-hci.a [arm]
-[ 81% 101265/123809] //system/bt/embdrv/sbc/decoder:libbt-sbc-decoder clang srce/oi_codec_version.c [arm]
-[ 81% 101266/123809] //system/bt/embdrv/sbc/decoder:libbt-sbc-decoder clang srce/synthesis-dct8.c [arm]
-[ 81% 101267/123809] //system/bt/embdrv/sbc/decoder:libbt-sbc-decoder clang srce/synthesis-sbc.c [arm]
-[ 81% 101268/123809] //system/bt/embdrv/sbc/decoder:libbt-sbc-decoder clang srce/synthesis-8-generated.c [arm]
-[ 81% 101269/123809] //system/bt/embdrv/sbc/decoder:libbt-sbc-decoder static link libbt-sbc-decoder.a [arm]
-[ 81% 101270/123809] //system/bt/embdrv/sbc/encoder:libbt-sbc-encoder clang srce/sbc_dct_coeffs.c
-[ 81% 101271/123809] //system/bt/embdrv/sbc/encoder:libbt-sbc-encoder clang srce/sbc_dct.c
-[ 81% 101272/123809] //system/bt/embdrv/sbc/encoder:libbt-sbc-encoder clang srce/sbc_enc_bit_alloc_mono.c
-[ 81% 101273/123809] //system/bt/embdrv/sbc/encoder:libbt-sbc-encoder clang srce/sbc_enc_coeffs.c
-[ 81% 101274/123809] //system/bt/embdrv/sbc/encoder:libbt-sbc-encoder clang srce/sbc_enc_bit_alloc_ste.c
-[ 81% 101275/123809] //system/bt/embdrv/sbc/encoder:libbt-sbc-encoder clang srce/sbc_packing.c
-[ 81% 101276/123809] //system/bt/embdrv/sbc/encoder:libbt-sbc-encoder clang srce/sbc_encoder.c
-[ 81% 101277/123809] //system/bt/embdrv/sbc/encoder:libbt-sbc-encoder clang srce/sbc_dct.c [arm]
-[ 81% 101278/123809] //system/bt/embdrv/sbc/encoder:libbt-sbc-encoder clang srce/sbc_dct_coeffs.c [arm]
-[ 81% 101279/123809] //system/bt/embdrv/sbc/encoder:libbt-sbc-encoder clang srce/sbc_enc_bit_alloc_mono.c [arm]
-[ 81% 101280/123809] //system/bt/embdrv/sbc/encoder:libbt-sbc-encoder clang srce/sbc_enc_bit_alloc_ste.c [arm]
-[ 81% 101281/123809] //system/bt/embdrv/sbc/encoder:libbt-sbc-encoder clang srce/sbc_analysis.c [arm]
-[ 81% 101282/123809] //system/bt/embdrv/sbc/encoder:libbt-sbc-encoder clang srce/sbc_analysis.c
-[ 81% 101283/123809] //system/bt/embdrv/sbc/encoder:libbt-sbc-encoder clang srce/sbc_enc_coeffs.c [arm]
-[ 81% 101284/123809] //system/bt/embdrv/sbc/encoder:libbt-sbc-encoder static link libbt-sbc-encoder.a
-[ 81% 101285/123809] //system/bt/embdrv/sbc/encoder:libbt-sbc-encoder clang srce/sbc_encoder.c [arm]
-[ 81% 101286/123809] //system/bt/embdrv/sbc/encoder:libbt-sbc-encoder clang srce/sbc_packing.c [arm]
-[ 81% 101287/123809] //system/bt/embdrv/sbc/encoder:libbt-sbc-encoder static link libbt-sbc-encoder.a [arm]
-[ 81% 101288/123809] //system/bt/stack:libbt-stack clang++ crypto_toolbox/aes.cc
-[ 81% 101289/123809] //system/bt/stack:libbt-stack clang++ crypto_toolbox/aes_cmac.cc
-[ 81% 101290/123809] //system/bt/stack:libbt-stack clang++ crypto_toolbox/crypto_toolbox.cc
-[ 81% 101291/123809] //system/bt/stack:libbt-stack clang++ a2dp/a2dp_aac_decoder.cc
-[ 81% 101292/123809] //system/bt/stack:libbt-stack clang++ a2dp/a2dp_api.cc
-[ 81% 101293/123809] //system/bt/stack:libbt-stack clang++ a2dp/a2dp_aac.cc
-[ 81% 101294/123809] //system/bt/stack:libbt-stack clang++ a2dp/a2dp_aac_encoder.cc
-[ 81% 101295/123809] //system/bt/stack:libbt-stack clang++ a2dp/a2dp_sbc_decoder.cc
-[ 81% 101296/123809] //system/bt/stack:libbt-stack clang++ a2dp/a2dp_sbc.cc
-[ 81% 101297/123809] //system/bt/stack:libbt-stack clang++ a2dp/a2dp_sbc_up_sample.cc
-[ 81% 101298/123809] //system/bt/stack:libbt-stack clang++ a2dp/a2dp_codec_config.cc
-[ 81% 101299/123809] //system/bt/stack:libbt-stack clang++ a2dp/a2dp_sbc_encoder.cc
-[ 81% 101300/123809] //system/bt/stack:libbt-stack clang++ a2dp/a2dp_vendor.cc
-[ 81% 101301/123809] //system/bt/stack:libbt-stack clang++ a2dp/a2dp_vendor_aptx.cc
-[ 81% 101302/123809] //system/bt/stack:libbt-stack clang++ a2dp/a2dp_vendor_aptx_hd.cc
-[ 81% 101303/123809] //system/bt/stack:libbt-stack clang++ a2dp/a2dp_vendor_aptx_encoder.cc
-[ 81% 101304/123809] //system/bt/stack:libbt-stack clang++ a2dp/a2dp_vendor_aptx_hd_encoder.cc
-[ 81% 101305/123809] //system/bt/stack:libbt-stack clang++ a2dp/a2dp_vendor_ldac_abr.cc
-[ 81% 101306/123809] //system/bt/stack:libbt-stack clang++ a2dp/a2dp_vendor_ldac_decoder.cc
-[ 81% 101307/123809] //system/bt/stack:libbt-stack clang++ a2dp/a2dp_vendor_ldac.cc
-[ 81% 101308/123809] //system/bt/stack:libbt-stack clang++ a2dp/a2dp_vendor_ldac_encoder.cc
-[ 81% 101309/123809] //system/bt/stack:libbt-stack clang++ avct/avct_api.cc
-[ 81% 101310/123809] //system/bt/stack:libbt-stack clang++ avct/avct_bcb_act.cc
-[ 81% 101311/123809] //system/bt/stack:libbt-stack clang++ avct/avct_ccb.cc
-[ 81% 101312/123809] //system/bt/stack:libbt-stack clang++ avct/avct_lcb.cc
-[ 81% 101313/123809] //system/bt/stack:libbt-stack clang++ avct/avct_l2c.cc
-[ 81% 101314/123809] //system/bt/stack:libbt-stack clang++ avct/avct_l2c_br.cc
-[ 81% 101315/123809] //system/bt/stack:libbt-stack clang++ avct/avct_lcb_act.cc
-[ 81% 101316/123809] //system/bt/stack:libbt-stack clang++ avdt/avdt_ad.cc
-[ 81% 101317/123809] //system/bt/stack:libbt-stack clang++ avdt/avdt_ccb.cc
-[ 81% 101318/123809] //system/bt/stack:libbt-stack clang++ avdt/avdt_ccb_act.cc
-[ 81% 101319/123809] //system/bt/stack:libbt-stack clang++ avdt/avdt_api.cc
-[ 81% 101320/123809] //system/bt/stack:libbt-stack clang++ avdt/avdt_l2c.cc
-[ 81% 101321/123809] //system/bt/stack:libbt-stack clang++ avdt/avdt_scb.cc
-[ 81% 101322/123809] //system/bt/stack:libbt-stack clang++ avdt/avdt_msg.cc
-[ 81% 101323/123809] //system/bt/stack:libbt-stack clang++ avdt/avdt_scb_act.cc
-[ 81% 101324/123809] //system/bt/stack:libbt-stack clang++ avrc/avrc_bld_ct.cc
-[ 81% 101325/123809] //system/bt/stack:libbt-stack clang++ avrc/avrc_api.cc
-[ 81% 101326/123809] //system/bt/stack:libbt-stack clang++ avrc/avrc_bld_tg.cc
-[ 81% 101327/123809] //system/bt/stack:libbt-stack clang++ avrc/avrc_opt.cc
-[ 81% 101328/123809] //system/bt/stack:libbt-stack clang++ avrc/avrc_pars_ct.cc
-[ 81% 101329/123809] //system/bt/stack:libbt-stack clang++ avrc/avrc_pars_tg.cc
-[ 81% 101330/123809] //system/bt/stack:libbt-stack clang++ avrc/avrc_sdp.cc
-[ 81% 101331/123809] //system/bt/stack:libbt-stack clang++ avrc/avrc_utils.cc
-[ 81% 101332/123809] //system/bt/stack:libbt-stack clang++ bnep/bnep_api.cc
-[ 81% 101333/123809] //system/bt/stack:libbt-stack clang++ bnep/bnep_main.cc
-[ 81% 101334/123809] //system/bt/stack:libbt-stack clang++ bnep/bnep_utils.cc
-[ 81% 101335/123809] //system/bt/stack:libbt-stack clang++ acl/acl.cc
-[ 81% 101336/123809] //system/bt/stack:libbt-stack clang++ acl/ble_acl.cc
-[ 81% 101337/123809] //system/bt/stack:libbt-stack clang++ btm/ble_advertiser_hci_interface.cc
-[ 81% 101338/123809] //system/bt/stack:libbt-stack clang++ btm/ble_scanner_hci_interface.cc
-[ 81% 101339/123809] //system/bt/stack:libbt-stack clang++ btm/btm_ble_addr.cc
-[ 81% 101340/123809] //system/bt/stack:libbt-stack clang++ acl/btm_acl.cc
-[ 81% 101341/123809] //system/bt/stack:libbt-stack clang++ btm/btm_ble.cc
-[ 81% 101342/123809] //system/bt/stack:libbt-stack clang++ btm/btm_ble_bgconn.cc
-[ 81% 101343/123809] //system/bt/stack:libbt-stack clang++ btm/btm_ble_adv_filter.cc
-[ 81% 101344/123809] //system/bt/stack:libbt-stack clang++ btm/btm_ble_batchscan.cc
-[ 81% 101345/123809] //system/bt/stack:libbt-stack clang++ acl/btm_ble_connection_establishment.cc
-[ 81% 101346/123809] //system/bt/stack:libbt-stack clang++ btm/btm_ble_cont_energy.cc
-[ 81% 101347/123809] //system/bt/stack:libbt-stack clang++ btm/btm_ble_gap.cc
-[ 81% 101348/123809] //system/bt/stack:libbt-stack clang++ btm/btm_ble_privacy.cc
-[ 81% 101349/123809] //system/bt/stack:libbt-stack clang++ btm/btm_client_interface.cc
-[ 81% 101350/123809] //system/bt/stack:libbt-stack clang++ btm/btm_ble_multi_adv.cc
-[ 81% 101351/123809] //system/bt/stack:libbt-stack clang++ btm/btm_dev.cc
-[ 81% 101352/123809] //system/bt/stack:libbt-stack clang++ btm/btm_devctl.cc
-[ 81% 101353/123809] //system/bt/stack:libbt-stack clang++ btm/btm_inq.cc
-[ 81% 101354/123809] //system/bt/stack:libbt-stack clang++ btm/btm_main.cc
-[ 81% 101355/123809] //system/bt/stack:libbt-stack clang++ acl/btm_pm.cc
-[ 81% 101356/123809] //system/bt/stack:libbt-stack clang++ btm/btm_sco.cc
-[ 81% 101357/123809] //system/bt/stack:libbt-stack clang++ btm/btm_iso.cc
-[ 81% 101358/123809] //system/bt/stack:libbt-stack clang++ btm/btm_scn.cc
-[ 81% 101359/123809] //system/bt/stack:libbt-stack clang++ btu/btu_hcif.cc
-[ 81% 101360/123809] //system/bt/stack:libbt-stack clang++ btm/btm_sec.cc
-[ 81% 101361/123809] //system/bt/stack:libbt-stack clang++ btu/btu_task.cc
-[ 81% 101362/123809] //system/bt/stack:libbt-stack clang++ eatt/eatt.cc
-[ 81% 101363/123809] //system/bt/stack:libbt-stack clang++ gap/gap_conn.cc
-[ 81% 101364/123809] //system/bt/stack:libbt-stack clang++ gap/gap_ble.cc
-[ 81% 101365/123809] //system/bt/stack:libbt-stack clang++ gatt/connection_manager.cc
-[ 81% 101366/123809] //system/bt/stack:libbt-stack clang++ gatt/att_protocol.cc
-[ 81% 101367/123809] //system/bt/stack:libbt-stack clang++ gatt/gatt_auth.cc
-[ 81% 101368/123809] //system/bt/stack:libbt-stack clang++ gatt/gatt_api.cc
-[ 81% 101369/123809] //system/bt/stack:libbt-stack clang++ gatt/gatt_attr.cc
-[ 81% 101370/123809] //system/bt/stack:libbt-stack clang++ gatt/gatt_db.cc
-[ 81% 101371/123809] //system/bt/stack:libbt-stack clang++ gatt/gatt_cl.cc
-[ 81% 101372/123809] //system/bt/stack:libbt-stack clang++ gatt/gatt_main.cc
-[ 81% 101373/123809] //system/bt/stack:libbt-stack clang++ gatt/gatt_sr.cc
-[ 81% 101374/123809] //system/bt/stack:libbt-stack clang++ gatt/gatt_sr_hash.cc
-[ 81% 101375/123809] //system/bt/stack:libbt-stack clang++ hcic/hcicmds.cc
-[ 81% 101376/123809] //system/bt/stack:libbt-stack clang++ hcic/hciblecmds.cc
-[ 81% 101377/123809] //system/bt/stack:libbt-stack clang++ gatt/gatt_utils.cc
-[ 81% 101378/123809] //system/bt/stack:libbt-stack clang++ hid/hidh_api.cc
-[ 81% 101379/123809] //system/bt/stack:libbt-stack clang++ hid/hidh_conn.cc
-[ 81% 101380/123809] //system/bt/stack:libbt-stack clang++ hid/hidd_api.cc
-[ 81% 101381/123809] //system/bt/stack:libbt-stack clang++ hid/hidd_conn.cc
-[ 81% 101382/123809] //system/bt/stack:libbt-stack clang++ l2cap/l2c_csm.cc
-[ 81% 101383/123809] //system/bt/stack:libbt-stack clang++ l2cap/l2c_api.cc
-[ 81% 101384/123809] //system/bt/stack:libbt-stack clang++ l2cap/l2c_ble.cc
-[ 81% 101385/123809] //system/bt/stack:libbt-stack clang++ l2cap/l2c_fcr.cc
-[ 81% 101386/123809] //system/bt/stack:libbt-stack clang++ l2cap/l2c_main.cc
-[ 81% 101387/123809] //system/bt/stack:libbt-stack clang++ l2cap/l2c_link.cc
-[ 81% 101388/123809] //system/bt/stack:libbt-stack clang++ l2cap/l2c_utils.cc
-[ 81% 101389/123809] //system/bt/stack:libbt-stack clang++ metrics/stack_metrics_logging.cc
-[ 81% 101390/123809] //system/bt/stack:libbt-stack clang++ pan/pan_main.cc
-[ 81% 101391/123809] //system/bt/stack:libbt-stack clang++ pan/pan_api.cc
-[ 81% 101392/123809] //system/bt/stack:libbt-stack clang++ pan/pan_utils.cc
-[ 81% 101393/123809] //system/bt/stack:libbt-stack clang++ rfcomm/port_rfc.cc
-[ 81% 101394/123809] //system/bt/stack:libbt-stack clang++ rfcomm/port_utils.cc
-[ 81% 101395/123809] //system/bt/stack:libbt-stack clang++ rfcomm/port_api.cc
-[ 81% 101396/123809] //system/bt/stack:libbt-stack clang++ rfcomm/rfc_mx_fsm.cc
-[ 81% 101397/123809] //system/bt/stack:libbt-stack clang++ rfcomm/rfc_l2cap_if.cc
-[ 81% 101398/123809] //system/bt/stack:libbt-stack clang++ rfcomm/rfc_port_fsm.cc
-[ 81% 101399/123809] //system/bt/stack:libbt-stack clang++ rfcomm/rfc_ts_frames.cc
-[ 81% 101400/123809] //system/bt/stack:libbt-stack clang++ rfcomm/rfc_port_if.cc
-[ 81% 101401/123809] //system/bt/stack:libbt-stack clang++ sdp/sdp_api.cc
-[ 81% 101402/123809] //system/bt/stack:libbt-stack clang++ sdp/sdp_db.cc
-[ 81% 101403/123809] //system/bt/stack:libbt-stack clang++ rfcomm/rfc_utils.cc
-[ 81% 101404/123809] //system/bt/stack:libbt-stack clang++ sdp/sdp_discovery.cc
-[ 81% 101405/123809] //system/bt/stack:libbt-stack clang++ sdp/sdp_server.cc
-[ 81% 101406/123809] //system/bt/stack:libbt-stack clang++ sdp/sdp_main.cc
-[ 81% 101407/123809] //system/bt/stack:libbt-stack clang++ smp/p_256_curvepara.cc
-[ 81% 101408/123809] //system/bt/stack:libbt-stack clang++ smp/p_256_ecc_pp.cc
-[ 81% 101409/123809] //system/bt/stack:libbt-stack clang++ smp/p_256_multprecision.cc
-[ 81% 101410/123809] //system/bt/stack:libbt-stack clang++ sdp/sdp_utils.cc
-[ 81% 101411/123809] //system/bt/stack:libbt-stack clang++ smp/smp_api.cc
-[ 81% 101412/123809] //system/bt/stack:libbt-stack clang++ smp/smp_br_main.cc
-[ 81% 101413/123809] //system/bt/stack:libbt-stack clang++ smp/smp_act.cc
-[ 81% 101414/123809] //system/bt/stack:libbt-stack clang++ smp/smp_main.cc
-[ 81% 101415/123809] //system/bt/stack:libbt-stack clang++ smp/smp_l2c.cc
-[ 81% 101416/123809] //system/bt/stack:libbt-stack clang++ smp/smp_keys.cc
-[ 81% 101417/123809] //system/bt/stack:libbt-stack clang++ srvc/srvc_dis.cc
-[ 81% 101418/123809] //system/bt/stack:libbt-stack clang++ crypto_toolbox/aes.cc [arm]
-[ 81% 101419/123809] //system/bt/stack:libbt-stack clang++ crypto_toolbox/aes_cmac.cc [arm]
-[ 81% 101420/123809] //system/bt/stack:libbt-stack clang++ srvc/srvc_eng.cc
-[ 81% 101421/123809] //system/bt/stack:libbt-stack clang++ smp/smp_utils.cc
-[ 81% 101422/123809] //system/bt/stack:libbt-stack static link libbt-stack.a
-[ 81% 101423/123809] //system/bt/stack:libbt-stack clang++ crypto_toolbox/crypto_toolbox.cc [arm]
-[ 81% 101424/123809] //system/bt/stack:libbt-stack clang++ a2dp/a2dp_aac_decoder.cc [arm]
-[ 81% 101425/123809] //system/bt/stack:libbt-stack clang++ a2dp/a2dp_aac_encoder.cc [arm]
-[ 81% 101426/123809] //system/bt/stack:libbt-stack clang++ a2dp/a2dp_aac.cc [arm]
-[ 81% 101427/123809] //system/bt/stack:libbt-stack clang++ a2dp/a2dp_api.cc [arm]
-[ 81% 101428/123809] //system/bt/stack:libbt-stack clang++ a2dp/a2dp_sbc_decoder.cc [arm]
-[ 81% 101429/123809] //system/bt/stack:libbt-stack clang++ a2dp/a2dp_codec_config.cc [arm]
-[ 81% 101430/123809] //system/bt/stack:libbt-stack clang++ a2dp/a2dp_sbc.cc [arm]
-[ 81% 101431/123809] //system/bt/stack:libbt-stack clang++ a2dp/a2dp_sbc_up_sample.cc [arm]
-[ 81% 101432/123809] //system/bt/stack:libbt-stack clang++ a2dp/a2dp_sbc_encoder.cc [arm]
-[ 81% 101433/123809] //system/bt/stack:libbt-stack clang++ a2dp/a2dp_vendor.cc [arm]
-[ 81% 101434/123809] //system/bt/stack:libbt-stack clang++ a2dp/a2dp_vendor_aptx.cc [arm]
-[ 81% 101435/123809] //system/bt/stack:libbt-stack clang++ a2dp/a2dp_vendor_aptx_hd.cc [arm]
-[ 81% 101436/123809] //system/bt/stack:libbt-stack clang++ a2dp/a2dp_vendor_aptx_hd_encoder.cc [arm]
-[ 81% 101437/123809] //system/bt/stack:libbt-stack clang++ a2dp/a2dp_vendor_aptx_encoder.cc [arm]
-[ 81% 101438/123809] //system/bt/stack:libbt-stack clang++ a2dp/a2dp_vendor_ldac_abr.cc [arm]
-[ 81% 101439/123809] //system/bt/stack:libbt-stack clang++ a2dp/a2dp_vendor_ldac_decoder.cc [arm]
-[ 81% 101440/123809] //system/bt/stack:libbt-stack clang++ a2dp/a2dp_vendor_ldac_encoder.cc [arm]
-[ 81% 101441/123809] //system/bt/stack:libbt-stack clang++ a2dp/a2dp_vendor_ldac.cc [arm]
-[ 81% 101442/123809] //system/bt/stack:libbt-stack clang++ avct/avct_api.cc [arm]
-[ 81% 101443/123809] //system/bt/stack:libbt-stack clang++ avct/avct_ccb.cc [arm]
-[ 81% 101444/123809] //system/bt/stack:libbt-stack clang++ avct/avct_bcb_act.cc [arm]
-[ 81% 101445/123809] //system/bt/stack:libbt-stack clang++ avct/avct_l2c_br.cc [arm]
-[ 81% 101446/123809] //system/bt/stack:libbt-stack clang++ avct/avct_l2c.cc [arm]
-[ 81% 101447/123809] //system/bt/stack:libbt-stack clang++ avct/avct_lcb.cc [arm]
-[ 81% 101448/123809] //system/bt/stack:libbt-stack clang++ avct/avct_lcb_act.cc [arm]
-[ 81% 101449/123809] //system/bt/stack:libbt-stack clang++ avdt/avdt_ad.cc [arm]
-[ 81% 101450/123809] //system/bt/stack:libbt-stack clang++ avdt/avdt_api.cc [arm]
-[ 81% 101451/123809] //system/bt/stack:libbt-stack clang++ avdt/avdt_l2c.cc [arm]
-[ 81% 101452/123809] //system/bt/stack:libbt-stack clang++ avdt/avdt_ccb.cc [arm]
-[ 81% 101453/123809] //system/bt/stack:libbt-stack clang++ avdt/avdt_ccb_act.cc [arm]
-[ 81% 101454/123809] //system/bt/stack:libbt-stack clang++ avdt/avdt_scb.cc [arm]
-[ 81% 101455/123809] //system/bt/stack:libbt-stack clang++ avdt/avdt_msg.cc [arm]
-[ 81% 101456/123809] //system/bt/stack:libbt-stack clang++ avdt/avdt_scb_act.cc [arm]
-[ 81% 101457/123809] //system/bt/stack:libbt-stack clang++ avrc/avrc_bld_ct.cc [arm]
-[ 81% 101458/123809] //system/bt/stack:libbt-stack clang++ avrc/avrc_api.cc [arm]
-[ 81% 101459/123809] //system/bt/stack:libbt-stack clang++ avrc/avrc_bld_tg.cc [arm]
-[ 81% 101460/123809] //system/bt/stack:libbt-stack clang++ avrc/avrc_opt.cc [arm]
-[ 81% 101461/123809] //system/bt/stack:libbt-stack clang++ avrc/avrc_pars_ct.cc [arm]
-[ 81% 101462/123809] //system/bt/stack:libbt-stack clang++ avrc/avrc_pars_tg.cc [arm]
-[ 81% 101463/123809] //system/bt/stack:libbt-stack clang++ avrc/avrc_sdp.cc [arm]
-[ 81% 101464/123809] //system/bt/stack:libbt-stack clang++ avrc/avrc_utils.cc [arm]
-[ 81% 101465/123809] //system/bt/stack:libbt-stack clang++ bnep/bnep_main.cc [arm]
-[ 81% 101466/123809] //system/bt/stack:libbt-stack clang++ bnep/bnep_api.cc [arm]
-[ 81% 101467/123809] //system/bt/stack:libbt-stack clang++ bnep/bnep_utils.cc [arm]
-[ 81% 101468/123809] //system/bt/stack:libbt-stack clang++ acl/acl.cc [arm]
-[ 81% 101469/123809] //system/bt/stack:libbt-stack clang++ btm/ble_advertiser_hci_interface.cc [arm]
-[ 81% 101470/123809] //system/bt/stack:libbt-stack clang++ acl/ble_acl.cc [arm]
-[ 81% 101471/123809] //system/bt/stack:libbt-stack clang++ btm/ble_scanner_hci_interface.cc [arm]
-[ 81% 101472/123809] //system/bt/stack:libbt-stack clang++ acl/btm_acl.cc [arm]
-[ 81% 101473/123809] //system/bt/stack:libbt-stack clang++ btm/btm_ble.cc [arm]
-[ 81% 101474/123809] //system/bt/stack:libbt-stack clang++ btm/btm_ble_addr.cc [arm]
-[ 81% 101475/123809] //system/bt/stack:libbt-stack clang++ btm/btm_ble_batchscan.cc [arm]
-[ 81% 101476/123809] //system/bt/stack:libbt-stack clang++ btm/btm_ble_adv_filter.cc [arm]
-[ 81% 101477/123809] //system/bt/stack:libbt-stack clang++ btm/btm_ble_bgconn.cc [arm]
-[ 81% 101478/123809] //system/bt/stack:libbt-stack clang++ acl/btm_ble_connection_establishment.cc [arm]
-[ 81% 101479/123809] //system/bt/stack:libbt-stack clang++ btm/btm_ble_cont_energy.cc [arm]
-[ 81% 101480/123809] //system/bt/stack:libbt-stack clang++ btm/btm_ble_gap.cc [arm]
-[ 81% 101481/123809] //system/bt/stack:libbt-stack clang++ btm/btm_ble_privacy.cc [arm]
-[ 81% 101482/123809] //system/bt/stack:libbt-stack clang++ btm/btm_client_interface.cc [arm]
-[ 81% 101483/123809] //system/bt/stack:libbt-stack clang++ btm/btm_ble_multi_adv.cc [arm]
-[ 81% 101484/123809] //system/bt/stack:libbt-stack clang++ btm/btm_dev.cc [arm]
-[ 81% 101485/123809] //system/bt/stack:libbt-stack clang++ btm/btm_devctl.cc [arm]
-[ 81% 101486/123809] //system/bt/stack:libbt-stack clang++ btm/btm_inq.cc [arm]
-[ 81% 101487/123809] //system/bt/stack:libbt-stack clang++ btm/btm_main.cc [arm]
-[ 81% 101488/123809] //system/bt/stack:libbt-stack clang++ btm/btm_sco.cc [arm]
-[ 81% 101489/123809] //system/bt/stack:libbt-stack clang++ acl/btm_pm.cc [arm]
-[ 81% 101490/123809] //system/bt/stack:libbt-stack clang++ btm/btm_scn.cc [arm]
-[ 81% 101491/123809] //system/bt/stack:libbt-stack clang++ btm/btm_iso.cc [arm]
-[ 81% 101492/123809] //system/bt/stack:libbt-stack clang++ btm/btm_sec.cc [arm]
-[ 81% 101493/123809] //system/bt/stack:libbt-stack clang++ btu/btu_task.cc [arm]
-[ 81% 101494/123809] //system/bt/stack:libbt-stack clang++ btu/btu_hcif.cc [arm]
-[ 81% 101495/123809] //system/bt/stack:libbt-stack clang++ eatt/eatt.cc [arm]
-[ 81% 101496/123809] //system/bt/stack:libbt-stack clang++ gap/gap_conn.cc [arm]
-[ 81% 101497/123809] //system/bt/stack:libbt-stack clang++ gap/gap_ble.cc [arm]
-[ 81% 101498/123809] //system/bt/stack:libbt-stack clang++ gatt/att_protocol.cc [arm]
-[ 81% 101499/123809] //system/bt/stack:libbt-stack clang++ gatt/connection_manager.cc [arm]
-[ 81% 101500/123809] //system/bt/stack:libbt-stack clang++ gatt/gatt_api.cc [arm]
-[ 81% 101501/123809] //system/bt/stack:libbt-stack clang++ gatt/gatt_attr.cc [arm]
-[ 81% 101502/123809] //system/bt/stack:libbt-stack clang++ gatt/gatt_auth.cc [arm]
-[ 81% 101503/123809] //system/bt/stack:libbt-stack clang++ gatt/gatt_cl.cc [arm]
-[ 81% 101504/123809] //system/bt/stack:libbt-stack clang++ gatt/gatt_db.cc [arm]
-[ 81% 101505/123809] //system/bt/stack:libbt-stack clang++ gatt/gatt_sr.cc [arm]
-[ 81% 101506/123809] //system/bt/stack:libbt-stack clang++ gatt/gatt_sr_hash.cc [arm]
-[ 81% 101507/123809] //system/bt/stack:libbt-stack clang++ gatt/gatt_main.cc [arm]
-[ 81% 101508/123809] //system/bt/stack:libbt-stack clang++ hcic/hciblecmds.cc [arm]
-[ 81% 101509/123809] //system/bt/stack:libbt-stack clang++ hcic/hcicmds.cc [arm]
-[ 81% 101510/123809] //system/bt/stack:libbt-stack clang++ gatt/gatt_utils.cc [arm]
-[ 81% 101511/123809] //system/bt/stack:libbt-stack clang++ hid/hidh_api.cc [arm]
-[ 81% 101512/123809] //system/bt/stack:libbt-stack clang++ hid/hidd_api.cc [arm]
-[ 81% 101513/123809] //system/bt/stack:libbt-stack clang++ hid/hidh_conn.cc [arm]
-[ 81% 101514/123809] //system/bt/stack:libbt-stack clang++ hid/hidd_conn.cc [arm]
-[ 81% 101515/123809] //system/bt/stack:libbt-stack clang++ l2cap/l2c_csm.cc [arm]
-[ 81% 101516/123809] //system/bt/stack:libbt-stack clang++ l2cap/l2c_api.cc [arm]
-[ 81% 101517/123809] //system/bt/stack:libbt-stack clang++ l2cap/l2c_ble.cc [arm]
-[ 81% 101518/123809] //system/bt/stack:libbt-stack clang++ l2cap/l2c_fcr.cc [arm]
-[ 81% 101519/123809] //system/bt/stack:libbt-stack clang++ l2cap/l2c_main.cc [arm]
-[ 81% 101520/123809] //system/bt/stack:libbt-stack clang++ l2cap/l2c_link.cc [arm]
-[ 81% 101521/123809] //system/bt/stack:libbt-stack clang++ l2cap/l2c_utils.cc [arm]
-[ 81% 101522/123809] //system/bt/stack:libbt-stack clang++ pan/pan_main.cc [arm]
-[ 81% 101523/123809] //system/bt/stack:libbt-stack clang++ metrics/stack_metrics_logging.cc [arm]
-[ 82% 101524/123809] //system/bt/stack:libbt-stack clang++ pan/pan_api.cc [arm]
-[ 82% 101525/123809] //system/bt/stack:libbt-stack clang++ pan/pan_utils.cc [arm]
-[ 82% 101526/123809] //system/bt/stack:libbt-stack clang++ rfcomm/port_api.cc [arm]
-[ 82% 101527/123809] //system/bt/stack:libbt-stack clang++ rfcomm/port_rfc.cc [arm]
-[ 82% 101528/123809] //system/bt/stack:libbt-stack clang++ rfcomm/port_utils.cc [arm]
-[ 82% 101529/123809] //system/bt/stack:libbt-stack clang++ rfcomm/rfc_l2cap_if.cc [arm]
-[ 82% 101530/123809] //system/bt/stack:libbt-stack clang++ rfcomm/rfc_mx_fsm.cc [arm]
-[ 82% 101531/123809] //system/bt/stack:libbt-stack clang++ rfcomm/rfc_port_fsm.cc [arm]
-[ 82% 101532/123809] //system/bt/stack:libbt-stack clang++ rfcomm/rfc_port_if.cc [arm]
-[ 82% 101533/123809] //system/bt/stack:libbt-stack clang++ rfcomm/rfc_ts_frames.cc [arm]
-[ 82% 101534/123809] //system/bt/stack:libbt-stack clang++ sdp/sdp_db.cc [arm]
-[ 82% 101535/123809] //system/bt/stack:libbt-stack clang++ sdp/sdp_api.cc [arm]
-[ 82% 101536/123809] //system/bt/stack:libbt-stack clang++ rfcomm/rfc_utils.cc [arm]
-[ 82% 101537/123809] //system/bt/stack:libbt-stack clang++ sdp/sdp_main.cc [arm]
-[ 82% 101538/123809] //system/bt/stack:libbt-stack clang++ sdp/sdp_discovery.cc [arm]
-[ 82% 101539/123809] //system/bt/stack:libbt-stack clang++ sdp/sdp_server.cc [arm]
-[ 82% 101540/123809] //system/bt/stack:libbt-stack clang++ smp/p_256_curvepara.cc [arm]
-[ 82% 101541/123809] //system/bt/stack:libbt-stack clang++ smp/p_256_ecc_pp.cc [arm]
-[ 82% 101542/123809] //system/bt/stack:libbt-stack clang++ smp/p_256_multprecision.cc [arm]
-[ 82% 101543/123809] //system/bt/stack:libbt-stack clang++ sdp/sdp_utils.cc [arm]
-[ 82% 101544/123809] //system/bt/stack:libbt-stack clang++ smp/smp_act.cc [arm]
-[ 82% 101545/123809] //system/bt/stack:libbt-stack clang++ smp/smp_br_main.cc [arm]
-[ 82% 101546/123809] //system/bt/stack:libbt-stack clang++ smp/smp_api.cc [arm]
-[ 82% 101547/123809] //system/bt/stack:libbt-stack clang++ smp/smp_l2c.cc [arm]
-[ 82% 101548/123809] //system/bt/stack:libbt-stack clang++ smp/smp_main.cc [arm]
-[ 82% 101549/123809] //system/bt/stack:libbt-stack clang++ smp/smp_keys.cc [arm]
-[ 82% 101550/123809] //system/bt/stack:libbt-stack clang++ smp/smp_utils.cc [arm]
-[ 82% 101551/123809] //system/bt/stack:libbt-stack clang++ srvc/srvc_dis.cc [arm]
-[ 82% 101552/123809] //system/bt/stack:libbt-stack clang++ srvc/srvc_eng.cc [arm]
-[ 82% 101553/123809] //system/bt/stack:libbt-stack static link libbt-stack.a [arm]
-[ 82% 101554/123809] //system/bt/gd/rust/shim:libbt_callbacks_cxx clang++ callbacks/callbacks.cc
-[ 82% 101555/123809] //system/bt/gd/rust/shim:libbt_callbacks_cxx static link libbt_callbacks_cxx.a
-[ 82% 101556/123809] //system/bt/utils:libbt-utils clang++ src/bt_utils.cc
-[ 82% 101557/123809] //system/bt/utils:libbt-utils static link libbt-utils.a
-[ 82% 101558/123809] //system/bt/utils:libbt-utils clang++ src/bt_utils.cc [arm]
-[ 82% 101559/123809] //system/bt/utils:libbt-utils static link libbt-utils.a [arm]
-[ 82% 101560/123809] //system/bt/gd/rust/shim:libbt_callbacks_cxx clang++ callbacks/callbacks.cc [arm]
-[ 82% 101561/123809] //system/bt/gd/rust/shim:libbt_callbacks_cxx static link libbt_callbacks_cxx.a [arm]
-[ 82% 101562/123809] //system/bt/btcore:libbtcore clang++ src/device_class.cc
-[ 82% 101563/123809] //system/bt/btcore:libbtcore clang++ src/hal_util.cc
-[ 82% 101564/123809] //system/bt/btcore:libbtcore clang++ src/module.cc
-[ 82% 101565/123809] //system/bt/btcore:libbtcore clang++ src/osi_module.cc
-[ 82% 101566/123809] //system/bt/btcore:libbtcore clang++ src/property.cc
-[ 82% 101567/123809] //system/bt/btcore:libbtcore clang++ src/device_class.cc [arm]
-[ 82% 101568/123809] //system/bt/btcore:libbtcore static link libbtcore.a
-[ 82% 101569/123809] //system/bt/btcore:libbtcore clang++ src/osi_module.cc [arm]
-[ 82% 101570/123809] //system/bt/btcore:libbtcore clang++ src/hal_util.cc [arm]
-[ 82% 101571/123809] //system/bt/btcore:libbtcore clang++ src/property.cc [arm]
-[ 82% 101572/123809] //system/bt/btcore:libbtcore clang++ src/module.cc [arm]
-[ 82% 101573/123809] //system/bt/btcore:libbtcore static link libbtcore.a [arm]
-[ 82% 101574/123809] //system/bt/device:libbtdevice clang++ src/esco_parameters.cc
-[ 82% 101575/123809] //system/bt/device:libbtdevice clang++ src/controller.cc
-[ 82% 101576/123809] //system/bt/device:libbtdevice clang++ src/esco_parameters.cc [arm]
-[ 82% 101577/123809] //system/bt/device:libbtdevice clang++ src/interop.cc
-[ 82% 101578/123809] //system/bt/device:libbtdevice static link libbtdevice.a
-[ 82% 101579/123809] //system/bt/device:libbtdevice clang++ src/controller.cc [arm]
-[ 82% 101580/123809] //system/bt/device:libbtdevice clang++ src/interop.cc [arm]
-[ 82% 101581/123809] //system/bt/device:libbtdevice static link libbtdevice.a [arm]
-[ 82% 101582/123809] //system/bt/main:libbte clang++ bte_init_cpp_logging.cc
-[ 82% 101583/123809] //system/bt/main:libbte clang++ bte_conf.cc
-[ 82% 101584/123809] //system/bt/main:libbte clang++ bte_main.cc
-[ 82% 101585/123809] //system/bt/main:libbte clang++ bte_logmsg.cc
-[ 82% 101586/123809] //system/bt/main:libbte clang++ stack_config.cc
-[ 82% 101587/123809] //system/bt/main:libbte clang++ acl_legacy_interface.cc
-[ 82% 101588/123809] //system/bt/main:libbte clang++ acl_api.cc
-[ 82% 101589/123809] //system/bt/main:libbte clang++ activity_attribution.cc
-[ 82% 101590/123809] //system/bt/main:libbte clang++ acl.cc
-[ 82% 101591/123809] //system/bt/main:libbte clang++ config.cc
-[ 82% 101592/123809] //system/bt/main:libbte clang++ btm.cc
-[ 82% 101593/123809] //system/bt/main:libbte clang++ dumpsys.cc
-[ 82% 101594/123809] //system/bt/main:libbte clang++ btm_api.cc
-[ 82% 101595/123809] //system/bt/main:libbte clang++ controller.cc
-[ 82% 101596/123809] //system/bt/main:libbte clang++ entry.cc
-[ 82% 101597/123809] //system/bt/main:libbte clang++ hci_layer.cc
-[ 82% 101598/123809] //system/bt/main:libbte clang++ l2c_api.cc
-[ 82% 101599/123809] //system/bt/main:libbte clang++ le_advertising_manager.cc
-[ 82% 101600/123809] //system/bt/main:libbte clang++ link_policy.cc
-[ 82% 101601/123809] //system/bt/main:libbte clang++ le_scanning_manager.cc
-[ 82% 101602/123809] //system/bt/main:libbte clang++ metrics_api.cc
-[ 82% 101603/123809] //system/bt/main:libbte clang++ metric_id_api.cc
-[ 82% 101604/123809] //system/bt/main:libbte clang++ shim.cc
-[ 82% 101605/123809] //system/bt/main:libbte clang++ bte_conf.cc [arm]
-[ 82% 101606/123809] //system/bt/main:libbte clang++ bte_init_cpp_logging.cc [arm]
-[ 82% 101607/123809] //system/bt/main:libbte clang++ bte_logmsg.cc [arm]
-[ 82% 101608/123809] //system/bt/main:libbte clang++ bte_main.cc [arm]
-[ 82% 101609/123809] //system/bt/main:libbte clang++ stack.cc
-[ 82% 101610/123809] //system/bt/main:libbte clang++ stack_config.cc [arm]
-[ 82% 101611/123809] //system/bt/main:libbte clang++ utils.cc
-[ 82% 101612/123809] //system/bt/main:libbte static link libbte.a
-[ 82% 101613/123809] //system/bt/main:libbte clang++ acl_legacy_interface.cc [arm]
-[ 82% 101614/123809] //system/bt/main:libbte clang++ acl_api.cc [arm]
+arm]
 [ 82% 101615/123809] //system/bt/main:libbte clang++ activity_attribution.cc [arm]
 [ 82% 101616/123809] //system/bt/main:libbte clang++ acl.cc [arm]
 [ 82% 101617/123809] //system/bt/main:libbte clang++ btm_api.cc [arm]
@@ -3026,3 +2654,265 @@ out/soong/.intermediates/external/kotlinx.coroutines/kotlinx_coroutines/android_
 [ 84% 104184/123809] //external/conscrypt:conscrypt for turbine [common apex29]
 [ 84% 104185/123809] Copy: out/target/common/obj/JAVA_LIBRARIES/conscrypt.com.android.conscrypt_intermediates/classes-header.jar
 [ 84% 104186/123809] //external/icu/android_icu4j:stable.i18n.module.platform.api.stubs.source metalava merged [common]
+[ 84% 104187/123809] //external/icu/android_icu4j:core-repackaged-icu4j turbine [common]
+[ 84% 104188/123809] //external/icu/android_icu4j:core-repackaged-icu4j for turbine [common]
+[ 84% 104189/123809] //external/conscrypt:conscrypt javac [common apex29]
+[ 84% 104190/123809] Copy: out/target/common/obj/JAVA_LIBRARIES/conscrypt.com.android.conscrypt_intermediates/classes.jar
+[ 84% 104191/123809] //external/icu/android_icu4j:core-icu4j javac [common]
+[ 84% 104192/123809] //external/bouncycastle:bouncycastle javac [common apex31]
+[ 84% 104193/123809] Copy: out/target/common/obj/JAVA_LIBRARIES/bouncycastle.com.android.art_intermediates/classes.jar
+[ 84% 104194/123809] //external/conscrypt:conscrypt d8 [common apex29]
+[ 84% 104195/123809] //external/conscrypt:conscrypt align [common apex29]
+[ 84% 104196/123809] //external/conscrypt/apex:com.android.conscrypt-bootclasspath-fragment modular hiddenapi stub flags [common apex29]
+[ 84% 104197/123809] //external/conscrypt/apex:com.android.conscrypt-bootclasspath-fragment modular hiddenapi annotation flags [common apex29]
+[ 84% 104198/123809] //external/conscrypt/apex:com.android.conscrypt-bootclasspath-fragment modular hiddenapi all flags [common apex29]
+[ 84% 104199/123809] //external/conscrypt/apex:com.android.conscrypt-bootclasspath-fragment hiddenapi encode dex [common apex29]
+[ 84% 104200/123809] //external/conscrypt/apex:com.android.conscrypt-bootclasspath-fragment align [common apex29]
+[ 84% 104201/123809] Copy: out/target/common/obj/JAVA_LIBRARIES/conscrypt.com.android.conscrypt_intermediates/javalib.jar
+[ 84% 104202/123809] Copy: out/target/product/c7ltechn/obj/JAVA_LIBRARIES/conscrypt.com.android.conscrypt_intermediates/javalib.jar
+[ 84% 104203/123809] Install: out/target/product/c7ltechn/system/apex/com.android.conscrypt/javalib/conscrypt.jar
+[ 84% 104204/123809] //external/icu/android_icu4j:core-repackaged-icu4j turbine [common apex10000]
+[ 84% 104205/123809] //external/icu/android_icu4j:core-repackaged-icu4j for turbine [common apex10000]
+[ 84% 104206/123809] //external/bouncycastle:bouncycastle d8 [common apex31]
+[ 84% 104207/123809] //external/bouncycastle:bouncycastle align [common apex31]
+[ 84% 104208/123809] //external/icu/android_icu4j:core-icu4j turbine [common apex10000]
+[ 84% 104209/123809] //external/icu/android_icu4j:core-icu4j for turbine [common apex10000]
+[ 84% 104210/123809] //art/build/boot:art-bootclasspath-fragment modular hiddenapi stub flags [common apex31]
+[ 84% 104211/123809] //external/icu/android_icu4j:core-icu4j jarjar [common apex10000]
+[ 84% 104212/123809] Copy: out/target/common/obj/JAVA_LIBRARIES/core-icu4j.com.android.i18n_intermediates/classes-header.jar
+[ 84% 104213/123809] //art/build/boot:art-bootclasspath-fragment modular hiddenapi annotation flags [common apex31]
+[ 84% 104214/123809] //external/icu/android_icu4j:core-repackaged-icu4j javac [common]
+[ 84% 104215/123809] //external/icu/android_icu4j:core-icu4j for javac [common]
+[ 84% 104216/123809] //external/icu/android_icu4j:core-icu4j javac [common apex10000]
+[ 84% 104217/123809] //art/build/boot:art-bootclasspath-fragment modular hiddenapi all flags [common apex31]
+[ 84% 104218/123809] //art/build/boot:art-bootclasspath-fragment hiddenapi encode dex [common apex31]
+[ 84% 104219/123809] //art/build/boot:art-bootclasspath-fragment align [common apex31]
+[ 84% 104220/123809] Copy: out/target/common/obj/JAVA_LIBRARIES/apache-xml.com.android.art_intermediates/javalib.jar
+[ 84% 104221/123809] Copy: out/target/product/c7ltechn/obj/JAVA_LIBRARIES/apache-xml.com.android.art_intermediates/javalib.jar
+[ 84% 104222/123809] Install: out/target/product/c7ltechn/system/apex/com.android.art/javalib/apache-xml.jar
+[ 84% 104223/123809] //art/build/boot:art-bootclasspath-fragment hiddenapi encode dex [common apex31]
+[ 84% 104224/123809] //art/build/boot:art-bootclasspath-fragment align [common apex31]
+[ 84% 104225/123809] Copy: out/target/common/obj/JAVA_LIBRARIES/bouncycastle.com.android.art_intermediates/javalib.jar
+[ 84% 104226/123809] Copy: out/target/product/c7ltechn/obj/JAVA_LIBRARIES/bouncycastle.com.android.art_intermediates/javalib.jar
+[ 84% 104227/123809] Install: out/target/product/c7ltechn/system/apex/com.android.art/javalib/bouncycastle.jar
+[ 84% 104228/123809] //art/build/boot:art-bootclasspath-fragment hiddenapi encode dex [common apex31]
+[ 84% 104229/123809] //art/build/boot:art-bootclasspath-fragment align [common apex31]
+[ 84% 104230/123809] Copy: out/target/common/obj/JAVA_LIBRARIES/core-libart.com.android.art_intermediates/javalib.jar
+[ 84% 104231/123809] Copy: out/target/product/c7ltechn/obj/JAVA_LIBRARIES/core-libart.com.android.art_intermediates/javalib.jar
+[ 84% 104232/123809] Install: out/target/product/c7ltechn/system/apex/com.android.art/javalib/core-libart.jar
+[ 84% 104233/123809] //art/build/boot:art-bootclasspath-fragment hiddenapi encode dex [common apex31]
+[ 84% 104234/123809] //art/build/boot:art-bootclasspath-fragment align [common apex31]
+[ 84% 104235/123809] Copy: out/target/common/obj/JAVA_LIBRARIES/core-oj.com.android.art_intermediates/javalib.jar
+[ 84% 104236/123809] Copy: out/target/product/c7ltechn/obj/JAVA_LIBRARIES/core-oj.com.android.art_intermediates/javalib.jar
+[ 84% 104237/123809] Install: out/target/product/c7ltechn/system/apex/com.android.art/javalib/core-oj.jar
+[ 84% 104238/123809] //external/icu/android_icu4j:core-icu4j jarjar [common]
+[ 84% 104239/123809] cp out/soong/c7ltechn/dex_artjars_input/apache-xml.jar
+[ 84% 104240/123809] cp out/soong/c7ltechn/dex_artjars_input/bouncycastle.jar
+[ 84% 104241/123809] cp out/soong/c7ltechn/dex_artjars_input/core-libart.jar
+[ 84% 104242/123809] //art/build/boot:art-bootclasspath-fragment hiddenapi encode dex [common apex31]
+[ 84% 104243/123809] cp out/soong/c7ltechn/dex_artjars_input/core-oj.jar
+[ 84% 104244/123809] //art/build/boot:art-bootclasspath-fragment align [common apex31]
+[ 84% 104245/123809] Copy: out/target/common/obj/JAVA_LIBRARIES/okhttp.com.android.art_intermediates/javalib.jar
+[ 84% 104246/123809] Copy: out/target/product/c7ltechn/obj/JAVA_LIBRARIES/okhttp.com.android.art_intermediates/javalib.jar
+[ 84% 104247/123809] Install: out/target/product/c7ltechn/system/apex/com.android.art/javalib/okhttp.jar
+[ 84% 104248/123809] cp out/soong/c7ltechn/dex_artjars_input/okhttp.jar
+[ 84% 104249/123809] //art/build/boot:art-bootclasspath-fragment profile boot jars [common apex31]
+[ 84% 104250/123809] //art/build/boot:art-bootclasspath-fragment dexpreopt art jars arm64 [common apex31]
+[ 84% 104251/123809] target Prebuilt: javalib_arm64_boot-apache-xml.art.com.android.art (out/target/product/c7ltechn/obj/ETC/javalib_arm64_boot-apache-xml.art.com.android.art_intermediates/boot-apache-xml.art)
+[ 84% 104252/123809] Install: out/target/product/c7ltechn/system/apex/com.android.art/javalib/arm64/boot-apache-xml.art
+[ 84% 104253/123809] target Prebuilt: javalib_arm64_boot-apache-xml.oat.com.android.art (out/target/product/c7ltechn/obj/ETC/javalib_arm64_boot-apache-xml.oat.com.android.art_intermediates/boot-apache-xml.oat)
+[ 84% 104254/123809] Install: out/target/product/c7ltechn/system/apex/com.android.art/javalib/arm64/boot-apache-xml.oat
+[ 84% 104255/123809] target Prebuilt: javalib_arm64_boot-apache-xml.vdex.com.android.art (out/target/product/c7ltechn/obj/ETC/javalib_arm64_boot-apache-xml.vdex.com.android.art_intermediates/boot-apache-xml.vdex)
+[ 84% 104256/123809] Install: out/target/product/c7ltechn/system/apex/com.android.art/javalib/arm64/boot-apache-xml.vdex
+[ 84% 104257/123809] target Prebuilt: javalib_arm64_boot-bouncycastle.art.com.android.art (out/target/product/c7ltechn/obj/ETC/javalib_arm64_boot-bouncycastle.art.com.android.art_intermediates/boot-bouncycastle.art)
+[ 84% 104258/123809] Install: out/target/product/c7ltechn/system/apex/com.android.art/javalib/arm64/boot-bouncycastle.art
+[ 84% 104259/123809] target Prebuilt: javalib_arm64_boot-bouncycastle.oat.com.android.art (out/target/product/c7ltechn/obj/ETC/javalib_arm64_boot-bouncycastle.oat.com.android.art_intermediates/boot-bouncycastle.oat)
+[ 84% 104260/123809] Install: out/target/product/c7ltechn/system/apex/com.android.art/javalib/arm64/boot-bouncycastle.oat
+[ 84% 104261/123809] target Prebuilt: javalib_arm64_boot-bouncycastle.vdex.com.android.art (out/target/product/c7ltechn/obj/ETC/javalib_arm64_boot-bouncycastle.vdex.com.android.art_intermediates/boot-bouncycastle.vdex)
+[ 84% 104262/123809] Install: out/target/product/c7ltechn/system/apex/com.android.art/javalib/arm64/boot-bouncycastle.vdex
+[ 84% 104263/123809] target Prebuilt: javalib_arm64_boot-core-libart.art.com.android.art (out/target/product/c7ltechn/obj/ETC/javalib_arm64_boot-core-libart.art.com.android.art_intermediates/boot-core-libart.art)
+[ 84% 104264/123809] Install: out/target/product/c7ltechn/system/apex/com.android.art/javalib/arm64/boot-core-libart.art
+[ 84% 104265/123809] target Prebuilt: javalib_arm64_boot-core-libart.oat.com.android.art (out/target/product/c7ltechn/obj/ETC/javalib_arm64_boot-core-libart.oat.com.android.art_intermediates/boot-core-libart.oat)
+[ 84% 104266/123809] Install: out/target/product/c7ltechn/system/apex/com.android.art/javalib/arm64/boot-core-libart.oat
+[ 84% 104267/123809] target Prebuilt: javalib_arm64_boot-core-libart.vdex.com.android.art (out/target/product/c7ltechn/obj/ETC/javalib_arm64_boot-core-libart.vdex.com.android.art_intermediates/boot-core-libart.vdex)
+[ 84% 104268/123809] Install: out/target/product/c7ltechn/system/apex/com.android.art/javalib/arm64/boot-core-libart.vdex
+[ 84% 104269/123809] target Prebuilt: javalib_arm64_boot-okhttp.art.com.android.art (out/target/product/c7ltechn/obj/ETC/javalib_arm64_boot-okhttp.art.com.android.art_intermediates/boot-okhttp.art)
+[ 84% 104270/123809] Install: out/target/product/c7ltechn/system/apex/com.android.art/javalib/arm64/boot-okhttp.art
+[ 84% 104271/123809] target Prebuilt: javalib_arm64_boot-okhttp.oat.com.android.art (out/target/product/c7ltechn/obj/ETC/javalib_arm64_boot-okhttp.oat.com.android.art_intermediates/boot-okhttp.oat)
+[ 84% 104272/123809] Install: out/target/product/c7ltechn/system/apex/com.android.art/javalib/arm64/boot-okhttp.oat
+[ 84% 104273/123809] target Prebuilt: javalib_arm64_boot-okhttp.vdex.com.android.art (out/target/product/c7ltechn/obj/ETC/javalib_arm64_boot-okhttp.vdex.com.android.art_intermediates/boot-okhttp.vdex)
+[ 84% 104274/123809] Install: out/target/product/c7ltechn/system/apex/com.android.art/javalib/arm64/boot-okhttp.vdex
+[ 84% 104275/123809] target Prebuilt: javalib_arm64_boot.art.com.android.art (out/target/product/c7ltechn/obj/ETC/javalib_arm64_boot.art.com.android.art_intermediates/boot.art)
+[ 84% 104276/123809] Install: out/target/product/c7ltechn/system/apex/com.android.art/javalib/arm64/boot.art
+[ 84% 104277/123809] target Prebuilt: javalib_arm64_boot.oat.com.android.art (out/target/product/c7ltechn/obj/ETC/javalib_arm64_boot.oat.com.android.art_intermediates/boot.oat)
+[ 84% 104278/123809] Install: out/target/product/c7ltechn/system/apex/com.android.art/javalib/arm64/boot.oat
+[ 84% 104279/123809] target Prebuilt: javalib_arm64_boot.vdex.com.android.art (out/target/product/c7ltechn/obj/ETC/javalib_arm64_boot.vdex.com.android.art_intermediates/boot.vdex)
+[ 84% 104280/123809] Install: out/target/product/c7ltechn/system/apex/com.android.art/javalib/arm64/boot.vdex
+[ 84% 104281/123809] Copy: out/target/product/c7ltechn/apex/art_boot_images/javalib/boot-apache-xml.vdex
+[ 84% 104282/123809] Symlink: out/target/product/c7ltechn/apex/art_boot_images/javalib/arm/boot-apache-xml.vdex -> ../boot-apache-xml.vdex
+[ 84% 104283/123809] Copy: out/target/product/c7ltechn/apex/art_boot_images/javalib/boot-bouncycastle.vdex
+[ 84% 104284/123809] Symlink: out/target/product/c7ltechn/apex/art_boot_images/javalib/arm/boot-bouncycastle.vdex -> ../boot-bouncycastle.vdex
+[ 84% 104285/123809] Copy: out/target/product/c7ltechn/apex/art_boot_images/javalib/boot-core-libart.vdex
+[ 84% 104286/123809] Symlink: out/target/product/c7ltechn/apex/art_boot_images/javalib/arm/boot-core-libart.vdex -> ../boot-core-libart.vdex
+[ 84% 104287/123809] Copy: out/target/product/c7ltechn/apex/art_boot_images/javalib/boot-okhttp.vdex
+[ 84% 104288/123809] Symlink: out/target/product/c7ltechn/apex/art_boot_images/javalib/arm/boot-okhttp.vdex -> ../boot-okhttp.vdex
+[ 84% 104289/123809] Copy: out/target/product/c7ltechn/apex/art_boot_images/javalib/boot.vdex
+[ 84% 104290/123809] Symlink: out/target/product/c7ltechn/apex/art_boot_images/javalib/arm/boot.vdex -> ../boot.vdex
+[ 84% 104291/123809] Copy: out/target/product/c7ltechn/apex/art_boot_images/javalib/arm64/boot-apache-xml.art
+[ 84% 104292/123809] Copy: out/target/product/c7ltechn/apex/art_boot_images/javalib/arm64/boot-apache-xml.oat
+[ 84% 104293/123809] Symlink: out/target/product/c7ltechn/apex/art_boot_images/javalib/arm64/boot-apache-xml.vdex -> ../boot-apache-xml.vdex
+[ 84% 104294/123809] Copy: out/target/product/c7ltechn/apex/art_boot_images/javalib/arm64/boot-bouncycastle.art
+[ 84% 104295/123809] Copy: out/target/product/c7ltechn/apex/art_boot_images/javalib/arm64/boot-bouncycastle.oat
+[ 84% 104296/123809] Symlink: out/target/product/c7ltechn/apex/art_boot_images/javalib/arm64/boot-bouncycastle.vdex -> ../boot-bouncycastle.vdex
+[ 84% 104297/123809] Copy: out/target/product/c7ltechn/apex/art_boot_images/javalib/arm64/boot-core-libart.art
+[ 84% 104298/123809] Copy: out/target/product/c7ltechn/apex/art_boot_images/javalib/arm64/boot-core-libart.oat
+[ 84% 104299/123809] Symlink: out/target/product/c7ltechn/apex/art_boot_images/javalib/arm64/boot-core-libart.vdex -> ../boot-core-libart.vdex
+[ 84% 104300/123809] Copy: out/target/product/c7ltechn/apex/art_boot_images/javalib/arm64/boot-okhttp.art
+[ 84% 104301/123809] Copy: out/target/product/c7ltechn/apex/art_boot_images/javalib/arm64/boot-okhttp.oat
+[ 84% 104302/123809] Symlink: out/target/product/c7ltechn/apex/art_boot_images/javalib/arm64/boot-okhttp.vdex -> ../boot-okhttp.vdex
+[ 84% 104303/123809] Copy: out/target/product/c7ltechn/symbols/apex/art_boot_images/javalib/arm64/boot.oat
+[ 84% 104304/123809] Copy: out/target/product/c7ltechn/symbols/apex/art_boot_images/javalib/arm64/boot-core-libart.oat
+[ 84% 104305/123809] Copy: out/target/product/c7ltechn/symbols/apex/art_boot_images/javalib/arm64/boot-okhttp.oat
+[ 84% 104306/123809] Copy: out/target/product/c7ltechn/symbols/apex/art_boot_images/javalib/arm64/boot-bouncycastle.oat
+[ 84% 104307/123809] Copy: out/target/product/c7ltechn/symbols/apex/art_boot_images/javalib/arm64/boot-apache-xml.oat
+[ 84% 104308/123809] target Prebuilt: dexpreopt_bootjar.art_arm64 (out/target/product/c7ltechn/obj/ETC/dexpreopt_bootjar.art_arm64_intermediates/boot.art)
+[ 84% 104309/123809] Copy: out/target/product/c7ltechn/apex/art_boot_images/javalib/arm64/boot.oat
+[ 84% 104310/123809] Symlink: out/target/product/c7ltechn/apex/art_boot_images/javalib/arm64/boot.vdex -> ../boot.vdex
+[ 84% 104311/123809] //external/icu/android_icu4j:core-repackaged-icu4j javac [common apex10000]
+[ 84% 104312/123809] //external/icu/android_icu4j:core-icu4j for javac [common apex10000]
+[ 84% 104313/123809] //external/icu/android_icu4j:core-icu4j d8 [common]
+[ 84% 104314/123809] //external/icu/android_icu4j:core-icu4j align [common]
+[ 84% 104315/123809] //external/icu/android_icu4j:core-icu4j for dex resources [common]
+[ 84% 104316/123809] //external/icu/android_icu4j:core-icu4j align [common]
+[ 84% 104317/123809] //external/icu/android_icu4j:icu4j-platform-compat-config Extract compat/compat_config.xml and install it [common]
+[ 84% 104318/123809] target Prebuilt: icu4j-platform-compat-config (out/target/product/c7ltechn/obj/ETC/icu4j-platform-compat-config_intermediates/icu4j-platform-compat-config)
+[ 84% 104319/123809] Install: out/target/product/c7ltechn/system/etc/compatconfig/icu4j-platform-compat-config.xml
+[ 84% 104320/123809] //external/icu/android_icu4j:core-icu4j jarjar [common apex10000]
+[ 84% 104321/123809] //external/icu/android_icu4j:core-icu4j for resources [common apex10000]
+[ 84% 104322/123809] Copy: out/target/common/obj/JAVA_LIBRARIES/core-icu4j.com.android.i18n_intermediates/classes.jar
+[ 84% 104323/123809] //external/libphonenumber:libphonenumber-platform turbine [common]
+[ 84% 104324/123809] //external/libphonenumber:libphonenumber-platform for turbine [common]
+[ 84% 104325/123809] //frameworks/base:ext for turbine [common]
+[ 84% 104326/123809] Copy: out/target/common/obj/JAVA_LIBRARIES/ext_intermediates/classes-header.jar
+[ 84% 104327/123809] //external/libphonenumber:libphonenumber-platform javac [common]
+[ 84% 104328/123809] //frameworks/base:ext for javac [common]
+[ 84% 104329/123809] //frameworks/base:ext for resources [common]
+[ 84% 104330/123809] Copy: out/target/common/obj/JAVA_LIBRARIES/ext_intermediates/classes.jar
+[ 84% 104331/123809] //art/build/boot:art-bootclasspath-fragment dexpreopt art jars arm [common apex31]
+[ 84% 104332/123809] target Prebuilt: javalib_arm_boot-apache-xml.art.com.android.art (out/target/product/c7ltechn/obj/ETC/javalib_arm_boot-apache-xml.art.com.android.art_intermediates/boot-apache-xml.art)
+[ 84% 104333/123809] Install: out/target/product/c7ltechn/system/apex/com.android.art/javalib/arm/boot-apache-xml.art
+[ 84% 104334/123809] target Prebuilt: javalib_arm_boot-apache-xml.oat.com.android.art (out/target/product/c7ltechn/obj/ETC/javalib_arm_boot-apache-xml.oat.com.android.art_intermediates/boot-apache-xml.oat)
+[ 84% 104335/123809] Install: out/target/product/c7ltechn/system/apex/com.android.art/javalib/arm/boot-apache-xml.oat
+[ 84% 104336/123809] target Prebuilt: javalib_arm_boot-apache-xml.vdex.com.android.art (out/target/product/c7ltechn/obj/ETC/javalib_arm_boot-apache-xml.vdex.com.android.art_intermediates/boot-apache-xml.vdex)
+[ 84% 104337/123809] Install: out/target/product/c7ltechn/system/apex/com.android.art/javalib/arm/boot-apache-xml.vdex
+[ 84% 104338/123809] target Prebuilt: javalib_arm_boot-bouncycastle.art.com.android.art (out/target/product/c7ltechn/obj/ETC/javalib_arm_boot-bouncycastle.art.com.android.art_intermediates/boot-bouncycastle.art)
+[ 84% 104339/123809] Install: out/target/product/c7ltechn/system/apex/com.android.art/javalib/arm/boot-bouncycastle.art
+[ 84% 104340/123809] target Prebuilt: javalib_arm_boot-bouncycastle.oat.com.android.art (out/target/product/c7ltechn/obj/ETC/javalib_arm_boot-bouncycastle.oat.com.android.art_intermediates/boot-bouncycastle.oat)
+[ 84% 104341/123809] Install: out/target/product/c7ltechn/system/apex/com.android.art/javalib/arm/boot-bouncycastle.oat
+[ 84% 104342/123809] target Prebuilt: javalib_arm_boot-bouncycastle.vdex.com.android.art (out/target/product/c7ltechn/obj/ETC/javalib_arm_boot-bouncycastle.vdex.com.android.art_intermediates/boot-bouncycastle.vdex)
+[ 84% 104343/123809] Install: out/target/product/c7ltechn/system/apex/com.android.art/javalib/arm/boot-bouncycastle.vdex
+[ 84% 104344/123809] target Prebuilt: javalib_arm_boot-core-libart.art.com.android.art (out/target/product/c7ltechn/obj/ETC/javalib_arm_boot-core-libart.art.com.android.art_intermediates/boot-core-libart.art)
+[ 84% 104345/123809] Install: out/target/product/c7ltechn/system/apex/com.android.art/javalib/arm/boot-core-libart.art
+[ 84% 104346/123809] target Prebuilt: javalib_arm_boot-core-libart.oat.com.android.art (out/target/product/c7ltechn/obj/ETC/javalib_arm_boot-core-libart.oat.com.android.art_intermediates/boot-core-libart.oat)
+[ 84% 104347/123809] Install: out/target/product/c7ltechn/system/apex/com.android.art/javalib/arm/boot-core-libart.oat
+[ 84% 104348/123809] //external/icu/android_icu4j:stable.i18n.module.platform.api.stubs turbine [common]
+[ 84% 104349/123809] target Prebuilt: javalib_arm_boot-core-libart.vdex.com.android.art (out/target/product/c7ltechn/obj/ETC/javalib_arm_boot-core-libart.vdex.com.android.art_intermediates/boot-core-libart.vdex)
+[ 84% 104350/123809] target Prebuilt: javalib_arm_boot-okhttp.art.com.android.art (out/target/product/c7ltechn/obj/ETC/javalib_arm_boot-okhttp.art.com.android.art_intermediates/boot-okhttp.art)
+[ 84% 104351/123809] Install: out/target/product/c7ltechn/system/apex/com.android.art/javalib/arm/boot-core-libart.vdex
+[ 84% 104352/123809] Install: out/target/product/c7ltechn/system/apex/com.android.art/javalib/arm/boot-okhttp.art
+[ 84% 104353/123809] target Prebuilt: javalib_arm_boot-okhttp.oat.com.android.art (out/target/product/c7ltechn/obj/ETC/javalib_arm_boot-okhttp.oat.com.android.art_intermediates/boot-okhttp.oat)
+[ 84% 104354/123809] target Prebuilt: javalib_arm_boot-okhttp.vdex.com.android.art (out/target/product/c7ltechn/obj/ETC/javalib_arm_boot-okhttp.vdex.com.android.art_intermediates/boot-okhttp.vdex)
+[ 84% 104355/123809] Install: out/target/product/c7ltechn/system/apex/com.android.art/javalib/arm/boot-okhttp.oat
+[ 84% 104356/123809] Install: out/target/product/c7ltechn/system/apex/com.android.art/javalib/arm/boot-okhttp.vdex
+[ 84% 104357/123809] target Prebuilt: javalib_arm_boot.art.com.android.art (out/target/product/c7ltechn/obj/ETC/javalib_arm_boot.art.com.android.art_intermediates/boot.art)
+[ 84% 104358/123809] target Prebuilt: javalib_arm_boot.oat.com.android.art (out/target/product/c7ltechn/obj/ETC/javalib_arm_boot.oat.com.android.art_intermediates/boot.oat)
+[ 84% 104359/123809] Install: out/target/product/c7ltechn/system/apex/com.android.art/javalib/arm/boot.art
+[ 84% 104360/123809] target Prebuilt: javalib_arm_boot.vdex.com.android.art (out/target/product/c7ltechn/obj/ETC/javalib_arm_boot.vdex.com.android.art_intermediates/boot.vdex)
+[ 84% 104361/123809] Install: out/target/product/c7ltechn/system/apex/com.android.art/javalib/arm/boot.oat
+[ 84% 104362/123809] Install: out/target/product/c7ltechn/system/apex/com.android.art/javalib/arm/boot.vdex
+[ 84% 104363/123809] Copy: out/target/product/c7ltechn/apex/art_boot_images/javalib/arm/boot-apache-xml.art
+[ 84% 104364/123809] Copy: out/target/product/c7ltechn/apex/art_boot_images/javalib/arm/boot-bouncycastle.art
+[ 84% 104365/123809] Copy: out/target/product/c7ltechn/apex/art_boot_images/javalib/arm/boot-apache-xml.oat
+[ 84% 104366/123809] Copy: out/target/product/c7ltechn/apex/art_boot_images/javalib/arm/boot-bouncycastle.oat
+[ 84% 104367/123809] Copy: out/target/product/c7ltechn/apex/art_boot_images/javalib/arm/boot-core-libart.art
+[ 84% 104368/123809] Copy: out/target/product/c7ltechn/apex/art_boot_images/javalib/arm/boot-core-libart.oat
+[ 84% 104369/123809] Copy: out/target/product/c7ltechn/apex/art_boot_images/javalib/arm/boot-okhttp.art
+[ 84% 104370/123809] Copy: out/target/product/c7ltechn/apex/art_boot_images/javalib/arm/boot-okhttp.oat
+[ 84% 104371/123809] Copy: out/target/product/c7ltechn/symbols/apex/art_boot_images/javalib/arm/boot-core-libart.oat
+[ 84% 104372/123809] Copy: out/target/product/c7ltechn/symbols/apex/art_boot_images/javalib/arm/boot.oat
+[ 84% 104373/123809] Copy: out/target/product/c7ltechn/symbols/apex/art_boot_images/javalib/arm/boot-okhttp.oat
+[ 84% 104374/123809] Copy: out/target/product/c7ltechn/symbols/apex/art_boot_images/javalib/arm/boot-bouncycastle.oat
+[ 84% 104375/123809] Copy: out/target/product/c7ltechn/symbols/apex/art_boot_images/javalib/arm/boot-apache-xml.oat
+[ 84% 104376/123809] Copy: out/target/product/c7ltechn/apex/art_boot_images/javalib/arm/boot.oat
+[ 84% 104377/123809] target Prebuilt: dexpreopt_bootjar.art_arm (out/target/product/c7ltechn/obj/ETC/dexpreopt_bootjar.art_arm_intermediates/boot.art)
+[ 84% 104378/123809] //external/icu/android_icu4j:stable.i18n.module.platform.api.stubs for turbine [common]
+[ 84% 104379/123809] //libcore/mmodules/core_platform_api:stable.core.platform.api.stubs for turbine [common]
+[ 84% 104380/123809] //frameworks/proto_logging/stats/enums/stats/devicepolicy:devicepolicyprotosnano turbine [common]
+[ 84% 104381/123809] //frameworks/proto_logging/stats/enums/stats/devicepolicy:devicepolicyprotosnano for turbine [common]
+[ 84% 104382/123809] //frameworks/proto_logging/stats/enums/stats/devicepolicy:devicepolicyprotosnano jarjar [common]
+[ 84% 104383/123809] //frameworks/proto_logging/stats/enums/stats/devicepolicy:devicepolicyprotosnano javac [common]
+[ 84% 104384/123809] //frameworks/proto_logging/stats/enums/stats/devicepolicy:devicepolicyprotosnano for javac [common]
+[ 84% 104385/123809] //frameworks/proto_logging/stats/enums/stats/devicepolicy:devicepolicyprotosnano jarjar [common]
+[ 84% 104386/123809] //external/icu/android_icu4j:stable.i18n.module.platform.api.stubs javac [common]
+[ 84% 104387/123809] //libcore/mmodules/core_platform_api:stable-core-platform-api-stubs-system-modules system modules [common]
+[ 84% 104388/123809] //frameworks/base:ext d8 [common]
+[ 84% 104389/123809] //frameworks/base:ext align [common]
+[ 84% 104390/123809] //frameworks/base:ext for dex resources [common]
+[ 84% 104391/123809] //frameworks/base:ext align [common]
+[ 84% 104392/123809] //frameworks/base/mime:mimemap turbine [common]
+[ 84% 104393/123809] //frameworks/base/mime:mimemap for turbine [common]
+[ 84% 104394/123809] //libcore/mmodules/core_platform_api:stable.core.platform.api.stubs for javac [common]
+[ 84% 104395/123809] //frameworks/base/mime:mimemap javac [common]
+[ 84% 104396/123809] //frameworks/base/mime:mimemap for javac [common]
+[ 84% 104397/123809] //external/icu/android_icu4j:core-icu4j d8 [common apex10000]
+[ 84% 104398/123809] //external/icu/android_icu4j:core-icu4j align [common apex10000]
+[ 84% 104399/123809] //external/icu/android_icu4j:core-icu4j for dex resources [common apex10000]
+[ 84% 104400/123809] //external/icu/android_icu4j:core-icu4j align [common apex10000]
+[ 84% 104401/123809] //packages/providers/TelephonyProvider/proto:telephonyprovider-protos turbine [common]
+[ 84% 104402/123809] //packages/providers/TelephonyProvider/proto:telephonyprovider-protos for turbine [common]
+[ 84% 104403/123809] //packages/providers/TelephonyProvider/proto:telephonyprovider-protos jarjar [common]
+[ 84% 104404/123809] //packages/modules/RuntimeI18n/apex:i18n-bootclasspath-fragment modular hiddenapi stub flags [common apex10000]
+[ 84% 104405/123809] //packages/providers/TelephonyProvider/proto:telephonyprovider-protos javac [common]
+[ 84% 104406/123809] //packages/providers/TelephonyProvider/proto:telephonyprovider-protos for javac [common]
+[ 84% 104407/123809] //packages/modules/RuntimeI18n/apex:i18n-bootclasspath-fragment modular hiddenapi annotation flags [common apex10000]
+[ 84% 104408/123809] //packages/providers/TelephonyProvider/proto:telephonyprovider-protos jarjar [common]
+[ 84% 104409/123809] //packages/modules/RuntimeI18n/apex:i18n-bootclasspath-fragment modular hiddenapi all flags [common apex10000]
+[ 84% 104410/123809] //packages/modules/RuntimeI18n/apex:i18n-bootclasspath-fragment hiddenapi encode dex [common apex10000]
+[ 84% 104411/123809] //packages/modules/RuntimeI18n/apex:i18n-bootclasspath-fragment align [common apex10000]
+[ 84% 104412/123809] Copy: out/target/common/obj/JAVA_LIBRARIES/core-icu4j.com.android.i18n_intermediates/javalib.jar
+[ 84% 104413/123809] Copy: out/target/product/c7ltechn/obj/JAVA_LIBRARIES/core-icu4j.com.android.i18n_intermediates/javalib.jar
+[ 84% 104414/123809] Install: out/target/product/c7ltechn/system/apex/com.android.i18n/javalib/core-icu4j.jar
+[ 84% 104415/123809] //frameworks/base/graphics/proto:updatable-driver-protos turbine [common]
+[ 84% 104416/123809] //frameworks/base/graphics/proto:updatable-driver-protos for turbine [common]
+[ 84% 104417/123809] //frameworks/base/graphics/proto:updatable-driver-protos jarjar [common]
+[ 84% 104418/123809] //frameworks/base/graphics/proto:updatable-driver-protos javac [common]
+[ 84% 104419/123809] //external/xmp_toolkit/XMPCore:xmp_toolkit turbine [common]
+[ 84% 104420/123809] //external/xmp_toolkit/XMPCore:xmp_toolkit for turbine [common]
+[ 84% 104421/123809] //frameworks/base/graphics/proto:updatable-driver-protos for javac [common]
+[ 84% 104422/123809] Copy: out/target/common/obj/JAVA_LIBRARIES/xmp_toolkit_intermediates/classes-header.jar
+[ 84% 104423/123809] //frameworks/base:hwbinder-stubs-docs metalava merged [common]
+[ 84% 104424/123809] //frameworks/base/graphics/proto:updatable-driver-protos jarjar [common]
+[ 84% 104425/123809] //frameworks/base:hwbinder.stubs turbine [common]
+[ 84% 104426/123809] //frameworks/base:hwbinder.stubs for turbine [common]
+[ 84% 104427/123809] //hardware/interfaces/audio/common/2.0:android.hardware.audio.common-V2.0-java turbine [common]
+[ 84% 104428/123809] //hardware/interfaces/audio/common/2.0:android.hardware.audio.common-V2.0-java for turbine [common]
+[ 84% 104429/123809] //external/xmp_toolkit/XMPCore:xmp_toolkit javac [common]
+[ 84% 104430/123809] Copy: out/target/common/obj/JAVA_LIBRARIES/xmp_toolkit_intermediates/classes.jar
+[ 84% 104431/123809] //system/libhidl/transport/base/1.0:android.hidl.base-V1.0-java turbine [common]
+[ 84% 104432/123809] //system/libhidl/transport/base/1.0:android.hidl.base-V1.0-java for turbine [common]
+[ 84% 104433/123809] Copy: out/target/common/obj/JAVA_LIBRARIES/android.hidl.base-V1.0-java_intermediates/classes-header.jar
+[ 84% 104434/123809] //system/tools/xsdc:xsdc javac [linux_glibc common]
+[ 84% 104435/123809] //hardware/interfaces/authsecret/1.0:android.hardware.authsecret-V1.0-java turbine [common]
+[ 84% 104436/123809] //hardware/interfaces/authsecret/1.0:android.hardware.authsecret-V1.0-java for turbine [common]
+[ 84% 104437/123809] //hardware/interfaces/audio/common/2.0:android.hardware.audio.common-V2.0-java javac [common]
+[ 84% 104438/123809] //hardware/interfaces/biometrics/face/1.0:android.hardware.biometrics.face-V1.0-java turbine [common]
+[ 84% 104439/123809] //hardware/interfaces/biometrics/face/1.0:android.hardware.biometrics.face-V1.0-java for turbine [common]
+[ 84% 104440/123809] //hardware/interfaces/authsecret/1.0:android.hardware.authsecret-V1.0-java javac [common]
+[ 84% 104441/123809] //hardware/interfaces/biometrics/fingerprint/2.1:android.hardware.biometrics.fingerprint-V2.1-java turbine [common]
+[ 84% 104442/123809] //hardware/interfaces/biometrics/fingerprint/2.1:android.hardware.biometrics.fingerprint-V2.1-java for turbine [common]
+[ 84% 104443/123809] //hardware/interfaces/biometrics/face/1.0:android.hardware.biometrics.face-V1.0-java javac [common]
+[ 84% 104444/123809] //hardware/interfaces/biometrics/fingerprint/2.2:android.hardware.biometrics.fingerprint-V2.2-java turbine [common]
+[ 84% 104445/123809] //hardware/interfaces/biometrics/fingerprint/2.2:android.hardware.biometrics.fingerprint-V2.2-java for turbine [common]
+[ 84% 104446/123809] //hardware/interfaces/biometrics/fingerprint/2.1:android.hardware.biometrics.fingerprint-V2.1-java javac [common]
+[ 84% 104447/123809] //hardware/interfaces/biometrics/fingerprint/2.3:android.hardware.biometrics.fingerprint-V2.3-java turbine [common]
+[ 84% 104448/123809] //hardware/interfaces/biometrics/fingerprint/2.3:android.hardware.biometrics.fingerprint-V2.3-java for turbine [common]
