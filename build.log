@@ -1,273 +1,4 @@
-9] //system/tools/hidl/metadata:hidl_metadata_in_cpp generate metadata.cpp [linux_glibc]
-[ 79% 98645/123809] //system/tools/hidl/metadata:libhidlmetadata clang++ metadata.cpp [linux_glibc]
-[ 79% 98646/123809] //system/tools/hidl/metadata:libhidlmetadata link libhidlmetadata.so [linux_glibc]
-[ 79% 98647/123809] //system/tools/hidl/metadata:libhidlmetadata generate toc libhidlmetadata.so [linux_glibc]
-[ 79% 98648/123809] //system/core/init:host_init_verifier link host_init_verifier [linux_glibc]
-[ 79% 98649/123809] //system/tools/hidl/metadata:libhidlmetadata install libhidlmetadata.so [linux_glibc]
-[ 79% 98650/123809] host Prebuilt: libhidlmetadata (out/host/linux-x86/obj/SHARED_LIBRARIES/libhidlmetadata_intermediates/libhidlmetadata.so)
-[ 79% 98651/123809] Install: out/host/linux-x86/lib64/libhidlmetadata.so
-[ 79% 98652/123809] //system/core/init:host_init_verifier install host_init_verifier [linux_glibc]
-[ 79% 98653/123809] host Prebuilt: host_init_verifier (out/host/linux-x86/obj/EXECUTABLES/host_init_verifier_intermediates/host_init_verifier)
-[ 79% 98654/123809] Install: out/host/linux-x86/bin/host_init_verifier
-[ 79% 98655/123809] Copy init script: out/target/product/c7ltechn/obj/ETC/com.android.adbd.init.rc.com.android.adbd_intermediates/init.rc
-[ 79% 98656/123809] Install: out/target/product/c7ltechn/system/apex/com.android.adbd/etc/init.rc
-[ 79% 98657/123809] Copy init script: out/target/product/c7ltechn/obj/ETC/com.android.media.swcodec-mediaswcodec.rc.com.android.media.swcodec_intermediates/init.rc
-[ 79% 98658/123809] Install: out/target/product/c7ltechn/system/apex/com.android.media.swcodec/etc/init.rc
-[ 79% 98659/123809] Copy init script: out/target/product/c7ltechn/obj/ETC/com.android.media-mediatranscoding.rc.com.android.media_intermediates/init.rc
-[ 79% 98660/123809] Install: out/target/product/c7ltechn/system/apex/com.android.media/etc/init.rc
-[ 79% 98661/123809] Copy init script: out/target/product/c7ltechn/obj/ETC/com.android.os.statsd.init.rc.com.android.os.statsd_intermediates/init.rc
-[ 79% 98662/123809] Install: out/target/product/c7ltechn/system/apex/com.android.os.statsd/etc/init.rc
-[ 79% 98663/123809] Copy init script: out/target/product/c7ltechn/system/etc/init/atrace.rc
-[ 79% 98664/123809] //art/tools/veridex:veridex clang++ hidden_api_finder.cc [linux_glibc]
-[ 79% 98665/123809] Copy init script: out/target/product/c7ltechn/system/etc/init/atrace_userdebug.rc
-[ 79% 98666/123809] Copy init script: out/target/product/c7ltechn/system/etc/init/lpdumpd.rc
-[ 79% 98667/123809] Copy init script: out/target/product/c7ltechn/system/etc/init/storaged.rc
-[ 79% 98668/123809] Copy init script: out/target/product/c7ltechn/system/etc/init/vdc.rc
-[ 79% 98669/123809] Copy init script: out/target/product/c7ltechn/system/etc/init/bpfloader.rc
-[ 79% 98670/123809] Copy init script: out/target/product/c7ltechn/obj/ETC/init.rc_intermediates/init.rc
-[ 79% 98671/123809] Copy init script: out/target/product/c7ltechn/system/etc/init/clean_scratch_files.rc
-[ 79% 98672/123809] Copy init script: out/target/product/c7ltechn/system/etc/init/traced_perf.rc
-[ 79% 98673/123809] Copy init script: out/target/product/c7ltechn/system/etc/init/recovery-persist.rc
-[ 79% 98674/123809] Copy init script: out/target/product/c7ltechn/obj/ETC/init_recovery.rc_intermediates/init_recovery.rc
-[ 79% 98675/123809] Install: out/target/product/c7ltechn/recovery/root/system/etc/init/hw/init.rc
-[ 79% 98676/123809] Copy init script: out/target/product/c7ltechn/system/etc/init/android.hidl.allocator@1.0-service.rc
-[ 79% 98677/123809] //art/tools/veridex:veridex clang++ precise_hidden_api_finder.cc [linux_glibc]
-[ 79% 98678/123809] Copy init script: out/target/product/c7ltechn/system/etc/init/android.system.suspend@1.0-service.rc
-[ 79% 98679/123809] Copy init script: out/target/product/c7ltechn/system/etc/init/apexd.rc
-[ 79% 98680/123809] Copy init script: out/target/product/c7ltechn/system/etc/init/audioserver.rc
-[ 79% 98681/123809] Copy init script: out/target/product/c7ltechn/system/etc/init/blank_screen.rc
-[ 79% 98682/123809] Copy init script: out/target/product/c7ltechn/system/etc/init/bootstat-debug.rc
-[ 79% 98683/123809] Copy init script: out/target/product/c7ltechn/system/etc/init/bootanim.rc
-[ 79% 98684/123809] Copy init script: out/target/product/c7ltechn/system/etc/init/bootstat.rc
-[ 79% 98685/123809] Copy init script: out/target/product/c7ltechn/system/etc/init/credstore.rc
-[ 79% 98686/123809] Copy init script: out/target/product/c7ltechn/system/etc/init/cameraserver.rc
-[ 79% 98687/123809] Copy init script: out/target/product/c7ltechn/system/etc/init/drmserver.rc
-[ 79% 98688/123809] Copy init script: out/target/product/c7ltechn/system/etc/init/flags_health_check.rc
-[ 79% 98689/123809] Copy init script: out/target/product/c7ltechn/system/etc/init/heapprofd.rc
-[ 79% 98690/123809] Copy init script: out/target/product/c7ltechn/system/etc/init/gatekeeperd.rc
-[ 79% 98691/123809] Copy init script: out/target/product/c7ltechn/system/etc/init/hw/init.usb.configfs.rc
-[ 79% 98692/123809] Copy init script: out/target/product/c7ltechn/system/etc/init/hw/init.zygote32.rc
-[ 79% 98693/123809] Copy init script: out/target/product/c7ltechn/system/etc/init/hw/init.usb.rc
-[ 79% 98694/123809] Copy init script: out/target/product/c7ltechn/system/etc/init/idmap2d.rc
-[ 79% 98695/123809] Copy init script: out/target/product/c7ltechn/system/etc/init/hw/init.zygote64_32.rc
-[ 79% 98696/123809] Copy init script: out/target/product/c7ltechn/system/etc/init/hwservicemanager.rc
-[ 79% 98697/123809] Copy init script: out/target/product/c7ltechn/system/etc/init/installd.rc
-[ 79% 98698/123809] Copy init script: out/target/product/c7ltechn/system/etc/init/incidentd.rc
-[ 79% 98699/123809] Copy init script: out/target/product/c7ltechn/obj/ETC/init-debug.rc_intermediates/init-debug.rc
-[ 79% 98700/123809] Install: out/target/product/c7ltechn/system/etc/init/init-debug.rc
-[ 79% 98701/123809] Copy init script: out/target/product/c7ltechn/system/etc/init/lmkd.rc
-[ 79% 98702/123809] Copy init script: out/target/product/c7ltechn/system/etc/init/llkd.rc
-[ 79% 98703/123809] Copy init script: out/target/product/c7ltechn/system/etc/init/logcatd.rc
-[ 79% 98704/123809] Copy init script: out/target/product/c7ltechn/system/etc/init/logd.rc
-[ 79% 98705/123809] Copy init script: out/target/product/c7ltechn/system/etc/init/mdnsd.rc
-[ 79% 98706/123809] Copy init script: out/target/product/c7ltechn/system/etc/init/mediaextractor.rc
-[ 79% 98707/123809] Copy init script: out/target/product/c7ltechn/system/etc/init/mediametrics.rc
-[ 79% 98708/123809] Copy init script: out/target/product/c7ltechn/system/etc/init/mtpd.rc
-[ 79% 98709/123809] Copy init script: out/target/product/c7ltechn/system/etc/init/mediaserver.rc
-[ 79% 98710/123809] Copy init script: out/target/product/c7ltechn/system/etc/init/odsign.rc
-[ 79% 98711/123809] Copy init script: out/target/product/c7ltechn/system/etc/init/profcollectd.rc
-[ 79% 98712/123809] Copy init script: out/target/product/c7ltechn/system/etc/init/perfetto.rc
-[ 79% 98713/123809] Copy init script: out/target/product/c7ltechn/system/etc/init/racoon.rc
-[ 79% 98714/123809] Copy init script: out/target/product/c7ltechn/system/etc/init/rss_hwm_reset.rc
-[ 79% 98715/123809] Copy init script: out/target/product/c7ltechn/system/etc/init/servicemanager.rc
-[ 79% 98716/123809] Copy init script: out/target/product/c7ltechn/system/etc/init/snapuserd.rc
-[ 79% 98717/123809] Copy init script: out/target/product/c7ltechn/system/etc/init/tombstoned.rc
-[ 79% 98718/123809] Copy init script: out/target/product/c7ltechn/system/etc/init/uncrypt.rc
-[ 79% 98719/123809] Copy init script: out/target/product/c7ltechn/system/etc/init/usbd.rc
-[ 79% 98720/123809] Copy init script: out/target/product/c7ltechn/system/etc/init/vendor-464xlat.rc
-[ 79% 98721/123809] Copy init script: out/target/product/c7ltechn/system/etc/init/wificond.rc
-[ 79% 98722/123809] Copy init script: out/target/product/c7ltechn/system/product/etc/init/init.openssh.rc
-[ 79% 98723/123809] Copy init script: out/target/product/c7ltechn/system/system_ext/etc/init/adb_root.rc
-[ 79% 98724/123809] Copy init script: out/target/product/c7ltechn/system/system_ext/etc/init/init.lineage-updater.rc
-[ 79% 98725/123809] Copy init script: out/target/product/c7ltechn/system/system_ext/etc/init/init.lineage-system_ext.rc
-[ 79% 98726/123809] Copy init script: out/target/product/c7ltechn/system/vendor/etc/init/android.hardware.audio.service.rc
-[ 79% 98727/123809] Copy: out/target/product/c7ltechn/system/vendor/etc/init/android.hardware.gatekeeper@1.0-service.rc
-[ 79% 98728/123809] Copy init script: out/target/product/c7ltechn/system/vendor/etc/init/android.hardware.cas@1.2-service.rc
-[ 79% 98729/123809] Copy init script: out/target/product/c7ltechn/system/vendor/etc/init/android.hardware.configstore@1.1-service.rc
-[ 79% 98730/123809] Copy: out/target/product/c7ltechn/system/vendor/etc/init/android.hardware.keymaster@3.0-service.rc
-[ 79% 98731/123809] Copy init script: out/target/product/c7ltechn/system/vendor/etc/init/android.hardware.graphics.allocator@2.0-service.rc
-[ 79% 98732/123809] Copy init script: out/target/product/c7ltechn/system/vendor/etc/init/android.hardware.graphics.composer@2.1-service.rc
-[ 79% 98733/123809] Copy init script: out/target/product/c7ltechn/system/vendor/etc/init/android.hardware.memtrack@1.0-service.rc
-[ 79% 98734/123809] Copy: out/target/product/c7ltechn/system/vendor/etc/init/android.hardware.power@1.0-service.rc
-[ 79% 98735/123809] Copy: out/target/product/c7ltechn/system/vendor/etc/init/android.hardware.thermal@1.0-service.rc
-[ 79% 98736/123809] Copy init script: out/target/product/c7ltechn/system/vendor/etc/init/android.hardware.light@2.0-service.rc
-[ 79% 98737/123809] Copy init script: out/target/product/c7ltechn/system/vendor/etc/init/android.hardware.usb@1.0-service.rc
-[ 79% 98738/123809] Copy init script: out/target/product/c7ltechn/system/vendor/etc/init/hw/init.qcom.rc
-[ 79% 98739/123809] Copy init script: out/target/product/c7ltechn/system/vendor/etc/init/boringssl_self_test.rc
-[ 79% 98740/123809] Copy init script: out/target/product/c7ltechn/system/vendor/etc/init/init.chip_special.rc
-[ 79% 98741/123809] Copy: out/target/product/c7ltechn/system/vendor/etc/init/rild.rc
-[ 79% 98742/123809] Copy init script: out/target/product/c7ltechn/system/vendor/etc/init/init.rilchip.rc
-[ 79% 98743/123809] Copy init script: out/target/product/c7ltechn/system/vendor/etc/init/init.rilcommon.rc
-[ 79% 98744/123809] Copy init script: out/target/product/c7ltechn/system/vendor/etc/init/vendor_flash_recovery.rc
-[ 79% 98745/123809] cp out/soong/.intermediates/art/tools/veridex/veridex-appcompat/linux_glibc_x86_64/appcompat.sh
-[ 79% 98746/123809] host Prebuilt: veridex-appcompat (out/host/linux-x86/obj/EXECUTABLES/veridex-appcompat_intermediates/appcompat.sh)
-[ 79% 98747/123809] Install: out/host/linux-x86/bin/appcompat.sh
-[ 79% 98748/123809] //build/soong/scripts/hiddenapi:verify_overlaps python library archive [linux_glibc]
-[ 79% 98749/123809] //build/soong/scripts/hiddenapi:verify_overlaps embedded python archive [linux_glibc]
-[ 79% 98750/123809] //build/soong/scripts/hiddenapi:verify_overlaps install verify_overlaps [linux_glibc]
-[ 79% 98751/123809] //system/sepolicy/tools:version_policy clang version_policy.c [linux_glibc]
-[ 79% 98752/123809] //system/sepolicy/tools:version_policy link version_policy [linux_glibc]
-[ 79% 98753/123809] //system/sepolicy/tools:version_policy install version_policy [linux_glibc]
-[ 79% 98754/123809] host Prebuilt: version_policy (out/host/linux-x86/obj/EXECUTABLES/version_policy_intermediates/version_policy)
-[ 79% 98755/123809] Install: out/host/linux-x86/bin/version_policy
-[ 79% 98756/123809] Install: out/host/linux-x86/bin/build_sepolicy
-[ 79% 98757/123809] //system/sepolicy:plat_mapping_file Versioning mapping file plat_mapping_file [common]
-[ 79% 98758/123809] target Prebuilt: plat_mapping_file (out/target/product/c7ltechn/obj/ETC/plat_mapping_file_intermediates/plat_mapping_file)
-[ 79% 98759/123809] Install: out/target/product/c7ltechn/system/etc/selinux/mapping/32.0.cil
-[ 79% 98760/123809] //system/sepolicy:plat_sepolicy_and_mapping.sha256_gen generate plat_sepolicy_and_mapping.sha256
-[ 79% 98761/123809] cp out/soong/.intermediates/system/sepolicy/plat_sepolicy_and_mapping.sha256/android_arm64_armv8-a_cortex-a53/plat_sepolicy_and_mapping.sha256
-[ 79% 98762/123809] target Prebuilt: plat_sepolicy_and_mapping.sha256 (out/target/product/c7ltechn/obj/ETC/plat_sepolicy_and_mapping.sha256_intermediates/plat_sepolicy_and_mapping.sha256)
-[ 79% 98763/123809] Install: out/target/product/c7ltechn/system/etc/selinux/plat_sepolicy_and_mapping.sha256
-[ 79% 98764/123809] cp out/soong/.intermediates/system/sepolicy/precompiled_sepolicy.plat_sepolicy_and_mapping.sha256/android_arm64_armv8-a_cortex-a53/precompiled_sepolicy.plat_sepolicy_and_mapping.sha256
-[ 79% 98765/123809] target Prebuilt: precompiled_sepolicy.plat_sepolicy_and_mapping.sha256 (out/target/product/c7ltechn/obj/ETC/precompiled_sepolicy.plat_sepolicy_and_mapping.sha256_intermediates/precompiled_sepolicy.plat_sepolicy_and_mapping.sha256)
-[ 79% 98766/123809] Install: out/target/product/c7ltechn/system/vendor/etc/selinux/precompiled_sepolicy.plat_sepolicy_and_mapping.sha256
-[ 79% 98767/123809] //system/sepolicy:system_ext_mapping_file Versioning mapping file system_ext_mapping_file [common]
-[ 79% 98768/123809] target Prebuilt: system_ext_mapping_file (out/target/product/c7ltechn/obj/ETC/system_ext_mapping_file_intermediates/system_ext_mapping_file)
-[ 79% 98769/123809] Install: out/target/product/c7ltechn/system/system_ext/etc/selinux/mapping/32.0.cil
-[ 79% 98770/123809] //art/tools/veridex:veridex clang++ resolver.cc [linux_glibc]
-[ 79% 98771/123809] //system/sepolicy:system_ext_sepolicy_and_mapping.sha256_gen generate system_ext_sepolicy_and_mapping.sha256
-[ 79% 98772/123809] cp out/soong/.intermediates/system/sepolicy/precompiled_sepolicy.system_ext_sepolicy_and_mapping.sha256/android_arm64_armv8-a_cortex-a53/precompiled_sepolicy.system_ext_sepolicy_and_mapping.sha256
-[ 79% 98773/123809] //system/sepolicy:product_mapping_file Versioning mapping file product_mapping_file [common]
-[ 79% 98774/123809] target Prebuilt: precompiled_sepolicy.system_ext_sepolicy_and_mapping.sha256 (out/target/product/c7ltechn/obj/ETC/precompiled_sepolicy.system_ext_sepolicy_and_mapping.sha256_intermediates/precompiled_sepolicy.system_ext_sepolicy_and_mapping.sha256)
-[ 79% 98775/123809] Install: out/target/product/c7ltechn/system/vendor/etc/selinux/precompiled_sepolicy.system_ext_sepolicy_and_mapping.sha256
-[ 79% 98776/123809] cp out/soong/.intermediates/system/sepolicy/system_ext_sepolicy_and_mapping.sha256/android_arm64_armv8-a_cortex-a53/system_ext_sepolicy_and_mapping.sha256
-[ 79% 98777/123809] target Prebuilt: system_ext_sepolicy_and_mapping.sha256 (out/target/product/c7ltechn/obj/ETC/system_ext_sepolicy_and_mapping.sha256_intermediates/system_ext_sepolicy_and_mapping.sha256)
-[ 79% 98778/123809] Install: out/target/product/c7ltechn/system/system_ext/etc/selinux/system_ext_sepolicy_and_mapping.sha256
-[ 79% 98779/123809] //hardware/libhardware/modules/vibrator:vibrator.default clang vibrator.c
-[ 79% 98780/123809] //hardware/libhardware/modules/vibrator:vibrator.default clang vibrator.c [arm]
-[ 79% 98781/123809] //frameworks/base/tools/processors/view_inspector:view-inspector-annotation-processor jar [linux_glibc common]
-[ 79% 98782/123809] //art/tools/veridex:veridex clang++ veridex.cc [linux_glibc]
-[ 79% 98783/123809] //art/tools/veridex:veridex link veridex [linux_glibc]
-[ 79% 98784/123809] //art/tools/veridex:veridex install veridex [linux_glibc]
-[ 79% 98785/123809] host Prebuilt: veridex (out/host/linux-x86/obj/EXECUTABLES/veridex_intermediates/veridex)
-[ 79% 98786/123809] Install: out/host/linux-x86/bin/veridex
-[ 79% 98787/123809] //system/sepolicy:plat_pub_versioned.cil Versioning mapping file plat_pub_versioned.cil [common]
-[ 79% 98788/123809] target Prebuilt: plat_pub_versioned.cil (out/target/product/c7ltechn/obj/ETC/plat_pub_versioned.cil_intermediates/plat_pub_versioned.cil)
-[ 79% 98789/123809] build out/target/product/c7ltechn/obj/ETC/vendor_sepolicy.cil_intermediates/vendor_sepolicy.cil
-[ 79% 98790/123809] //frameworks/base/startop/view_compiler:viewcompiler clang++ main.cc
-[ 79% 98791/123809] //frameworks/base/startop/view_compiler:viewcompiler clang++ main.cc [linux_glibc]
-[ 79% 98792/123809] build out/target/product/c7ltechn/obj/FAKE/26.0_compat_test_intermediates/26.0_compat_test
-[ 79% 98793/123809] Install: out/target/product/c7ltechn/fake_packages/26.0_compat_test
-[ 79% 98794/123809] build out/target/product/c7ltechn/obj/FAKE/27.0_compat_test_intermediates/27.0_compat_test
-[ 79% 98795/123809] Install: out/target/product/c7ltechn/fake_packages/27.0_compat_test
-[ 79% 98796/123809] build out/target/product/c7ltechn/obj/FAKE/29.0_compat_test_intermediates/29.0_compat_test
-[ 79% 98797/123809] Install: out/target/product/c7ltechn/fake_packages/29.0_compat_test
-[ 79% 98798/123809] build out/target/product/c7ltechn/obj/FAKE/28.0_compat_test_intermediates/28.0_compat_test
-[ 79% 98799/123809] Install: out/target/product/c7ltechn/fake_packages/28.0_compat_test
-[ 79% 98800/123809] build out/target/product/c7ltechn/obj/FAKE/31.0_compat_test_intermediates/31.0_compat_test
-[ 79% 98801/123809] Install: out/target/product/c7ltechn/fake_packages/31.0_compat_test
-[ 79% 98802/123809] Install: out/target/product/c7ltechn/system/vendor/etc/selinux/plat_pub_versioned.cil
-[ 79% 98803/123809] build out/target/product/c7ltechn/obj/FAKE/30.0_compat_test_intermediates/30.0_compat_test
-[ 79% 98804/123809] Install: out/target/product/c7ltechn/fake_packages/30.0_compat_test
-[ 79% 98805/123809] Install: out/target/product/c7ltechn/system/vendor/etc/selinux/vendor_sepolicy.cil
-[ 79% 98806/123809] //frameworks/base/startop/view_compiler:viewcompiler link viewcompiler [linux_glibc]
-[ 79% 98807/123809] //frameworks/base/startop/view_compiler:viewcompiler install viewcompiler [linux_glibc]
-[ 79% 98808/123809] host Prebuilt: viewcompiler (out/host/linux-x86/obj/EXECUTABLES/viewcompiler_intermediates/viewcompiler)
-[ 79% 98809/123809] Install: out/host/linux-x86/bin/viewcompiler
-[ 79% 98810/123809] //frameworks/native/cmds/service:vndservice clang++ service.cpp
-[ 79% 98811/123809] //frameworks/native/cmds/servicemanager:vndservicemanager clang++ Access.cpp
-[ 79% 98812/123809] //frameworks/native/cmds/servicemanager:vndservicemanager clang++ ServiceManager.cpp
-[ 79% 98813/123809] //frameworks/native/cmds/servicemanager:vndservicemanager clang++ main.cpp
-[ 79% 98814/123809] //frameworks/opt/net/voip:voip-common aidl [common]
-[ 79% 98815/123809] //frameworks/opt/net/voip:voip-common write dexpreopt.config [common]
-[ 79% 98816/123809] Copy: out/target/product/c7ltechn/dexpreopt_config/voip-common_dexpreopt.config
-[ 79% 98817/123809] //system/vold:vold clang++ main.cpp
-[ 79% 98818/123809] //system/vold:vold clang-tidy main.cpp
-[ 79% 98819/123809] //system/vold:vold_prepare_subdirs clang++ vold_prepare_subdirs.cpp
-[ 79% 98820/123809] build out/target/product/c7ltechn/obj/ETC/precompiled_sepolicy_intermediates/precompiled_sepolicy
-[ 79% 98821/123809] Install: out/target/product/c7ltechn/system/vendor/etc/selinux/precompiled_sepolicy
-[ 79% 98822/123809] build out/target/product/c7ltechn/obj/ETC/sepolicy_intermediates/sepolicy
-[ 79% 98823/123809] build out/target/product/c7ltechn/obj/FAKE/plat_file_contexts_test_intermediates/plat_file_contexts_test
-[ 79% 98824/123809] Install: out/target/product/c7ltechn/fake_packages/plat_file_contexts_test
-[ 79% 98825/123809] build out/target/product/c7ltechn/obj/FAKE/plat_hwservice_contexts_test_intermediates/plat_hwservice_contexts_test
-[ 79% 98826/123809] Install: out/target/product/c7ltechn/fake_packages/plat_hwservice_contexts_test
-[ 79% 98827/123809] build out/target/product/c7ltechn/obj/FAKE/plat_property_contexts_test_intermediates/plat_property_contexts_test
-[ 79% 98828/123809] Install: out/target/product/c7ltechn/fake_packages/plat_property_contexts_test
-[ 79% 98829/123809] build out/target/product/c7ltechn/obj/FAKE/plat_service_contexts_test_intermediates/plat_service_contexts_test
-[ 79% 98830/123809] Install: out/target/product/c7ltechn/fake_packages/plat_service_contexts_test
-[ 79% 98831/123809] build out/target/product/c7ltechn/obj/FAKE/system_ext_file_contexts_test_intermediates/system_ext_file_contexts_test
-[ 79% 98832/123809] Install: out/target/product/c7ltechn/fake_packages/system_ext_file_contexts_test
-[ 79% 98833/123809] build out/target/product/c7ltechn/obj/FAKE/system_ext_hwservice_contexts_test_intermediates/system_ext_hwservice_contexts_test
-[ 79% 98834/123809] Install: out/target/product/c7ltechn/fake_packages/system_ext_hwservice_contexts_test
-[ 79% 98835/123809] build out/target/product/c7ltechn/obj/FAKE/system_ext_property_contexts_test_intermediates/system_ext_property_contexts_test
-[ 79% 98836/123809] Install: out/target/product/c7ltechn/fake_packages/system_ext_property_contexts_test
-[ 79% 98837/123809] build out/target/product/c7ltechn/obj/ETC/system_ext_seapp_contexts_intermediates/system_ext_seapp_contexts
-[ 79% 98838/123809] Install: out/target/product/c7ltechn/system/system_ext/etc/selinux/system_ext_seapp_contexts
-[ 79% 98839/123809] build out/target/product/c7ltechn/obj/FAKE/system_ext_service_contexts_test_intermediates/system_ext_service_contexts_test
-[ 79% 98840/123809] Install: out/target/product/c7ltechn/fake_packages/system_ext_service_contexts_test
-[ 79% 98841/123809] Install: out/target/product/c7ltechn/fake_packages/selinux_policy_system_ext-timestamp
-[ 79% 98842/123809] build out/target/product/c7ltechn/obj/FAKE/vendor_file_contexts_test_intermediates/vendor_file_contexts_test
-[ 79% 98843/123809] Install: out/target/product/c7ltechn/fake_packages/vendor_file_contexts_test
-[ 79% 98844/123809] build out/target/product/c7ltechn/obj/FAKE/vendor_hwservice_contexts_test_intermediates/vendor_hwservice_contexts_test
-[ 79% 98845/123809] Install: out/target/product/c7ltechn/fake_packages/vendor_hwservice_contexts_test
-[ 79% 98846/123809] build out/target/product/c7ltechn/obj/FAKE/vendor_property_contexts_test_intermediates/vendor_property_contexts_test
-[ 79% 98847/123809] Install: out/target/product/c7ltechn/fake_packages/vendor_property_contexts_test
-[ 79% 98848/123809] build out/target/product/c7ltechn/obj/ETC/vendor_seapp_contexts_intermediates/vendor_seapp_contexts
-[ 79% 98849/123809] Install: out/target/product/c7ltechn/system/vendor/etc/selinux/vendor_seapp_contexts
-[ 79% 98850/123809] build out/target/product/c7ltechn/obj/ETC/vndservice_contexts_intermediates/vndservice_contexts
-[ 79% 98851/123809] Install: out/target/product/c7ltechn/system/vendor/etc/selinux/vndservice_contexts
-[ 79% 98852/123809] Install: out/target/product/c7ltechn/fake_packages/selinux_policy_nonsystem-timestamp
-[ 79% 98853/123809] build out/target/product/c7ltechn/obj/ETC/plat_seapp_contexts_intermediates/plat_seapp_contexts
-[ 79% 98854/123809] Install: out/target/product/c7ltechn/system/etc/selinux/plat_seapp_contexts
-[ 79% 98855/123809] Install: out/target/product/c7ltechn/root/sepolicy
-[ 79% 98856/123809] //system/vold:vold_prepare_subdirs clang-tidy vold_prepare_subdirs.cpp
-[ 79% 98857/123809] build out/target/product/c7ltechn/obj/ETC/file_contexts.bin_intermediates/file_contexts.device.sorted.tmp
-[ 79% 98858/123809] //system/vold:vold_prepare_subdirs clang++ Utils.cpp
-[ 79% 98859/123809] build out/target/product/c7ltechn/obj/ETC/file_contexts.bin_intermediates/file_contexts.concat.tmp
-[ 79% 98860/123809] build out/target/product/c7ltechn/obj/ETC/file_contexts.bin_intermediates/file_contexts.bin
-[ 79% 98861/123809] Installed file list: out/target/product/c7ltechn/installed-files-root.txt
-[ 79% 98862/123809] //system/vold:wait_for_keymaster clang++ wait_for_keymaster.cpp
-[ 79% 98863/123809] //system/vold:wait_for_keymaster clang-tidy wait_for_keymaster.cpp
-[ 79% 98864/123809] //system/vold:wait_for_keymaster clang++ Keymaster.cpp
-[ 79% 98865/123809] build out/target/product/c7ltechn/obj/FAKE/sepolicy_tests_intermediates/sepolicy_tests
-[ 79% 98866/123809] Install: out/target/product/c7ltechn/fake_packages/sepolicy_tests
-[ 79% 98867/123809] Install: out/target/product/c7ltechn/fake_packages/selinux_policy_system-timestamp
-[ 79% 98868/123809] //packages/apps/WallpaperPicker2:wallpaper-common-deps fix manifest [common]
-[ 79% 98869/123809] //packages/apps/ThemePicker:ThemePicker merge manifest [common]
-[ 79% 98870/123809] //packages/apps/WallpaperPicker2:wallpaper-common-deps aapt2 compile packages/apps/WallpaperPicker2/res [common]
-[ 79% 98871/123809] //system/vold:wait_for_keymaster clang-tidy Keymaster.cpp
-[ 79% 98872/123809] //packages/apps/WallpaperPicker2:wallpaper-common-deps aapt2 compile packages/apps/WallpaperPicker2/res 3 [common]
-[ 79% 98873/123809] //packages/apps/WallpaperPicker2:wallpaper-common-deps aapt2 compile vendor/crowdin/overlay/packages/apps/WallpaperPicker2/res [common]
-[ 79% 98874/123809] //packages/apps/WallpaperPicker2:wallpaper-common-deps aapt2 compile packages/apps/WallpaperPicker2/res 2 [common]
-[ 79% 98875/123809] //system/core/watchdogd:watchdogd clang++ watchdogd.cpp
-[ 79% 98876/123809] //system/core/watchdogd:watchdogd clang++ watchdogd.cpp
-[ 79% 98877/123809] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/adaptive_fir_filter.cc
-[ 79% 98878/123809] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/adaptive_fir_filter_erl.cc
-[ 79% 98879/123809] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/aec3_common.cc
-[ 79% 98880/123809] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/aec3_fft.cc
-[ 79% 98881/123809] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/alignment_mixer.cc
-[ 79% 98882/123809] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/api_call_jitter_metrics.cc
-[ 79% 98883/123809] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/aec_state.cc
-[ 79% 98884/123809] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/block_buffer.cc
-[ 79% 98885/123809] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/block_framer.cc
-[ 79% 98886/123809] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/block_delay_buffer.cc
-[ 79% 98887/123809] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/block_processor_metrics.cc
-[ 79% 98888/123809] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/clockdrift_detector.cc
-[ 79% 98889/123809] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/block_processor.cc
-[ 79% 98890/123809] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/coarse_filter_update_gain.cc
-[ 79% 98891/123809] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/comfort_noise_generator.cc
-[ 79% 98892/123809] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/decimator.cc
-[ 79% 98893/123809] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/dominant_nearend_detector.cc
-[ 79% 98894/123809] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/downsampled_render_buffer.cc
-[ 79% 98895/123809] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/echo_audibility.cc
-[ 79% 98896/123809] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/echo_path_delay_estimator.cc
-[ 79% 98897/123809] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/echo_path_variability.cc
-[ 79% 98898/123809] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/echo_canceller3.cc
-[ 79% 98899/123809] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/echo_remover_metrics.cc
-[ 79% 98900/123809] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/erl_estimator.cc
-[ 79% 98901/123809] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/erle_estimator.cc
-[ 79% 98902/123809] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/echo_remover.cc
-[ 79% 98903/123809] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/fft_buffer.cc
-[ 79% 98904/123809] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/frame_blocker.cc
-[ 79% 98905/123809] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/filter_analyzer.cc
-[ 79% 98906/123809] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/fullband_erle_estimator.cc
-[ 79% 98907/123809] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/matched_filter.cc
-[ 79% 98908/123809] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/matched_filter_lag_aggregator.cc
-[ 79% 98909/123809] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/moving_average.cc
-[ 79% 98910/123809] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/refined_filter_update_gain.cc
-[ 79% 98911/123809] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/render_buffer.cc
-[ 79% 98912/123809] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/render_delay_controller.cc
-[ 79% 98913/123809] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/render_delay_controller_metrics.cc
+al/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/render_delay_controller_metrics.cc
 [ 79% 98914/123809] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/render_delay_buffer.cc
 [ 79% 98915/123809] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/render_signal_analyzer.cc
 [ 79% 98916/123809] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/residual_echo_estimator.cc
@@ -2739,3 +2470,352 @@ Round 2:
 [ 81% 101001/123809] //system/bt/gd:libbluetooth_gd clang++ pairing_handler_le.cc [arm]
 [ 81% 101002/123809] //system/bt/gd:libbluetooth_gd clang++ pairing_handler_le_legacy.cc [arm]
 [ 81% 101003/123809] //system/bt/gd:libbluetooth_gd clang++ pairing_handler_le_secure_connections.cc [arm]
+[ 81% 101004/123809] //system/bt/gd:libbluetooth_gd clang++ security_manager.cc [arm]
+[ 81% 101005/123809] //system/bt/gd:libbluetooth_gd clang++ internal/security_manager_impl.cc [arm]
+[ 81% 101006/123809] //system/bt/gd:libbluetooth_gd clang++ security_manager_channel.cc [arm]
+[ 81% 101007/123809] //system/bt/gd:libbluetooth_gd clang++ security_module.cc [arm]
+[ 81% 101008/123809] //system/bt/gd:libbluetooth_gd clang++ security_record_storage.cc [arm]
+[ 81% 101009/123809] //system/bt/gd:libbluetooth_gd clang++ classic_pairing_handler.cc [arm]
+[ 81% 101010/123809] //system/bt/gd:libbluetooth_gd clang++ adapter_config.cc [arm]
+[ 81% 101011/123809] //system/bt/gd:libbluetooth_gd clang++ config_cache.cc [arm]
+[ 81% 101012/123809] //system/bt/gd:libbluetooth_gd clang++ classic_device.cc [arm]
+[ 81% 101013/123809] //system/bt/gd:libbluetooth_gd clang++ config_cache_helper.cc [arm]
+[ 81% 101014/123809] //system/bt/gd:libbluetooth_gd clang++ le_device.cc [arm]
+[ 81% 101015/123809] //system/bt/gd:libbluetooth_gd clang++ mutation.cc [arm]
+[ 81% 101016/123809] //system/bt/gd:libbluetooth_gd clang++ mutation_entry.cc [arm]
+[ 81% 101017/123809] //system/bt/gd:libbluetooth_gd clang++ device.cc [arm]
+[ 81% 101018/123809] //system/bt/gd:libbluetooth_gd clang++ legacy_config_file.cc [arm]
+[ 81% 101019/123809] //system/bt/gd:libbluetooth_gd clang++ linux_generic/attribution_processor.cc [arm]
+[ 81% 101020/123809] //system/bt/gd:libbluetooth_gd clang++ storage_module.cc [arm]
+[ 81% 101021/123809] //system/bt/gd:libbluetooth_gd clang++ linux_generic/wakelock_processor.cc [arm]
+[ 81% 101022/123809] //system/bt/gd:libbluetooth_gd clang++ linux_generic/alarm.cc [arm]
+[ 81% 101023/123809] //system/bt/gd:libbluetooth_gd clang++ linux_generic/files.cc [arm]
+[ 81% 101024/123809] //system/bt/gd:libbluetooth_gd clang++ linux_generic/cmd_evt_classification.cc [arm]
+[ 81% 101025/123809] //system/bt/gd:libbluetooth_gd clang++ linux_generic/handler.cc [arm]
+[ 81% 101026/123809] //system/bt/gd:libbluetooth_gd clang++ linux_generic/reactor.cc [arm]
+[ 81% 101027/123809] //system/bt/gd:libbluetooth_gd clang++ linux_generic/reactive_semaphore.cc [arm]
+[ 81% 101028/123809] //system/bt/gd:libbluetooth_gd clang++ linux_generic/repeating_alarm.cc [arm]
+[ 81% 101029/123809] //system/bt/gd:libbluetooth_gd clang++ linux_generic/thread.cc [arm]
+[ 81% 101030/123809] //system/bt/gd:libbluetooth_gd clang++ linux_generic/wakelock_manager.cc [arm]
+[ 81% 101031/123809] //system/bt/gd:libbluetooth_gd clang++ hci_hal_android_hidl.cc [arm]
+[ 81% 101032/123809] //system/bt/gd:libbluetooth_gd clang++ linux_generic/hci_processor.cc [arm]
+[ 81% 101033/123809] //system/bt/gd:libbluetooth_gd clang++ android/parameter_provider.cc [arm]
+[ 81% 101034/123809] //system/bt/gd:libbluetooth_gd clang++ android/system_properties.cc [arm]
+[ 81% 101035/123809] //system/bt/gd:libbluetooth_gd clang++ android/metrics.cc [arm]
+[ 81% 101036/123809] //system/bt/gd:libbluetooth_gd clang++ android/wakelock_native.cc [arm]
+[ 81% 101037/123809] //system/bt/gd/rust/shim:libbluetooth_rust_interop clang++ init_flags.cc
+[ 81% 101038/123809] //system/bt/gd/rust/shim:libbluetooth_rust_interop clang++ message_loop_thread.cc
+[ 81% 101039/123809] //system/bt/gd/rust/shim:libbluetooth_rust_interop clang++ bridge.cc
+[ 81% 101040/123809] //system/bt/gd/rust/shim:libbluetooth_rust_interop clang++ init_flags.cc
+[ 81% 101041/123809] //system/bt/gd/rust/shim:libbluetooth_rust_interop clang++ message_loop_thread.cc
+[ 81% 101042/123809] //system/bt/gd/rust/shim:libbluetooth_rust_interop clang++ init_flags.cc [arm]
+[ 81% 101043/123809] //system/bt/gd/rust/shim:libbluetooth_rust_interop clang++ bridge.cc
+[ 81% 101044/123809] //system/bt/gd/rust/shim:libbluetooth_rust_interop clang++ bridge.cc [arm]
+[ 81% 101045/123809] //system/bt/gd/rust/shim:libbluetooth_rust_interop clang++ message_loop_thread.cc [arm]
+[ 81% 101046/123809] //system/bt/audio_hal_interface:libbt-audio-hal-interface clang++ a2dp_encoding.cc
+[ 81% 101047/123809] //system/bt/gd:libbluetooth_gd clang++ android/activity_attribution.cc [arm]
+[ 81% 101048/123809] //system/bt/gd:libbluetooth_gd static link libbluetooth_gd.a [arm]
+[ 81% 101049/123809] //system/bt/audio_hal_interface:libbt-audio-hal-interface clang++ client_interface.cc
+[ 81% 101050/123809] //system/bt/audio_hal_interface:libbt-audio-hal-interface clang++ codec_status.cc
+[ 81% 101051/123809] //system/bt/audio_hal_interface:libbt-audio-hal-interface clang++ le_audio_software.cc
+[ 81% 101052/123809] //system/bt/audio_hal_interface:libbt-audio-hal-interface clang++ hearing_aid_software_encoding.cc
+[ 81% 101053/123809] //system/bt/audio_hal_interface:libbt-audio-hal-interface clang++ a2dp_encoding.cc [arm]
+[ 81% 101054/123809] //system/bt/audio_hal_interface:libbt-audio-hal-interface clang++ codec_status.cc [arm]
+[ 81% 101055/123809] //system/bt/audio_hal_interface:libbt-audio-hal-interface clang++ client_interface.cc [arm]
+[ 81% 101056/123809] //system/bt/audio_hal_interface:libbt-audio-hal-interface clang++ hearing_aid_software_encoding.cc [arm]
+[ 81% 101057/123809] //system/bt/bta:libbt-bta clang++ ag/bta_ag_act.cc
+[ 81% 101058/123809] //system/bt/bta:libbt-bta clang++ ag/bta_ag_api.cc
+[ 81% 101059/123809] //system/bt/audio_hal_interface:libbt-audio-hal-interface clang++ le_audio_software.cc [arm]
+[ 81% 101060/123809] //system/bt/bta:libbt-bta clang++ ag/bta_ag_at.cc
+[ 81% 101061/123809] //system/bt/bta:libbt-bta clang++ ag/bta_ag_cfg.cc
+[ 81% 101062/123809] //system/bt/bta:libbt-bta clang++ ag/bta_ag_main.cc
+[ 81% 101063/123809] //system/bt/bta:libbt-bta clang++ ag/bta_ag_rfc.cc
+[ 81% 101064/123809] //system/bt/bta:libbt-bta clang++ ag/bta_ag_cmd.cc
+[ 81% 101065/123809] //system/bt/bta:libbt-bta clang++ ar/bta_ar.cc
+[ 81% 101066/123809] //system/bt/bta:libbt-bta clang++ ag/bta_ag_sdp.cc
+[ 81% 101067/123809] //system/bt/bta:libbt-bta clang++ ag/bta_ag_sco.cc
+[ 81% 101068/123809] //system/bt/bta:libbt-bta clang++ av/bta_av_api.cc
+[ 81% 101069/123809] //system/bt/bta:libbt-bta clang++ av/bta_av_act.cc
+[ 81% 101070/123809] //system/bt/bta:libbt-bta clang++ av/bta_av_aact.cc
+[ 81% 101071/123809] //system/bt/bta:libbt-bta clang++ av/bta_av_cfg.cc
+[ 81% 101072/123809] //system/bt/bta:libbt-bta clang++ av/bta_av_ci.cc
+[ 81% 101073/123809] //system/bt/bta:libbt-bta clang++ av/bta_av_ssm.cc
+[ 81% 101074/123809] //system/bt/bta:libbt-bta clang++ dm/bta_dm_api.cc
+[ 81% 101075/123809] //system/bt/bta:libbt-bta clang++ av/bta_av_main.cc
+[ 81% 101076/123809] //system/bt/bta:libbt-bta clang++ dm/bta_dm_cfg.cc
+[ 81% 101077/123809] //system/bt/bta:libbt-bta clang++ dm/bta_dm_act.cc
+[ 81% 101078/123809] //system/bt/bta:libbt-bta clang++ dm/bta_dm_ci.cc
+[ 81% 101079/123809] //system/bt/bta:libbt-bta clang++ dm/bta_dm_main.cc
+[ 81% 101080/123809] //system/bt/bta:libbt-bta clang++ gatt/bta_gattc_api.cc
+[ 81% 101081/123809] //system/bt/bta:libbt-bta clang++ dm/bta_dm_pm.cc
+[ 81% 101082/123809] //system/bt/bta:libbt-bta clang++ gatt/bta_gattc_act.cc
+[ 81% 101083/123809] //system/bt/bta:libbt-bta clang++ gatt/bta_gattc_cache.cc
+[ 81% 101084/123809] //system/bt/bta:libbt-bta clang++ gatt/bta_gattc_main.cc
+[ 81% 101085/123809] //system/bt/bta:libbt-bta clang++ gatt/bta_gattc_queue.cc
+[ 81% 101086/123809] //system/bt/bta:libbt-bta clang++ gatt/bta_gattc_utils.cc
+[ 81% 101087/123809] //system/bt/bta:libbt-bta clang++ gatt/bta_gatts_act.cc
+[ 81% 101088/123809] //system/bt/bta:libbt-bta clang++ gatt/bta_gatts_utils.cc
+[ 81% 101089/123809] //system/bt/bta:libbt-bta clang++ gatt/bta_gatts_main.cc
+[ 81% 101090/123809] //system/bt/bta:libbt-bta clang++ gatt/bta_gatts_api.cc
+[ 81% 101091/123809] //system/bt/bta:libbt-bta clang++ gatt/database.cc
+[ 81% 101092/123809] //system/bt/bta:libbt-bta clang++ vc/device.cc
+[ 81% 101093/123809] //system/bt/bta:libbt-bta clang++ gatt/database_builder.cc
+[ 81% 101094/123809] //system/bt/bta:libbt-bta clang++ vc/vc.cc
+[ 81% 101095/123809] //system/bt/bta:libbt-bta clang++ hearing_aid/hearing_aid_audio_source.cc
+[ 81% 101096/123809] //system/bt/bta:libbt-bta clang++ hearing_aid/hearing_aid.cc
+[ 81% 101097/123809] //system/bt/bta:libbt-bta clang++ hf_client/bta_hf_client_act.cc
+[ 81% 101098/123809] //system/bt/bta:libbt-bta clang++ hf_client/bta_hf_client_api.cc
+[ 81% 101099/123809] //system/bt/bta:libbt-bta clang++ hf_client/bta_hf_client_at.cc
+[ 81% 101100/123809] //system/bt/bta:libbt-bta clang++ hf_client/bta_hf_client_main.cc
+[ 81% 101101/123809] //system/bt/bta:libbt-bta clang++ hf_client/bta_hf_client_rfc.cc
+[ 81% 101102/123809] //system/bt/bta:libbt-bta clang++ hf_client/bta_hf_client_sco.cc
+[ 81% 101103/123809] //system/bt/bta:libbt-bta clang++ hf_client/bta_hf_client_sdp.cc
+[ 81% 101104/123809] //system/bt/bta:libbt-bta clang++ hh/bta_hh_act.cc
+[ 81% 101105/123809] //system/bt/bta:libbt-bta clang++ hh/bta_hh_cfg.cc
+[ 81% 101106/123809] //system/bt/bta:libbt-bta clang++ hh/bta_hh_api.cc
+[ 81% 101107/123809] //system/bt/bta:libbt-bta clang++ hh/bta_hh_main.cc
+[ 81% 101108/123809] //system/bt/bta:libbt-bta clang++ hh/bta_hh_utils.cc
+[ 81% 101109/123809] //system/bt/bta:libbt-bta clang++ hh/bta_hh_le.cc
+[ 81% 101110/123809] //system/bt/bta:libbt-bta clang++ hd/bta_hd_api.cc
+[ 81% 101111/123809] //system/bt/bta:libbt-bta clang++ hd/bta_hd_act.cc
+[ 81% 101112/123809] //system/bt/bta:libbt-bta clang++ hd/bta_hd_main.cc
+[ 81% 101113/123809] //system/bt/bta:libbt-bta clang++ jv/bta_jv_cfg.cc
+[ 81% 101114/123809] //system/bt/bta:libbt-bta clang++ pan/bta_pan_act.cc
+[ 81% 101115/123809] //system/bt/bta:libbt-bta clang++ jv/bta_jv_act.cc
+[ 81% 101116/123809] //system/bt/bta:libbt-bta clang++ pan/bta_pan_api.cc
+[ 81% 101117/123809] //system/bt/bta:libbt-bta clang++ jv/bta_jv_api.cc
+[ 81% 101118/123809] //system/bt/bta:libbt-bta clang++ pan/bta_pan_ci.cc
+[ 81% 101119/123809] //system/bt/bta:libbt-bta clang++ pan/bta_pan_main.cc
+[ 81% 101120/123809] //system/bt/bta:libbt-bta clang++ sdp/bta_sdp.cc
+[ 81% 101121/123809] //system/bt/bta:libbt-bta clang++ sdp/bta_sdp_act.cc
+[ 81% 101122/123809] //system/bt/bta:libbt-bta clang++ sdp/bta_sdp_api.cc
+[ 81% 101123/123809] //system/bt/bta:libbt-bta clang++ sdp/bta_sdp_cfg.cc
+[ 81% 101124/123809] //system/bt/bta:libbt-bta clang++ sys/bta_sys_conn.cc
+[ 81% 101125/123809] //system/bt/bta:libbt-bta clang++ sys/utl.cc
+[ 81% 101126/123809] //system/bt/bta:libbt-bta clang++ sys/bta_sys_main.cc
+[ 81% 101127/123809] //system/bt/bta:libbt-bta static link libbt-bta.a
+[ 81% 101128/123809] //system/bt/bta:libbt-bta clang++ ag/bta_ag_act.cc [arm]
+[ 81% 101129/123809] //system/bt/bta:libbt-bta clang++ ag/bta_ag_at.cc [arm]
+[ 81% 101130/123809] //system/bt/bta:libbt-bta clang++ ag/bta_ag_api.cc [arm]
+[ 81% 101131/123809] //system/bt/bta:libbt-bta clang++ ag/bta_ag_cfg.cc [arm]
+[ 81% 101132/123809] //system/bt/bta:libbt-bta clang++ ag/bta_ag_cmd.cc [arm]
+[ 81% 101133/123809] //system/bt/bta:libbt-bta clang++ ag/bta_ag_main.cc [arm]
+[ 81% 101134/123809] //system/bt/bta:libbt-bta clang++ ag/bta_ag_sco.cc [arm]
+[ 81% 101135/123809] //system/bt/bta:libbt-bta clang++ ag/bta_ag_rfc.cc [arm]
+[ 81% 101136/123809] //system/bt/bta:libbt-bta clang++ ar/bta_ar.cc [arm]
+[ 81% 101137/123809] //system/bt/bta:libbt-bta clang++ ag/bta_ag_sdp.cc [arm]
+[ 81% 101138/123809] //system/bt/bta:libbt-bta clang++ av/bta_av_api.cc [arm]
+[ 81% 101139/123809] //system/bt/bta:libbt-bta clang++ av/bta_av_aact.cc [arm]
+[ 81% 101140/123809] //system/bt/bta:libbt-bta clang++ av/bta_av_act.cc [arm]
+[ 81% 101141/123809] //system/bt/bta:libbt-bta clang++ av/bta_av_cfg.cc [arm]
+[ 81% 101142/123809] //system/bt/bta:libbt-bta clang++ av/bta_av_ssm.cc [arm]
+[ 81% 101143/123809] //system/bt/bta:libbt-bta clang++ av/bta_av_ci.cc [arm]
+[ 81% 101144/123809] //system/bt/bta:libbt-bta clang++ av/bta_av_main.cc [arm]
+[ 81% 101145/123809] //system/bt/bta:libbt-bta clang++ dm/bta_dm_cfg.cc [arm]
+[ 81% 101146/123809] //system/bt/bta:libbt-bta clang++ dm/bta_dm_api.cc [arm]
+[ 81% 101147/123809] //system/bt/bta:libbt-bta clang++ dm/bta_dm_act.cc [arm]
+[ 81% 101148/123809] //system/bt/bta:libbt-bta clang++ dm/bta_dm_ci.cc [arm]
+[ 81% 101149/123809] //system/bt/bta:libbt-bta clang++ dm/bta_dm_main.cc [arm]
+[ 81% 101150/123809] //system/bt/bta:libbt-bta clang++ gatt/bta_gattc_act.cc [arm]
+[ 81% 101151/123809] //system/bt/bta:libbt-bta clang++ dm/bta_dm_pm.cc [arm]
+[ 81% 101152/123809] //system/bt/bta:libbt-bta clang++ gatt/bta_gattc_api.cc [arm]
+[ 81% 101153/123809] //system/bt/bta:libbt-bta clang++ gatt/bta_gattc_main.cc [arm]
+[ 81% 101154/123809] //system/bt/bta:libbt-bta clang++ gatt/bta_gattc_cache.cc [arm]
+[ 81% 101155/123809] //system/bt/bta:libbt-bta clang++ gatt/bta_gattc_queue.cc [arm]
+[ 81% 101156/123809] //system/bt/bta:libbt-bta clang++ gatt/bta_gatts_act.cc [arm]
+[ 81% 101157/123809] //system/bt/bta:libbt-bta clang++ gatt/bta_gattc_utils.cc [arm]
+[ 81% 101158/123809] //system/bt/bta:libbt-bta clang++ gatt/bta_gatts_api.cc [arm]
+[ 81% 101159/123809] //system/bt/bta:libbt-bta clang++ gatt/bta_gatts_main.cc [arm]
+[ 81% 101160/123809] //system/bt/bta:libbt-bta clang++ gatt/bta_gatts_utils.cc [arm]
+[ 81% 101161/123809] //system/bt/bta:libbt-bta clang++ gatt/database.cc [arm]
+[ 81% 101162/123809] //system/bt/bta:libbt-bta clang++ gatt/database_builder.cc [arm]
+[ 81% 101163/123809] //system/bt/bta:libbt-bta clang++ vc/device.cc [arm]
+[ 81% 101164/123809] //system/bt/bta:libbt-bta clang++ vc/vc.cc [arm]
+[ 81% 101165/123809] //system/bt/bta:libbt-bta clang++ hearing_aid/hearing_aid_audio_source.cc [arm]
+[ 81% 101166/123809] //system/bt/bta:libbt-bta clang++ hf_client/bta_hf_client_act.cc [arm]
+[ 81% 101167/123809] //system/bt/bta:libbt-bta clang++ hf_client/bta_hf_client_api.cc [arm]
+[ 81% 101168/123809] //system/bt/bta:libbt-bta clang++ hearing_aid/hearing_aid.cc [arm]
+[ 81% 101169/123809] //system/bt/bta:libbt-bta clang++ hf_client/bta_hf_client_at.cc [arm]
+[ 81% 101170/123809] //system/bt/bta:libbt-bta clang++ hf_client/bta_hf_client_rfc.cc [arm]
+[ 81% 101171/123809] //system/bt/bta:libbt-bta clang++ hf_client/bta_hf_client_main.cc [arm]
+[ 81% 101172/123809] //system/bt/bta:libbt-bta clang++ hf_client/bta_hf_client_sdp.cc [arm]
+[ 81% 101173/123809] //system/bt/bta:libbt-bta clang++ hf_client/bta_hf_client_sco.cc [arm]
+[ 81% 101174/123809] //system/bt/bta:libbt-bta clang++ hh/bta_hh_act.cc [arm]
+[ 81% 101175/123809] //system/bt/bta:libbt-bta clang++ hh/bta_hh_cfg.cc [arm]
+[ 81% 101176/123809] //system/bt/bta:libbt-bta clang++ hh/bta_hh_api.cc [arm]
+[ 81% 101177/123809] //system/bt/bta:libbt-bta clang++ hh/bta_hh_main.cc [arm]
+[ 81% 101178/123809] //system/bt/bta:libbt-bta clang++ hh/bta_hh_le.cc [arm]
+[ 81% 101179/123809] //system/bt/bta:libbt-bta clang++ hh/bta_hh_utils.cc [arm]
+[ 81% 101180/123809] //system/bt/bta:libbt-bta clang++ hd/bta_hd_main.cc [arm]
+[ 81% 101181/123809] //system/bt/bta:libbt-bta clang++ hd/bta_hd_api.cc [arm]
+[ 81% 101182/123809] //system/bt/bta:libbt-bta clang++ hd/bta_hd_act.cc [arm]
+[ 81% 101183/123809] //system/bt/bta:libbt-bta clang++ jv/bta_jv_cfg.cc [arm]
+[ 81% 101184/123809] //system/bt/bta:libbt-bta clang++ jv/bta_jv_act.cc [arm]
+[ 81% 101185/123809] //system/bt/bta:libbt-bta clang++ pan/bta_pan_act.cc [arm]
+[ 81% 101186/123809] //system/bt/bta:libbt-bta clang++ pan/bta_pan_api.cc [arm]
+[ 81% 101187/123809] //system/bt/bta:libbt-bta clang++ jv/bta_jv_api.cc [arm]
+[ 81% 101188/123809] //system/bt/bta:libbt-bta clang++ pan/bta_pan_ci.cc [arm]
+[ 81% 101189/123809] //system/bt/bta:libbt-bta clang++ sdp/bta_sdp.cc [arm]
+[ 81% 101190/123809] //system/bt/bta:libbt-bta clang++ pan/bta_pan_main.cc [arm]
+[ 81% 101191/123809] //system/bt/bta:libbt-bta clang++ sdp/bta_sdp_act.cc [arm]
+[ 81% 101192/123809] //system/bt/bta:libbt-bta clang++ sdp/bta_sdp_cfg.cc [arm]
+[ 81% 101193/123809] //system/bt/bta:libbt-bta clang++ sys/bta_sys_conn.cc [arm]
+[ 81% 101194/123809] //system/bt/bta:libbt-bta clang++ sdp/bta_sdp_api.cc [arm]
+[ 81% 101195/123809] //system/bt/bta:libbt-bta clang++ sys/utl.cc [arm]
+[ 81% 101196/123809] //system/bt/common:libbt-common clang++ address_obfuscator.cc
+[ 81% 101197/123809] //system/bt/bta:libbt-bta clang++ sys/bta_sys_main.cc [arm]
+[ 81% 101198/123809] //system/bt/bta:libbt-bta static link libbt-bta.a [arm]
+[ 81% 101199/123809] //system/bt/common:libbt-common clang++ message_loop_thread.cc
+[ 81% 101200/123809] //system/bt/common:libbt-common clang++ metric_id_allocator.cc
+[ 81% 101201/123809] //system/bt/common:libbt-common clang++ os_utils.cc
+[ 81% 101202/123809] //system/bt/common:libbt-common clang++ once_timer.cc
+[ 81% 101203/123809] //system/bt/common:libbt-common clang++ time_util.cc
+[ 81% 101204/123809] //system/bt/common:libbt-common clang++ repeating_timer.cc
+[ 81% 101205/123809] //system/bt/common:libbt-common clang++ stop_watch_legacy.cc
+[ 81% 101206/123809] //system/bt/common:libbt-common clang++ metrics.cc
+[ 81% 101207/123809] //system/bt/common:libbt-common static link libbt-common.a
+[ 81% 101208/123809] //system/bt/common:libbt-common clang++ address_obfuscator.cc [arm]
+[ 81% 101209/123809] //system/bt/common:libbt-common clang++ message_loop_thread.cc [arm]
+[ 81% 101210/123809] //system/bt/common:libbt-common clang++ metric_id_allocator.cc [arm]
+[ 81% 101211/123809] //system/bt/common:libbt-common clang++ os_utils.cc [arm]
+[ 81% 101212/123809] //system/bt/common:libbt-common clang++ metrics.cc [arm]
+[ 81% 101213/123809] //system/bt/common:libbt-common clang++ time_util.cc [arm]
+[ 81% 101214/123809] //system/bt/common:libbt-common clang++ once_timer.cc [arm]
+[ 81% 101215/123809] //system/bt/common:libbt-common clang++ repeating_timer.cc [arm]
+[ 81% 101216/123809] //system/bt/common:libbt-common clang++ stop_watch_legacy.cc [arm]
+[ 81% 101217/123809] //system/bt/common:libbt-common static link libbt-common.a [arm]
+[ 81% 101218/123809] //system/bt/hci:libbt-hci clang++ src/btsnoop_mem.cc
+[ 81% 101219/123809] //system/bt/hci:libbt-hci clang++ src/buffer_allocator.cc
+[ 81% 101220/123809] //system/bt/hci:libbt-hci clang++ src/btsnoop_net.cc
+[ 81% 101221/123809] //system/bt/hci:libbt-hci clang++ src/btsnoop.cc
+[ 81% 101222/123809] //system/bt/hci:libbt-hci clang++ src/hci_inject.cc
+[ 81% 101223/123809] //system/bt/hci:libbt-hci clang++ src/hci_packet_factory.cc
+[ 81% 101224/123809] //system/bt/hci:libbt-hci clang++ src/hci_layer_android.cc
+[ 81% 101225/123809] //system/bt/hci:libbt-hci clang++ src/hci_packet_parser.cc
+[ 81% 101226/123809] //system/bt/hci:libbt-hci clang++ src/hci_layer.cc
+[ 81% 101227/123809] //system/bt/hci:libbt-hci clang++ src/packet_fragmenter.cc
+[ 81% 101228/123809] //system/bt/hci:libbt-hci static link libbt-hci.a
+[ 81% 101229/123809] //system/bt/hci:libbt-hci clang++ src/btsnoop_mem.cc [arm]
+[ 81% 101230/123809] //system/bt/hci:libbt-hci clang++ src/btsnoop_net.cc [arm]
+[ 81% 101231/123809] //system/bt/hci:libbt-hci clang++ src/buffer_allocator.cc [arm]
+[ 81% 101232/123809] //system/bt/hci:libbt-hci clang++ src/hci_inject.cc [arm]
+[ 81% 101233/123809] //system/bt/hci:libbt-hci clang++ src/btsnoop.cc [arm]
+[ 81% 101234/123809] //system/bt/hci:libbt-hci clang++ src/hci_packet_factory.cc [arm]
+[ 81% 101235/123809] //system/bt/hci:libbt-hci clang++ src/hci_layer_android.cc [arm]
+[ 81% 101236/123809] //system/bt/hci:libbt-hci clang++ src/hci_packet_parser.cc [arm]
+[ 81% 101237/123809] //system/bt/embdrv/sbc/decoder:libbt-sbc-decoder clang srce/alloc.c
+[ 81% 101238/123809] //system/bt/embdrv/sbc/decoder:libbt-sbc-decoder clang srce/bitalloc.c
+[ 81% 101239/123809] //system/bt/embdrv/sbc/decoder:libbt-sbc-decoder clang srce/bitalloc-sbc.c
+[ 81% 101240/123809] //system/bt/embdrv/sbc/decoder:libbt-sbc-decoder clang srce/bitstream-decode.c
+[ 81% 101241/123809] //system/bt/embdrv/sbc/decoder:libbt-sbc-decoder clang srce/decoder-oina.c
+[ 81% 101242/123809] //system/bt/embdrv/sbc/decoder:libbt-sbc-decoder clang srce/decoder-private.c
+[ 81% 101243/123809] //system/bt/hci:libbt-hci clang++ src/hci_layer.cc [arm]
+[ 81% 101244/123809] //system/bt/embdrv/sbc/decoder:libbt-sbc-decoder clang srce/decoder-sbc.c
+[ 81% 101245/123809] //system/bt/embdrv/sbc/decoder:libbt-sbc-decoder clang srce/dequant.c
+[ 81% 101246/123809] //system/bt/embdrv/sbc/decoder:libbt-sbc-decoder clang srce/framing-sbc.c
+[ 81% 101247/123809] //system/bt/embdrv/sbc/decoder:libbt-sbc-decoder clang srce/framing.c
+[ 81% 101248/123809] //system/bt/embdrv/sbc/decoder:libbt-sbc-decoder clang srce/oi_codec_version.c
+[ 81% 101249/123809] //system/bt/embdrv/sbc/decoder:libbt-sbc-decoder clang srce/synthesis-dct8.c
+[ 81% 101250/123809] //system/bt/embdrv/sbc/decoder:libbt-sbc-decoder clang srce/synthesis-8-generated.c
+[ 81% 101251/123809] //system/bt/embdrv/sbc/decoder:libbt-sbc-decoder clang srce/synthesis-sbc.c
+[ 81% 101252/123809] //system/bt/embdrv/sbc/decoder:libbt-sbc-decoder static link libbt-sbc-decoder.a
+[ 81% 101253/123809] //system/bt/embdrv/sbc/decoder:libbt-sbc-decoder clang srce/alloc.c [arm]
+[ 81% 101254/123809] //system/bt/embdrv/sbc/decoder:libbt-sbc-decoder clang srce/bitalloc-sbc.c [arm]
+[ 81% 101255/123809] //system/bt/embdrv/sbc/decoder:libbt-sbc-decoder clang srce/bitalloc.c [arm]
+[ 81% 101256/123809] //system/bt/embdrv/sbc/decoder:libbt-sbc-decoder clang srce/decoder-oina.c [arm]
+[ 81% 101257/123809] //system/bt/embdrv/sbc/decoder:libbt-sbc-decoder clang srce/bitstream-decode.c [arm]
+[ 81% 101258/123809] //system/bt/embdrv/sbc/decoder:libbt-sbc-decoder clang srce/decoder-private.c [arm]
+[ 81% 101259/123809] //system/bt/embdrv/sbc/decoder:libbt-sbc-decoder clang srce/decoder-sbc.c [arm]
+[ 81% 101260/123809] //system/bt/embdrv/sbc/decoder:libbt-sbc-decoder clang srce/dequant.c [arm]
+[ 81% 101261/123809] //system/bt/embdrv/sbc/decoder:libbt-sbc-decoder clang srce/framing-sbc.c [arm]
+[ 81% 101262/123809] //system/bt/hci:libbt-hci clang++ src/packet_fragmenter.cc [arm]
+[ 81% 101263/123809] //system/bt/embdrv/sbc/decoder:libbt-sbc-decoder clang srce/framing.c [arm]
+[ 81% 101264/123809] //system/bt/hci:libbt-hci static link libbt-hci.a [arm]
+[ 81% 101265/123809] //system/bt/embdrv/sbc/decoder:libbt-sbc-decoder clang srce/oi_codec_version.c [arm]
+[ 81% 101266/123809] //system/bt/embdrv/sbc/decoder:libbt-sbc-decoder clang srce/synthesis-dct8.c [arm]
+[ 81% 101267/123809] //system/bt/embdrv/sbc/decoder:libbt-sbc-decoder clang srce/synthesis-sbc.c [arm]
+[ 81% 101268/123809] //system/bt/embdrv/sbc/decoder:libbt-sbc-decoder clang srce/synthesis-8-generated.c [arm]
+[ 81% 101269/123809] //system/bt/embdrv/sbc/decoder:libbt-sbc-decoder static link libbt-sbc-decoder.a [arm]
+[ 81% 101270/123809] //system/bt/embdrv/sbc/encoder:libbt-sbc-encoder clang srce/sbc_dct_coeffs.c
+[ 81% 101271/123809] //system/bt/embdrv/sbc/encoder:libbt-sbc-encoder clang srce/sbc_dct.c
+[ 81% 101272/123809] //system/bt/embdrv/sbc/encoder:libbt-sbc-encoder clang srce/sbc_enc_bit_alloc_mono.c
+[ 81% 101273/123809] //system/bt/embdrv/sbc/encoder:libbt-sbc-encoder clang srce/sbc_enc_coeffs.c
+[ 81% 101274/123809] //system/bt/embdrv/sbc/encoder:libbt-sbc-encoder clang srce/sbc_enc_bit_alloc_ste.c
+[ 81% 101275/123809] //system/bt/embdrv/sbc/encoder:libbt-sbc-encoder clang srce/sbc_packing.c
+[ 81% 101276/123809] //system/bt/embdrv/sbc/encoder:libbt-sbc-encoder clang srce/sbc_encoder.c
+[ 81% 101277/123809] //system/bt/embdrv/sbc/encoder:libbt-sbc-encoder clang srce/sbc_dct.c [arm]
+[ 81% 101278/123809] //system/bt/embdrv/sbc/encoder:libbt-sbc-encoder clang srce/sbc_dct_coeffs.c [arm]
+[ 81% 101279/123809] //system/bt/embdrv/sbc/encoder:libbt-sbc-encoder clang srce/sbc_enc_bit_alloc_mono.c [arm]
+[ 81% 101280/123809] //system/bt/embdrv/sbc/encoder:libbt-sbc-encoder clang srce/sbc_enc_bit_alloc_ste.c [arm]
+[ 81% 101281/123809] //system/bt/embdrv/sbc/encoder:libbt-sbc-encoder clang srce/sbc_analysis.c [arm]
+[ 81% 101282/123809] //system/bt/embdrv/sbc/encoder:libbt-sbc-encoder clang srce/sbc_analysis.c
+[ 81% 101283/123809] //system/bt/embdrv/sbc/encoder:libbt-sbc-encoder clang srce/sbc_enc_coeffs.c [arm]
+[ 81% 101284/123809] //system/bt/embdrv/sbc/encoder:libbt-sbc-encoder static link libbt-sbc-encoder.a
+[ 81% 101285/123809] //system/bt/embdrv/sbc/encoder:libbt-sbc-encoder clang srce/sbc_encoder.c [arm]
+[ 81% 101286/123809] //system/bt/embdrv/sbc/encoder:libbt-sbc-encoder clang srce/sbc_packing.c [arm]
+[ 81% 101287/123809] //system/bt/embdrv/sbc/encoder:libbt-sbc-encoder static link libbt-sbc-encoder.a [arm]
+[ 81% 101288/123809] //system/bt/stack:libbt-stack clang++ crypto_toolbox/aes.cc
+[ 81% 101289/123809] //system/bt/stack:libbt-stack clang++ crypto_toolbox/aes_cmac.cc
+[ 81% 101290/123809] //system/bt/stack:libbt-stack clang++ crypto_toolbox/crypto_toolbox.cc
+[ 81% 101291/123809] //system/bt/stack:libbt-stack clang++ a2dp/a2dp_aac_decoder.cc
+[ 81% 101292/123809] //system/bt/stack:libbt-stack clang++ a2dp/a2dp_api.cc
+[ 81% 101293/123809] //system/bt/stack:libbt-stack clang++ a2dp/a2dp_aac.cc
+[ 81% 101294/123809] //system/bt/stack:libbt-stack clang++ a2dp/a2dp_aac_encoder.cc
+[ 81% 101295/123809] //system/bt/stack:libbt-stack clang++ a2dp/a2dp_sbc_decoder.cc
+[ 81% 101296/123809] //system/bt/stack:libbt-stack clang++ a2dp/a2dp_sbc.cc
+[ 81% 101297/123809] //system/bt/stack:libbt-stack clang++ a2dp/a2dp_sbc_up_sample.cc
+[ 81% 101298/123809] //system/bt/stack:libbt-stack clang++ a2dp/a2dp_codec_config.cc
+[ 81% 101299/123809] //system/bt/stack:libbt-stack clang++ a2dp/a2dp_sbc_encoder.cc
+[ 81% 101300/123809] //system/bt/stack:libbt-stack clang++ a2dp/a2dp_vendor.cc
+[ 81% 101301/123809] //system/bt/stack:libbt-stack clang++ a2dp/a2dp_vendor_aptx.cc
+[ 81% 101302/123809] //system/bt/stack:libbt-stack clang++ a2dp/a2dp_vendor_aptx_hd.cc
+[ 81% 101303/123809] //system/bt/stack:libbt-stack clang++ a2dp/a2dp_vendor_aptx_encoder.cc
+[ 81% 101304/123809] //system/bt/stack:libbt-stack clang++ a2dp/a2dp_vendor_aptx_hd_encoder.cc
+[ 81% 101305/123809] //system/bt/stack:libbt-stack clang++ a2dp/a2dp_vendor_ldac_abr.cc
+[ 81% 101306/123809] //system/bt/stack:libbt-stack clang++ a2dp/a2dp_vendor_ldac_decoder.cc
+[ 81% 101307/123809] //system/bt/stack:libbt-stack clang++ a2dp/a2dp_vendor_ldac.cc
+[ 81% 101308/123809] //system/bt/stack:libbt-stack clang++ a2dp/a2dp_vendor_ldac_encoder.cc
+[ 81% 101309/123809] //system/bt/stack:libbt-stack clang++ avct/avct_api.cc
+[ 81% 101310/123809] //system/bt/stack:libbt-stack clang++ avct/avct_bcb_act.cc
+[ 81% 101311/123809] //system/bt/stack:libbt-stack clang++ avct/avct_ccb.cc
+[ 81% 101312/123809] //system/bt/stack:libbt-stack clang++ avct/avct_lcb.cc
+[ 81% 101313/123809] //system/bt/stack:libbt-stack clang++ avct/avct_l2c.cc
+[ 81% 101314/123809] //system/bt/stack:libbt-stack clang++ avct/avct_l2c_br.cc
+[ 81% 101315/123809] //system/bt/stack:libbt-stack clang++ avct/avct_lcb_act.cc
+[ 81% 101316/123809] //system/bt/stack:libbt-stack clang++ avdt/avdt_ad.cc
+[ 81% 101317/123809] //system/bt/stack:libbt-stack clang++ avdt/avdt_ccb.cc
+[ 81% 101318/123809] //system/bt/stack:libbt-stack clang++ avdt/avdt_ccb_act.cc
+[ 81% 101319/123809] //system/bt/stack:libbt-stack clang++ avdt/avdt_api.cc
+[ 81% 101320/123809] //system/bt/stack:libbt-stack clang++ avdt/avdt_l2c.cc
+[ 81% 101321/123809] //system/bt/stack:libbt-stack clang++ avdt/avdt_scb.cc
+[ 81% 101322/123809] //system/bt/stack:libbt-stack clang++ avdt/avdt_msg.cc
+[ 81% 101323/123809] //system/bt/stack:libbt-stack clang++ avdt/avdt_scb_act.cc
+[ 81% 101324/123809] //system/bt/stack:libbt-stack clang++ avrc/avrc_bld_ct.cc
+[ 81% 101325/123809] //system/bt/stack:libbt-stack clang++ avrc/avrc_api.cc
+[ 81% 101326/123809] //system/bt/stack:libbt-stack clang++ avrc/avrc_bld_tg.cc
+[ 81% 101327/123809] //system/bt/stack:libbt-stack clang++ avrc/avrc_opt.cc
+[ 81% 101328/123809] //system/bt/stack:libbt-stack clang++ avrc/avrc_pars_ct.cc
+[ 81% 101329/123809] //system/bt/stack:libbt-stack clang++ avrc/avrc_pars_tg.cc
+[ 81% 101330/123809] //system/bt/stack:libbt-stack clang++ avrc/avrc_sdp.cc
+[ 81% 101331/123809] //system/bt/stack:libbt-stack clang++ avrc/avrc_utils.cc
+[ 81% 101332/123809] //system/bt/stack:libbt-stack clang++ bnep/bnep_api.cc
+[ 81% 101333/123809] //system/bt/stack:libbt-stack clang++ bnep/bnep_main.cc
+[ 81% 101334/123809] //system/bt/stack:libbt-stack clang++ bnep/bnep_utils.cc
+[ 81% 101335/123809] //system/bt/stack:libbt-stack clang++ acl/acl.cc
+[ 81% 101336/123809] //system/bt/stack:libbt-stack clang++ acl/ble_acl.cc
+[ 81% 101337/123809] //system/bt/stack:libbt-stack clang++ btm/ble_advertiser_hci_interface.cc
+[ 81% 101338/123809] //system/bt/stack:libbt-stack clang++ btm/ble_scanner_hci_interface.cc
+[ 81% 101339/123809] //system/bt/stack:libbt-stack clang++ btm/btm_ble_addr.cc
+[ 81% 101340/123809] //system/bt/stack:libbt-stack clang++ acl/btm_acl.cc
+[ 81% 101341/123809] //system/bt/stack:libbt-stack clang++ btm/btm_ble.cc
+[ 81% 101342/123809] //system/bt/stack:libbt-stack clang++ btm/btm_ble_bgconn.cc
+[ 81% 101343/123809] //system/bt/stack:libbt-stack clang++ btm/btm_ble_adv_filter.cc
+[ 81% 101344/123809] //system/bt/stack:libbt-stack clang++ btm/btm_ble_batchscan.cc
+[ 81% 101345/123809] //system/bt/stack:libbt-stack clang++ acl/btm_ble_connection_establishment.cc
+[ 81% 101346/123809] //system/bt/stack:libbt-stack clang++ btm/btm_ble_cont_energy.cc
+[ 81% 101347/123809] //system/bt/stack:libbt-stack clang++ btm/btm_ble_gap.cc
+[ 81% 101348/123809] //system/bt/stack:libbt-stack clang++ btm/btm_ble_privacy.cc
+[ 81% 101349/123809] //system/bt/stack:libbt-stack clang++ btm/btm_client_interface.cc
+[ 81% 101350/123809] //system/bt/stack:libbt-stack clang++ btm/btm_ble_multi_adv.cc
+[ 81% 101351/123809] //system/bt/stack:libbt-stack clang++ btm/btm_dev.cc
+[ 81% 101352/123809] //system/bt/stack:libbt-stack clang++ btm/btm_devctl.cc
