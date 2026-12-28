@@ -1,347 +1,4 @@
-utf:libutf clang runestrstr.c [apex30]
-[ 97% 120211/123798] //external/libutf:libutf clang utfecpy.c [apex30]
-[ 97% 120212/123798] //external/libutf:libutf clang runetype.c [apex30]
-[ 97% 120213/123798] //external/libutf:libutf clang utflen.c [apex30]
-[ 97% 120214/123798] //external/libutf:libutf clang utfrrune.c [apex30]
-[ 97% 120215/123798] //external/libutf:libutf clang utfnlen.c [apex30]
-[ 97% 120216/123798] //external/libutf:libutf clang utfrune.c [apex30]
-[ 97% 120217/123798] //external/libutf:libutf clang utfutf.c [apex30]
-[ 97% 120218/123798] //external/libutf:libutf static link libutf.a [apex30]
-[ 97% 120219/123798] //frameworks/base/native/webview/plat_support:libwebviewchromium_plat_support link libwebviewchromium_plat_support.so [arm]
-[ 97% 120220/123798] Copy: out/target/product/c7ltechn/symbols/system/lib/libwebviewchromium_plat_support.so
-[ 97% 120221/123798] //frameworks/base/native/webview/plat_support:libwebviewchromium_plat_support strip libwebviewchromium_plat_support.so [arm]
-[ 97% 120222/123798] target Prebuilt: libwebviewchromium_plat_support_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libwebviewchromium_plat_support_intermediates/libwebviewchromium_plat_support.so)
-[ 97% 120223/123798] Install: out/target/product/c7ltechn/system/lib/libwebviewchromium_plat_support.so
-[ 97% 120224/123798] //frameworks/wilhelm/src:libwilhelm link libwilhelm.so [arm]
-[ 97% 120225/123798] Copy: out/target/product/c7ltechn/symbols/system/lib/libwilhelm.so
-[ 97% 120226/123798] //frameworks/wilhelm/src:libwilhelm strip libwilhelm.so [arm]
-[ 97% 120227/123798] target Prebuilt: libwilhelm_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libwilhelm_intermediates/libwilhelm.so)
-[ 97% 120228/123798] Install: out/target/product/c7ltechn/system/lib/libwilhelm.so
-[ 97% 120229/123798] //frameworks/wilhelm/src:libwilhelm generate toc libwilhelm.so [arm]
-[ 97% 120230/123798] //frameworks/base/cmds/app_process:app_process link app_process32 [arm]
-[ 97% 120231/123798] Copy: out/target/product/c7ltechn/symbols/system/bin/app_process32
-[ 97% 120232/123798] //frameworks/base/cmds/app_process:app_process strip app_process32 [arm]
-[ 97% 120233/123798] target Prebuilt: app_process_32 (out/target/product/c7ltechn/obj_arm/EXECUTABLES/app_process_intermediates/app_process32)
-[ 97% 120234/123798] Install: out/target/product/c7ltechn/system/bin/app_process32
-[ 97% 120235/123798] //frameworks/wilhelm/src:libOpenMAXAL link libOpenMAXAL.so [arm]
-[ 97% 120236/123798] Copy: out/target/product/c7ltechn/symbols/system/lib/libOpenMAXAL.so
-[ 97% 120237/123798] //frameworks/wilhelm/src:libOpenMAXAL strip libOpenMAXAL.so [arm]
-[ 97% 120238/123798] //external/marisa-trie:marisa-trie clang++ lib/marisa/agent.cc [apex30]
-[ 97% 120239/123798] //frameworks/wilhelm/src:libOpenSLES link libOpenSLES.so [arm]
-[ 97% 120240/123798] Copy: out/target/product/c7ltechn/symbols/system/lib/libOpenSLES.so
-[ 97% 120241/123798] //frameworks/wilhelm/src:libOpenSLES strip libOpenSLES.so [arm]
-[ 97% 120242/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ tools/optimize/sparsity/format_converter.cc [apex30]
-[ 97% 120243/123798] //external/marisa-trie:marisa-trie clang++ lib/marisa/keyset.cc [apex30]
-[ 97% 120244/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ tools/versioning/op_version.cc [apex30]
-[ 97% 120245/123798] //external/tensorflow/tensorflow/lite:libtflite_static static link libtflite_static.a [apex30]
-[ 97% 120246/123798] //external/marisa-trie:marisa-trie clang++ lib/marisa/grimoire/io/mapper.cc [apex30]
-[ 97% 120247/123798] //frameworks/wilhelm/src:libOpenMAXAL header-abi-linker libOpenMAXAL.so.lsdump [arm]
-[ 97% 120248/123798] //external/marisa-trie:marisa-trie clang++ lib/marisa/trie.cc [apex30]
-[ 97% 120249/123798] //external/marisa-trie:marisa-trie clang++ lib/marisa/grimoire/io/reader.cc [apex30]
-[ 97% 120250/123798] //frameworks/wilhelm/src:libOpenSLES header-abi-linker libOpenSLES.so.lsdump [arm]
-[ 97% 120251/123798] //frameworks/wilhelm/src:libOpenMAXAL header-abi-diff libOpenMAXAL.so.abidiff [arm]
-[ 97% 120252/123798] target Prebuilt: libOpenMAXAL_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libOpenMAXAL_intermediates/libOpenMAXAL.so)
-[ 97% 120253/123798] Install: out/target/product/c7ltechn/system/lib/libOpenMAXAL.so
-[ 97% 120254/123798] //external/marisa-trie:marisa-trie clang++ lib/marisa/grimoire/io/writer.cc [apex30]
-[ 97% 120255/123798] //frameworks/wilhelm/src:libOpenSLES header-abi-diff libOpenSLES.so.abidiff [arm]
-[ 97% 120256/123798] target Prebuilt: libOpenSLES_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libOpenSLES_intermediates/libOpenSLES.so)
-[ 97% 120257/123798] Install: out/target/product/c7ltechn/system/lib/libOpenSLES.so
-[ 97% 120258/123798] //external/marisa-trie:marisa-trie clang++ lib/marisa/grimoire/vector/bit-vector.cc [apex30]
-[ 97% 120259/123798] //external/marisa-trie:marisa-trie clang++ lib/marisa/grimoire/trie/tail.cc [apex30]
-[ 97% 120260/123798] //external/marisa-trie:marisa-trie clang++ lib/marisa/grimoire/trie/louds-trie.cc [apex30]
-[ 97% 120261/123798] //external/marisa-trie:marisa-trie static link marisa-trie.a [apex30]
-[ 97% 120262/123798] //external/tflite-support:tflite_support clang++ tensorflow_lite_support/cc/utils/common_utils.cc [apex30]
-[ 97% 120263/123798] //external/tflite-support:tflite_support clang++ tensorflow_lite_support/custom_ops/kernel/sentencepiece/sentencepiece_tokenizer_tflite.cc [apex30]
-[ 97% 120264/123798] //external/tflite-support:tflite_support clang++ tensorflow_lite_support/custom_ops/kernel/sentencepiece/optimized_encoder.cc [apex30]
-[ 97% 120265/123798] generate framework_non_updatable.aidl
-[ 97% 120266/123798] //frameworks/base/apex/appsearch/framework:framework-appsearch aidl [common apex10000]
-[ 97% 120267/123798] //external/tflite-support:tflite_support clang++ tensorflow_lite_support/custom_ops/kernel/ragged/ragged_range_tflite.cc [apex30]
-[ 97% 120268/123798] //external/tflite-support:tflite_support clang++ tensorflow_lite_support/custom_ops/kernel/ragged/ragged_tensor_to_tensor_tflite.cc [apex30]
-[ 97% 120269/123798] //frameworks/base/apex/appsearch/framework:framework-appsearch.impl aidl [common]
-[ 97% 120270/123798] //frameworks/base/apex/appsearch/framework:framework-appsearch turbine [common apex10000]
-[ 97% 120271/123798] //frameworks/base/apex/appsearch/framework:framework-appsearch for turbine [common apex10000]
-[ 97% 120272/123798] //frameworks/base/apex/appsearch/framework:framework-appsearch jarjar [common apex10000]
-[ 97% 120273/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/framework-appsearch.com.android.appsearch_intermediates/classes-header.jar
-[ 97% 120274/123798] //frameworks/base/apex/appsearch/framework:framework-appsearch.stubs.source aidl [common]
-[ 97% 120275/123798] //frameworks/base/apex/appsearch/framework:framework-appsearch.impl turbine [common]
-[ 97% 120276/123798] //frameworks/base/apex/appsearch/framework:framework-appsearch.impl for turbine [common]
-[ 97% 120277/123798] //frameworks/base/apex/appsearch/framework:framework-appsearch.impl jarjar [common]
-[ 97% 120278/123798] //frameworks/base/apex/appsearch/framework:framework-appsearch.stubs.source.module_lib aidl [common]
-[ 97% 120279/123798] //frameworks/base/apex/appsearch/framework:framework-appsearch javac [common apex10000]
-[ 97% 120280/123798] //frameworks/base/apex/appsearch/framework:framework-appsearch for javac [common apex10000]
-[ 97% 120281/123798] //frameworks/base/apex/appsearch/framework:framework-appsearch jarjar [common apex10000]
-[ 97% 120282/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/framework-appsearch.com.android.appsearch_intermediates/classes.jar
-[ 97% 120283/123798] //frameworks/base/apex/appsearch/framework:framework-appsearch d8 [common apex10000]
-[ 97% 120284/123798] //frameworks/base/apex/appsearch/framework:framework-appsearch align [common apex10000]
-[ 97% 120285/123798] //frameworks/base/apex/appsearch/framework:framework-appsearch.stubs.source.system aidl [common]
-[ 97% 120286/123798] //frameworks/base/apex/appsearch/framework:framework-appsearch.stubs.source metalava merged [common]
-[ 97% 120287/123798] //frameworks/base/apex/appsearch/framework:framework-appsearch.stubs turbine [common]
-[ 97% 120288/123798] //frameworks/base/apex/appsearch/framework:framework-appsearch.stubs for turbine [common]
-[ 97% 120289/123798] //frameworks/base/apex/appsearch/framework:framework-appsearch.stubs.source.module_lib metalava merged [common]
-[ 97% 120290/123798] //frameworks/base/apex/appsearch/framework:framework-appsearch.stubs.module_lib turbine [common]
-[ 97% 120291/123798] //frameworks/base/apex/appsearch/framework:framework-appsearch.stubs.module_lib for turbine [common]
-[ 97% 120292/123798] //frameworks/base/apex/appsearch/framework:framework-appsearch.stubs javac [common]
-[ 97% 120293/123798] //packages/modules/Connectivity/framework:framework-connectivity aidl [common apex30]
-[ 97% 120294/123798] //packages/modules/Connectivity/framework:framework-connectivity.impl aidl [common]
-[ 97% 120295/123798] //frameworks/base/apex/appsearch/framework:framework-appsearch.stubs d8 [common]
-[ 97% 120296/123798] //packages/modules/Connectivity/framework:framework-connectivity.stubs.source aidl [common]
-[ 97% 120297/123798] //frameworks/base/apex/appsearch/framework:framework-appsearch.stubs.source.system metalava merged [common]
-[ 97% 120298/123798] //packages/modules/Connectivity/framework:framework-connectivity.stubs.source.module_lib aidl [common]
-[ 97% 120299/123798] //frameworks/base/apex/appsearch:com.android.appsearch-bootclasspath-fragment modular hiddenapi removed dex signatures [common apex10000]
-WARNING: An illegal reflective access operation has occurred
-WARNING: Illegal reflective access by com.intellij.util.ReflectionUtil (file:/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/host/linux-x86/framework/metalava.jar) to method java.util.ResourceBundle.setParent(java.util.ResourceBundle)
-WARNING: Please consider reporting this to the maintainers of com.intellij.util.ReflectionUtil
-WARNING: Use --illegal-access=warn to enable warnings of further illegal reflective access operations
-WARNING: All illegal access operations will be denied in a future release
-[ 97% 120300/123798] //frameworks/base/apex/appsearch/framework:framework-appsearch.stubs.system turbine [common]
-[ 97% 120301/123798] //frameworks/base/apex/appsearch/framework:framework-appsearch.stubs.system for turbine [common]
-[ 97% 120302/123798] //frameworks/base/apex/appsearch/framework:framework-appsearch.stubs.system javac [common]
-[ 97% 120303/123798] //frameworks/base/apex/appsearch/framework:framework-appsearch.stubs.system d8 [common]
-[ 97% 120304/123798] //packages/modules/Connectivity/framework:framework-connectivity.stubs.source.system aidl [common]
-[ 97% 120305/123798] //packages/modules/Connectivity/framework:framework-connectivity.stubs.source metalava merged [common]
-[ 97% 120306/123798] //packages/modules/Connectivity/framework:framework-connectivity.stubs turbine [common]
-[ 97% 120307/123798] //packages/modules/Connectivity/framework:framework-connectivity.stubs for turbine [common]
-[ 97% 120308/123798] //packages/modules/Connectivity/framework:framework-connectivity.stubs.source.module_lib metalava merged [common]
-[ 97% 120309/123798] //packages/modules/Connectivity/framework:framework-connectivity.stubs.module_lib turbine [common]
-[ 97% 120310/123798] //packages/modules/Connectivity/framework:framework-connectivity.stubs.module_lib for turbine [common]
-[ 97% 120311/123798] //packages/modules/Connectivity/framework:framework-connectivity.stubs javac [common]
-[ 97% 120312/123798] //packages/modules/IPsec:android.net.ipsec.ike turbine [common com.android.ipsec]
-[ 97% 120313/123798] //packages/modules/IPsec:android.net.ipsec.ike for turbine [common com.android.ipsec]
-[ 97% 120314/123798] //packages/modules/IPsec:android.net.ipsec.ike jarjar [common com.android.ipsec]
-[ 97% 120315/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/android.net.ipsec.ike.com.android.ipsec_intermediates/classes-header.jar
-[ 97% 120316/123798] //packages/modules/Connectivity/framework:framework-connectivity.stubs.source.system metalava merged [common]
-[ 97% 120317/123798] //packages/modules/IPsec:android.net.ipsec.ike javac [common com.android.ipsec]
-[ 97% 120318/123798] //packages/modules/IPsec:android.net.ipsec.ike for javac [common com.android.ipsec]
-[ 97% 120319/123798] //packages/modules/IPsec:android.net.ipsec.ike jarjar [common com.android.ipsec]
-[ 97% 120320/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/android.net.ipsec.ike.com.android.ipsec_intermediates/classes.jar
-[ 97% 120321/123798] //packages/modules/IPsec:android.net.ipsec.ike d8 [common com.android.ipsec]
-[ 97% 120322/123798] //packages/modules/IPsec:android.net.ipsec.ike align [common com.android.ipsec]
-[ 97% 120323/123798] //packages/modules/IPsec:android.net.ipsec.ike.stubs.source metalava merged [common]
-[ 97% 120324/123798] //packages/modules/IPsec:android.net.ipsec.ike.stubs.source.module_lib metalava merged [common]
-[ 97% 120325/123798] //packages/modules/IPsec:android.net.ipsec.ike.stubs turbine [common]
-[ 97% 120326/123798] //packages/modules/IPsec:android.net.ipsec.ike.stubs for turbine [common]
-[ 97% 120327/123798] //packages/modules/IPsec:android.net.ipsec.ike.stubs.module_lib turbine [common]
-[ 97% 120328/123798] //packages/modules/IPsec:android.net.ipsec.ike.stubs.module_lib for turbine [common]
-[ 97% 120329/123798] //packages/modules/IPsec:android.net.ipsec.ike.stubs javac [common]
-[ 97% 120330/123798] //packages/modules/IPsec:android.net.ipsec.ike.stubs d8 [common]
-[ 97% 120331/123798] //packages/modules/Connectivity/framework:framework-connectivity.stubs d8 [common]
-[ 97% 120332/123798] //packages/modules/Connectivity/framework:framework-connectivity.stubs.system turbine [common]
-[ 97% 120333/123798] //packages/modules/Connectivity/framework:framework-connectivity.stubs.system for turbine [common]
-[ 97% 120334/123798] //packages/modules/Connectivity/framework:framework-connectivity.stubs.module_lib javac [common]
-[ 97% 120335/123798] //packages/modules/Connectivity/framework:framework-connectivity.stubs.system javac [common]
-[ 97% 120336/123798] //packages/modules/Connectivity/framework:framework-connectivity.stubs.module_lib d8 [common]
-[ 97% 120337/123798] //frameworks/base/apex/media/framework:framework-media.stubs.source aidl [common]
-[ 97% 120338/123798] //packages/modules/Connectivity/framework:framework-connectivity.stubs.system d8 [common]
-[ 97% 120339/123798] //frameworks/base/apex/media/framework:framework-media.stubs.source.module_lib aidl [common]
-[ 97% 120340/123798] //packages/modules/IPsec:android.net.ipsec.ike.stubs.source.system metalava merged [common]
-[ 97% 120341/123798] //packages/modules/IPsec:android.net.ipsec.ike.stubs.system turbine [common]
-[ 97% 120342/123798] //packages/modules/IPsec:android.net.ipsec.ike.stubs.system for turbine [common]
-[ 97% 120343/123798] //packages/modules/IPsec:android.net.ipsec.ike.stubs.system javac [common]
-[ 97% 120344/123798] //packages/modules/IPsec:android.net.ipsec.ike.stubs.system d8 [common]
-[ 97% 120345/123798] //packages/modules/IPsec/apex:com.android.ipsec-bootclasspath-fragment modular hiddenapi removed dex signatures [common com.android.ipsec]
-WARNING: An illegal reflective access operation has occurred
-WARNING: Illegal reflective access by com.intellij.util.ReflectionUtil (file:/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/host/linux-x86/framework/metalava.jar) to method java.util.ResourceBundle.setParent(java.util.ResourceBundle)
-WARNING: Please consider reporting this to the maintainers of com.intellij.util.ReflectionUtil
-WARNING: Use --illegal-access=warn to enable warnings of further illegal reflective access operations
-WARNING: All illegal access operations will be denied in a future release
-[ 97% 120346/123798] //frameworks/base/apex/media/framework:framework-media.stubs.source.system aidl [common]
-[ 97% 120347/123798] //frameworks/base/apex/media/framework:framework-media.stubs.source metalava merged [common]
-[ 97% 120348/123798] //frameworks/base/apex/media/framework:framework-media.stubs turbine [common]
-[ 97% 120349/123798] //frameworks/base/apex/media/framework:framework-media.stubs for turbine [common]
-[ 97% 120350/123798] //frameworks/base/apex/media/framework:framework-media.stubs.source.module_lib metalava merged [common]
-[ 97% 120351/123798] //frameworks/base/apex/media/framework:framework-media.stubs javac [common]
-[ 97% 120352/123798] //frameworks/base/apex/media/framework:framework-media.stubs.module_lib turbine [common]
-[ 97% 120353/123798] //frameworks/base/apex/media/framework:framework-media.stubs.module_lib for turbine [common]
-[ 97% 120354/123798] //packages/providers/MediaProvider/apex/framework:framework-mediaprovider turbine [common apex30]
-[ 97% 120355/123798] //packages/providers/MediaProvider/apex/framework:framework-mediaprovider for turbine [common apex30]
-[ 97% 120356/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/framework-mediaprovider.com.android.mediaprovider_intermediates/classes-header.jar
-[ 97% 120357/123798] //frameworks/base/apex/media/framework:framework-media.stubs d8 [common]
-[ 97% 120358/123798] //packages/providers/MediaProvider/apex/framework:framework-mediaprovider.impl turbine [common]
-[ 97% 120359/123798] //packages/providers/MediaProvider/apex/framework:framework-mediaprovider.impl for turbine [common]
-[ 97% 120360/123798] //packages/providers/MediaProvider/apex/framework:framework-mediaprovider javac [common apex30]
-[ 97% 120361/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/framework-mediaprovider.com.android.mediaprovider_intermediates/classes.jar
-[ 97% 120362/123798] //frameworks/base/apex/media/framework:framework-media.stubs.source.system metalava merged [common]
-[ 97% 120363/123798] //frameworks/av/apex:com.android.media-bootclasspath-fragment modular hiddenapi removed dex signatures [common apex29]
-WARNING: An illegal reflective access operation has occurred
-WARNING: Illegal reflective access by com.intellij.util.ReflectionUtil (file:/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/host/linux-x86/framework/metalava.jar) to method java.util.ResourceBundle.setParent(java.util.ResourceBundle)
-WARNING: Please consider reporting this to the maintainers of com.intellij.util.ReflectionUtil
-WARNING: Use --illegal-access=warn to enable warnings of further illegal reflective access operations
-WARNING: All illegal access operations will be denied in a future release
-[ 97% 120364/123798] //packages/providers/MediaProvider/apex/framework:framework-mediaprovider d8 [common apex30]
-[ 97% 120365/123798] //frameworks/base/apex/media/framework:framework-media.stubs.system turbine [common]
-[ 97% 120366/123798] //frameworks/base/apex/media/framework:framework-media.stubs.system for turbine [common]
-[ 97% 120367/123798] //packages/providers/MediaProvider/apex/framework:framework-mediaprovider align [common apex30]
-[ 97% 120368/123798] //frameworks/base/apex/media/framework:framework-media.stubs.system javac [common]
-[ 97% 120369/123798] //frameworks/base/apex/media/framework:framework-media.stubs.system d8 [common]
-[ 97% 120370/123798] //packages/providers/MediaProvider/apex/framework:framework-mediaprovider.stubs.source metalava merged [common]
-[ 97% 120371/123798] //packages/providers/MediaProvider/apex/framework:framework-mediaprovider.stubs turbine [common]
-[ 97% 120372/123798] //packages/providers/MediaProvider/apex/framework:framework-mediaprovider.stubs for turbine [common]
-[ 97% 120373/123798] //packages/providers/MediaProvider/apex/framework:framework-mediaprovider.stubs javac [common]
-[ 97% 120374/123798] //packages/providers/MediaProvider/apex/framework:framework-mediaprovider.stubs.source.module_lib metalava merged [common]
-[ 97% 120375/123798] //packages/providers/MediaProvider/apex/framework:framework-mediaprovider.stubs.module_lib turbine [common]
-[ 97% 120376/123798] //packages/providers/MediaProvider/apex/framework:framework-mediaprovider.stubs.module_lib for turbine [common]
-[ 97% 120377/123798] //packages/modules/Permission/framework-s:framework-permission-s aidl [common apex30]
-[ 97% 120378/123798] //packages/modules/Permission/framework-s:framework-permission-s-shared aidl [common]
-[ 97% 120379/123798] //packages/providers/MediaProvider/apex/framework:framework-mediaprovider.stubs d8 [common]
-[ 97% 120380/123798] //packages/modules/Permission/framework-s:framework-permission-s-shared aidl [common apex30]
-[ 97% 120381/123798] //packages/modules/Permission/framework-s:framework-permission-s-shared turbine [common]
-[ 97% 120382/123798] //packages/modules/Permission/framework-s:framework-permission-s-shared for turbine [common]
-[ 97% 120383/123798] //packages/providers/MediaProvider/apex/framework:framework-mediaprovider.stubs.source.system metalava merged [common]
-[ 97% 120384/123798] //packages/modules/Permission/framework-s:framework-permission-s-shared turbine [common apex30]
-[ 97% 120385/123798] //packages/providers/MediaProvider/apex:com.android.mediaprovider-bootclasspath-fragment modular hiddenapi removed dex signatures [common apex30]
-WARNING: An illegal reflective access operation has occurred
-WARNING: Illegal reflective access by com.intellij.util.ReflectionUtil (file:/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/host/linux-x86/framework/metalava.jar) to method java.util.ResourceBundle.setParent(java.util.ResourceBundle)
-WARNING: Please consider reporting this to the maintainers of com.intellij.util.ReflectionUtil
-WARNING: Use --illegal-access=warn to enable warnings of further illegal reflective access operations
-WARNING: All illegal access operations will be denied in a future release
-[ 97% 120386/123798] //packages/providers/MediaProvider/apex/framework:framework-mediaprovider.stubs.system turbine [common]
-[ 97% 120387/123798] //packages/providers/MediaProvider/apex/framework:framework-mediaprovider.stubs.system for turbine [common]
-[ 97% 120388/123798] //packages/modules/Permission/framework-s:framework-permission-s-shared for turbine [common apex30]
-[ 97% 120389/123798] //packages/providers/MediaProvider/apex/framework:framework-mediaprovider.stubs.system javac [common]
-[ 97% 120390/123798] //packages/modules/Permission/framework-s:framework-permission-s-shared javac [common apex30]
-[ 97% 120391/123798] //packages/modules/Permission/framework-s:framework-permission-s turbine [common apex30]
-[ 97% 120392/123798] //packages/modules/Permission/framework-s:framework-permission-s for turbine [common apex30]
-[ 97% 120393/123798] //packages/modules/Permission/framework-s:framework-permission-s jarjar [common apex30]
-[ 97% 120394/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/framework-permission-s.com.android.permission_intermediates/classes-header.jar
-[ 97% 120395/123798] //packages/modules/Permission/framework-s:framework-permission-s.impl aidl [common]
-[ 97% 120396/123798] //packages/providers/MediaProvider/apex/framework:framework-mediaprovider.stubs.system d8 [common]
-[ 97% 120397/123798] //packages/modules/Permission/framework-s:framework-permission-s.impl turbine [common]
-[ 97% 120398/123798] //packages/modules/Permission/framework-s:framework-permission-s.impl for turbine [common]
-[ 97% 120399/123798] //packages/modules/Permission/framework-s:framework-permission-s.impl jarjar [common]
-[ 97% 120400/123798] //packages/providers/MediaProvider/apex:com.android.mediaprovider-bootclasspath-fragment modular hiddenapi stub flags [common apex30]
-[ 97% 120401/123798] //packages/modules/Permission/framework-s:framework-permission-s.stubs.source aidl [common]
-[ 97% 120402/123798] //packages/modules/Permission/framework-s:framework-permission-s javac [common apex30]
-[ 97% 120403/123798] //packages/modules/Permission/framework-s:framework-permission-s for javac [common apex30]
-[ 97% 120404/123798] //packages/providers/MediaProvider/apex:com.android.mediaprovider-bootclasspath-fragment modular hiddenapi annotation flags [common apex30]
-[ 97% 120405/123798] //packages/modules/Permission/framework-s:framework-permission-s jarjar [common apex30]
-[ 97% 120406/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/framework-permission-s.com.android.permission_intermediates/classes.jar
-[ 97% 120407/123798] //packages/providers/MediaProvider/apex:com.android.mediaprovider-bootclasspath-fragment modular hiddenapi all flags [common apex30]
-[ 97% 120408/123798] //packages/providers/MediaProvider/apex:com.android.mediaprovider-bootclasspath-fragment hiddenapi encode dex [common apex30]
-[ 97% 120409/123798] //packages/providers/MediaProvider/apex:com.android.mediaprovider-bootclasspath-fragment align [common apex30]
-[ 97% 120410/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/framework-mediaprovider.com.android.mediaprovider_intermediates/javalib.jar
-[ 97% 120411/123798] Copy: out/target/product/c7ltechn/obj/JAVA_LIBRARIES/framework-mediaprovider.com.android.mediaprovider_intermediates/javalib.jar
-[ 97% 120412/123798] Install: out/target/product/c7ltechn/system/apex/com.android.mediaprovider/javalib/framework-mediaprovider.jar
-[ 97% 120413/123798] //packages/modules/Permission/framework-s:framework-permission-s.stubs.source.module_lib aidl [common]
-[ 97% 120414/123798] //packages/modules/Permission/framework-s:framework-permission-s d8 [common apex30]
-[ 97% 120415/123798] //packages/modules/Permission/framework-s:framework-permission-s align [common apex30]
-[ 97% 120416/123798] //packages/modules/Permission/framework-s:framework-permission-s.stubs.source.system aidl [common]
-[ 97% 120417/123798] //packages/modules/Permission/framework-s:framework-permission-s.stubs.source metalava merged [common]
-[ 97% 120418/123798] //packages/modules/Permission/framework-s:framework-permission-s.stubs.source.module_lib metalava merged [common]
-[ 97% 120419/123798] //packages/modules/Permission/framework-s:framework-permission-s.stubs turbine [common]
-[ 97% 120420/123798] //packages/modules/Permission/framework-s:framework-permission-s.stubs for turbine [common]
-[ 97% 120421/123798] //packages/modules/Permission/framework-s:framework-permission-s.stubs.module_lib turbine [common]
-[ 97% 120422/123798] //packages/modules/Permission/framework-s:framework-permission-s.stubs.module_lib for turbine [common]
-[ 97% 120423/123798] //packages/modules/Scheduling/framework:framework-scheduling aidl [common apex10000]
-[ 97% 120424/123798] //packages/modules/Permission/framework-s:framework-permission-s.stubs javac [common]
-[ 97% 120425/123798] //packages/modules/Scheduling/framework:framework-scheduling turbine [common apex10000]
-[ 97% 120426/123798] //packages/modules/Scheduling/framework:framework-scheduling for turbine [common apex10000]
-[ 97% 120427/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/framework-scheduling.com.android.scheduling_intermediates/classes-header.jar
-[ 97% 120428/123798] //packages/modules/Permission/framework-s:framework-permission-s.stubs d8 [common]
-[ 97% 120429/123798] //packages/modules/Scheduling/framework:framework-scheduling.impl aidl [common]
-[ 97% 120430/123798] //packages/modules/Permission/framework-s:framework-permission-s.stubs.source.system metalava merged [common]
-[ 97% 120431/123798] //packages/modules/Scheduling/framework:framework-scheduling.impl turbine [common]
-[ 97% 120432/123798] //packages/modules/Scheduling/framework:framework-scheduling javac [common apex10000]
-[ 97% 120433/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/framework-scheduling.com.android.scheduling_intermediates/classes.jar
-[ 97% 120434/123798] //packages/modules/Permission:com.android.permission-bootclasspath-fragment modular hiddenapi removed dex signatures [common apex30]
-WARNING: An illegal reflective access operation has occurred
-WARNING: Illegal reflective access by com.intellij.util.ReflectionUtil (file:/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/host/linux-x86/framework/metalava.jar) to method java.util.ResourceBundle.setParent(java.util.ResourceBundle)
-WARNING: Please consider reporting this to the maintainers of com.intellij.util.ReflectionUtil
-WARNING: Use --illegal-access=warn to enable warnings of further illegal reflective access operations
-WARNING: All illegal access operations will be denied in a future release
-[ 97% 120435/123798] //packages/modules/Permission/framework-s:framework-permission-s.stubs.system turbine [common]
-[ 97% 120436/123798] //packages/modules/Permission/framework-s:framework-permission-s.stubs.system for turbine [common]
-[ 97% 120437/123798] //packages/modules/Scheduling/framework:framework-scheduling.impl for turbine [common]
-[ 97% 120438/123798] //packages/modules/Scheduling/framework:framework-scheduling.stubs.source aidl [common]
-[ 97% 120439/123798] //packages/modules/Permission/framework-s:framework-permission-s.stubs.system javac [common]
-[ 97% 120440/123798] //packages/modules/Scheduling/framework:framework-scheduling d8 [common apex10000]
-[ 97% 120441/123798] //packages/modules/Scheduling/framework:framework-scheduling align [common apex10000]
-[ 97% 120442/123798] //packages/modules/Scheduling/framework:framework-scheduling.stubs.source.module_lib aidl [common]
-[ 97% 120443/123798] //packages/modules/Permission/framework-s:framework-permission-s.stubs.system d8 [common]
-[ 97% 120444/123798] //packages/modules/Scheduling/framework:framework-scheduling.stubs.source.system aidl [common]
-[ 97% 120445/123798] //packages/modules/Scheduling/framework:framework-scheduling.stubs.source metalava merged [common]
-[ 97% 120446/123798] //packages/modules/Scheduling/framework:framework-scheduling.stubs turbine [common]
-[ 97% 120447/123798] //packages/modules/Scheduling/framework:framework-scheduling.stubs for turbine [common]
-[ 97% 120448/123798] //packages/modules/Scheduling/framework:framework-scheduling.stubs javac [common]
-[ 97% 120449/123798] //packages/modules/Scheduling/framework:framework-scheduling.stubs d8 [common]
-warning: lstat out/soong/.intermediates/packages/modules/Scheduling/framework/framework-scheduling.stubs/android_common/dex/classes*.dex: file does not exist
-[ 97% 120450/123798] //packages/modules/StatsD/framework:framework-statsd aidl [common apex30]
-[ 97% 120451/123798] //packages/modules/Scheduling/framework:framework-scheduling.stubs.source.module_lib metalava merged [common]
-[ 97% 120452/123798] //packages/modules/Scheduling/framework:framework-scheduling.stubs.source.system metalava merged [common]
-[ 97% 120453/123798] //packages/modules/Scheduling/framework:framework-scheduling.stubs.module_lib turbine [common]
-[ 97% 120454/123798] //packages/modules/Scheduling/framework:framework-scheduling.stubs.module_lib for turbine [common]
-[ 97% 120455/123798] //packages/modules/Scheduling/apex:com.android.scheduling-bootclasspath-fragment modular hiddenapi removed dex signatures [common apex10000]
-WARNING: An illegal reflective access operation has occurred
-WARNING: Illegal reflective access by com.intellij.util.ReflectionUtil (file:/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/host/linux-x86/framework/metalava.jar) to method java.util.ResourceBundle.setParent(java.util.ResourceBundle)
-WARNING: Please consider reporting this to the maintainers of com.intellij.util.ReflectionUtil
-WARNING: Use --illegal-access=warn to enable warnings of further illegal reflective access operations
-WARNING: All illegal access operations will be denied in a future release
-[ 97% 120456/123798] //packages/modules/StatsD/framework:framework-statsd turbine [common apex30]
-[ 97% 120457/123798] //packages/modules/StatsD/framework:framework-statsd for turbine [common apex30]
-[ 97% 120458/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/framework-statsd.com.android.os.statsd_intermediates/classes-header.jar
-[ 97% 120459/123798] //packages/modules/Scheduling/framework:framework-scheduling.stubs.system turbine [common]
-[ 97% 120460/123798] //packages/modules/Scheduling/framework:framework-scheduling.stubs.system for turbine [common]
-[ 97% 120461/123798] //packages/modules/StatsD/framework:framework-statsd.impl aidl [common]
-[ 97% 120462/123798] //packages/modules/Scheduling/framework:framework-scheduling.stubs.system javac [common]
-[ 97% 120463/123798] //packages/modules/StatsD/framework:framework-statsd.impl turbine [common]
-[ 97% 120464/123798] //packages/modules/StatsD/framework:framework-statsd.impl for turbine [common]
-[ 97% 120465/123798] //packages/modules/StatsD/framework:framework-statsd.stubs.source aidl [common]
-[ 97% 120466/123798] //packages/modules/Scheduling/framework:framework-scheduling.stubs.system d8 [common]
-[ 97% 120467/123798] //packages/modules/StatsD/framework:framework-statsd javac [common apex30]
-[ 97% 120468/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/framework-statsd.com.android.os.statsd_intermediates/classes.jar
-[ 97% 120469/123798] //packages/modules/StatsD/framework:framework-statsd.stubs.source.module_lib aidl [common]
-[ 97% 120470/123798] //frameworks/base:test-api-stubs-docs-non-updatable metalava merged [common]
 
-frameworks/base/core/java/android/os/PackageTagsList.java:111: info: Method can be invoked as a "in" operator from Kotlin: `contains` (this is usually desirable; just make sure it makes sense for this type of object) [KotlinOperator]
-[ 97% 120471/123798] //packages/modules/StatsD/framework:framework-statsd d8 [common apex30]
-[ 97% 120472/123798] //packages/modules/StatsD/framework:framework-statsd align [common apex30]
-[ 97% 120473/123798] //packages/modules/StatsD/framework:framework-statsd.stubs.source.system aidl [common]
-[ 97% 120474/123798] //packages/modules/Connectivity/Tethering/common/TetheringLib:framework-tethering aidl [common apex30]
-[ 97% 120475/123798] //packages/modules/Connectivity/Tethering/common/TetheringLib:framework-tethering turbine [common apex30]
-[ 97% 120476/123798] //packages/modules/Connectivity/Tethering/common/TetheringLib:framework-tethering for turbine [common apex30]
-[ 97% 120477/123798] //packages/modules/Connectivity/Tethering/common/TetheringLib:framework-tethering jarjar [common apex30]
-[ 97% 120478/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/framework-tethering.com.android.tethering_intermediates/classes-header.jar
-[ 97% 120479/123798] //packages/modules/StatsD/framework:framework-statsd.stubs.source metalava merged [common]
-[ 97% 120480/123798] //packages/modules/StatsD/framework:framework-statsd.stubs turbine [common]
-[ 97% 120481/123798] //packages/modules/StatsD/framework:framework-statsd.stubs for turbine [common]
-[ 97% 120482/123798] //packages/modules/Connectivity/Tethering/common/TetheringLib:framework-tethering javac [common apex30]
-[ 97% 120483/123798] //packages/modules/StatsD/framework:framework-statsd.stubs.source.module_lib metalava merged [common]
-[ 97% 120484/123798] //packages/modules/StatsD/framework:framework-statsd.stubs javac [common]
-[ 97% 120485/123798] //packages/modules/Connectivity/Tethering/common/TetheringLib:framework-tethering jarjar [common apex30]
-[ 97% 120486/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/framework-tethering.com.android.tethering_intermediates/classes.jar
-[ 97% 120487/123798] //packages/modules/StatsD/framework:framework-statsd.stubs.module_lib turbine [common]
-[ 97% 120488/123798] //packages/modules/StatsD/framework:framework-statsd.stubs.module_lib for turbine [common]
-[ 97% 120489/123798] //packages/modules/StatsD/framework:framework-statsd.stubs d8 [common]
-[ 97% 120490/123798] //packages/modules/StatsD/framework:framework-statsd.stubs.source.system metalava merged [common]
-[ 97% 120491/123798] //packages/modules/Connectivity/Tethering/common/TetheringLib:framework-tethering d8 [common apex30]
-[ 97% 120492/123798] //packages/modules/StatsD/apex:com.android.os.statsd-bootclasspath-fragment modular hiddenapi removed dex signatures [common apex30]
-WARNING: An illegal reflective access operation has occurred
-WARNING: Illegal reflective access by com.intellij.util.ReflectionUtil (file:/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/host/linux-x86/framework/metalava.jar) to method java.util.ResourceBundle.setParent(java.util.ResourceBundle)
-WARNING: Please consider reporting this to the maintainers of com.intellij.util.ReflectionUtil
-WARNING: Use --illegal-access=warn to enable warnings of further illegal reflective access operations
-WARNING: All illegal access operations will be denied in a future release
-[ 97% 120493/123798] //packages/modules/StatsD/framework:framework-statsd.stubs.system turbine [common]
-[ 97% 120494/123798] //packages/modules/StatsD/framework:framework-statsd.stubs.system for turbine [common]
-[ 97% 120495/123798] //packages/modules/Connectivity/Tethering/common/TetheringLib:framework-tethering align [common apex30]
-[ 97% 120496/123798] //packages/modules/Connectivity/Tethering/common/TetheringLib:framework-tethering.impl aidl [common]
-[ 97% 120497/123798] //packages/modules/StatsD/framework:framework-statsd.stubs.system javac [common]
-[ 97% 120498/123798] //packages/modules/Connectivity/Tethering/common/TetheringLib:framework-tethering.impl turbine [common]
-[ 97% 120499/123798] //packages/modules/Connectivity/Tethering/common/TetheringLib:framework-tethering.impl for turbine [common]
-[ 97% 120500/123798] //packages/modules/Connectivity/Tethering/common/TetheringLib:framework-tethering.impl jarjar [common]
-[ 97% 120501/123798] //packages/modules/Connectivity/Tethering/common/TetheringLib:framework-tethering.stubs.source aidl [common]
-[ 97% 120502/123798] //packages/modules/StatsD/framework:framework-statsd.stubs.system d8 [common]
-[ 97% 120503/123798] //packages/modules/Connectivity/Tethering/common/TetheringLib:framework-tethering.stubs.source.module_lib aidl [common]
-[ 97% 120504/123798] //packages/providers/MediaProvider:MediaProvider javac [common]
-[ 97% 120505/123798] //packages/providers/MediaProvider:MediaProvider for javac [common]
-[ 97% 120506/123798] //packages/modules/Connectivity/Tethering/common/TetheringLib:framework-tethering.stubs.source.system aidl [common]
-[ 97% 120507/123798] //packages/providers/MediaProvider:MediaProvider javac [common apex30]
-[ 97% 120508/123798] //packages/providers/MediaProvider:MediaProvider for javac [common apex30]
-[ 97% 120509/123798] //packages/modules/Wifi/framework:framework-wifi aidl 0 [common apex30]
-[ 97% 120510/123798] //packages/modules/Wifi/framework:framework-wifi aidl 1 [common apex30]
-[ 97% 120511/123798] //packages/modules/Connectivity/Tethering/common/TetheringLib:framework-tethering.stubs.source metalava merged [common]
-[ 97% 120512/123798] //packages/modules/Connectivity/Tethering/common/TetheringLib:framework-tethering.stubs turbine [common]
-[ 97% 120513/123798] //packages/modules/Connectivity/Tethering/common/TetheringLib:framework-tethering.stubs for turbine [common]
-[ 97% 120514/123798] //packages/modules/Connectivity/Tethering/common/TetheringLib:framework-tethering.stubs javac [common]
-[ 97% 120515/123798] //packages/modules/Wifi/framework:framework-wifi-pre-jarjar aidl 0 [common]
 [ 97% 120516/123798] //packages/modules/Connectivity/Tethering/common/TetheringLib:framework-tethering.stubs d8 [common]
 warning: lstat out/soong/.intermediates/packages/modules/Connectivity/Tethering/common/TetheringLib/framework-tethering.stubs/android_common/dex/classes*.dex: file does not exist
 [ 97% 120517/123798] //packages/modules/Wifi/framework:framework-wifi-pre-jarjar aidl 1 [common]
@@ -2570,3 +2227,310 @@ packages/services/Car/car-lib/src/android/car/media/CarAudioManager.java:50: war
 packages/services/Car/car-lib/src/android/car/watchdog/CarWatchdogManager.java:50: warning: Public class android.car.watchdog.CarWatchdogManager stripped of unavailable superclass android.car.CarManagerBase [HiddenSuperclass]
 packages/services/Car/car-lib/src/android/car/drivingstate/CarUxRestrictions.java:167: warning: Builder must be final: android.car.drivingstate.CarUxRestrictions.Builder [StaticFinalBuilder]
 packages/services/Car/car-lib/src/android/car/drivingstate/CarUxRestrictions.java:186: warning: android.car.drivingstate.CarUxRestrictions does not declare a `getMaxStringLength()` method matching method android.car.drivingstate.CarUxRestrictions.Builder.setMaxStringLength(int) [MissingGetterMatchingBuilder]
+[ 98% 122351/123798] //packages/services/Car/car-lib:android.car-system-stubs-docs metalava merged [common]
+
+packages/services/Car/car-lib/src/android/car/evs/CarEvsManager.java:518: lint: Documentation mentions 'TODO' [Todo]
+packages/services/Car/car-lib/src/android/car/input/CarInputManager.java:292: lint: Method 'requestInputEventCapture' documentation mentions permissions already declared by @RequiresPermission [RequiresPermission]
+packages/services/Car/car-lib/src/android/car/admin/CarDevicePolicyManager.java:122: warning: When a method overload is needed to target a specific UserHandle, callers should be directed to use Context.createPackageContextAsUser() and re-obtain the relevant Manager, and no new API should be added [UserHandle]
+packages/services/Car/car-lib/src/android/car/cluster/renderer/InstrumentClusterRenderingService.java:240: warning: If implemented by developer, should follow the on<Something> style; otherwise consider marking final [OnNameExpected]
+packages/services/Car/car-lib/src/android/car/cluster/renderer/InstrumentClusterRenderingService.java:283: warning: If implemented by developer, should follow the on<Something> style; otherwise consider marking final [OnNameExpected]
+packages/services/Car/car-lib/src/android/car/cluster/renderer/InstrumentClusterRenderingService.java:651: warning: If implemented by developer, should follow the on<Something> style; otherwise consider marking final [OnNameExpected]
+packages/services/Car/car-lib/src/android/car/diagnostic/CarDiagnosticEvent.java:192: warning: Builder must be final: android.car.diagnostic.CarDiagnosticEvent.Builder [StaticFinalBuilder]
+packages/services/Car/car-lib/src/android/car/diagnostic/CarDiagnosticEvent.java:207: warning: Builder methods names should use setFoo() / addFoo() / clearFoo() style: method android.car.diagnostic.CarDiagnosticEvent.Builder.newLiveFrameBuilder() [BuilderSetStyle]
+packages/services/Car/car-lib/src/android/car/diagnostic/CarDiagnosticEvent.java:212: warning: Builder methods names should use setFoo() / addFoo() / clearFoo() style: method android.car.diagnostic.CarDiagnosticEvent.Builder.newFreezeFrameBuilder() [BuilderSetStyle]
+packages/services/Car/car-lib/src/android/car/diagnostic/CarDiagnosticEvent.java:227: warning: android.car.diagnostic.CarDiagnosticEvent does not declare a `getTimeStamp()` method matching method android.car.diagnostic.CarDiagnosticEvent.Builder.setTimeStamp(long) [MissingGetterMatchingBuilder]
+packages/services/Car/car-lib/src/android/car/diagnostic/CarDiagnosticEvent.java:247: warning: android.car.diagnostic.CarDiagnosticEvent does not declare a `getIntValue()` method matching method android.car.diagnostic.CarDiagnosticEvent.Builder.setIntValue(int,int) [MissingGetterMatchingBuilder]
+packages/services/Car/car-lib/src/android/car/diagnostic/CarDiagnosticEvent.java:268: warning: android.car.diagnostic.CarDiagnosticEvent does not declare a `getFloatValue()` method matching method android.car.diagnostic.CarDiagnosticEvent.Builder.setFloatValue(int,float) [MissingGetterMatchingBuilder]
+packages/services/Car/car-lib/src/android/car/diagnostic/CarDiagnosticEvent.java:289: warning: android.car.diagnostic.CarDiagnosticEvent does not declare a `getDtc()` method matching method android.car.diagnostic.CarDiagnosticEvent.Builder.setDtc(String) [MissingGetterMatchingBuilder]
+packages/services/Car/car-lib/src/android/car/hardware/CarPropertyConfig.java:510: warning: Builder must be final: android.car.hardware.CarPropertyConfig.Builder [StaticFinalBuilder]
+packages/services/Car/car-lib/src/android/car/hardware/CarPropertyConfig.java:539: warning: android.car.hardware.CarPropertyConfig does not declare a getter method matching method android.car.hardware.CarPropertyConfig.Builder.addAreas(int[]) (expected one of: [getAreas(), getAreases()]) [MissingGetterMatchingBuilder]
+packages/services/Car/car-lib/src/android/car/hardware/CarPropertyConfig.java:551: warning: android.car.hardware.CarPropertyConfig does not declare a `getAreas()` method matching method android.car.hardware.CarPropertyConfig.Builder.addArea(int) [MissingGetterMatchingBuilder]
+packages/services/Car/car-lib/src/android/car/hardware/CarPropertyConfig.java:560: warning: android.car.hardware.CarPropertyConfig does not declare a `getAreaConfigs()` method matching method android.car.hardware.CarPropertyConfig.Builder.addAreaConfig(int,T,T) [MissingGetterMatchingBuilder]
+packages/services/Car/car-lib/src/android/car/hardware/CarPropertyConfig.java:605: warning: android.car.hardware.CarPropertyConfig does not declare a `getConfigString()` method matching method android.car.hardware.CarPropertyConfig.Builder.setConfigString(String) [MissingGetterMatchingBuilder]
+packages/services/Car/car-lib/src/android/car/hardware/power/CarPowerManager.java:252: warning: Registration methods should have overload that accepts delivery Executor: `setListener` [ExecutorRegistration]
+packages/services/Car/car-lib/src/android/car/media/CarMediaManager.java:111: warning: Registration methods should have overload that accepts delivery Executor: `addMediaSourceListener` [ExecutorRegistration]
+packages/services/Car/car-lib/src/android/car/media/CarMediaManager.java:111: warning: SAM-compatible parameters (such as parameter 1, "callback", in android.car.media.CarMediaManager.addMediaSourceListener) should be last to improve Kotlin interoperability; see https://kotlinlang.org/docs/reference/java-interop.html#sam-conversions [SamShouldBeLast]
+packages/services/Car/car-lib/src/android/car/media/CarMediaManager.java:136: warning: SAM-compatible parameters (such as parameter 1, "callback", in android.car.media.CarMediaManager.removeMediaSourceListener) should be last to improve Kotlin interoperability; see https://kotlinlang.org/docs/reference/java-interop.html#sam-conversions [SamShouldBeLast]
+packages/services/Car/car-lib/src/android/car/projection/ProjectionStatus.java:203: warning: android.car.projection.ProjectionStatus does not declare a `getProjectionTransport()` method matching method android.car.projection.ProjectionStatus.Builder.setProjectionTransport(int) [MissingGetterMatchingBuilder]
+packages/services/Car/car-lib/src/android/car/projection/ProjectionStatus.java:215: warning: android.car.projection.ProjectionStatus does not declare a `getMobileDevices()` method matching method android.car.projection.ProjectionStatus.Builder.addMobileDevice(android.car.projection.ProjectionStatus.MobileDevice) [MissingGetterMatchingBuilder]
+packages/services/Car/car-lib/src/android/car/projection/ProjectionStatus.java:383: warning: android.car.projection.ProjectionStatus.MobileDevice does not declare a `getTransports()` method matching method android.car.projection.ProjectionStatus.MobileDevice.Builder.addTransport(int) [MissingGetterMatchingBuilder]
+packages/services/Car/car-lib/src/android/car/watchdog/CarWatchdogManager.java:242: warning: Registration methods should have overload that accepts delivery Executor: `tellClientAlive` [ExecutorRegistration]
+packages/services/Car/car-lib/src/android/car/watchdog/CarWatchdogManager.java:410: warning: When a method overload is needed to target a specific UserHandle, callers should be directed to use Context.createPackageContextAsUser() and re-obtain the relevant Manager, and no new API should be added [UserHandle]
+packages/services/Car/car-lib/src/android/car/watchdog/CarWatchdogManager.java:631: warning: When a method overload is needed to target a specific UserHandle, callers should be directed to use Context.createPackageContextAsUser() and re-obtain the relevant Manager, and no new API should be added [UserHandle]
+packages/services/Car/car-lib/src/android/car/watchdog/CarWatchdogManager.java:658: warning: When a method overload is needed to target a specific UserHandle, callers should be directed to use Context.createPackageContextAsUser() and re-obtain the relevant Manager, and no new API should be added [UserHandle]
+packages/services/Car/car-lib/src/android/car/watchdog/CarWatchdogManager.java:186: warning: Listeners should always be at end of argument list (method `registerClient`) [ListenerLast]
+packages/services/Car/car-lib/src/android/car/watchdog/CarWatchdogManager.java:254: warning: Listeners should always be at end of argument list (method `tellClientAlive`) [ListenerLast]
+packages/services/Car/car-lib/src/android/car/watchdog/CarWatchdogManager.java:713: warning: Return type of method android.car.watchdog.CarWatchdogManager.getResourceOveruseConfigurations(int) is a nullable collection (`java.util.List`); must be non-null [NullableCollection]
+[ 98% 122352/123798] //hardware/interfaces/biometrics/common/aidl:android.hardware.biometrics.common-V1-java turbine [common]
+[ 98% 122353/123798] //hardware/interfaces/biometrics/common/aidl:android.hardware.biometrics.common-V1-java for turbine [common]
+[ 98% 122354/123798] //hardware/interfaces/biometrics/common/aidl:android.hardware.biometrics.common-V1-java javac [common]
+[ 98% 122355/123798] //hardware/interfaces/gnss/aidl:android.hardware.gnss-V1-java turbine [common]
+[ 98% 122356/123798] //hardware/interfaces/gnss/aidl:android.hardware.gnss-V1-java for turbine [common]
+[ 98% 122357/123798] //hardware/interfaces/keymaster/aidl:android.hardware.keymaster-V3-java turbine [common]
+[ 98% 122358/123798] //hardware/interfaces/keymaster/aidl:android.hardware.keymaster-V3-java for turbine [common]
+[ 98% 122359/123798] //hardware/interfaces/biometrics/face/aidl:android.hardware.biometrics.face-V1-java turbine [common]
+[ 98% 122360/123798] //hardware/interfaces/biometrics/face/aidl:android.hardware.biometrics.face-V1-java for turbine [common]
+[ 98% 122361/123798] //hardware/interfaces/biometrics/face/aidl:android.hardware.biometrics.face-V1-java javac [common]
+[ 98% 122362/123798] //hardware/interfaces/biometrics/fingerprint/aidl:android.hardware.biometrics.fingerprint-V1-java turbine [common]
+[ 98% 122363/123798] //hardware/interfaces/biometrics/fingerprint/aidl:android.hardware.biometrics.fingerprint-V1-java for turbine [common]
+[ 98% 122364/123798] //packages/apps/StorageManager:StorageManager r8 [common]
+Warning: Missing class androidx.palette.graphics.Palette$Builder (referenced from: android.graphics.Bitmap androidx.mediarouter.app.MediaRouteControllerDialog$FetchArtTask.doInBackground(java.lang.Void[]) and 1 other context)
+Missing class androidx.palette.graphics.Palette$Swatch (referenced from: android.graphics.Bitmap androidx.mediarouter.app.MediaRouteControllerDialog$FetchArtTask.doInBackground(java.lang.Void[]) and 1 other context)
+Missing class androidx.palette.graphics.Palette (referenced from: android.graphics.Bitmap androidx.mediarouter.app.MediaRouteControllerDialog$FetchArtTask.doInBackground(java.lang.Void[]) and 1 other context)
+Missing class com.google.common.util.concurrent.ListenableFuture (referenced from: com.google.common.util.concurrent.ListenableFuture androidx.mediarouter.media.MediaRouter$PrepareTransferNotifier.mFuture and 3 other contexts)
+Missing class org.jetbrains.annotations.NotNull (referenced from: kotlin.Unit kotlin.Unit.INSTANCE and 179 other contexts)
+Missing class org.jetbrains.annotations.Nullable (referenced from: okio.Segment okio.Buffer.head and 18 other contexts)
+[ 98% 122365/123798] Copy: out/target/common/obj/APPS/StorageManager_intermediates/proguard_dictionary
+[ 98% 122366/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/StorageManager_intermediates/proguard_dictionary
+[ 98% 122367/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_usage_intermediates/APPS/StorageManager_intermediates/proguard_usage.zip
+[ 98% 122368/123798] //packages/apps/StorageManager:StorageManager align [common]
+[ 98% 122369/123798] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/packages/apps/StorageManager/StorageManager/android_common/StorageManager-unsigned.apk out/soong/.intermediates/packages/apps/StorageManager/StorageManager/android_common/aligned/StorageManager.jar out/soong/.intermediates/packages/apps/StorageManager/StorageManager/android_common/package-res.apk
+[ 98% 122370/123798] //packages/apps/StorageManager:StorageManager signapk [common]
+[ 98% 122371/123798] //hardware/interfaces/biometrics/fingerprint/aidl:android.hardware.biometrics.fingerprint-V1-java javac [common]
+[ 98% 122372/123798] //hardware/interfaces/power/aidl:android.hardware.power-V1-java turbine [common]
+[ 98% 122373/123798] //hardware/interfaces/power/aidl:android.hardware.power-V1-java for turbine [common]
+[ 98% 122374/123798] //packages/apps/Updater:Updater r8 [common]
+Warning: Missing class androidx.palette.graphics.Palette$Builder (referenced from: android.graphics.Bitmap androidx.mediarouter.app.MediaRouteControllerDialog$FetchArtTask.doInBackground(java.lang.Void[]) and 1 other context)
+Missing class androidx.palette.graphics.Palette$Swatch (referenced from: android.graphics.Bitmap androidx.mediarouter.app.MediaRouteControllerDialog$FetchArtTask.doInBackground(java.lang.Void[]) and 1 other context)
+Missing class androidx.palette.graphics.Palette (referenced from: android.graphics.Bitmap androidx.mediarouter.app.MediaRouteControllerDialog$FetchArtTask.doInBackground(java.lang.Void[]) and 1 other context)
+Missing class com.google.common.util.concurrent.ListenableFuture (referenced from: com.google.common.util.concurrent.ListenableFuture androidx.mediarouter.media.MediaRouter$PrepareTransferNotifier.mFuture and 3 other contexts)
+Missing class org.jetbrains.annotations.NotNull (referenced from: kotlin.Unit kotlin.Unit.INSTANCE and 179 other contexts)
+Missing class org.jetbrains.annotations.Nullable (referenced from: okio.Segment okio.Buffer.head and 18 other contexts)
+[ 98% 122375/123798] Copy: out/target/common/obj/APPS/Updater_intermediates/proguard_dictionary
+[ 98% 122376/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/Updater_intermediates/proguard_dictionary
+[ 98% 122377/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_usage_intermediates/APPS/Updater_intermediates/proguard_usage.zip
+[ 98% 122378/123798] //packages/apps/Updater:Updater align [common]
+[ 98% 122379/123798] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/packages/apps/Updater/Updater/android_common/Updater-unsigned.apk out/soong/.intermediates/packages/apps/Updater/Updater/android_common/aligned/Updater.jar out/soong/.intermediates/packages/apps/Updater/Updater/android_common/package-res.apk
+[ 98% 122380/123798] //hardware/interfaces/keymaster/aidl:android.hardware.keymaster-V3-java javac [common]
+[ 98% 122381/123798] //hardware/interfaces/biometrics/face/aidl:android.hardware.biometrics.face-V1-java for javac [common]
+[ 98% 122382/123798] //hardware/interfaces/biometrics/fingerprint/aidl:android.hardware.biometrics.fingerprint-V1-java for javac [common]
+[ 98% 122383/123798] //hardware/interfaces/power/stats/aidl:android.hardware.power.stats-V1-java turbine [common]
+[ 98% 122384/123798] //hardware/interfaces/power/stats/aidl:android.hardware.power.stats-V1-java for turbine [common]
+[ 98% 122385/123798] //packages/apps/Updater:Updater signapk [common]
+[ 98% 122386/123798] //hardware/interfaces/rebootescrow/aidl:android.hardware.rebootescrow-V1-java turbine [common]
+[ 98% 122387/123798] //hardware/interfaces/rebootescrow/aidl:android.hardware.rebootescrow-V1-java for turbine [common]
+[ 98% 122388/123798] //hardware/interfaces/power/stats/aidl:android.hardware.power.stats-V1-java javac [common]
+[ 98% 122389/123798] //frameworks/base/test-base:android.test.base turbine [common]
+[ 98% 122390/123798] //frameworks/base/test-base:android.test.base for turbine [common]
+[ 98% 122391/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/android.test.base_intermediates/classes-header.jar
+[ 98% 122392/123798] //hardware/interfaces/rebootescrow/aidl:android.hardware.rebootescrow-V1-java javac [common]
+[ 98% 122393/123798] //packages/apps/EmergencyInfo:EmergencyInfo r8 [common]
+Warning: Missing class androidx.palette.graphics.Palette$Builder (referenced from: android.graphics.Bitmap androidx.mediarouter.app.MediaRouteControllerDialog$FetchArtTask.doInBackground(java.lang.Void[]) and 1 other context)
+Missing class androidx.palette.graphics.Palette$Swatch (referenced from: android.graphics.Bitmap androidx.mediarouter.app.MediaRouteControllerDialog$FetchArtTask.doInBackground(java.lang.Void[]) and 1 other context)
+Missing class androidx.palette.graphics.Palette (referenced from: android.graphics.Bitmap androidx.mediarouter.app.MediaRouteControllerDialog$FetchArtTask.doInBackground(java.lang.Void[]) and 1 other context)
+Missing class com.google.errorprone.annotations.CanIgnoreReturnValue (referenced from: java.lang.Object com.google.common.base.AbstractIterator.endOfData() and 104 other contexts)
+Missing class com.google.errorprone.annotations.CompatibleWith (referenced from: boolean com.google.common.collect.Multimap.containsEntry(java.lang.Object, java.lang.Object) and 1 other context)
+Missing class com.google.errorprone.annotations.DoNotMock (referenced from: com.google.common.collect.ImmutableCollection$Builder and 6 other contexts)
+Missing class com.google.errorprone.annotations.ForOverride (referenced from: boolean com.google.common.base.Equivalence.doEquivalent(java.lang.Object, java.lang.Object) and 1 other context)
+Missing class com.google.errorprone.annotations.concurrent.GuardedBy (referenced from: void com.google.common.collect.MapMakerInternalMap$Segment.drainKeyReferenceQueue(java.lang.ref.ReferenceQueue) and 5 other contexts)
+Missing class com.google.errorprone.annotations.concurrent.LazyInit (referenced from: com.google.common.collect.ImmutableSet com.google.common.collect.ImmutableMap.entrySet and 5 other contexts)
+Missing class org.jetbrains.annotations.NotNull (referenced from: kotlin.Unit kotlin.Unit.INSTANCE and 179 other contexts)
+Missing class org.jetbrains.annotations.Nullable (referenced from: okio.Segment okio.Buffer.head and 18 other contexts)
+[ 98% 122394/123798] Copy: out/target/common/obj/APPS/EmergencyInfo_intermediates/proguard_dictionary
+[ 98% 122395/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/EmergencyInfo_intermediates/proguard_dictionary
+[ 98% 122396/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_usage_intermediates/APPS/EmergencyInfo_intermediates/proguard_usage.zip
+[ 98% 122397/123798] //packages/apps/EmergencyInfo:EmergencyInfo align [common]
+[ 98% 122398/123798] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/packages/apps/EmergencyInfo/EmergencyInfo/android_common/EmergencyInfo-unsigned.apk out/soong/.intermediates/packages/apps/EmergencyInfo/EmergencyInfo/android_common/aligned/EmergencyInfo.jar out/soong/.intermediates/packages/apps/EmergencyInfo/EmergencyInfo/android_common/package-res.apk
+[ 98% 122399/123798] //frameworks/base/test-base:android.test.base javac [common]
+[ 98% 122400/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/android.test.base_intermediates/classes.jar
+[ 98% 122401/123798] //packages/apps/EmergencyInfo:EmergencyInfo signapk [common]
+[ 98% 122402/123798] //frameworks/base/test-mock:android.test.mock turbine [common]
+[ 98% 122403/123798] //frameworks/base/test-mock:android.test.mock for turbine [common]
+[ 98% 122404/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/android.test.mock_intermediates/classes-header.jar
+[ 98% 122405/123798] //frameworks/base/test-base:android.test.base d8 [common]
+[ 98% 122406/123798] //frameworks/base/test-base:android.test.base align [common]
+[ 98% 122407/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/android.test.base_intermediates/javalib.jar
+[ 98% 122408/123798] Copy: out/target/product/c7ltechn/obj/JAVA_LIBRARIES/android.test.base_intermediates/javalib.jar
+[ 98% 122409/123798] Install: out/target/product/c7ltechn/system/framework/android.test.base.jar
+[ 98% 122410/123798] //frameworks/base/cmds/appwidget:appwidget turbine [common]
+[ 98% 122411/123798] //frameworks/base/cmds/appwidget:appwidget for turbine [common]
+[ 98% 122412/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/appwidget_intermediates/classes-header.jar
+[ 98% 122413/123798] //frameworks/base/cmds/appwidget:appwidget javac [common]
+[ 98% 122414/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/appwidget_intermediates/classes.jar
+[ 98% 122415/123798] //frameworks/base/test-base:android.test.base.stubs.source.system metalava merged [common]
+[ 98% 122416/123798] //frameworks/base/cmds/appwidget:appwidget d8 [common]
+[ 98% 122417/123798] //frameworks/base/cmds/appwidget:appwidget align [common]
+[ 98% 122418/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/appwidget_intermediates/javalib.jar
+[ 98% 122419/123798] Copy: out/target/product/c7ltechn/obj/JAVA_LIBRARIES/appwidget_intermediates/javalib.jar
+[ 98% 122420/123798] //frameworks/base/test-base:android.test.base.stubs.system turbine [common]
+[ 98% 122421/123798] //frameworks/base/test-base:android.test.base.stubs.system for turbine [common]
+[ 98% 122422/123798] Install: out/target/product/c7ltechn/system/framework/appwidget.jar
+[ 98% 122423/123798] Install: out/target/product/c7ltechn/system/bin/appwidget
+[ 98% 122424/123798] //frameworks/base/test-mock:android.test.mock javac [common]
+[ 98% 122425/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/android.test.mock_intermediates/classes.jar
+[ 98% 122426/123798] //system/bt/gd/proto:bluetooth-protos-lite turbine [common]
+[ 98% 122427/123798] //system/bt/gd/proto:bluetooth-protos-lite for turbine [common]
+[ 98% 122428/123798] //frameworks/base/cmds/bmgr:bmgr turbine [common]
+[ 98% 122429/123798] //frameworks/base/cmds/bmgr:bmgr for turbine [common]
+[ 98% 122430/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/bmgr_intermediates/classes-header.jar
+[ 98% 122431/123798] //system/bt/gd/proto:bluetooth-protos-lite javac [common]
+[ 98% 122432/123798] //system/bt/gd/proto:bluetooth-protos-lite for javac [common]
+[ 98% 122433/123798] //frameworks/base/cmds/bu:bu turbine [common]
+[ 98% 122434/123798] //frameworks/base/cmds/bu:bu for turbine [common]
+[ 98% 122435/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/bu_intermediates/classes-header.jar
+[ 98% 122436/123798] //frameworks/base/cmds/bmgr:bmgr javac [common]
+[ 98% 122437/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/bmgr_intermediates/classes.jar
+[ 98% 122438/123798] //frameworks/base/cmds/bu:bu javac [common]
+[ 98% 122439/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/bu_intermediates/classes.jar
+[ 98% 122440/123798] //frameworks/base/test-mock:android.test.mock d8 [common]
+[ 98% 122441/123798] //frameworks/base/test-mock:android.test.mock align [common]
+[ 98% 122442/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/android.test.mock_intermediates/javalib.jar
+[ 98% 122443/123798] Copy: out/target/product/c7ltechn/obj/JAVA_LIBRARIES/android.test.mock_intermediates/javalib.jar
+[ 98% 122444/123798] Install: out/target/product/c7ltechn/system/framework/android.test.mock.jar
+[ 98% 122445/123798] //packages/providers/CalendarProvider:calendar-provider-compat-config Extract compat/compat_config.xml and install it [common]
+[ 98% 122446/123798] target Prebuilt: calendar-provider-compat-config (out/target/product/c7ltechn/obj/ETC/calendar-provider-compat-config_intermediates/calendar-provider-compat-config)
+[ 98% 122447/123798] Install: out/target/product/c7ltechn/system/etc/compatconfig/calendar-provider-compat-config.xml
+[ 98% 122448/123798] //frameworks/base/cmds/bmgr:bmgr d8 [common]
+[ 98% 122449/123798] //frameworks/base/cmds/bmgr:bmgr align [common]
+[ 98% 122450/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/bmgr_intermediates/javalib.jar
+[ 98% 122451/123798] Copy: out/target/product/c7ltechn/obj/JAVA_LIBRARIES/bmgr_intermediates/javalib.jar
+[ 98% 122452/123798] Install: out/target/product/c7ltechn/system/framework/bmgr.jar
+[ 98% 122453/123798] Install: out/target/product/c7ltechn/system/bin/bmgr
+[ 98% 122454/123798] //frameworks/base/test-mock:android.test.mock.stubs.source.system metalava merged [common]
+[ 98% 122455/123798] //frameworks/base/cmds/bu:bu d8 [common]
+[ 98% 122456/123798] //frameworks/base/cmds/bu:bu align [common]
+[ 98% 122457/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/bu_intermediates/javalib.jar
+[ 98% 122458/123798] Copy: out/target/product/c7ltechn/obj/JAVA_LIBRARIES/bu_intermediates/javalib.jar
+[ 98% 122459/123798] Install: out/target/product/c7ltechn/system/framework/bu.jar
+[ 98% 122460/123798] Install: out/target/product/c7ltechn/system/bin/bu
+[ 98% 122461/123798] //frameworks/base/test-mock:android.test.mock.stubs.system turbine [common]
+[ 98% 122462/123798] //frameworks/base/test-mock:android.test.mock.stubs.system for turbine [common]
+[ 98% 122463/123798] //frameworks/base/libs/usb:com.android.future.usb.accessory turbine [common]
+[ 98% 122464/123798] //frameworks/base/test-runner:android.test.runner turbine [common]
+[ 98% 122465/123798] //frameworks/base/test-runner:android.test.runner for turbine [common]
+[ 98% 122466/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/android.test.runner_intermediates/classes-header.jar
+[ 98% 122467/123798] //packages/apps/Car/libs/car-ui-lib:car-ui-lib turbine [common apex30]
+[ 98% 122468/123798] //packages/apps/Car/libs/car-ui-lib:car-ui-lib for turbine [common apex30]
+[ 98% 122469/123798] //frameworks/base/test-runner:android.test.runner javac [common]
+[ 98% 122470/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/android.test.runner_intermediates/classes.jar
+[ 98% 122471/123798] //packages/apps/Car/libs/car-ui-lib:car-ui-lib javac [common apex30]
+[ 98% 122472/123798] //packages/apps/Car/libs/car-ui-lib:car-ui-lib for javac [common apex30]
+[ 98% 122473/123798] //frameworks/base/libs/usb:com.android.future.usb.accessory for turbine [common]
+[ 98% 122474/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/com.android.future.usb.accessory_intermediates/classes-header.jar
+[ 98% 122475/123798] //frameworks/base/test-runner:android.test.runner d8 [common]
+[ 98% 122476/123798] //frameworks/base/test-runner:android.test.runner align [common]
+[ 98% 122477/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/android.test.runner_intermediates/javalib.jar
+[ 98% 122478/123798] Copy: out/target/product/c7ltechn/obj/JAVA_LIBRARIES/android.test.runner_intermediates/javalib.jar
+[ 98% 122479/123798] Install: out/target/product/c7ltechn/system/framework/android.test.runner.jar
+[ 98% 122480/123798] //frameworks/base/libs/usb:com.android.future.usb.accessory javac [common]
+[ 98% 122481/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/com.android.future.usb.accessory_intermediates/classes.jar
+[ 98% 122482/123798] //frameworks/base/location/lib:com.android.location.provider turbine [common]
+[ 98% 122483/123798] //frameworks/base/location/lib:com.android.location.provider for turbine [common]
+[ 98% 122484/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/com.android.location.provider_intermediates/classes-header.jar
+[ 98% 122485/123798] //frameworks/base/libs/usb:com.android.future.usb.accessory d8 [common]
+[ 98% 122486/123798] //frameworks/base/libs/usb:com.android.future.usb.accessory align [common]
+[ 98% 122487/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/com.android.future.usb.accessory_intermediates/javalib.jar
+[ 98% 122488/123798] Copy: out/target/product/c7ltechn/obj/JAVA_LIBRARIES/com.android.future.usb.accessory_intermediates/javalib.jar
+[ 98% 122489/123798] Install: out/target/product/c7ltechn/system/framework/com.android.future.usb.accessory.jar
+[ 98% 122490/123798] //frameworks/base/packages/FusedLocation:FusedLocation javac [common]
+[ 98% 122491/123798] Copy: out/target/common/obj/APPS/FusedLocation_intermediates/classes.jar
+[ 98% 122492/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/FusedLocation_intermediates/classes.jar
+[ 98% 122493/123798] //frameworks/base/test-runner:android.test.runner.stubs.source.system metalava merged [common]
+[ 98% 122494/123798] //frameworks/base/location/lib:com.android.location.provider javac [common]
+[ 98% 122495/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/com.android.location.provider_intermediates/classes.jar
+[ 98% 122496/123798] //frameworks/base/test-runner:android.test.runner.stubs.system turbine [common]
+[ 98% 122497/123798] //frameworks/base/test-runner:android.test.runner.stubs.system for turbine [common]
+[ 98% 122498/123798] //frameworks/base/media/lib/remotedisplay:com.android.media.remotedisplay turbine [common]
+[ 98% 122499/123798] //frameworks/base/media/lib/remotedisplay:com.android.media.remotedisplay for turbine [common]
+[ 98% 122500/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/com.android.media.remotedisplay_intermediates/classes-header.jar
+[ 98% 122501/123798] //frameworks/base/location/lib:com.android.location.provider d8 [common]
+[ 98% 122502/123798] //frameworks/base/location/lib:com.android.location.provider align [common]
+[ 98% 122503/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/com.android.location.provider_intermediates/javalib.jar
+[ 98% 122504/123798] Copy: out/target/product/c7ltechn/obj/JAVA_LIBRARIES/com.android.location.provider_intermediates/javalib.jar
+[ 98% 122505/123798] Install: out/target/product/c7ltechn/system/framework/com.android.location.provider.jar
+[ 98% 122506/123798] //frameworks/base/media/lib/remotedisplay:com.android.media.remotedisplay javac [common]
+[ 98% 122507/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/com.android.media.remotedisplay_intermediates/classes.jar
+[ 98% 122508/123798] //frameworks/base/media/lib/signer:com.android.mediadrm.signer turbine [common]
+[ 98% 122509/123798] //frameworks/base/media/lib/signer:com.android.mediadrm.signer for turbine [common]
+[ 98% 122510/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/com.android.mediadrm.signer_intermediates/classes-header.jar
+[ 98% 122511/123798] //frameworks/base/media/lib/signer:com.android.mediadrm.signer javac [common]
+[ 98% 122512/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/com.android.mediadrm.signer_intermediates/classes.jar
+[ 98% 122513/123798] //frameworks/base/media/lib/remotedisplay:com.android.media.remotedisplay d8 [common]
+[ 98% 122514/123798] //frameworks/base/media/lib/remotedisplay:com.android.media.remotedisplay align [common]
+[ 98% 122515/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/com.android.media.remotedisplay_intermediates/javalib.jar
+[ 98% 122516/123798] Copy: out/target/product/c7ltechn/obj/JAVA_LIBRARIES/com.android.media.remotedisplay_intermediates/javalib.jar
+[ 98% 122517/123798] Install: out/target/product/c7ltechn/system/framework/com.android.media.remotedisplay.jar
+[ 98% 122518/123798] //frameworks/base/media/lib/signer:com.android.mediadrm.signer d8 [common]
+[ 98% 122519/123798] //frameworks/base/media/lib/signer:com.android.mediadrm.signer align [common]
+[ 98% 122520/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/com.android.mediadrm.signer_intermediates/javalib.jar
+[ 98% 122521/123798] Copy: out/target/product/c7ltechn/obj/JAVA_LIBRARIES/com.android.mediadrm.signer_intermediates/javalib.jar
+[ 98% 122522/123798] Install: out/target/product/c7ltechn/system/framework/com.android.mediadrm.signer.jar
+[ 98% 122523/123798] //frameworks/base/cmds/content:content turbine [common]
+[ 98% 122524/123798] //frameworks/base/cmds/content:content for turbine [common]
+[ 98% 122525/123798] //frameworks/base/packages/FusedLocation:FusedLocation r8 [common]
+[ 98% 122526/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/content_intermediates/classes-header.jar
+[ 98% 122527/123798] Copy: out/target/common/obj/APPS/FusedLocation_intermediates/proguard_dictionary
+[ 98% 122528/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_usage_intermediates/APPS/FusedLocation_intermediates/proguard_usage.zip
+[ 98% 122529/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/FusedLocation_intermediates/proguard_dictionary
+[ 98% 122530/123798] //frameworks/base/packages/FusedLocation:FusedLocation align [common]
+[ 98% 122531/123798] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/frameworks/base/packages/FusedLocation/FusedLocation/android_common/FusedLocation-unsigned.apk out/soong/.intermediates/frameworks/base/packages/FusedLocation/FusedLocation/android_common/aligned/FusedLocation.jar out/soong/.intermediates/frameworks/base/packages/FusedLocation/FusedLocation/android_common/package-res.apk
+[ 98% 122532/123798] //frameworks/base/packages/FusedLocation:FusedLocation signapk [common]
+[ 98% 122533/123798] Copy: out/target/product/c7ltechn/obj/APPS/FusedLocation_intermediates/package.apk
+[ 98% 122534/123798] Install: out/target/product/c7ltechn/system/priv-app/FusedLocation/FusedLocation.apk
+[ 98% 122535/123798] //frameworks/base/api:combined-removed-dex generate combined-removed-dex.txt
+WARNING: An illegal reflective access operation has occurred
+WARNING: Illegal reflective access by com.intellij.util.ReflectionUtil (file:/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.temp/sbox/d472402c55a516c35feaba1eaf4287f5a5ca3343/tools/out/framework/metalava.jar) to method java.util.ResourceBundle.setParent(java.util.ResourceBundle)
+WARNING: Please consider reporting this to the maintainers of com.intellij.util.ReflectionUtil
+WARNING: Use --illegal-access=warn to enable warnings of further illegal reflective access operations
+WARNING: All illegal access operations will be denied in a future release
+WARNING: An illegal reflective access operation has occurred
+WARNING: Illegal reflective access by com.intellij.util.ReflectionUtil (file:/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.temp/sbox/d472402c55a516c35feaba1eaf4287f5a5ca3343/tools/out/framework/metalava.jar) to method java.util.ResourceBundle.setParent(java.util.ResourceBundle)
+WARNING: Please consider reporting this to the maintainers of com.intellij.util.ReflectionUtil
+WARNING: Use --illegal-access=warn to enable warnings of further illegal reflective access operations
+WARNING: All illegal access operations will be denied in a future release
+WARNING: An illegal reflective access operation has occurred
+WARNING: Illegal reflective access by com.intellij.util.ReflectionUtil (file:/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.temp/sbox/d472402c55a516c35feaba1eaf4287f5a5ca3343/tools/out/framework/metalava.jar) to method java.util.ResourceBundle.setParent(java.util.ResourceBundle)
+WARNING: Please consider reporting this to the maintainers of com.intellij.util.ReflectionUtil
+WARNING: Use --illegal-access=warn to enable warnings of further illegal reflective access operations
+WARNING: All illegal access operations will be denied in a future release
+WARNING: An illegal reflective access operation has occurred
+WARNING: Illegal reflective access by com.intellij.util.ReflectionUtil (file:/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.temp/sbox/d472402c55a516c35feaba1eaf4287f5a5ca3343/tools/out/framework/metalava.jar) to method java.util.ResourceBundle.setParent(java.util.ResourceBundle)
+WARNING: Please consider reporting this to the maintainers of com.intellij.util.ReflectionUtil
+WARNING: Use --illegal-access=warn to enable warnings of further illegal reflective access operations
+WARNING: All illegal access operations will be denied in a future release
+[ 98% 122536/123798] //frameworks/base/cmds/content:content javac [common]
+[ 98% 122537/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/content_intermediates/classes.jar
+[ 98% 122538/123798] //frameworks/base/cmds/content:content d8 [common]
+[ 98% 122539/123798] //frameworks/base/cmds/content:content align [common]
+[ 98% 122540/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/content_intermediates/javalib.jar
+[ 98% 122541/123798] Copy: out/target/product/c7ltechn/obj/JAVA_LIBRARIES/content_intermediates/javalib.jar
+[ 98% 122542/123798] Install: out/target/product/c7ltechn/system/framework/content.jar
+[ 98% 122543/123798] Install: out/target/product/c7ltechn/system/bin/content
+[ 98% 122544/123798] //frameworks/base:framework-minus-apex javac2 [common]
+[ 98% 122545/123798] //frameworks/base:framework-minus-apex javac1 [common]
+[ 98% 122546/123798] //packages/modules/Permission/PermissionController:PermissionController kapt [common apex30]
+WARN: The registry key 'java.correct.class.type.by.place.resolve.scope' accessed, but not loaded yet
+[ 98% 122547/123798] //frameworks/base:framework-minus-apex javac3 [common]
+frameworks/base/core/java/android/bluetooth/BluetoothAdapter.java:3021: warning: non-varargs call of varargs method with inexact argument type for last parameter;
+                bshClose =  bshClass.getDeclaredMethod("close", null);
+                                                                ^
+  cast to Class<?> for a varargs call
+  cast to Class<?>[] for a non-varargs call and to suppress this warning
+frameworks/base/core/java/android/bluetooth/BluetoothAdapter.java:3027: warning: non-varargs call of varargs method with inexact argument type for last parameter;
+                   bshClose.invoke(proxy, null);
+                                          ^
+  cast to Object for a varargs call
+  cast to Object[] for a non-varargs call and to suppress this warning
+frameworks/base/core/java/android/bluetooth/BluetoothAdapter.java:3054: warning: non-varargs call of varargs method with inexact argument type for last parameter;
+                bshSupported =  bshClass.getDeclaredMethod("isSupported", null);
+                                                                          ^
+  cast to Class<?> for a varargs call
+  cast to Class<?>[] for a non-varargs call and to suppress this warning
+frameworks/base/core/java/android/bluetooth/BluetoothAdapter.java:3069: warning: non-varargs call of varargs method with inexact argument type for last parameter;
+                isProfileSupported = (boolean)bshSupported.invoke(null, null);
+                                                                        ^
+  cast to Object for a varargs call
+  cast to Object[] for a non-varargs call and to suppress this warning
+frameworks/base/core/java/android/bluetooth/BluetoothAdapter.java:3337: warning: non-varargs call of varargs method with inexact argument type for last parameter;
+                broadcastClose =  broadcastClass.getDeclaredMethod("close", null);
+                                                                            ^
+  cast to Class<?> for a varargs call
+  cast to Class<?>[] for a non-varargs call and to suppress this warning
+frameworks/base/core/java/android/bluetooth/BluetoothAdapter.java:3343: warning: non-varargs call of varargs method with inexact argument type for last parameter;
+                    broadcastClose.invoke(proxy, null);
+                                                 ^
+  cast to Object for a varargs call
+  cast to Object[] for a non-varargs call and to suppress this warning
+6 warnings
+[ 98% 122548/123798] //frameworks/base:framework-minus-apex javac4 [common]
+[ 98% 122549/123798] //frameworks/base:framework-minus-apex javac5 [common]
