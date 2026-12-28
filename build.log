@@ -1,94 +1,4 @@
-on apex10000]
-[ 97% 121182/123798] //packages/apps/Trebuchet:Launcher3CommonDepsLib for turbine [common]
-[ 97% 121183/123798] //external/nanohttpd:libnanohttpd turbine [common apex30]
-[ 97% 121184/123798] //external/nanohttpd:libnanohttpd for turbine [common apex30]
-[ 97% 121185/123798] //external/icing/java:libicing-java javac [common apex10000]
-[ 97% 121186/123798] //external/icing/java:libicing-java for javac [common apex10000]
-[ 97% 121187/123798] //packages/apps/Trebuchet:Launcher3CommonDepsLib javac [common]
-[ 97% 121188/123798] //packages/apps/Trebuchet:Launcher3CommonDepsLib for javac [common]
-[ 97% 121189/123798] //external/nanohttpd:libnanohttpd javac [common apex30]
-[ 97% 121190/123798] //frameworks/opt/photoviewer:libphotoviewer turbine [common]
-[ 97% 121191/123798] //frameworks/opt/photoviewer:libphotoviewer for turbine [common]
-[ 97% 121192/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/libphotoviewer_intermediates/classes-header.jar
-[ 97% 121193/123798] //external/libtextclassifier/jni:libtextclassifier-java turbine [common apex30]
-[ 97% 121194/123798] //external/libtextclassifier/jni:libtextclassifier-java for turbine [common apex30]
-[ 97% 121195/123798] //frameworks/opt/photoviewer:libphotoviewer javac [common]
-[ 97% 121196/123798] //frameworks/opt/photoviewer:libphotoviewer for javac [common]
-[ 97% 121197/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/libphotoviewer_intermediates/classes.jar
-[ 97% 121198/123798] //external/libtextclassifier/jni:libtextclassifier-java javac [common apex30]
-[ 97% 121199/123798] //external/libtextclassifier/jni:libtextclassifier-java for javac [common apex30]
-[ 97% 121200/123798] //frameworks/base/media:media_permission-aidl-java turbine [common]
-[ 97% 121201/123798] //frameworks/base/media:media_permission-aidl-java for turbine [common]
-[ 97% 121202/123798] //frameworks/av/media/libmediatranscoding:mediatranscoding_aidl_interface-java turbine [common apex29]
-[ 97% 121203/123798] //frameworks/base/media:media_permission-aidl-java javac [common]
-[ 97% 121204/123798] //frameworks/av/media/libmediatranscoding:mediatranscoding_aidl_interface-java for turbine [common apex29]
-[ 97% 121205/123798] //frameworks/base/proto:metrics-constants-protos turbine [common]
-[ 97% 121206/123798] //frameworks/base/proto:metrics-constants-protos for turbine [common]
-[ 97% 121207/123798] //frameworks/av/media/libmediatranscoding:mediatranscoding_aidl_interface-java javac [common apex29]
-[ 97% 121208/123798] //frameworks/base/proto:metrics-constants-protos javac [common]
-[ 97% 121209/123798] //frameworks/base/proto:metrics-constants-protos for javac [common]
-[ 97% 121210/123798] //packages/modules/CaptivePortalLogin:CaptivePortalLogin javac [common]
-[ 97% 121211/123798] //frameworks/libs/modules-utils/java/com/android/modules/utils/build:modules-utils-build_system turbine [common]
-[ 97% 121212/123798] //frameworks/libs/modules-utils/java/com/android/modules/utils/build:modules-utils-build_system for turbine [common]
-[ 97% 121213/123798] //packages/modules/CaptivePortalLogin:CaptivePortalLogin for javac [common]
-[ 97% 121214/123798] Copy: out/target/common/obj/APPS/CaptivePortalLogin_intermediates/classes.jar
-[ 97% 121215/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/CaptivePortalLogin_intermediates/classes.jar
-[ 97% 121216/123798] //frameworks/libs/modules-utils/java/com/android/modules/utils/build:modules-utils-build_system turbine [common apex30]
-[ 97% 121217/123798] //frameworks/libs/modules-utils/java/com/android/modules/utils/build:modules-utils-build_system for turbine [common apex30]
-[ 97% 121218/123798] //frameworks/libs/modules-utils/java/com/android/modules/utils/build:modules-utils-build_system javac [common]
-[ 97% 121219/123798] //frameworks/libs/modules-utils/java/com/android/modules/utils/build:modules-utils-build_system javac [common apex30]
-[ 97% 121220/123798] Target Java: out/target/common/obj/APPS/messaging_intermediates/classes-full-debug.jar
-[ 97% 121221/123798] build out/target/common/obj/APPS/messaging_intermediates/classes-combined.jar
-[ 97% 121222/123798] Copy: out/target/common/obj/APPS/messaging_intermediates/classes.jar
-[ 97% 121223/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/messaging_intermediates/classes.jar
-[ 97% 121224/123798] //frameworks/libs/modules-utils/java/com/android/modules/utils:modules-utils-os javac [common apex30]
-[ 97% 121225/123798] //packages/modules/Wifi/framework:framework-wifi for javac [common apex30]
-[ 97% 121226/123798] //frameworks/libs/net/common:net-utils-framework-common turbine [common]
-[ 97% 121227/123798] //frameworks/libs/net/common:net-utils-framework-common for turbine [common]
-[ 97% 121228/123798] //frameworks/libs/net/common:net-utils-framework-common jarjar [common]
-[ 97% 121229/123798] //packages/apps/Etar:Etar kotlinc [common]
-warning: some JAR files in the classpath have the Kotlin Runtime library bundled into them. This may cause difficult to debug problems if there's a different version of the Kotlin Runtime library in the classpath. Consider removing these libraries from the classpath
-out/soong/.intermediates/prebuilts/tools/common/m2/kotlinx-coroutines-core/android_common/turbine-combined/kotlinx-coroutines-core.jar: warning: library has Kotlin runtime bundled into it
-packages/apps/Etar/app/src/main/java/com/android/calendar/settings/CalendarPreferences.kt:62:15: warning: 'onActivityCreated(Bundle?): Unit' is deprecated. Deprecated in Java
-        super.onActivityCreated(savedInstanceState)
-              ^
-packages/apps/Etar/app/src/main/java/com/android/calendar/settings/GeneralPreferences.kt:100:15: warning: 'onActivityCreated(Bundle?): Unit' is deprecated. Deprecated in Java
-        super.onActivityCreated(savedInstanceState)
-              ^
-packages/apps/Etar/app/src/main/java/com/android/calendar/settings/GeneralPreferences.kt:132:71: warning: 'VIBRATOR_SERVICE: String' is deprecated. Deprecated in Java
-            val vibrator = requireActivity().getSystemService(Context.VIBRATOR_SERVICE) as Vibrator
-                                                                      ^
-packages/apps/Etar/app/src/main/java/com/android/calendar/settings/GeneralPreferences.kt:407:25: warning: unnecessary non-null assertion (!!) on a non-null receiver of type Preference
-        when (preference!!.key) {
-                        ^
-packages/apps/Etar/app/src/main/java/com/android/calendar/settings/GeneralPreferences.kt:486:9: warning: 'startActivityForResult(Intent!, Int): Unit' is deprecated. Deprecated in Java
-        startActivityForResult(intent, REQUEST_CODE_ALERT_RINGTONE)
-        ^
-packages/apps/Etar/app/src/main/java/com/android/calendar/settings/GeneralPreferences.kt:499:19: warning: 'onActivityResult(Int, Int, Intent?): Unit' is deprecated. Deprecated in Java
-            super.onActivityResult(requestCode, resultCode, data)
-                  ^
-packages/apps/Etar/app/src/main/java/com/android/calendar/settings/MainListPreferences.kt:203:13: warning: 'startActivityForResult(Intent!, Int): Unit' is deprecated. Deprecated in Java
-            startActivityForResult(davX5Intent, ACTION_REQUEST_CODE_DAVX5_SETUP)
-            ^
-packages/apps/Etar/app/src/main/java/com/android/calendar/settings/MainListPreferences.kt:272:15: warning: 'onActivityResult(Int, Int, Intent?): Unit' is deprecated. Deprecated in Java
-        super.onActivityResult(requestCode, resultCode, data)
-              ^
-packages/apps/Etar/app/src/main/java/com/android/calendar/settings/QuickResponsePreferences.kt:46:15: warning: 'onActivityCreated(Bundle?): Unit' is deprecated. Deprecated in Java
-        super.onActivityCreated(savedInstanceState)
-              ^
-packages/apps/Etar/app/src/main/java/com/android/calendar/settings/SettingsActivity.kt:88:13: warning: 'setTargetFragment(Fragment?, Int): Unit' is deprecated. Deprecated in Java
-            setTargetFragment(caller, 0)
-            ^
-packages/apps/Etar/app/src/main/java/com/android/calendar/settings/ViewDetailsPreferences.kt:58:15: warning: 'onActivityCreated(Bundle?): Unit' is deprecated. Deprecated in Java
-        super.onActivityCreated(savedInstanceState)
-              ^
-[ 97% 121230/123798] //frameworks/libs/net/common:net-utils-device-common turbine [common]
-[ 97% 121231/123798] //frameworks/libs/net/common:net-utils-device-common for turbine [common]
-[ 97% 121232/123798] //packages/modules/Wifi/framework:framework-wifi jarjar [common apex30]
-[ 97% 121233/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/framework-wifi.com.android.wifi_intermediates/classes.jar
-[ 97% 121234/123798] //packages/modules/Connectivity/framework:framework-connectivity.impl turbine [common]
-[ 97% 121235/123798] //packages/modules/Connectivity/framework:framework-connectivity.impl for turbine [common]
-[ 97% 121236/123798] //packages/modules/Connectivity/framework:framework-connectivity.impl jarjar [common]
+mmon]
 [ 97% 121237/123798] //packages/apps/CellBroadcastReceiver:CellBroadcastApp javac [common apex30]
 [ 97% 121238/123798] //packages/apps/CellBroadcastReceiver:CellBroadcastApp for javac [common apex30]
 [ 97% 121239/123798] //frameworks/libs/net/common:net-utils-device-common javac [common]
@@ -2547,3 +2457,95 @@ Info: Some warnings are typically a sign of using an outdated Java toolchain. To
 [ 99% 123014/123798] //frameworks/opt/net/ims:ims-common jarjar [common]
 [ 99% 123015/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/ims-common_intermediates/classes.jar
 [ 99% 123016/123798] //frameworks/base/services/core:services.core.unboosted javac0 [common]
+[ 99% 123017/123798] //frameworks/base/services/core:services.core.unboosted javac1 [common]
+[ 99% 123018/123798] //frameworks/base/services/core:services.core.unboosted javac2 [common]
+[ 99% 123019/123798] //frameworks/opt/net/ims:ims-common d8 [common]
+[ 99% 123020/123798] //frameworks/opt/net/ims:ims-common align [common]
+[ 99% 123021/123798] //frameworks/base/services/core:services.core.unboosted javac3 [common]
+[ 99% 123022/123798] //frameworks/base/services/core:services.core.unboosted javac4 [common]
+[ 99% 123023/123798] //frameworks/base/services/core:services.core.unboosted javac7 [common]
+[ 99% 123024/123798] //frameworks/base/services/core:services.core.unboosted javac5 [common]
+[ 99% 123025/123798] //frameworks/base/services/core:services.core.unboosted javac6 [common]
+[ 99% 123026/123798] //frameworks/base/services/core:services.core.unboosted javac8 [common]
+[ 99% 123027/123798] //frameworks/base/services/core:services.core.unboosted javac10 [common]
+[ 99% 123028/123798] //frameworks/base/services/core:services.core.unboosted javac11 [common]
+[ 99% 123029/123798] //frameworks/base/services/core:services.core.unboosted javac9 [common]
+[ 99% 123030/123798] //frameworks/base/services/core:services.core.unboosted javac12 [common]
+[ 99% 123031/123798] //frameworks/base/services/core:services.core.unboosted javac15 [common]
+[ 99% 123032/123798] //frameworks/base/services/core:services.core.unboosted javac14 [common]
+[ 99% 123033/123798] //frameworks/base/services/core:services.core.unboosted javac13 [common]
+[ 99% 123034/123798] //frameworks/base/services/core:services.core.unboosted javac18 [common]
+[ 99% 123035/123798] //frameworks/base/services/core:services.core.unboosted javac19 [common]
+[ 99% 123036/123798] //frameworks/base/services/core:services.core.unboosted javac17 [common]
+[ 99% 123037/123798] //frameworks/base/services/core:services.core.unboosted javac16 [common]
+[ 99% 123038/123798] //frameworks/base/services/core:services.core.unboosted javac20 [common]
+[ 99% 123039/123798] //frameworks/base/services/core:services.core.unboosted javac21 [common]
+[ 99% 123040/123798] //frameworks/base/services/core:services.core.unboosted javac22 [common]
+[ 99% 123041/123798] //frameworks/base/services/core:services.core.unboosted javac23 [common]
+[ 99% 123042/123798] //frameworks/base/services/core:services.core.unboosted javac26 [common]
+[ 99% 123043/123798] //frameworks/base/services/core:services.core.unboosted javac24 [common]
+[ 99% 123044/123798] //frameworks/base/cmds/uiautomator/library:uiautomator.core turbine [common]
+[ 99% 123045/123798] //frameworks/base/cmds/uiautomator/library:uiautomator.core for turbine [common]
+[ 99% 123046/123798] //frameworks/base/cmds/uiautomator/cmds/uiautomator:uiautomator turbine [common]
+[ 99% 123047/123798] //frameworks/base/cmds/uiautomator/cmds/uiautomator:uiautomator for turbine [common]
+[ 99% 123048/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/uiautomator_intermediates/classes-header.jar
+[ 99% 123049/123798] //frameworks/base/services/core:services.core.unboosted javac25 [common]
+[ 99% 123050/123798] //frameworks/base/cmds/uiautomator/library:uiautomator.core javac [common]
+[ 99% 123051/123798] //frameworks/base/cmds/uiautomator/library:uiautomator.core for javac [common]
+[ 99% 123052/123798] //frameworks/base/cmds/uinput:uinput turbine [common]
+[ 99% 123053/123798] //frameworks/base/cmds/uinput:uinput for turbine [common]
+[ 99% 123054/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/uinput_intermediates/classes-header.jar
+[ 99% 123055/123798] //frameworks/base/cmds/uiautomator/cmds/uiautomator:uiautomator javac [common]
+[ 99% 123056/123798] //frameworks/base/cmds/uiautomator/cmds/uiautomator:uiautomator for javac [common]
+[ 99% 123057/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/uiautomator_intermediates/classes.jar
+[ 99% 123058/123798] //frameworks/base/cmds/uinput:uinput javac [common]
+[ 99% 123059/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/uinput_intermediates/classes.jar
+[ 99% 123060/123798] //frameworks/base/cmds/uinput:uinput d8 [common]
+[ 99% 123061/123798] //frameworks/base/cmds/uinput:uinput align [common]
+[ 99% 123062/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/uinput_intermediates/javalib.jar
+[ 99% 123063/123798] Copy: out/target/product/c7ltechn/obj/JAVA_LIBRARIES/uinput_intermediates/javalib.jar
+[ 99% 123064/123798] Install: out/target/product/c7ltechn/system/framework/uinput.jar
+[ 99% 123065/123798] Install: out/target/product/c7ltechn/system/bin/uinput
+[ 99% 123066/123798] //frameworks/base/cmds/uiautomator/cmds/uiautomator:uiautomator d8 [common]
+[ 99% 123067/123798] //frameworks/base/cmds/uiautomator/cmds/uiautomator:uiautomator align [common]
+[ 99% 123068/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/uiautomator_intermediates/javalib.jar
+[ 99% 123069/123798] Copy: out/target/product/c7ltechn/obj/JAVA_LIBRARIES/uiautomator_intermediates/javalib.jar
+[ 99% 123070/123798] Install: out/target/product/c7ltechn/system/framework/uiautomator.jar
+[ 99% 123071/123798] Install: out/target/product/c7ltechn/system/bin/uiautomator
+[ 99% 123072/123798] //frameworks/opt/net/voip:voip-common turbine [common]
+[ 99% 123073/123798] //frameworks/opt/net/voip:voip-common for turbine [common]
+[ 99% 123074/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/voip-common_intermediates/classes-header.jar
+[ 99% 123075/123798] //frameworks/opt/net/voip:voip-common javac [common]
+[ 99% 123076/123798] //frameworks/opt/telephony:telephony-common turbine [common]
+[ 99% 123077/123798] //frameworks/opt/telephony:telephony-common for turbine [common]
+[ 99% 123078/123798] //frameworks/opt/telephony:telephony-common jarjar [common]
+[ 99% 123079/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/telephony-common_intermediates/classes-header.jar
+[ 99% 123080/123798] //frameworks/base/services/core:services.core.unboosted javac27 [common]
+[ 99% 123081/123798] //packages/services/AlternativeNetworkAccess:ONS javac [common]
+[ 99% 123082/123798] Copy: out/target/common/obj/APPS/ONS_intermediates/classes.jar
+[ 99% 123083/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/ONS_intermediates/classes.jar
+[ 99% 123084/123798] //frameworks/base/apex/media/framework:updatable-media r8 [common apex29]
+[ 99% 123085/123798] //frameworks/base/packages/SettingsProvider:SettingsProvider javac [common]
+[ 99% 123086/123798] //frameworks/base/packages/SettingsProvider:SettingsProvider for javac [common]
+[ 99% 123087/123798] Copy: out/target/common/obj/APPS/SettingsProvider_intermediates/classes.jar
+[ 99% 123088/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/SettingsProvider_intermediates/classes.jar
+[ 99% 123089/123798] //packages/apps/Stk:Stk javac [common]
+[ 99% 123090/123798] //packages/apps/Stk:Stk for javac [common]
+[ 99% 123091/123798] Copy: out/target/common/obj/APPS/Stk_intermediates/classes.jar
+[ 99% 123092/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/Stk_intermediates/classes.jar
+[ 99% 123093/123798] //frameworks/opt/telephony:telephony-common javac [common]
+[ 99% 123094/123798] //packages/services/AlternativeNetworkAccess:ONS r8 [common]
+[ 99% 123095/123798] Copy: out/target/common/obj/APPS/ONS_intermediates/proguard_dictionary
+[ 99% 123096/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/ONS_intermediates/proguard_dictionary
+[ 99% 123097/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_usage_intermediates/APPS/ONS_intermediates/proguard_usage.zip
+[ 99% 123098/123798] //packages/services/AlternativeNetworkAccess:ONS align [common]
+[ 99% 123099/123798] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/packages/services/AlternativeNetworkAccess/ONS/android_common/ONS-unsigned.apk out/soong/.intermediates/packages/services/AlternativeNetworkAccess/ONS/android_common/aligned/ONS.jar out/soong/.intermediates/packages/services/AlternativeNetworkAccess/ONS/android_common/package-res.apk
+[ 99% 123100/123798] //packages/services/AlternativeNetworkAccess:ONS signapk [common]
+[ 99% 123101/123798] Copy: out/target/product/c7ltechn/obj/APPS/ONS_intermediates/package.apk
+[ 99% 123102/123798] Install: out/target/product/c7ltechn/system/priv-app/ONS/ONS.apk
+[ 99% 123103/123798] //packages/providers/TelephonyProvider:TelephonyProvider javac [common]
+[ 99% 123104/123798] //packages/providers/TelephonyProvider:TelephonyProvider for javac [common]
+[ 99% 123105/123798] Copy: out/target/common/obj/APPS/TelephonyProvider_intermediates/classes.jar
+[ 99% 123106/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/TelephonyProvider_intermediates/classes.jar
+[ 99% 123107/123798] //packages/services/Telephony:TeleService javac [common]
+[ 99% 123108/123798] //packages/services/Telephony:TeleService for javac [common]
