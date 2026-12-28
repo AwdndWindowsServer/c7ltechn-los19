@@ -1,551 +1,4 @@
-__rnn_vad clang++ modules/audio_processing/agc2/rnn_vad/features_extraction.cc [arm]
-[ 80% 99282/123809] //external/webrtc:webrtc_rnn_vad__rnn_vad clang++ modules/audio_processing/agc2/rnn_vad/lp_residual.cc [arm]
-[ 80% 99283/123809] //external/webrtc:webrtc_rnn_vad__rnn_vad clang++ modules/audio_processing/agc2/rnn_vad/pitch_search.cc [arm]
-[ 80% 99284/123809] //external/webrtc:webrtc_rnn_vad__rnn_vad clang++ modules/audio_processing/agc2/rnn_vad/pitch_search_internal.cc [arm]
-[ 80% 99285/123809] //external/webrtc:webrtc_rnn_vad__rnn_vad clang++ modules/audio_processing/agc2/rnn_vad/spectral_features_internal.cc [arm]
-[ 80% 99286/123809] //external/webrtc:webrtc_rnn_vad__rnn_vad clang++ modules/audio_processing/agc2/rnn_vad/spectral_features.cc [arm]
-[ 80% 99287/123809] //external/webrtc:webrtc_rtc_base__checks clang++ rtc_base/checks.cc
-[ 80% 99288/123809] //external/webrtc:webrtc_rtc_base__checks clang++ rtc_base/checks.cc [arm]
-[ 80% 99289/123809] //external/webrtc:webrtc_rnn_vad__rnn_vad clang++ modules/audio_processing/agc2/rnn_vad/rnn.cc [arm]
-[ 80% 99290/123809] //external/webrtc:webrtc_rtc_base__criticalsection clang++ rtc_base/deprecated/recursive_critical_section.cc
-[ 80% 99291/123809] //external/webrtc:webrtc_rtc_base__criticalsection clang++ rtc_base/deprecated/recursive_critical_section.cc [arm]
-[ 80% 99292/123809] //external/webrtc:webrtc_rtc_base__logging clang++ rtc_base/logging.cc
-[ 80% 99293/123809] //external/webrtc:webrtc_rtc_base__platform_thread clang++ rtc_base/platform_thread.cc
-[ 80% 99294/123809] //external/webrtc:webrtc_rtc_base__logging clang++ rtc_base/logging.cc [arm]
-[ 80% 99295/123809] //external/webrtc:webrtc_rtc_base__platform_thread_types clang++ rtc_base/platform_thread_types.cc
-[ 80% 99296/123809] //external/webrtc:webrtc_rtc_base__platform_thread_types clang++ rtc_base/platform_thread_types.cc [arm]
-[ 80% 99297/123809] //external/webrtc:webrtc_rtc_base__platform_thread clang++ rtc_base/platform_thread.cc [arm]
-[ 80% 99298/123809] //external/webrtc:webrtc_rtc_base__rtc_base_approved clang++ rtc_base/bit_buffer.cc
-[ 80% 99299/123809] //external/webrtc:webrtc_rtc_base__rtc_base_approved clang++ rtc_base/byte_buffer.cc
-[ 80% 99300/123809] //external/webrtc:webrtc_rtc_base__rtc_base_approved clang++ rtc_base/copy_on_write_buffer.cc
-[ 80% 99301/123809] //external/webrtc:webrtc_rtc_base__rtc_base_approved clang++ rtc_base/buffer_queue.cc
-[ 80% 99302/123809] //external/webrtc:webrtc_rtc_base__rtc_base_approved clang++ rtc_base/location.cc
-[ 80% 99303/123809] //external/webrtc:webrtc_rtc_base__rtc_base_approved clang++ rtc_base/numerics/histogram_percentile_counter.cc
-[ 80% 99304/123809] //external/webrtc:webrtc_rtc_base__rtc_base_approved clang++ rtc_base/numerics/sample_counter.cc
-[ 80% 99305/123809] //external/webrtc:webrtc_rtc_base__rtc_base_approved clang++ rtc_base/race_checker.cc
-[ 80% 99306/123809] //external/webrtc:webrtc_rtc_base__rtc_base_approved clang++ rtc_base/event_tracer.cc
-[ 80% 99307/123809] //external/webrtc:webrtc_rtc_base__rtc_base_approved clang++ rtc_base/random.cc
-[ 80% 99308/123809] //external/webrtc:webrtc_rtc_base__rtc_base_approved clang++ rtc_base/rate_tracker.cc
-[ 80% 99309/123809] //external/webrtc:webrtc_rtc_base__rtc_base_approved clang++ rtc_base/zero_memory.cc
-[ 80% 99310/123809] //external/webrtc:webrtc_rtc_base__rtc_base_approved clang++ rtc_base/rate_statistics.cc
-[ 80% 99311/123809] //external/webrtc:webrtc_rtc_base__rtc_base_approved clang++ rtc_base/timestamp_aligner.cc
-[ 80% 99312/123809] //external/webrtc:webrtc_rtc_base__rtc_base_approved clang++ rtc_base/bit_buffer.cc [arm]
-[ 80% 99313/123809] //external/webrtc:webrtc_rtc_base__rtc_base_approved clang++ rtc_base/byte_buffer.cc [arm]
-[ 80% 99314/123809] //external/webrtc:webrtc_rtc_base__rtc_base_approved clang++ rtc_base/buffer_queue.cc [arm]
-[ 80% 99315/123809] //external/webrtc:webrtc_rtc_base__rtc_base_approved clang++ rtc_base/copy_on_write_buffer.cc [arm]
-[ 80% 99316/123809] //external/webrtc:webrtc_rtc_base__rtc_base_approved clang++ rtc_base/location.cc [arm]
-[ 80% 99317/123809] //external/webrtc:webrtc_rtc_base__rtc_base_approved clang++ rtc_base/event_tracer.cc [arm]
-[ 80% 99318/123809] //external/webrtc:webrtc_rtc_base__rtc_base_approved clang++ rtc_base/numerics/histogram_percentile_counter.cc [arm]
-[ 80% 99319/123809] //external/webrtc:webrtc_rtc_base__rtc_base_approved clang++ rtc_base/race_checker.cc [arm]
-[ 80% 99320/123809] //external/webrtc:webrtc_rtc_base__rtc_base_approved clang++ rtc_base/numerics/sample_counter.cc [arm]
-[ 80% 99321/123809] //external/webrtc:webrtc_rtc_base__rtc_base_approved clang++ rtc_base/random.cc [arm]
-[ 80% 99322/123809] //external/webrtc:webrtc_rtc_base__rtc_base_approved clang++ rtc_base/rate_tracker.cc [arm]
-[ 80% 99323/123809] //external/webrtc:webrtc_rtc_base__rtc_base_approved clang++ rtc_base/rate_statistics.cc [arm]
-[ 80% 99324/123809] //external/webrtc:webrtc_rtc_base__rtc_base_approved clang++ rtc_base/zero_memory.cc [arm]
-[ 80% 99325/123809] //external/webrtc:webrtc_rtc_base__rtc_base_approved clang++ rtc_base/timestamp_aligner.cc [arm]
-[ 80% 99326/123809] //external/webrtc:webrtc_rtc_base__rtc_numerics clang++ rtc_base/numerics/event_based_exponential_moving_average.cc
-[ 80% 99327/123809] //external/webrtc:webrtc_rtc_base__rtc_event clang++ rtc_base/event.cc
-[ 80% 99328/123809] //external/webrtc:webrtc_rtc_base__rtc_numerics clang++ rtc_base/numerics/exp_filter.cc
-[ 80% 99329/123809] //external/webrtc:webrtc_rtc_base__rtc_event clang++ rtc_base/event.cc [arm]
-[ 80% 99330/123809] //external/webrtc:webrtc_rtc_base__rtc_numerics clang++ rtc_base/numerics/event_rate_counter.cc
-[ 80% 99331/123809] //external/webrtc:webrtc_rtc_base__rtc_numerics clang++ rtc_base/numerics/moving_average.cc
-[ 80% 99332/123809] //external/webrtc:webrtc_rtc_base__rtc_numerics clang++ rtc_base/numerics/sample_stats.cc
-[ 80% 99333/123809] //external/webrtc:webrtc_rtc_base__rtc_numerics clang++ rtc_base/numerics/event_based_exponential_moving_average.cc [arm]
-[ 80% 99334/123809] //external/webrtc:webrtc_rtc_base__rtc_numerics clang++ rtc_base/numerics/exp_filter.cc [arm]
-[ 80% 99335/123809] //external/webrtc:webrtc_rtc_base__rtc_numerics clang++ rtc_base/numerics/event_rate_counter.cc [arm]
-[ 80% 99336/123809] //external/webrtc:webrtc_rtc_base__rtc_numerics clang++ rtc_base/numerics/moving_average.cc [arm]
-[ 80% 99337/123809] //external/webrtc:webrtc_rtc_base__rtc_numerics clang++ rtc_base/numerics/samples_stats_counter.cc
-[ 80% 99338/123809] //external/webrtc:webrtc_rtc_base__rtc_numerics clang++ rtc_base/numerics/sample_stats.cc [arm]
-[ 80% 99339/123809] //external/webrtc:webrtc_rtc_base__stringutils clang++ rtc_base/string_to_number.cc
-[ 80% 99340/123809] //external/webrtc:webrtc_rtc_base__rtc_numerics clang++ rtc_base/numerics/samples_stats_counter.cc [arm]
-[ 80% 99341/123809] //external/webrtc:webrtc_rtc_base__stringutils clang++ rtc_base/string_encode.cc
-[ 80% 99342/123809] //external/webrtc:webrtc_rtc_base__stringutils clang++ rtc_base/strings/string_format.cc
-[ 80% 99343/123809] //external/webrtc:webrtc_rtc_base__stringutils clang++ rtc_base/string_utils.cc
-[ 80% 99344/123809] //external/webrtc:webrtc_rtc_base__stringutils clang++ rtc_base/strings/string_builder.cc
-[ 80% 99345/123809] //external/webrtc:webrtc_rtc_base__stringutils clang++ rtc_base/string_to_number.cc [arm]
-[ 80% 99346/123809] //external/webrtc:webrtc_rtc_base__stringutils clang++ rtc_base/string_utils.cc [arm]
-[ 80% 99347/123809] //external/webrtc:webrtc_rtc_base__stringutils clang++ rtc_base/string_encode.cc [arm]
-[ 80% 99348/123809] //external/webrtc:webrtc_rtc_base__stringutils clang++ rtc_base/strings/string_builder.cc [arm]
-[ 80% 99349/123809] //external/webrtc:webrtc_rtc_base__timeutils clang++ rtc_base/time_utils.cc
-[ 80% 99350/123809] //external/webrtc:webrtc_rtc_base__stringutils clang++ rtc_base/strings/string_format.cc [arm]
-[ 80% 99351/123809] //external/webrtc:webrtc_spl_sqrt_floor__spl_sqrt_floor clang common_audio/third_party/spl_sqrt_floor/spl_sqrt_floor.c
-[ 80% 99352/123809] //external/webrtc:webrtc_spl_sqrt_floor__spl_sqrt_floor clang common_audio/third_party/spl_sqrt_floor/spl_sqrt_floor_arm.S [arm]
-[ 80% 99353/123809] //external/webrtc:webrtc_rtc_base__timeutils clang++ rtc_base/time_utils.cc [arm]
-[ 80% 99354/123809] //external/webrtc:webrtc_synchronization__rw_lock_wrapper clang++ rtc_base/synchronization/rw_lock_wrapper.cc
-[ 80% 99355/123809] //external/webrtc:webrtc_synchronization__rw_lock_wrapper clang++ rtc_base/synchronization/rw_lock_posix.cc
-[ 80% 99356/123809] //external/webrtc:webrtc_synchronization__rw_lock_wrapper clang++ rtc_base/synchronization/rw_lock_wrapper.cc [arm]
-[ 80% 99357/123809] //external/webrtc:webrtc_synchronization__rw_lock_wrapper clang++ rtc_base/synchronization/rw_lock_posix.cc [arm]
-[ 80% 99358/123809] //external/webrtc:webrtc_synchronization__yield clang++ rtc_base/synchronization/yield.cc
-[ 80% 99359/123809] //external/webrtc:webrtc_synchronization__mutex clang++ rtc_base/synchronization/mutex.cc [arm]
-[ 80% 99360/123809] //external/webrtc:webrtc_synchronization__yield clang++ rtc_base/synchronization/yield.cc [arm]
-[ 80% 99361/123809] //external/webrtc:webrtc_synchronization__mutex clang++ rtc_base/synchronization/mutex.cc
-[ 80% 99362/123809] //external/webrtc:webrtc_synchronization__yield_policy clang++ rtc_base/synchronization/yield_policy.cc [arm]
-[ 80% 99363/123809] //external/webrtc:webrtc_synchronization__yield_policy clang++ rtc_base/synchronization/yield_policy.cc
-[ 80% 99364/123809] //external/webrtc:webrtc_system_wrappers__cpu_features_linux clang system_wrappers/source/cpu_features_linux.c
-[ 80% 99365/123809] //external/webrtc:webrtc_system__file_wrapper clang++ rtc_base/system/file_wrapper.cc
-[ 80% 99366/123809] //external/webrtc:webrtc_system_wrappers__cpu_features_linux clang system_wrappers/source/cpu_features_linux.c [arm]
-[ 80% 99367/123809] //external/webrtc:webrtc_system__file_wrapper clang++ rtc_base/system/file_wrapper.cc [arm]
-[ 80% 99368/123809] //external/webrtc:webrtc_system_wrappers__metrics clang++ system_wrappers/source/metrics.cc
-[ 80% 99369/123809] //external/webrtc:webrtc_system_wrappers__field_trial clang++ system_wrappers/source/field_trial.cc
-[ 80% 99370/123809] //external/webrtc:webrtc_system_wrappers__field_trial clang++ system_wrappers/source/field_trial.cc [arm]
-[ 80% 99371/123809] //external/webrtc:webrtc_system_wrappers__system_wrappers clang++ system_wrappers/source/cpu_features.cc
-[ 80% 99372/123809] //external/webrtc:webrtc_system_wrappers__system_wrappers clang++ system_wrappers/source/clock.cc
-[ 80% 99373/123809] //external/webrtc:webrtc_system_wrappers__system_wrappers clang++ system_wrappers/source/cpu_info.cc
-[ 80% 99374/123809] //external/webrtc:webrtc_system_wrappers__system_wrappers clang++ system_wrappers/source/sleep.cc
-[ 80% 99375/123809] //external/webrtc:webrtc_system_wrappers__system_wrappers clang++ system_wrappers/source/rtp_to_ntp_estimator.cc
-[ 80% 99376/123809] //external/webrtc:webrtc_system_wrappers__system_wrappers clang++ system_wrappers/source/cpu_features.cc [arm]
-[ 80% 99377/123809] //external/webrtc:webrtc_system_wrappers__metrics clang++ system_wrappers/source/metrics.cc [arm]
-[ 80% 99378/123809] //external/webrtc:webrtc_system_wrappers__system_wrappers clang++ system_wrappers/source/clock.cc [arm]
-[ 80% 99379/123809] //external/webrtc:webrtc_system_wrappers__system_wrappers clang++ system_wrappers/source/sleep.cc [arm]
-[ 80% 99380/123809] //external/webrtc:webrtc_system_wrappers__system_wrappers clang++ system_wrappers/source/cpu_info.cc [arm]
-[ 80% 99381/123809] //external/webrtc:webrtc_system_wrappers__system_wrappers clang++ system_wrappers/source/rtp_to_ntp_estimator.cc [arm]
-[ 80% 99382/123809] //external/webrtc:webrtc_transient__transient_suppressor_impl clang++ modules/audio_processing/transient/moving_moments.cc
-[ 80% 99383/123809] //external/webrtc:webrtc_transient__transient_suppressor_impl clang++ modules/audio_processing/transient/wpd_node.cc
-[ 80% 99384/123809] //external/webrtc:webrtc_transient__transient_suppressor_impl clang++ modules/audio_processing/transient/transient_detector.cc
-[ 80% 99385/123809] //external/webrtc:webrtc_transient__transient_suppressor_impl clang++ modules/audio_processing/transient/transient_suppressor_impl.cc
-[ 80% 99386/123809] //external/webrtc:webrtc_transient__transient_suppressor_impl clang++ modules/audio_processing/transient/wpd_tree.cc
-[ 80% 99387/123809] //external/webrtc:webrtc_transient__transient_suppressor_impl clang++ modules/audio_processing/transient/moving_moments.cc [arm]
-[ 80% 99388/123809] //external/webrtc:webrtc_transient__transient_suppressor_impl clang++ modules/audio_processing/transient/transient_detector.cc [arm]
-[ 80% 99389/123809] //external/webrtc:webrtc_transient__transient_suppressor_impl clang++ modules/audio_processing/transient/wpd_tree.cc [arm]
-[ 80% 99390/123809] //external/webrtc:webrtc_transient__transient_suppressor_impl clang++ modules/audio_processing/transient/wpd_node.cc [arm]
-[ 80% 99391/123809] //external/webrtc:webrtc_transient__transient_suppressor_impl clang++ modules/audio_processing/transient/transient_suppressor_impl.cc [arm]
-[ 80% 99392/123809] //external/webrtc:webrtc_units__data_rate clang++ api/units/data_rate.cc
-[ 80% 99393/123809] //external/webrtc:webrtc_units__data_rate clang++ api/units/data_rate.cc [arm]
-[ 80% 99394/123809] //external/webrtc:webrtc_units__data_size clang++ api/units/data_size.cc
-[ 80% 99395/123809] //external/webrtc:webrtc_units__data_size clang++ api/units/data_size.cc [arm]
-[ 80% 99396/123809] //external/webrtc:webrtc_units__time_delta clang++ api/units/time_delta.cc
-[ 80% 99397/123809] //external/webrtc:webrtc_units__time_delta clang++ api/units/time_delta.cc [arm]
-[ 80% 99398/123809] //external/webrtc:webrtc_units__timestamp clang++ api/units/timestamp.cc
-[ 80% 99399/123809] //external/webrtc:webrtc_units__timestamp clang++ api/units/timestamp.cc [arm]
-[ 80% 99400/123809] //external/webrtc:webrtc_utility__audio_frame_operations clang++ audio/utility/audio_frame_operations.cc
-[ 80% 99401/123809] //external/webrtc:webrtc_utility__audio_frame_operations clang++ audio/utility/channel_mixer.cc
-[ 80% 99402/123809] //external/webrtc:webrtc_utility__audio_frame_operations clang++ audio/utility/audio_frame_operations.cc [arm]
-[ 80% 99403/123809] //external/webrtc:webrtc_utility__audio_frame_operations clang++ audio/utility/channel_mixing_matrix.cc
-[ 80% 99404/123809] //external/webrtc:webrtc_utility__audio_frame_operations clang++ audio/utility/channel_mixer.cc [arm]
-[ 80% 99405/123809] //external/webrtc:webrtc_utility__cascaded_biquad_filter clang++ modules/audio_processing/utility/cascaded_biquad_filter.cc
-[ 80% 99406/123809] //external/webrtc:webrtc_utility__legacy_delay_estimator clang++ modules/audio_processing/utility/delay_estimator.cc
-[ 80% 99407/123809] //external/webrtc:webrtc_utility__legacy_delay_estimator clang++ modules/audio_processing/utility/delay_estimator_wrapper.cc
-[ 80% 99408/123809] //external/webrtc:webrtc_utility__audio_frame_operations clang++ audio/utility/channel_mixing_matrix.cc [arm]
-[ 80% 99409/123809] //external/webrtc:webrtc_utility__cascaded_biquad_filter clang++ modules/audio_processing/utility/cascaded_biquad_filter.cc [arm]
-[ 80% 99410/123809] //external/webrtc:webrtc_utility__legacy_delay_estimator clang++ modules/audio_processing/utility/delay_estimator.cc [arm]
-[ 80% 99411/123809] //external/webrtc:webrtc_utility__legacy_delay_estimator clang++ modules/audio_processing/utility/delay_estimator_wrapper.cc [arm]
-[ 80% 99412/123809] //external/webrtc:webrtc_utility__pffft_wrapper clang++ modules/audio_processing/utility/pffft_wrapper.cc
-[ 80% 99413/123809] //external/webrtc:webrtc_vad__vad clang++ modules/audio_processing/vad/gmm.cc
-[ 80% 99414/123809] //external/webrtc:webrtc_utility__pffft_wrapper clang++ modules/audio_processing/utility/pffft_wrapper.cc [arm]
-[ 80% 99415/123809] //external/webrtc:webrtc_vad__vad clang++ modules/audio_processing/vad/pitch_internal.cc
-[ 80% 99416/123809] //external/webrtc:webrtc_vad__vad clang++ modules/audio_processing/vad/pitch_based_vad.cc
-[ 80% 99417/123809] //external/webrtc:webrtc_vad__vad clang++ modules/audio_processing/vad/pole_zero_filter.cc
-[ 80% 99418/123809] //external/webrtc:webrtc_vad__vad clang++ modules/audio_processing/vad/vad_circular_buffer.cc
-[ 80% 99419/123809] //external/webrtc:webrtc_vad__vad clang++ modules/audio_processing/vad/standalone_vad.cc
-[ 80% 99420/123809] //external/webrtc:webrtc_vad__vad clang++ modules/audio_processing/vad/gmm.cc [arm]
-[ 80% 99421/123809] //external/webrtc:webrtc_vad__vad clang++ modules/audio_processing/vad/vad_audio_proc.cc
-[ 80% 99422/123809] //external/webrtc:webrtc_vad__vad clang++ modules/audio_processing/vad/pitch_internal.cc [arm]
-[ 80% 99423/123809] //external/webrtc:webrtc_vad__vad clang++ modules/audio_processing/vad/pitch_based_vad.cc [arm]
-[ 80% 99424/123809] //external/webrtc:webrtc_vad__vad clang++ modules/audio_processing/vad/voice_activity_detector.cc
-[ 80% 99425/123809] //external/webrtc:webrtc_vad__vad clang++ modules/audio_processing/vad/pole_zero_filter.cc [arm]
-[ 80% 99426/123809] //external/webrtc:webrtc_audio_processing static link webrtc_audio_processing.a
-[ 80% 99427/123809] //external/webrtc:webrtc_vad__vad clang++ modules/audio_processing/vad/vad_circular_buffer.cc [arm]
-[ 80% 99428/123809] //external/webrtc:webrtc_vad__vad clang++ modules/audio_processing/vad/standalone_vad.cc [arm]
-[ 80% 99429/123809] //packages/modules/Wifi/service/proto:wifi-lite-protos protoc [common apex30]
-[ 80% 99430/123809] //external/webrtc:webrtc_vad__vad clang++ modules/audio_processing/vad/vad_audio_proc.cc [arm]
-[ 80% 99431/123809] //packages/modules/Wifi/service/proto:wifi-nano-protos protoc [common apex30]
-[ 80% 99432/123809] cp out/soong/.intermediates/packages/modules/Wifi/service/wifi.rc/android_arm64_armv8-a_cortex-a53/wifi.rc
-[ 80% 99433/123809] target Prebuilt: wifi.rc (out/target/product/c7ltechn/obj/ETC/wifi.rc_intermediates/wifi.rc)
-[ 80% 99434/123809] Install: out/target/product/c7ltechn/system/etc/init/wifi.rc
-[ 80% 99435/123809] //external/webrtc:webrtc_vad__vad clang++ modules/audio_processing/vad/voice_activity_detector.cc [arm]
-[ 80% 99436/123809] //external/webrtc:webrtc_audio_processing static link webrtc_audio_processing.a [arm]
-[ 80% 99437/123809] //packages/apps/Settings:windowExtLib unzip AAR [common]
-[ 80% 99438/123809] //system/connectivity/wificond:wificond clang++ wifi_keystore_hal_connector.cpp
-[ 80% 99439/123809] cp out/soong/.intermediates/frameworks/base/cmds/wm/wm/android_arm64_armv8-a_cortex-a53/wm
-[ 80% 99440/123809] target Prebuilt: wm (out/target/product/c7ltechn/obj/EXECUTABLES/wm_intermediates/wm)
-[ 80% 99441/123809] Install: out/target/product/c7ltechn/system/bin/wm
-[ 80% 99442/123809] //frameworks/base/libs/WindowManager/Shell:wm_shell_protolog_src write genrule.sbox.textproto
-[ 80% 99443/123809] //prebuilts/tools/common/m2:xerial-sqlite-jdbc for prebuilts [linux_glibc common]
-[ 80% 99444/123809] cp out/soong/.intermediates/frameworks/base/cmds/abx/xml2abx/android_arm64_armv8-a_cortex-a53/xml2abx
-[ 80% 99445/123809] target Prebuilt: xml2abx (out/target/product/c7ltechn/obj/EXECUTABLES/xml2abx_intermediates/xml2abx)
-[ 80% 99446/123809] Install: out/target/product/c7ltechn/system/bin/xml2abx
-[ 80% 99447/123809] //system/connectivity/wificond:wificond clang++ main.cpp
-[ 80% 99448/123809] cp out/soong/.intermediates/external/iptables/iptables/xtables.lock/android_arm64_armv8-a_cortex-a53/xtables.lock
-[ 80% 99449/123809] target Prebuilt: xtables.lock (out/target/product/c7ltechn/obj/ETC/xtables.lock_intermediates/xtables.lock)
-[ 80% 99450/123809] Install: out/target/product/c7ltechn/system/etc/xtables.lock
-[ 80% 99451/123809] compile out/soong/.primary/zip2zip/test/zip2zip.a
-[ 80% 99452/123809] gotestmain out/soong/.primary/zip2zip/test/test.go
-[ 80% 99453/123809] compile out/soong/.primary/zip2zip/test/test.a
-[ 80% 99454/123809] //external/libxml2:xmllint clang xmllint.c [linux_glibc]
-[ 80% 99455/123809] //external/libxml2:xmllint link xmllint [linux_glibc]
-[ 80% 99456/123809] link out/soong/.primary/zip2zip/test/test
-[ 80% 99457/123809] //external/libxml2:xmllint install xmllint [linux_glibc]
-[ 80% 99458/123809] //packages/apps/Settings:Settings merge manifest [common]
-[ 80% 99459/123809] Copy xml: out/target/product/c7ltechn/system/etc/nfcee_access.xml
-vendor/samsung/c7ltechn/proprietary/etc/nfcee_access.xml:4: namespace error : Namespace prefix android for signature on signer is not defined
-9f947dde6fe14b58f34e4d9e7abd103cb1ca9e09eb4fa5b553baa413329bd3919caca2d52e6d4b" 
-                                                                               ^
-vendor/samsung/c7ltechn/proprietary/etc/nfcee_access.xml:7: namespace error : Namespace prefix android for signature on signer is not defined
-e83b4b218ac2d82c48f12608d469733f05a3375594669ccbf8a495544d6c5701e9369c08c810158"
-                                                                               ^
-vendor/samsung/c7ltechn/proprietary/etc/nfcee_access.xml:8: namespace error : Namespace prefix android for name on package is not defined
-        <package android:name="org.simalliance.openmobileapi.service" />
-                                                                      ^
-vendor/samsung/c7ltechn/proprietary/etc/nfcee_access.xml:9: namespace error : Namespace prefix android for name on package is not defined
-        <package android:name="com.skms.android.agent" />
-                                                       ^
-vendor/samsung/c7ltechn/proprietary/etc/nfcee_access.xml:10: namespace error : Namespace prefix android for name on package is not defined
-        <package android:name="com.samsung.android.spay" />
-                                                         ^
-vendor/samsung/c7ltechn/proprietary/etc/nfcee_access.xml:11: namespace error : Namespace prefix android for name on package is not defined
-        <package android:name="com.samsung.android.spayfw" />
-                                                           ^
-vendor/samsung/c7ltechn/proprietary/etc/nfcee_access.xml:12: namespace error : Namespace prefix android for name on package is not defined
-        <package android:name="com.sem.factoryapp" />
-                                                   ^
-vendor/samsung/c7ltechn/proprietary/etc/nfcee_access.xml:16: namespace error : Namespace prefix android for signature on signer is not defined
-620b9bbb9d47a1871d58bf38e192906399c53cb2fab61c1392deae6209d6fb476897a471a23ab4" 
-                                                                               ^
-vendor/samsung/c7ltechn/proprietary/etc/nfcee_access.xml:21: namespace error : Namespace prefix android for signature on signer is not defined
-0BDC5EF04B74CA7B058EA0E4ACC12D3558744F9DE21BB8E5443D50C4B83998A012C003B8402E54" 
-                                                                               ^
-vendor/samsung/c7ltechn/proprietary/etc/nfcee_access.xml:26: namespace error : Namespace prefix android for signature on signer is not defined
-34b124955eee2d59ff3f793cec1cab7a23e431f739133e44589a93368f9abf9fe73ba62c10997d" 
-                                                                               ^
-[ 80% 99460/123809] Copy xml: out/target/product/c7ltechn/system/etc/perf/whitelistedapps.xml
-[ 80% 99461/123809] Copy xml: out/target/product/c7ltechn/system/etc/permissions/audiosphere.xml
-[ 80% 99462/123809] Copy xml: out/target/product/c7ltechn/system/etc/permissions/android.software.webview.xml
-[ 80% 99463/123809] Copy xml: out/target/product/c7ltechn/system/etc/permissions/com.qti.location.sdk.xml
-[ 80% 99464/123809] Copy xml: out/target/product/c7ltechn/system/etc/permissions/com.qualcomm.location.xml
-[ 80% 99465/123809] Copy xml: out/target/product/c7ltechn/system/etc/permissions/izat.xt.srv.xml
-[ 80% 99466/123809] Copy xml: out/target/product/c7ltechn/system/etc/permissions/privapp-permissions-com.qualcomm.location.xml
-[ 80% 99467/123809] Copy xml: out/target/product/c7ltechn/system/etc/permissions/privapp-permissions-qti.xml
-[ 80% 99468/123809] Copy xml: out/target/product/c7ltechn/system/etc/sysconfig/qti_whitelist.xml
-[ 80% 99469/123809] Copy xml: out/target/product/c7ltechn/system/product/etc/permissions/android.software.nfc.beam.xml
-[ 80% 99470/123809] Copy xml: out/target/product/c7ltechn/system/product/etc/permissions/android.software.sip.voip.xml
-[ 80% 99471/123809] Copy xml: out/target/product/c7ltechn/system/product/etc/permissions/org.lineageos.android.xml
-[ 80% 99472/123809] Copy xml: out/target/product/c7ltechn/system/product/etc/permissions/org.lineageos.globalactions.xml
-[ 80% 99473/123809] Copy xml: out/target/product/c7ltechn/system/product/etc/permissions/org.lineageos.hardware.xml
-[ 80% 99474/123809] Copy xml: out/target/product/c7ltechn/system/product/etc/permissions/org.lineageos.health.xml
-[ 80% 99475/123809] Copy xml: out/target/product/c7ltechn/system/product/etc/permissions/org.lineageos.profiles.xml
-[ 80% 99476/123809] Copy xml: out/target/product/c7ltechn/system/product/etc/permissions/org.lineageos.livedisplay.xml
-[ 80% 99477/123809] Copy xml: out/target/product/c7ltechn/system/product/etc/permissions/org.lineageos.trust.xml
-[ 80% 99478/123809] Copy xml: out/target/product/c7ltechn/system/product/etc/permissions/org.lineageos.settings.xml
-[ 80% 99479/123809] Copy xml: out/target/product/c7ltechn/system/vendor/etc/a2dp_audio_policy_configuration.xml
-[ 80% 99480/123809] Copy xml: out/target/product/c7ltechn/system/product/etc/sysconfig/lineage-sysconfig.xml
-[ 80% 99481/123809] Copy xml: out/target/product/c7ltechn/system/vendor/etc/audio_effects.xml
-[ 80% 99482/123809] Copy xml: out/target/product/c7ltechn/system/vendor/etc/audio_policy_configuration.xml
-[ 80% 99483/123809] Copy xml: out/target/product/c7ltechn/system/vendor/etc/audio_policy_volumes.xml
-[ 80% 99484/123809] Copy xml: out/target/product/c7ltechn/system/vendor/etc/camera/I16QL_s5k3p3sx_module_info.xml
-[ 80% 99485/123809] Copy xml: out/target/product/c7ltechn/system/vendor/etc/camera/M16QL_s5k3p8sx_chromatix.xml
-[ 80% 99486/123809] Copy xml: out/target/product/c7ltechn/system/vendor/etc/camera/O16QL_s5k3p8sx_chromatix.xml
-[ 80% 99487/123809] Copy xml: out/target/product/c7ltechn/system/vendor/etc/camera/Q08QL_s5k4h5yc_module_info.xml
-[ 80% 99488/123809] Copy xml: out/target/product/c7ltechn/system/vendor/etc/camera/P08QL_s5k4h5yc_module_info.xml
-[ 80% 99489/123809] Copy xml: out/target/product/c7ltechn/system/vendor/etc/camera/Y08QF_sr846_chromatix.xml
-[ 80% 99490/123809] Copy xml: out/target/product/c7ltechn/system/vendor/etc/camera/imx241_chromatix.xml
-[ 80% 99491/123809] Copy xml: out/target/product/c7ltechn/system/vendor/etc/camera/imx258_chromatix.xml
-[ 80% 99492/123809] Copy xml: out/target/product/c7ltechn/system/vendor/etc/camera/msm8953_camera.xml
-[ 80% 99493/123809] Copy xml: out/target/product/c7ltechn/system/vendor/etc/camera/s5k3p3sx_i16ql_chromatix.xml
-[ 80% 99494/123809] Copy xml: out/target/product/c7ltechn/system/vendor/etc/camera/s5k4h5yc_chromatix.xml
-[ 80% 99495/123809] Copy xml: out/target/product/c7ltechn/system/vendor/etc/camera/s5k5e3yx_chromatix.xml
-[ 80% 99496/123809] Copy xml: out/target/product/c7ltechn/system/vendor/etc/camera/s5k5e3yx_f2_2_chromatix.xml
-[ 80% 99497/123809] Copy xml: out/target/product/c7ltechn/system/vendor/etc/camera/sr259_chromatix.xml
-[ 80% 99498/123809] Copy xml: out/target/product/c7ltechn/system/vendor/etc/camera/sr846_chromatix.xml
-[ 80% 99499/123809] Copy xml: out/target/product/c7ltechn/system/vendor/etc/data/dsi_config.xml
-[ 80% 99500/123809] Copy xml: out/target/product/c7ltechn/system/vendor/etc/data/netmgr_config.xml
-[ 80% 99501/123809] Copy xml: out/target/product/c7ltechn/system/vendor/etc/default_volume_tables.xml
-[ 80% 99502/123809] Copy xml: out/target/product/c7ltechn/system/vendor/etc/lm/ReferenceFeature.xml
-[ 80% 99503/123809] Copy xml: out/target/product/c7ltechn/system/vendor/etc/perf/gamedwhitelist.xml
-[ 80% 99504/123809] Copy xml: out/target/product/c7ltechn/system/vendor/etc/perf/perfboostsconfig.xml
-[ 80% 99505/123809] Copy xml: out/target/product/c7ltechn/system/vendor/etc/permissions/android.hardware.bluetooth.xml
-[ 80% 99506/123809] Copy xml: out/target/product/c7ltechn/system/vendor/etc/permissions/android.hardware.bluetooth_le.xml
-[ 80% 99507/123809] Copy xml: out/target/product/c7ltechn/system/vendor/etc/permissions/android.hardware.camera.flash-autofocus.xml
-[ 80% 99508/123809] Copy xml: out/target/product/c7ltechn/system/vendor/etc/permissions/android.hardware.camera.front.xml
-[ 80% 99509/123809] Copy xml: out/target/product/c7ltechn/system/vendor/etc/permissions/android.hardware.fingerprint.xml
-[ 80% 99510/123809] Copy xml: out/target/product/c7ltechn/system/vendor/etc/permissions/android.hardware.location.gps.xml
-[ 80% 99511/123809] Copy xml: out/target/product/c7ltechn/system/vendor/etc/permissions/android.hardware.sensor.accelerometer.xml
-[ 80% 99512/123809] Copy xml: out/target/product/c7ltechn/system/vendor/etc/permissions/android.hardware.sensor.compass.xml
-[ 80% 99513/123809] Copy xml: out/target/product/c7ltechn/system/vendor/etc/permissions/android.hardware.sensor.gyroscope.xml
-[ 80% 99514/123809] Copy xml: out/target/product/c7ltechn/system/vendor/etc/permissions/android.hardware.sensor.light.xml
-[ 80% 99515/123809] Copy xml: out/target/product/c7ltechn/system/vendor/etc/permissions/android.hardware.sensor.proximity.xml
-[ 80% 99516/123809] Copy xml: out/target/product/c7ltechn/system/vendor/etc/permissions/android.hardware.sensor.stepcounter.xml
-[ 80% 99517/123809] Copy xml: out/target/product/c7ltechn/system/vendor/etc/permissions/android.hardware.sensor.stepdetector.xml
-[ 80% 99518/123809] Copy xml: out/target/product/c7ltechn/system/vendor/etc/permissions/android.hardware.telephony.cdma.xml
-[ 80% 99519/123809] Copy xml: out/target/product/c7ltechn/system/vendor/etc/permissions/android.hardware.telephony.gsm.xml
-[ 80% 99520/123809] Copy xml: out/target/product/c7ltechn/system/vendor/etc/permissions/android.hardware.touchscreen.multitouch.jazzhand.xml
-[ 80% 99521/123809] Copy xml: out/target/product/c7ltechn/system/vendor/etc/permissions/android.hardware.usb.accessory.xml
-[ 80% 99522/123809] Copy xml: out/target/product/c7ltechn/system/vendor/etc/permissions/android.hardware.usb.host.xml
-[ 80% 99523/123809] Copy xml: out/target/product/c7ltechn/system/vendor/etc/permissions/android.hardware.wifi.direct.xml
-[ 80% 99524/123809] Copy xml: out/target/product/c7ltechn/system/vendor/etc/permissions/android.hardware.wifi.xml
-[ 80% 99525/123809] Copy xml: out/target/product/c7ltechn/system/vendor/etc/permissions/android.software.midi.xml
-[ 80% 99526/123809] Copy xml: out/target/product/c7ltechn/system/vendor/etc/permissions/com.android.nfc_extras.xml
-[ 80% 99527/123809] Copy xml: out/target/product/c7ltechn/system/vendor/etc/permissions/handheld_core_hardware.xml
-[ 80% 99528/123809] Copy xml: out/target/product/c7ltechn/system/vendor/etc/permissions/com.nxp.mifare.xml
-[ 80% 99529/123809] Copy xml: out/target/product/c7ltechn/system/vendor/etc/playback_record_audio_policy_configuration.xml
-[ 80% 99530/123809] Copy xml: out/target/product/c7ltechn/system/vendor/etc/qti-logkit/qti_logkit_command.xml
-[ 80% 99531/123809] //vendor/apn:apns-conf generate apns-conf.xml
-[ 80% 99532/123809] Copy xml: out/target/product/c7ltechn/system/vendor/etc/qti-logkit/qti_logkit_config.xml
-[ 80% 99533/123809] Copy xml: out/target/product/c7ltechn/system/vendor/etc/qvr/ov7251_640x480_cam_config.xml
-[ 80% 99534/123809] Copy xml: out/target/product/c7ltechn/system/vendor/etc/qvr/ov9282_stereo_1280x400_cam_config.xml
-[ 80% 99535/123809] Copy xml: out/target/product/c7ltechn/system/vendor/etc/qvr/ov9282_stereo_2560x800_cam_config.xml
-[ 80% 99536/123809] Copy xml: out/target/product/c7ltechn/system/vendor/etc/qvr/qvrservice_6dof_config.xml
-[ 80% 99537/123809] Copy xml: out/target/product/c7ltechn/system/vendor/etc/qvr/qvrservice_6dof_config_stereo.xml
-[ 80% 99538/123809] Copy xml: out/target/product/c7ltechn/system/vendor/etc/r_submix_audio_policy_configuration.xml
-[ 80% 99539/123809] Copy xml: out/target/product/c7ltechn/system/vendor/etc/sound_trigger_mixer_paths.xml
-[ 80% 99540/123809] Copy xml: out/target/product/c7ltechn/system/vendor/etc/sound_trigger_platform_info.xml
-[ 80% 99541/123809] Copy xml: out/target/product/c7ltechn/system/vendor/etc/tms_audio_policy_configuration.xml
-[ 80% 99542/123809] cp out/soong/.intermediates/vendor/apn/apns-conf.xml/android_arm64_armv8-a_cortex-a53/apns-conf.xml
-[ 80% 99543/123809] Copy xml: out/target/product/c7ltechn/system/vendor/etc/usb_audio_policy_configuration.xml
-[ 80% 99544/123809] //hardware/interfaces/compatibility_matrices:framework_compatibility_matrix.3.xml xmllint-xsd [common]
-[ 80% 99545/123809] //hardware/interfaces/compatibility_matrices:framework_compatibility_matrix.3.xml xmllint-xsd [common]
-[ 80% 99546/123809] //hardware/interfaces/compatibility_matrices:framework_compatibility_matrix.4.xml xmllint-xsd [common]
-[ 80% 99547/123809] target Prebuilt: framework_compatibility_matrix.3.xml (out/target/product/c7ltechn/obj/ETC/framework_compatibility_matrix.3.xml_intermediates/compatibility_matrix.3.xml)
-[ 80% 99548/123809] Install: out/target/product/c7ltechn/system/etc/vintf/compatibility_matrix.3.xml
-[ 80% 99549/123809] //hardware/interfaces/compatibility_matrices:framework_compatibility_matrix.4.xml xmllint-xsd [common]
-[ 80% 99550/123809] target Prebuilt: framework_compatibility_matrix.4.xml (out/target/product/c7ltechn/obj/ETC/framework_compatibility_matrix.4.xml_intermediates/compatibility_matrix.4.xml)
-[ 80% 99551/123809] //hardware/interfaces/compatibility_matrices:framework_compatibility_matrix.5.xml xmllint-xsd [common]
-[ 80% 99552/123809] Install: out/target/product/c7ltechn/system/etc/vintf/compatibility_matrix.4.xml
-[ 80% 99553/123809] //hardware/interfaces/compatibility_matrices:framework_compatibility_matrix.5.xml xmllint-xsd [common]
-[ 80% 99554/123809] //hardware/interfaces/compatibility_matrices:framework_compatibility_matrix.6.xml xmllint-xsd [common]
-[ 80% 99555/123809] target Prebuilt: framework_compatibility_matrix.5.xml (out/target/product/c7ltechn/obj/ETC/framework_compatibility_matrix.5.xml_intermediates/compatibility_matrix.5.xml)
-[ 80% 99556/123809] //hardware/interfaces/compatibility_matrices:framework_compatibility_matrix.6.xml xmllint-xsd [common]
-[ 80% 99557/123809] //vendor/apn:apns-conf.xml xmllint-xsd
-out/soong/.intermediates/vendor/apn/apns-conf/gen/apns-conf.xml validates
-[ 80% 99558/123809] Install: out/target/product/c7ltechn/system/etc/vintf/compatibility_matrix.5.xml
-[ 80% 99559/123809] target Prebuilt: framework_compatibility_matrix.6.xml (out/target/product/c7ltechn/obj/ETC/framework_compatibility_matrix.6.xml_intermediates/compatibility_matrix.6.xml)
-[ 80% 99560/123809] target Prebuilt: apns-conf.xml (out/target/product/c7ltechn/obj/ETC/apns-conf.xml_intermediates/apns-conf.xml)
-[ 80% 99561/123809] //vendor/lineage/prebuilt/common:sensitive_pn.xml xmllint-xsd
-vendor/lineage/prebuilt/common/etc/sensitive_pn.xml validates
-[ 80% 99562/123809] Install: out/target/product/c7ltechn/system/etc/vintf/compatibility_matrix.6.xml
-[ 80% 99563/123809] Install: out/target/product/c7ltechn/system/product/etc/apns-conf.xml
-[ 80% 99564/123809] target Prebuilt: sensitive_pn.xml (out/target/product/c7ltechn/obj/ETC/sensitive_pn.xml_intermediates/sensitive_pn.xml)
-[ 80% 99565/123809] Install: out/target/product/c7ltechn/fake_packages/system_compatibility_matrix.xml-timestamp
-[ 80% 99566/123809] test zip2zip
-[ 80% 99567/123809] Install: out/target/product/c7ltechn/system/product/etc/sensitive_pn.xml
-[ 80% 99568/123809] compile out/soong/.primary/zip2zip/obj/zip2zip.a
-[ 80% 99569/123809] compile out/soong/.primary/zipsync/obj/zipsync.a
-[ 80% 99570/123809] //build/make/tools/zipalign:zipalign clang++ ZipAlignMain.cpp [linux_glibc]
-[ 80% 99571/123809] //build/make/tools/zipalign:zipalign link zipalign [linux_glibc]
-[ 80% 99572/123809] //build/make/tools/zipalign:zipalign install zipalign [linux_glibc]
-[ 80% 99573/123809] link out/soong/.primary/zipsync/obj/a.out
-[ 80% 99574/123809] link out/soong/.primary/zip2zip/obj/a.out
-[ 80% 99575/123809] cp out/soong/host/linux-x86/bin/zipsync
-[ 80% 99576/123809] cp out/soong/host/linux-x86/bin/zip2zip
-[ 80% 99577/123809] //system/libziparchive:ziptool clang++ ziptool.cpp
-[ 80% 99578/123809] //packages/modules/ModuleMetadata:ModuleMetadata javac [common]
-[ 80% 99579/123809] Copy: out/target/common/obj/APPS/ModuleMetadata_intermediates/classes.jar
-[ 80% 99580/123809] //frameworks/base/packages/CtsShim:CtsShimPrebuilt Uncompress embedded JIN libs [common]
-[ 80% 99581/123809] //frameworks/base/packages/CtsShim:CtsShimPrebuilt align [common]
-[ 80% 99582/123809] Copy: out/target/product/c7ltechn/obj/APPS/CtsShimPrebuilt_intermediates/package.apk
-[ 80% 99583/123809] Install: out/target/product/c7ltechn/system/app/CtsShimPrebuilt/CtsShimPrebuilt.apk
-[ 80% 99584/123809] //frameworks/base/packages/CtsShim:CtsShimPrivPrebuilt Uncompress embedded JIN libs [common]
-[ 80% 99585/123809] //frameworks/base/packages/CtsShim:CtsShimPrivPrebuilt Uncompress dex files [common]
-[ 80% 99586/123809] //frameworks/base/packages/CtsShim:CtsShimPrivPrebuilt align [common]
-[ 80% 99587/123809] Copy: out/target/product/c7ltechn/obj/APPS/CtsShimPrivPrebuilt_intermediates/package.apk
-[ 80% 99588/123809] Install: out/target/product/c7ltechn/system/priv-app/CtsShimPrivPrebuilt/CtsShimPrivPrebuilt.apk
-[ 80% 99589/123809] //frameworks/base/packages/SettingsLib/search:SettingsLib-annotation-processor javac [linux_glibc common]
-[ 80% 99590/123809] //frameworks/base/packages/SettingsLib/search:SettingsLib-annotation-processor for javac [linux_glibc common]
-[ 80% 99591/123809] //frameworks/base/packages/SettingsLib/search:SettingsLib-annotation-processor for resources [linux_glibc common]
-[ 80% 99592/123809] //packages/apps/ThemePicker:ThemePicker aapt2 compile zip [common]
-[ 80% 99593/123809] //packages/apps/ThemePicker:ThemePicker aapt2 compile zip [common]
-[ 80% 99594/123809] target Dex: ANGLE
-Warning: An API level of 1000 is not supported by this compiler. Please use an API level of 32 or earlier
-[ 80% 99595/123809] //prebuilts/sdk/current/extras/app-toolkit:android-arch-core-runtime-nodeps aapt2 compile zip [common]
-[ 80% 99596/123809] //prebuilts/sdk/current/extras/app-toolkit:android-arch-core-runtime-nodeps overlay resource file list [common]
-[ 80% 99597/123809] //prebuilts/sdk/current/extras/app-toolkit:android-arch-lifecycle-livedata-core-nodeps aapt2 compile zip [common]
-[ 80% 99598/123809] //prebuilts/sdk/current/extras/app-toolkit:android-arch-lifecycle-runtime-nodeps aapt2 compile zip [common]
-[ 80% 99599/123809] //prebuilts/sdk/current/extras/app-toolkit:android-arch-lifecycle-runtime-nodeps overlay resource file list [common]
-[ 80% 99600/123809] //prebuilts/sdk/current/extras/app-toolkit:android-arch-lifecycle-viewmodel-nodeps aapt2 compile zip [common]
-[ 80% 99601/123809] //prebuilts/sdk/current/extras/app-toolkit:android-arch-lifecycle-viewmodel-nodeps overlay resource file list [common]
-[ 80% 99602/123809] //frameworks/ex/common:android-common javac [common]
-[ 80% 99603/123809] Copy: out/target/common/obj/JAVA_LIBRARIES/android-common_intermediates/classes.jar
-[ 80% 99604/123809] //art/tools/ahat:ahat javac [linux_glibc common]
-[ 80% 99605/123809] //art/tools/ahat:ahat for javac [linux_glibc common]
-[ 80% 99606/123809] //art/tools/ahat:ahat for resources [linux_glibc common]
-[ 80% 99607/123809] Copy: out/host/common/obj/JAVA_LIBRARIES/ahat_intermediates/classes.jar
-[ 80% 99608/123809] Copy: out/host/common/obj/JAVA_LIBRARIES/ahat_intermediates/javalib.jar
-[ 80% 99609/123809] Install: out/host/linux-x86/framework/ahat.jar
-[ 80% 99610/123809] //art/tools/ahat:ahat install ahat.jar [linux_glibc common]
-[ 80% 99611/123809] //art/tools/ahat:ahat install ahat [linux_glibc]
-[ 80% 99612/123809] host Prebuilt: ahat (out/host/linux-x86/obj/EXECUTABLES/ahat_intermediates/ahat)
-[ 80% 99613/123809] Install: out/host/linux-x86/bin/ahat
-[ 80% 99614/123809] Install: out/host/linux-x86/fake_packages/art-tools-timestamp
-[ 80% 99615/123809] //prebuilts/sdk/current/support:android-support-animatedvectordrawable-nodeps aapt2 compile zip [common]
-[ 80% 99616/123809] //prebuilts/sdk/current/support:android-support-asynclayoutinflater-nodeps aapt2 compile zip [common]
-[ 80% 99617/123809] //prebuilts/sdk/current/support:android-support-compat-nodeps aapt2 compile zip [common]
-[ 80% 99618/123809] //prebuilts/sdk/current/support:android-support-coordinatorlayout-nodeps aapt2 compile zip [common]
-[ 80% 99619/123809] //prebuilts/sdk/current/support:android-support-core-ui-nodeps aapt2 compile zip [common]
-[ 80% 99620/123809] //prebuilts/sdk/current/support:android-support-core-utils-nodeps aapt2 compile zip [common]
-[ 80% 99621/123809] //prebuilts/sdk/current/support:android-support-cursoradapter-nodeps aapt2 compile zip [common]
-[ 80% 99622/123809] //prebuilts/sdk/current/support:android-support-cursoradapter-nodeps overlay resource file list [common]
-[ 80% 99623/123809] //prebuilts/sdk/current/support:android-support-customview-nodeps aapt2 compile zip [common]
-[ 80% 99624/123809] //prebuilts/sdk/current/extras/material-design:android-support-design-nodeps aapt2 compile zip [common]
-[ 80% 99625/123809] //prebuilts/sdk/current/support:android-support-documentfile-nodeps aapt2 compile zip [common]
-[ 80% 99626/123809] //prebuilts/sdk/current/support:android-support-documentfile-nodeps overlay resource file list [common]
-[ 80% 99627/123809] //prebuilts/sdk/current/support:android-support-drawerlayout-nodeps aapt2 compile zip [common]
-[ 80% 99628/123809] //prebuilts/sdk/current/support:android-support-dynamic-animation-nodeps aapt2 compile zip [common]
-[ 80% 99629/123809] //prebuilts/sdk/current/support:android-support-exifinterface-nodeps aapt2 compile zip [common]
-[ 80% 99630/123809] //prebuilts/sdk/current/support:android-support-exifinterface-nodeps overlay resource file list [common]
-[ 80% 99631/123809] //prebuilts/sdk/current/support:android-support-fragment-nodeps aapt2 compile zip [common]
-[ 80% 99632/123809] //prebuilts/sdk/current/support:android-support-interpolator-nodeps aapt2 compile zip [common]
-[ 80% 99633/123809] //prebuilts/sdk/current/support:android-support-interpolator-nodeps overlay resource file list [common]
-[ 80% 99634/123809] //prebuilts/sdk/current/support:android-support-loader-nodeps aapt2 compile zip [common]
-[ 80% 99635/123809] //prebuilts/sdk/current/support:android-support-localbroadcastmanager-nodeps aapt2 compile zip [common]
-[ 80% 99636/123809] //prebuilts/sdk/current/support:android-support-localbroadcastmanager-nodeps overlay resource file list [common]
-[ 80% 99637/123809] //prebuilts/sdk/current/support:android-support-media-compat-nodeps aapt2 compile zip [common]
-[ 80% 99638/123809] //prebuilts/sdk/current/support:android-support-print-nodeps aapt2 compile zip [common]
-[ 80% 99639/123809] //prebuilts/sdk/current/support:android-support-print-nodeps overlay resource file list [common]
-[ 80% 99640/123809] //prebuilts/sdk/current/support:android-support-slidingpanelayout-nodeps aapt2 compile zip [common]
-[ 80% 99641/123809] //prebuilts/sdk/current/support:android-support-swiperefreshlayout-nodeps aapt2 compile zip [common]
-[ 80% 99642/123809] //prebuilts/sdk/current/support:android-support-transition-nodeps aapt2 compile zip [common]
-[ 80% 99643/123809] //prebuilts/sdk/current/support:android-support-v13-nodeps aapt2 compile zip [common]
-[ 80% 99644/123809] //prebuilts/sdk/current/support:android-support-v4-nodeps aapt2 compile zip [common]
-[ 80% 99645/123809] //frameworks/ex/framesequence:android-common-framesequence javac [common]
-[ 80% 99646/123809] Copy: out/target/common/obj/JAVA_LIBRARIES/android-common-framesequence_intermediates/classes.jar
-[ 80% 99647/123809] //prebuilts/sdk/current/support:android-support-v7-cardview-nodeps aapt2 compile zip [common]
-[ 80% 99648/123809] //prebuilts/sdk/current/support:android-support-v7-cardview-nodeps overlay resource file list [common]
-[ 80% 99649/123809] //prebuilts/sdk/current/support:android-support-v7-recyclerview-nodeps aapt2 compile zip [common]
-[ 80% 99650/123809] //prebuilts/sdk/current/support:android-support-vectordrawable-nodeps aapt2 compile zip [common]
-[ 80% 99651/123809] //prebuilts/sdk/current/support:android-support-viewpager-nodeps aapt2 compile zip [common]
-[ 80% 99652/123809] //prebuilts/sdk/current/support:android-versionedparcelable-nodeps aapt2 compile zip [common]
-[ 80% 99653/123809] //prebuilts/sdk/current/support:android-support-v7-appcompat-nodeps aapt2 compile zip [common]
-[ 80% 99654/123809] //prebuilts/sdk/current/support:android-versionedparcelable-nodeps overlay resource file list [common]
-[ 80% 99655/123809] //prebuilts/sdk/current/extras/constraint-layout-x:androidx-constraintlayout_constraintlayout-nodeps aapt2 compile zip [common]
-[ 80% 99656/123809] //prebuilts/sdk/current/extras/constraint-layout-x:androidx-constraintlayout_constraintlayout-nodeps aapt2 compile zip [common apex30]
-[ 80% 99657/123809] //prebuilts/sdk/current/androidx:androidx.activity_activity-ktx-nodeps aapt2 compile zip [common apex30]
-[ 80% 99658/123809] //prebuilts/sdk/current/androidx:androidx.activity_activity-nodeps aapt2 compile zip [common]
-[ 80% 99659/123809] //prebuilts/sdk/current/androidx:androidx.activity_activity-nodeps aapt2 compile zip [common apex30]
-[ 80% 99660/123809] //prebuilts/sdk/current/androidx:androidx.annotation_annotation-experimental-nodeps aapt2 compile zip [common]
-[ 80% 99661/123809] //prebuilts/sdk/current/androidx:androidx.annotation_annotation-experimental-nodeps overlay resource file list [common]
-[ 80% 99662/123809] //prebuilts/sdk/current/androidx:androidx.annotation_annotation-experimental-nodeps aapt2 link [common]
-[ 80% 99663/123809] //prebuilts/sdk/current/androidx:androidx.annotation_annotation-experimental overlay resource file list [common]
-[ 80% 99664/123809] //prebuilts/sdk/current/androidx:androidx.annotation_annotation-experimental aapt2 link [common]
-[ 80% 99665/123809] //system/hardware/interfaces/suspend/aidl:android.system.suspend.control.internal-java javac [common]
-[ 80% 99666/123809] //prebuilts/sdk/current/androidx:androidx.annotation_annotation-experimental-nodeps aapt2 compile zip [common apex30]
-[ 80% 99667/123809] //prebuilts/sdk/current/androidx:androidx.annotation_annotation-experimental-nodeps overlay resource file list [common apex30]
-[ 80% 99668/123809] //prebuilts/sdk/current/androidx:androidx.annotation_annotation-experimental-nodeps aapt2 link [common apex30]
-[ 80% 99669/123809] //prebuilts/sdk/current/androidx:androidx.annotation_annotation-experimental overlay resource file list [common apex30]
-[ 80% 99670/123809] //prebuilts/sdk/current/androidx:androidx.annotation_annotation-experimental aapt2 link [common apex30]
-[ 80% 99671/123809] //prebuilts/sdk/current/androidx:androidx.annotation_annotation-experimental javac [common]
-[ 80% 99672/123809] //prebuilts/sdk/current/androidx:androidx.annotation_annotation-experimental for javac [common]
-[ 80% 99673/123809] //prebuilts/sdk/current/androidx:androidx.appcompat_appcompat-nodeps aapt2 compile zip [common]
-[ 80% 99674/123809] //prebuilts/sdk/current/androidx:androidx.appcompat_appcompat-nodeps aapt2 compile zip [common apex30]
-[ 80% 99675/123809] //prebuilts/sdk/current/androidx:androidx.appcompat_appcompat-resources-nodeps aapt2 compile zip [common]
-[ 80% 99676/123809] //prebuilts/sdk/current/androidx:androidx.appcompat_appcompat-resources-nodeps aapt2 compile zip [common apex30]
-[ 80% 99677/123809] //prebuilts/sdk/current/androidx:androidx.arch.core_core-runtime-nodeps aapt2 compile zip [common]
-[ 80% 99678/123809] //prebuilts/sdk/current/androidx:androidx.arch.core_core-runtime-nodeps overlay resource file list [common]
-[ 80% 99679/123809] //prebuilts/sdk/current/androidx:androidx.arch.core_core-runtime-nodeps aapt2 link [common]
-[ 80% 99680/123809] //prebuilts/sdk/current/androidx:androidx.arch.core_core-runtime overlay resource file list [common]
-[ 80% 99681/123809] //prebuilts/sdk/current/androidx:androidx.annotation_annotation-experimental javac [common apex30]
-[ 80% 99682/123809] //prebuilts/sdk/current/androidx:androidx.annotation_annotation-experimental for javac [common apex30]
-[ 80% 99683/123809] //prebuilts/sdk/current/androidx:androidx.arch.core_core-runtime-nodeps aapt2 compile zip [common apex30]
-[ 80% 99684/123809] //prebuilts/sdk/current/androidx:androidx.arch.core_core-runtime-nodeps overlay resource file list [common apex30]
-[ 80% 99685/123809] //prebuilts/sdk/current/androidx:androidx.arch.core_core-runtime aapt2 link [common]
-[ 80% 99686/123809] //prebuilts/sdk/current/androidx:androidx.arch.core_core-runtime-nodeps aapt2 link [common apex30]
-[ 80% 99687/123809] //prebuilts/sdk/current/androidx:androidx.arch.core_core-runtime overlay resource file list [common apex30]
-[ 80% 99688/123809] //prebuilts/sdk/current/androidx:androidx.arch.core_core-runtime aapt2 link [common apex30]
-[ 80% 99689/123809] //prebuilts/sdk/current/androidx:androidx.arch.core_core-runtime javac [common]
-[ 80% 99690/123809] //prebuilts/sdk/current/androidx:androidx.arch.core_core-runtime for javac [common]
-[ 80% 99691/123809] //prebuilts/sdk/current/androidx:androidx.asynclayoutinflater_asynclayoutinflater-nodeps aapt2 compile zip [common]
-[ 80% 99692/123809] //prebuilts/sdk/current/androidx:androidx.asynclayoutinflater_asynclayoutinflater-nodeps aapt2 compile zip [common apex30]
-[ 80% 99693/123809] //prebuilts/sdk/current/androidx:androidx.autofill_autofill-nodeps aapt2 compile zip [common apex30]
-[ 80% 99694/123809] //prebuilts/sdk/current/androidx:androidx.cardview_cardview-nodeps aapt2 compile zip [common]
-[ 80% 99695/123809] //prebuilts/sdk/current/androidx:androidx.cardview_cardview-nodeps aapt2 compile zip [common apex30]
-[ 80% 99696/123809] //prebuilts/sdk/current/androidx:androidx.coordinatorlayout_coordinatorlayout-nodeps aapt2 compile zip [common]
-[ 80% 99697/123809] //prebuilts/sdk/current/androidx:androidx.coordinatorlayout_coordinatorlayout-nodeps aapt2 compile zip [common apex30]
-[ 80% 99698/123809] //prebuilts/sdk/current/androidx:androidx.core_core-ktx-nodeps aapt2 compile zip [common]
-[ 80% 99699/123809] //prebuilts/sdk/current/androidx:androidx.core_core-ktx-nodeps aapt2 compile zip [common apex30]
-[ 80% 99700/123809] //prebuilts/sdk/current/androidx:androidx.core_core-nodeps aapt2 compile zip [common]
-[ 80% 99701/123809] //prebuilts/sdk/current/androidx:androidx.arch.core_core-runtime javac [common apex30]
-[ 80% 99702/123809] //prebuilts/sdk/current/androidx:androidx.arch.core_core-runtime for javac [common apex30]
-[ 80% 99703/123809] //prebuilts/sdk/current/androidx:androidx.core_core-nodeps aapt2 compile zip [common apex30]
-[ 80% 99704/123809] //prebuilts/sdk/current/androidx:androidx.cursoradapter_cursoradapter-nodeps aapt2 compile zip [common]
-[ 80% 99705/123809] //prebuilts/sdk/current/androidx:androidx.cursoradapter_cursoradapter-nodeps aapt2 compile zip [common apex30]
-[ 80% 99706/123809] //prebuilts/sdk/current/androidx:androidx.cursoradapter_cursoradapter-nodeps overlay resource file list [common]
-[ 80% 99707/123809] //prebuilts/sdk/current/androidx:androidx.cursoradapter_cursoradapter-nodeps overlay resource file list [common apex30]
-[ 80% 99708/123809] //prebuilts/sdk/current/androidx:androidx.cursoradapter_cursoradapter-nodeps aapt2 link [common]
-[ 80% 99709/123809] //prebuilts/sdk/current/androidx:androidx.cursoradapter_cursoradapter overlay resource file list [common]
-[ 80% 99710/123809] //prebuilts/sdk/current/androidx:androidx.cursoradapter_cursoradapter-nodeps aapt2 link [common apex30]
-[ 80% 99711/123809] //prebuilts/sdk/current/androidx:androidx.cursoradapter_cursoradapter overlay resource file list [common apex30]
-[ 80% 99712/123809] //prebuilts/sdk/current/androidx:androidx.cursoradapter_cursoradapter aapt2 link [common]
-[ 80% 99713/123809] //prebuilts/sdk/current/androidx:androidx.cursoradapter_cursoradapter aapt2 link [common apex30]
-[ 80% 99714/123809] //prebuilts/sdk/current/androidx:androidx.cursoradapter_cursoradapter javac [common apex30]
-[ 80% 99715/123809] //prebuilts/sdk/current/androidx:androidx.cursoradapter_cursoradapter for javac [common apex30]
-[ 80% 99716/123809] //prebuilts/sdk/current/androidx:androidx.customview_customview-nodeps aapt2 compile zip [common]
-[ 80% 99717/123809] //prebuilts/sdk/current/androidx:androidx.customview_customview-nodeps aapt2 compile zip [common apex30]
-[ 80% 99718/123809] //prebuilts/sdk/current/androidx:androidx.documentfile_documentfile-nodeps aapt2 compile zip [common]
-[ 80% 99719/123809] //prebuilts/sdk/current/androidx:androidx.documentfile_documentfile-nodeps overlay resource file list [common]
-[ 80% 99720/123809] //prebuilts/sdk/current/androidx:androidx.cursoradapter_cursoradapter javac [common]
-[ 80% 99721/123809] //prebuilts/sdk/current/androidx:androidx.cursoradapter_cursoradapter for javac [common]
-[ 80% 99722/123809] //prebuilts/sdk/current/androidx:androidx.documentfile_documentfile-nodeps aapt2 compile zip [common apex30]
-[ 80% 99723/123809] //prebuilts/sdk/current/androidx:androidx.documentfile_documentfile-nodeps overlay resource file list [common apex30]
-[ 80% 99724/123809] //prebuilts/sdk/current/androidx:androidx.documentfile_documentfile-nodeps aapt2 link [common]
-[ 80% 99725/123809] //prebuilts/sdk/current/androidx:androidx.documentfile_documentfile overlay resource file list [common]
-[ 80% 99726/123809] //prebuilts/sdk/current/androidx:androidx.documentfile_documentfile-nodeps aapt2 link [common apex30]
-[ 80% 99727/123809] //prebuilts/sdk/current/androidx:androidx.documentfile_documentfile overlay resource file list [common apex30]
-[ 80% 99728/123809] //prebuilts/sdk/current/androidx:androidx.documentfile_documentfile aapt2 link [common]
-[ 80% 99729/123809] //prebuilts/sdk/current/androidx:androidx.documentfile_documentfile aapt2 link [common apex30]
-[ 80% 99730/123809] target Dex: ANGLE
-Warning: An API level of 1000 is not supported by this compiler. Please use an API level of 32 or earlier
-[ 80% 99731/123809] //prebuilts/sdk/current/androidx:androidx.drawerlayout_drawerlayout-nodeps aapt2 compile zip [common]
-[ 80% 99732/123809] //prebuilts/sdk/current/androidx:androidx.drawerlayout_drawerlayout-nodeps aapt2 compile zip [common apex30]
-[ 80% 99733/123809] //prebuilts/sdk/current/androidx:androidx.dynamicanimation_dynamicanimation-nodeps aapt2 compile zip [common]
-[ 80% 99734/123809] //prebuilts/sdk/current/androidx:androidx.dynamicanimation_dynamicanimation-nodeps aapt2 compile zip [common apex30]
-[ 80% 99735/123809] //prebuilts/sdk/current/androidx:androidx.exifinterface_exifinterface-nodeps aapt2 compile zip [common]
-[ 80% 99736/123809] //prebuilts/sdk/current/androidx:androidx.exifinterface_exifinterface-nodeps overlay resource file list [common]
-[ 80% 99737/123809] //prebuilts/sdk/current/androidx:androidx.exifinterface_exifinterface-nodeps aapt2 link [common]
-[ 80% 99738/123809] //prebuilts/sdk/current/androidx:androidx.exifinterface_exifinterface overlay resource file list [common]
-[ 80% 99739/123809] //prebuilts/sdk/current/androidx:androidx.exifinterface_exifinterface aapt2 link [common]
-[ 80% 99740/123809] //prebuilts/sdk/current/androidx:androidx.documentfile_documentfile javac [common]
-[ 80% 99741/123809] //prebuilts/sdk/current/androidx:androidx.documentfile_documentfile for javac [common]
-[ 80% 99742/123809] //prebuilts/sdk/current/androidx:androidx.fragment_fragment-ktx-nodeps aapt2 compile zip [common apex30]
-[ 80% 99743/123809] //prebuilts/sdk/current/androidx:androidx.fragment_fragment-nodeps aapt2 compile zip [common]
-[ 80% 99744/123809] //prebuilts/sdk/current/androidx:androidx.documentfile_documentfile javac [common apex30]
-[ 80% 99745/123809] //prebuilts/sdk/current/androidx:androidx.documentfile_documentfile for javac [common apex30]
-[ 80% 99746/123809] //prebuilts/sdk/current/androidx:androidx.fragment_fragment-nodeps aapt2 compile zip [common apex30]
-[ 80% 99747/123809] //prebuilts/sdk/current/androidx:androidx.heifwriter_heifwriter-nodeps aapt2 compile zip [common]
-[ 80% 99748/123809] //prebuilts/sdk/current/androidx:androidx.gridlayout_gridlayout-nodeps aapt2 compile zip [common]
-[ 80% 99749/123809] //prebuilts/sdk/current/androidx:androidx.heifwriter_heifwriter-nodeps overlay resource file list [common]
-[ 80% 99750/123809] //prebuilts/sdk/current/androidx:androidx.interpolator_interpolator-nodeps aapt2 compile zip [common]
-[ 80% 99751/123809] //prebuilts/sdk/current/androidx:androidx.interpolator_interpolator-nodeps overlay resource file list [common]
-[ 80% 99752/123809] //prebuilts/sdk/current/androidx:androidx.heifwriter_heifwriter-nodeps aapt2 link [common]
-[ 80% 99753/123809] //prebuilts/sdk/current/androidx:androidx.heifwriter_heifwriter overlay resource file list [common]
-[ 80% 99754/123809] //prebuilts/sdk/current/androidx:androidx.interpolator_interpolator-nodeps aapt2 link [common]
-[ 80% 99755/123809] //prebuilts/sdk/current/androidx:androidx.interpolator_interpolator overlay resource file list [common]
-[ 80% 99756/123809] //prebuilts/sdk/current/androidx:androidx.interpolator_interpolator aapt2 link [common]
-[ 80% 99757/123809] //prebuilts/sdk/current/androidx:androidx.heifwriter_heifwriter aapt2 link [common]
-[ 80% 99758/123809] //prebuilts/sdk/current/androidx:androidx.exifinterface_exifinterface javac [common]
-[ 80% 99759/123809] //prebuilts/sdk/current/androidx:androidx.exifinterface_exifinterface for javac [common]
-[ 80% 99760/123809] //prebuilts/sdk/current/androidx:androidx.interpolator_interpolator-nodeps aapt2 compile zip [common apex30]
-[ 80% 99761/123809] //prebuilts/sdk/current/androidx:androidx.interpolator_interpolator-nodeps overlay resource file list [common apex30]
-[ 80% 99762/123809] //prebuilts/sdk/current/androidx:androidx.interpolator_interpolator-nodeps aapt2 link [common apex30]
-[ 80% 99763/123809] //prebuilts/sdk/current/androidx:androidx.interpolator_interpolator overlay resource file list [common apex30]
-[ 80% 99764/123809] //prebuilts/sdk/current/androidx:androidx.interpolator_interpolator aapt2 link [common apex30]
-[ 80% 99765/123809] //prebuilts/sdk/current/androidx:androidx.heifwriter_heifwriter javac [common]
-[ 80% 99766/123809] //prebuilts/sdk/current/androidx:androidx.heifwriter_heifwriter for javac [common]
-[ 80% 99767/123809] //prebuilts/sdk/current/androidx:androidx.interpolator_interpolator javac [common]
-[ 80% 99768/123809] //prebuilts/sdk/current/androidx:androidx.interpolator_interpolator for javac [common]
-[ 80% 99769/123809] //prebuilts/sdk/current/androidx:androidx.leanback_leanback-nodeps aapt2 compile zip [common]
-[ 80% 99770/123809] //prebuilts/sdk/current/androidx:androidx.leanback_leanback-preference-nodeps aapt2 compile zip [common apex30]
-[ 80% 99771/123809] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-support-core-ui-nodeps aapt2 compile zip [common]
-[ 80% 99772/123809] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-support-core-ui-nodeps aapt2 compile zip [common apex30]
-[ 80% 99773/123809] //prebuilts/sdk/current/androidx:androidx.leanback_leanback-nodeps aapt2 compile zip [common apex30]
-[ 80% 99774/123809] //prebuilts/sdk/current/androidx:androidx.legacy_legacy-support-core-utils-nodeps aapt2 compile zip [common]
-[ 80% 99775/123809] //prebuilts/sdk/current/androidx:androidx.legacy_legacy-support-core-utils-nodeps aapt2 compile zip [common apex30]
-[ 80% 99776/123809] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-support-v13-nodeps aapt2 compile zip [common]
-[ 80% 99777/123809] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-support-v13-nodeps aapt2 compile zip [common apex30]
-[ 80% 99778/123809] //prebuilts/sdk/current/androidx-legacy:androidx.lifecycle_lifecycle-extensions-nodeps aapt2 compile zip [common]
-[ 80% 99779/123809] //prebuilts/sdk/current/androidx-legacy:androidx.lifecycle_lifecycle-extensions-nodeps aapt2 compile zip [common apex30]
-[ 80% 99780/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata-core-ktx-nodeps aapt2 compile zip [common]
-[ 80% 99781/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata-core-ktx-nodeps aapt2 compile zip [common apex30]
-[ 80% 99782/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata-core-nodeps aapt2 compile zip [common]
-[ 80% 99783/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata-core-nodeps aapt2 compile zip [common apex30]
-[ 80% 99784/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata-core-nodeps overlay resource file list [common apex30]
-[ 80% 99785/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata-core-nodeps overlay resource file list [common]
-[ 80% 99786/123809] //prebuilts/sdk/current/androidx:androidx.interpolator_interpolator javac [common apex30]
-[ 80% 99787/123809] //prebuilts/sdk/current/androidx:androidx.interpolator_interpolator for javac [common apex30]
-[ 80% 99788/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata-ktx-nodeps aapt2 compile zip [common]
-[ 80% 99789/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata-nodeps aapt2 compile zip [common]
-[ 80% 99790/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata-nodeps aapt2 compile zip [common apex30]
-[ 80% 99791/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-process-nodeps aapt2 compile zip [common]
-[ 80% 99792/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-process-nodeps aapt2 compile zip [common apex30]
-[ 80% 99793/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-runtime-ktx-nodeps aapt2 compile zip [common]
-[ 80% 99794/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-runtime-ktx-nodeps aapt2 compile zip [common apex30]
+2 compile zip [common apex30]
 [ 80% 99795/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-runtime-nodeps aapt2 compile zip [common]
 [ 80% 99796/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-runtime-nodeps overlay resource file list [common]
 [ 80% 99797/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata-core-nodeps aapt2 link [common]
@@ -3013,3 +2466,659 @@ Round 2:
 [ 82% 101912/123809] //external/libchrome:libchrome clang++ base/time/default_tick_clock.cc
 [ 82% 101913/123809] //external/libchrome:libchrome clang++ base/threading/thread_task_runner_handle.cc
 [ 82% 101914/123809] //external/libchrome:libchrome clang++ base/time/default_clock.cc
+[ 82% 101915/123809] //external/libchrome:libchrome clang++ base/time/tick_clock.cc
+[ 82% 101916/123809] //external/libchrome:libchrome clang++ base/time/time.cc
+[ 82% 101917/123809] //external/libchrome:libchrome clang++ base/time/time_conversion_posix.cc
+[ 82% 101918/123809] //external/libchrome:libchrome clang++ base/time/time_now_posix.cc
+[ 82% 101919/123809] //external/libchrome:libchrome clang++ base/time/time_exploded_posix.cc
+[ 82% 101920/123809] //external/libchrome:libchrome clang++ base/time/time_override.cc
+[ 82% 101921/123809] //external/libchrome:libchrome clang++ base/timer/elapsed_timer.cc
+[ 82% 101922/123809] //external/libchrome:libchrome clang++ base/unguessable_token.cc
+[ 82% 101923/123809] //external/libchrome:libchrome clang++ base/timer/timer.cc
+[ 82% 101924/123809] //external/libchrome:libchrome clang++ base/value_iterators.cc
+[ 82% 101925/123809] //external/libchrome:libchrome clang++ base/version.cc
+[ 82% 101926/123809] //external/libchrome:libchrome clang++ base/vlog.cc
+[ 82% 101927/123809] //external/libchrome:libchrome clang++ device/bluetooth/bluetooth_uuid.cc
+[ 82% 101928/123809] //external/libchrome:libchrome clang++ device/bluetooth/bluetooth_advertisement.cc
+[ 82% 101929/123809] //external/libchrome:libchrome clang++ device/bluetooth/bluez/bluetooth_service_attribute_value_bluez.cc
+[ 82% 101930/123809] //external/libchrome:libchrome clang++ ui/gfx/geometry/insets.cc
+[ 82% 101931/123809] //external/libchrome:libchrome clang++ ui/gfx/geometry/insets_f.cc
+[ 82% 101932/123809] //external/libchrome:libchrome clang++ ui/gfx/geometry/point.cc
+[ 82% 101933/123809] //external/libchrome:libchrome clang++ ui/gfx/geometry/point_conversions.cc
+[ 82% 101934/123809] //external/libchrome:libchrome clang++ ui/gfx/geometry/point_f.cc
+[ 82% 101935/123809] //external/libchrome:libchrome clang++ ui/gfx/geometry/rect.cc
+[ 82% 101936/123809] //external/libchrome:libchrome clang++ ui/gfx/geometry/size.cc
+[ 82% 101937/123809] //external/libchrome:libchrome clang++ ui/gfx/geometry/rect_f.cc
+[ 82% 101938/123809] //external/libchrome:libchrome clang++ base/values.cc
+[ 82% 101939/123809] //external/libchrome:libchrome clang++ ui/gfx/geometry/size_conversions.cc
+[ 82% 101940/123809] //external/libchrome:libchrome clang++ ui/gfx/geometry/vector2d_f.cc
+[ 82% 101941/123809] //external/libchrome:libchrome clang++ ui/gfx/geometry/vector2d.cc
+[ 82% 101942/123809] //external/libchrome:libchrome clang++ ui/gfx/geometry/size_f.cc
+[ 82% 101943/123809] //external/libchrome:libchrome clang++ ui/gfx/range/range.cc
+[ 82% 101944/123809] //external/libchrome:libchrome clang++ ui/gfx/range/range_f.cc
+[ 82% 101945/123809] //external/libchrome:libchrome clang++ base/files/file_util_linux.cc
+[ 82% 101946/123809] //external/libchrome:libchrome clang++ base/memory/shared_memory_posix.cc
+[ 82% 101947/123809] //external/libchrome:libchrome clang++ base/posix/unix_domain_socket.cc
+[ 82% 101948/123809] //external/libchrome:libchrome clang++ base/process/internal_linux.cc
+[ 82% 101949/123809] //external/libchrome:libchrome clang++ base/files/file_path_watcher_linux.cc
+[ 82% 101950/123809] //external/libchrome:libchrome clang++ base/process/memory_linux.cc
+[ 82% 101951/123809] //external/libchrome:libchrome clang++ base/process/process_handle_linux.cc
+[ 82% 101952/123809] //external/libchrome:libchrome clang++ base/process/process_info_linux.cc
+[ 82% 101953/123809] //external/libchrome:libchrome clang++ base/process/process_iterator_linux.cc
+[ 82% 101954/123809] //external/libchrome:libchrome clang++ base/strings/sys_string_conversions_posix.cc
+[ 82% 101955/123809] //external/libchrome:libchrome clang++ base/sys_info_linux.cc
+[ 82% 101956/123809] //external/libchrome:libchrome clang++ base/threading/platform_thread_internal_posix.cc
+[ 82% 101957/123809] //external/libchrome:libchrome clang++ base/process/process_metrics_linux.cc
+[ 82% 101958/123809] //external/libchrome:libchrome clang++ base/threading/platform_thread_linux.cc
+[ 82% 101959/123809] //external/libchrome:libchrome clang++ base/android/content_uri_utils.cc
+[ 82% 101960/123809] //external/libchrome:libchrome clang++ base/android/android_hardware_buffer_compat.cc
+[ 82% 101961/123809] //external/libchrome:libchrome clang++ base/android/build_info.cc
+[ 82% 101962/123809] //external/libchrome:libchrome clang++ base/android/java_exception_reporter.cc
+[ 82% 101963/123809] //external/libchrome:libchrome clang++ base/android/jni_android.cc
+[ 82% 101964/123809] //external/libchrome:libchrome clang++ base/android/jni_array.cc
+[ 82% 101965/123809] //external/libchrome:libchrome clang++ base/android/jni_string.cc
+[ 82% 101966/123809] //external/libchrome:libchrome clang++ base/android/scoped_java_ref.cc
+[ 82% 101967/123809] //external/libchrome:libchrome clang++ base/android/path_utils.cc
+[ 82% 101968/123809] //external/libchrome:libchrome clang++ base/android/scoped_hardware_buffer_handle.cc
+[ 82% 101969/123809] //external/libchrome:libchrome clang++ base/android/sys_utils.cc
+[ 82% 101970/123809] //external/libchrome:libchrome clang++ base/base_paths_android.cc
+[ 82% 101971/123809] //external/libchrome:libchrome clang++ base/debug/stack_trace_android.cc
+[ 82% 101972/123809] //external/libchrome:libchrome clang++ base/memory/shared_memory_android.cc
+[ 82% 101973/123809] //external/libchrome:libchrome clang++ base/memory/platform_shared_memory_region_android.cc
+[ 82% 101974/123809] //external/libchrome:libchrome clang++ base/memory/shared_memory_handle_android.cc
+[ 82% 101975/123809] //external/libchrome:libchrome clang++ base/os_compat_android.cc
+[ 82% 101976/123809] //external/libchrome:libchrome clang++ base/sys_info_android.cc
+[ 82% 101977/123809] //external/libchrome:libchrome clang++ base/time/time_android.cc
+[ 82% 101978/123809] //external/libchrome:libchrome clang++ base/base64.cc [arm]
+[ 82% 101979/123809] //external/libchrome:libchrome clang++ base/at_exit.cc [arm]
+[ 82% 101980/123809] //external/libchrome:libchrome clang++ base/barrier_closure.cc [arm]
+[ 82% 101981/123809] //external/libchrome:libchrome clang++ base/base64url.cc [arm]
+[ 82% 101982/123809] //external/libchrome:libchrome clang++ base/base_switches.cc [arm]
+[ 82% 101983/123809] //external/libchrome:libchrome clang++ base/big_endian.cc [arm]
+[ 82% 101984/123809] //external/libchrome:libchrome clang++ base/base_paths.cc [arm]
+[ 82% 101985/123809] //external/libchrome:libchrome clang++ base/base_paths_posix.cc [arm]
+[ 82% 101986/123809] //external/libchrome:libchrome clang++ base/build_time.cc [arm]
+[ 82% 101987/123809] //external/libchrome:libchrome clang++ base/callback_helpers.cc [arm]
+[ 82% 101988/123809] //external/libchrome:libchrome clang++ base/callback_internal.cc [arm]
+[ 82% 101989/123809] //external/libchrome:libchrome clang++ base/command_line.cc [arm]
+[ 82% 101990/123809] //external/libchrome:libchrome clang++ base/cpu.cc [arm]
+[ 82% 101991/123809] //external/libchrome:libchrome clang++ base/debug/alias.cc [arm]
+[ 82% 101992/123809] //external/libchrome:libchrome clang++ base/debug/crash_logging.cc [arm]
+[ 82% 101993/123809] //external/libchrome:libchrome clang++ base/debug/debugger.cc [arm]
+[ 82% 101994/123809] //external/libchrome:libchrome clang++ base/debug/dump_without_crashing.cc [arm]
+[ 82% 101995/123809] //external/libchrome:libchrome clang++ base/debug/debugger_posix.cc [arm]
+[ 82% 101996/123809] //external/libchrome:libchrome clang++ base/debug/proc_maps_linux.cc [arm]
+[ 82% 101997/123809] //external/libchrome:libchrome clang++ base/debug/profiler.cc [arm]
+[ 82% 101998/123809] //external/libchrome:libchrome clang++ base/debug/activity_tracker.cc [arm]
+[ 82% 101999/123809] //external/libchrome:libchrome clang++ base/debug/stack_trace.cc [arm]
+[ 82% 102000/123809] //external/libchrome:libchrome clang++ base/environment.cc [arm]
+[ 82% 102001/123809] //external/libchrome:libchrome clang++ base/debug/task_annotator.cc [arm]
+[ 82% 102002/123809] //external/libchrome:libchrome clang++ base/files/file.cc [arm]
+[ 82% 102003/123809] //external/libchrome:libchrome clang++ base/files/file_descriptor_watcher_posix.cc [arm]
+[ 82% 102004/123809] //external/libchrome:libchrome clang++ base/feature_list.cc [arm]
+[ 82% 102005/123809] //external/libchrome:libchrome clang++ base/files/file_enumerator.cc [arm]
+[ 82% 102006/123809] //external/libchrome:libchrome clang++ base/files/file_enumerator_posix.cc [arm]
+[ 82% 102007/123809] //external/libchrome:libchrome clang++ base/files/file_path_constants.cc [arm]
+[ 82% 102008/123809] //external/libchrome:libchrome clang++ base/files/file_path_watcher.cc [arm]
+[ 82% 102009/123809] //external/libchrome:libchrome clang++ base/files/file_path.cc [arm]
+[ 82% 102010/123809] //external/libchrome:libchrome clang++ base/files/file_tracing.cc [arm]
+[ 82% 102011/123809] //external/libchrome:libchrome clang++ base/files/file_posix.cc [arm]
+[ 82% 102012/123809] //external/libchrome:libchrome clang++ base/files/file_util.cc [arm]
+[ 82% 102013/123809] //external/libchrome:libchrome clang++ base/files/important_file_writer.cc [arm]
+[ 82% 102014/123809] //external/libchrome:libchrome clang++ base/files/memory_mapped_file.cc [arm]
+[ 82% 102015/123809] //external/libchrome:libchrome clang++ base/files/memory_mapped_file_posix.cc [arm]
+[ 82% 102016/123809] //external/libchrome:libchrome clang++ base/files/file_util_posix.cc [arm]
+[ 82% 102017/123809] //external/libchrome:libchrome clang++ base/files/scoped_file.cc [arm]
+[ 82% 102018/123809] //external/libchrome:libchrome clang++ base/guid.cc [arm]
+[ 82% 102019/123809] //external/libchrome:libchrome clang++ base/hash.cc [arm]
+[ 82% 102020/123809] //external/libchrome:libchrome clang++ base/files/scoped_temp_dir.cc [arm]
+[ 82% 102021/123809] //external/libchrome:libchrome clang++ base/json/json_file_value_serializer.cc [arm]
+[ 82% 102022/123809] //external/libchrome:libchrome clang++ base/json/json_reader.cc [arm]
+[ 82% 102023/123809] //external/libchrome:libchrome clang++ base/json/json_value_converter.cc [arm]
+[ 82% 102024/123809] //external/libchrome:libchrome clang++ base/json/json_string_value_serializer.cc [arm]
+[ 82% 102025/123809] //external/libchrome:libchrome clang++ base/json/json_writer.cc [arm]
+[ 82% 102026/123809] //external/libchrome:libchrome clang++ base/json/json_parser.cc [arm]
+[ 82% 102027/123809] //external/libchrome:libchrome clang++ base/json/string_escape.cc [arm]
+[ 82% 102028/123809] //external/libchrome:libchrome clang++ base/lazy_instance_helpers.cc [arm]
+[ 82% 102029/123809] //external/libchrome:libchrome clang++ base/location.cc [arm]
+[ 82% 102030/123809] //external/libchrome:libchrome clang++ base/md5.cc [arm]
+[ 82% 102031/123809] //external/libchrome:libchrome clang++ base/memory/aligned_memory.cc [arm]
+[ 82% 102032/123809] //external/libchrome:libchrome clang++ base/logging.cc [arm]
+[ 82% 102033/123809] //external/libchrome:libchrome clang++ base/memory/platform_shared_memory_region.cc [arm]
+[ 82% 102034/123809] //external/libchrome:libchrome clang++ base/memory/read_only_shared_memory_region.cc [arm]
+[ 82% 102035/123809] //external/libchrome:libchrome clang++ base/memory/ref_counted.cc [arm]
+[ 82% 102036/123809] //external/libchrome:libchrome clang++ base/memory/ref_counted_memory.cc [arm]
+[ 82% 102037/123809] //external/libchrome:libchrome clang++ base/memory/shared_memory_handle.cc [arm]
+[ 82% 102038/123809] //external/libchrome:libchrome clang++ base/memory/shared_memory_helper.cc [arm]
+[ 82% 102039/123809] //external/libchrome:libchrome clang++ base/memory/shared_memory_mapping.cc [arm]
+[ 82% 102040/123809] //external/libchrome:libchrome clang++ base/memory/weak_ptr.cc [arm]
+[ 82% 102041/123809] //external/libchrome:libchrome clang++ base/memory/unsafe_shared_memory_region.cc [arm]
+[ 82% 102042/123809] //external/libchrome:libchrome clang++ base/memory/writable_shared_memory_region.cc [arm]
+[ 82% 102043/123809] //external/libchrome:libchrome clang++ base/message_loop/incoming_task_queue.cc [arm]
+[ 82% 102044/123809] //external/libchrome:libchrome clang++ base/message_loop/message_loop_task_runner.cc [arm]
+[ 82% 102045/123809] //external/libchrome:libchrome clang++ base/message_loop/message_loop_current.cc [arm]
+[ 82% 102046/123809] //external/libchrome:libchrome clang++ base/message_loop/message_loop.cc [arm]
+[ 82% 102047/123809] //external/libchrome:libchrome clang++ base/message_loop/message_pump.cc [arm]
+[ 82% 102048/123809] //external/libchrome:libchrome clang++ base/message_loop/message_pump_default.cc [arm]
+[ 82% 102049/123809] //external/libchrome:libchrome clang++ base/message_loop/message_pump_libevent.cc [arm]
+[ 82% 102050/123809] //external/libchrome:libchrome clang++ base/message_loop/watchable_io_message_pump_posix.cc [arm]
+[ 82% 102051/123809] //external/libchrome:libchrome clang++ base/metrics/bucket_ranges.cc [arm]
+[ 82% 102052/123809] //external/libchrome:libchrome clang++ base/metrics/dummy_histogram.cc [arm]
+[ 82% 102053/123809] //external/libchrome:libchrome clang++ base/metrics/field_trial_param_associator.cc [arm]
+[ 82% 102054/123809] //external/libchrome:libchrome clang++ base/metrics/histogram_base.cc [arm]
+[ 82% 102055/123809] //external/libchrome:libchrome clang++ base/metrics/histogram.cc [arm]
+[ 82% 102056/123809] //external/libchrome:libchrome clang++ base/metrics/field_trial.cc [arm]
+[ 82% 102057/123809] //external/libchrome:libchrome clang++ base/metrics/histogram_functions.cc [arm]
+[ 82% 102058/123809] //external/libchrome:libchrome clang++ base/metrics/histogram_samples.cc [arm]
+[ 82% 102059/123809] //external/libchrome:libchrome clang++ base/metrics/metrics_hashes.cc [arm]
+[ 82% 102060/123809] //external/libchrome:libchrome clang++ base/metrics/histogram_snapshot_manager.cc [arm]
+[ 82% 102061/123809] //external/libchrome:libchrome clang++ base/metrics/persistent_memory_allocator.cc [arm]
+[ 82% 102062/123809] //external/libchrome:libchrome clang++ base/metrics/persistent_sample_map.cc [arm]
+[ 82% 102063/123809] //external/libchrome:libchrome clang++ base/metrics/persistent_histogram_allocator.cc [arm]
+[ 82% 102064/123809] //external/libchrome:libchrome clang++ base/metrics/sample_vector.cc [arm]
+[ 82% 102065/123809] //external/libchrome:libchrome clang++ base/metrics/sample_map.cc [arm]
+[ 82% 102066/123809] //external/libchrome:libchrome clang++ base/metrics/sparse_histogram.cc [arm]
+[ 82% 102067/123809] //external/libchrome:libchrome clang++ base/native_library.cc [arm]
+[ 82% 102068/123809] //external/libchrome:libchrome clang++ base/native_library_posix.cc [arm]
+[ 82% 102069/123809] //external/libchrome:libchrome clang++ base/observer_list_threadsafe.cc [arm]
+[ 82% 102070/123809] //external/libchrome:libchrome clang++ base/metrics/statistics_recorder.cc [arm]
+[ 82% 102071/123809] //external/libchrome:libchrome clang++ base/path_service.cc [arm]
+[ 82% 102072/123809] //external/libchrome:libchrome clang++ base/pending_task.cc [arm]
+[ 82% 102073/123809] //external/libchrome:libchrome clang++ base/pickle.cc [arm]
+[ 82% 102074/123809] //external/libchrome:libchrome clang++ base/posix/safe_strerror.cc [arm]
+[ 82% 102075/123809] //external/libchrome:libchrome clang++ base/posix/file_descriptor_shuffle.cc [arm]
+[ 82% 102076/123809] //external/libchrome:libchrome clang++ base/process/kill.cc [arm]
+[ 82% 102077/123809] //external/libchrome:libchrome clang++ base/posix/global_descriptors.cc [arm]
+[ 82% 102078/123809] //external/libchrome:libchrome clang++ base/process/kill_posix.cc [arm]
+[ 82% 102079/123809] //external/libchrome:libchrome clang++ base/process/launch.cc [arm]
+[ 82% 102080/123809] //external/libchrome:libchrome clang++ base/process/memory.cc [arm]
+[ 82% 102081/123809] //external/libchrome:libchrome clang++ base/process/process_handle.cc [arm]
+[ 82% 102082/123809] //external/libchrome:libchrome clang++ base/process/process_handle_posix.cc [arm]
+[ 82% 102083/123809] //external/libchrome:libchrome clang++ base/process/launch_posix.cc [arm]
+[ 82% 102084/123809] //external/libchrome:libchrome clang++ base/process/process_metrics.cc [arm]
+[ 82% 102085/123809] //external/libchrome:libchrome clang++ base/process/process_iterator.cc [arm]
+[ 82% 102086/123809] //external/libchrome:libchrome clang++ base/process/process_metrics_posix.cc [arm]
+[ 82% 102087/123809] //external/libchrome:libchrome clang++ base/rand_util.cc [arm]
+[ 82% 102088/123809] //external/libchrome:libchrome clang++ base/process/process_posix.cc [arm]
+[ 82% 102089/123809] //external/libchrome:libchrome clang++ base/scoped_native_library.cc [arm]
+[ 82% 102090/123809] //external/libchrome:libchrome clang++ base/rand_util_posix.cc [arm]
+[ 82% 102091/123809] //external/libchrome:libchrome clang++ base/sequence_token.cc [arm]
+[ 82% 102092/123809] //external/libchrome:libchrome clang++ base/sequence_checker_impl.cc [arm]
+[ 82% 102093/123809] //external/libchrome:libchrome clang++ base/run_loop.cc [arm]
+[ 82% 102094/123809] //external/libchrome:libchrome clang++ base/sequenced_task_runner.cc [arm]
+[ 82% 102095/123809] //external/libchrome:libchrome clang++ base/sha1.cc [arm]
+[ 82% 102096/123809] //external/libchrome:libchrome clang++ base/strings/nullable_string16.cc [arm]
+[ 82% 102097/123809] //external/libchrome:libchrome clang++ base/strings/pattern.cc [arm]
+[ 82% 102098/123809] //external/libchrome:libchrome clang++ base/strings/safe_sprintf.cc [arm]
+[ 82% 102099/123809] //external/libchrome:libchrome clang++ base/strings/string16.cc [arm]
+[ 82% 102100/123809] //external/libchrome:libchrome clang++ base/strings/string_piece.cc [arm]
+[ 82% 102101/123809] //external/libchrome:libchrome clang++ base/strings/string_number_conversions.cc [arm]
+[ 82% 102102/123809] //external/libchrome:libchrome clang++ base/strings/string_split.cc [arm]
+[ 82% 102103/123809] //external/libchrome:libchrome clang++ base/strings/string_util_constants.cc [arm]
+[ 82% 102104/123809] //external/libchrome:libchrome clang++ base/strings/utf_string_conversion_utils.cc [arm]
+[ 82% 102105/123809] //external/libchrome:libchrome clang++ base/strings/stringprintf.cc [arm]
+[ 82% 102106/123809] //external/libchrome:libchrome clang++ base/strings/string_util.cc [arm]
+[ 82% 102107/123809] //external/libchrome:libchrome clang++ base/sync_socket_posix.cc [arm]
+[ 82% 102108/123809] //external/libchrome:libchrome clang++ base/synchronization/atomic_flag.cc [arm]
+[ 82% 102109/123809] //external/libchrome:libchrome clang++ base/strings/utf_string_conversions.cc [arm]
+[ 82% 102110/123809] //external/libchrome:libchrome clang++ base/synchronization/condition_variable_posix.cc [arm]
+[ 82% 102111/123809] //external/libchrome:libchrome clang++ base/synchronization/lock.cc [arm]
+[ 82% 102112/123809] //external/libchrome:libchrome clang++ base/synchronization/lock_impl_posix.cc [arm]
+[ 82% 102113/123809] //external/libchrome:libchrome clang++ base/sys_info.cc [arm]
+[ 82% 102114/123809] //external/libchrome:libchrome clang++ base/synchronization/waitable_event_posix.cc [arm]
+[ 82% 102115/123809] //external/libchrome:libchrome clang++ base/sys_info_posix.cc [arm]
+[ 82% 102116/123809] //external/libchrome:libchrome clang++ base/task_runner.cc [arm]
+[ 82% 102117/123809] //external/libchrome:libchrome clang++ base/task_scheduler/scheduler_lock_impl.cc [arm]
+[ 82% 102118/123809] //external/libchrome:libchrome clang++ base/task/cancelable_task_tracker.cc [arm]
+[ 82% 102119/123809] //external/libchrome:libchrome clang++ base/task_scheduler/scoped_set_task_priority_for_current_thread.cc [arm]
+[ 82% 102120/123809] //external/libchrome:libchrome clang++ base/task_scheduler/sequence_sort_key.cc [arm]
+[ 82% 102121/123809] //external/libchrome:libchrome clang++ base/task_scheduler/sequence.cc [arm]
+[ 82% 102122/123809] //external/libchrome:libchrome clang base/third_party/dynamic_annotations/dynamic_annotations.c [arm]
+[ 82% 102123/123809] //external/libchrome:libchrome clang++ base/task_scheduler/task.cc [arm]
+[ 82% 102124/123809] //external/libchrome:libchrome clang++ base/third_party/icu/icu_utf.cc [arm]
+[ 82% 102125/123809] //external/libchrome:libchrome clang++ base/task_scheduler/task_traits.cc [arm]
+[ 82% 102126/123809] //external/libchrome:libchrome clang++ base/third_party/nspr/prtime.cc [arm]
+[ 82% 102127/123809] //external/libchrome:libchrome clang++ base/threading/post_task_and_reply_impl.cc [arm]
+[ 82% 102128/123809] //external/libchrome:libchrome clang++ base/threading/scoped_blocking_call.cc [arm]
+[ 82% 102129/123809] //external/libchrome:libchrome clang++ base/threading/platform_thread_posix.cc [arm]
+[ 82% 102130/123809] //external/libchrome:libchrome clang++ base/threading/sequence_local_storage_slot.cc [arm]
+[ 82% 102131/123809] //external/libchrome:libchrome clang++ base/threading/sequenced_task_runner_handle.cc [arm]
+[ 82% 102132/123809] //external/libchrome:libchrome clang++ base/threading/sequence_local_storage_map.cc [arm]
+[ 82% 102133/123809] //external/libchrome:libchrome clang++ base/threading/simple_thread.cc [arm]
+[ 82% 102134/123809] //external/libchrome:libchrome clang++ base/threading/thread_checker_impl.cc [arm]
+[ 82% 102135/123809] //external/libchrome:libchrome clang++ base/threading/thread.cc [arm]
+[ 82% 102136/123809] //external/libchrome:libchrome clang++ base/threading/thread_collision_warner.cc [arm]
+[ 82% 102137/123809] //external/libchrome:libchrome clang++ base/threading/thread_local_storage_posix.cc [arm]
+[ 82% 102138/123809] //external/libchrome:libchrome clang++ base/threading/thread_local_storage.cc [arm]
+[ 82% 102139/123809] //external/libchrome:libchrome clang++ base/threading/thread_id_name_manager.cc [arm]
+[ 82% 102140/123809] //external/libchrome:libchrome clang++ base/threading/thread_restrictions.cc [arm]
+[ 82% 102141/123809] //external/libchrome:libchrome clang++ base/time/clock.cc [arm]
+[ 82% 102142/123809] //external/libchrome:libchrome clang++ base/time/default_clock.cc [arm]
+[ 82% 102143/123809] //external/libchrome:libchrome clang++ base/time/default_tick_clock.cc [arm]
+[ 82% 102144/123809] //external/libchrome:libchrome clang++ base/threading/thread_task_runner_handle.cc [arm]
+[ 82% 102145/123809] //external/libchrome:libchrome clang++ base/time/tick_clock.cc [arm]
+[ 82% 102146/123809] //external/libchrome:libchrome clang++ base/time/time.cc [arm]
+[ 82% 102147/123809] //external/libchrome:libchrome clang++ base/time/time_conversion_posix.cc [arm]
+[ 82% 102148/123809] //external/libchrome:libchrome clang++ base/time/time_exploded_posix.cc [arm]
+[ 82% 102149/123809] //external/libchrome:libchrome clang++ base/time/time_now_posix.cc [arm]
+[ 82% 102150/123809] //external/libchrome:libchrome clang++ base/time/time_override.cc [arm]
+[ 82% 102151/123809] //external/libchrome:libchrome clang++ base/timer/elapsed_timer.cc [arm]
+[ 82% 102152/123809] //external/libchrome:libchrome clang++ base/timer/timer.cc [arm]
+[ 82% 102153/123809] //external/libchrome:libchrome clang++ base/value_iterators.cc [arm]
+[ 82% 102154/123809] //external/libchrome:libchrome clang++ base/unguessable_token.cc [arm]
+[ 82% 102155/123809] //external/libchrome:libchrome clang++ base/version.cc [arm]
+[ 82% 102156/123809] //external/libchrome:libchrome clang++ base/vlog.cc [arm]
+[ 82% 102157/123809] //external/libchrome:libchrome clang++ device/bluetooth/bluetooth_uuid.cc [arm]
+[ 82% 102158/123809] //external/libchrome:libchrome clang++ device/bluetooth/bluetooth_advertisement.cc [arm]
+[ 82% 102159/123809] //external/libchrome:libchrome clang++ ui/gfx/geometry/insets.cc [arm]
+[ 82% 102160/123809] //external/libchrome:libchrome clang++ ui/gfx/geometry/insets_f.cc [arm]
+[ 82% 102161/123809] //external/libchrome:libchrome clang++ ui/gfx/geometry/point.cc [arm]
+[ 82% 102162/123809] //external/libchrome:libchrome clang++ device/bluetooth/bluez/bluetooth_service_attribute_value_bluez.cc [arm]
+[ 82% 102163/123809] //external/libchrome:libchrome clang++ ui/gfx/geometry/point_f.cc [arm]
+[ 82% 102164/123809] //external/libchrome:libchrome clang++ ui/gfx/geometry/point_conversions.cc [arm]
+[ 82% 102165/123809] //external/libchrome:libchrome clang++ ui/gfx/geometry/rect.cc [arm]
+[ 82% 102166/123809] //external/libchrome:libchrome clang++ base/values.cc [arm]
+[ 82% 102167/123809] //external/libchrome:libchrome clang++ ui/gfx/geometry/rect_f.cc [arm]
+[ 82% 102168/123809] //external/libchrome:libchrome clang++ ui/gfx/geometry/size.cc [arm]
+[ 82% 102169/123809] //external/libchrome:libchrome clang++ ui/gfx/geometry/size_conversions.cc [arm]
+[ 82% 102170/123809] //external/libchrome:libchrome clang++ ui/gfx/geometry/size_f.cc [arm]
+[ 82% 102171/123809] //external/libchrome:libchrome clang++ ui/gfx/geometry/vector2d_f.cc [arm]
+[ 82% 102172/123809] //external/libchrome:libchrome clang++ ui/gfx/geometry/vector2d.cc [arm]
+[ 82% 102173/123809] //external/libchrome:libchrome clang++ ui/gfx/range/range.cc [arm]
+[ 82% 102174/123809] //external/libchrome:libchrome clang++ ui/gfx/range/range_f.cc [arm]
+[ 82% 102175/123809] //external/libchrome:libchrome clang++ base/files/file_util_linux.cc [arm]
+[ 82% 102176/123809] //external/libchrome:libchrome clang++ base/memory/shared_memory_posix.cc [arm]
+[ 82% 102177/123809] //external/libchrome:libchrome clang++ base/files/file_path_watcher_linux.cc [arm]
+[ 82% 102178/123809] //external/libchrome:libchrome clang++ base/posix/unix_domain_socket.cc [arm]
+[ 82% 102179/123809] //external/libchrome:libchrome clang++ base/process/memory_linux.cc [arm]
+[ 82% 102180/123809] //external/libchrome:libchrome clang++ base/process/process_handle_linux.cc [arm]
+[ 82% 102181/123809] //external/libchrome:libchrome clang++ base/process/internal_linux.cc [arm]
+[ 82% 102182/123809] //external/libchrome:libchrome clang++ base/process/process_info_linux.cc [arm]
+[ 82% 102183/123809] //external/libchrome:libchrome clang++ base/process/process_iterator_linux.cc [arm]
+[ 82% 102184/123809] //external/libchrome:libchrome clang++ base/strings/sys_string_conversions_posix.cc [arm]
+[ 82% 102185/123809] //external/libchrome:libchrome clang++ base/process/process_metrics_linux.cc [arm]
+[ 82% 102186/123809] //external/libchrome:libchrome clang++ base/threading/platform_thread_internal_posix.cc [arm]
+[ 82% 102187/123809] //external/libchrome:libchrome clang++ base/sys_info_linux.cc [arm]
+[ 82% 102188/123809] //external/libchrome:libchrome clang++ base/threading/platform_thread_linux.cc [arm]
+[ 82% 102189/123809] //external/libchrome:libchrome clang++ base/android/android_hardware_buffer_compat.cc [arm]
+[ 82% 102190/123809] //external/libchrome:libchrome clang++ base/android/build_info.cc [arm]
+[ 82% 102191/123809] //external/libchrome:libchrome clang++ base/android/content_uri_utils.cc [arm]
+[ 82% 102192/123809] //external/libchrome:libchrome clang++ base/android/java_exception_reporter.cc [arm]
+[ 82% 102193/123809] //external/libchrome:libchrome clang++ base/android/jni_android.cc [arm]
+[ 82% 102194/123809] //external/libchrome:libchrome clang++ base/android/jni_string.cc [arm]
+[ 82% 102195/123809] //external/libchrome:libchrome clang++ base/android/path_utils.cc [arm]
+[ 82% 102196/123809] //external/libchrome:libchrome clang++ base/android/scoped_hardware_buffer_handle.cc [arm]
+[ 82% 102197/123809] //external/libchrome:libchrome clang++ base/android/scoped_java_ref.cc [arm]
+[ 82% 102198/123809] //external/libchrome:libchrome clang++ base/android/jni_array.cc [arm]
+[ 82% 102199/123809] //external/libchrome:libchrome clang++ base/base_paths_android.cc [arm]
+[ 82% 102200/123809] //external/libchrome:libchrome clang++ base/debug/stack_trace_android.cc [arm]
+[ 82% 102201/123809] //external/libchrome:libchrome clang++ base/android/sys_utils.cc [arm]
+[ 82% 102202/123809] //external/libchrome:libchrome clang++ base/memory/platform_shared_memory_region_android.cc [arm]
+[ 82% 102203/123809] //external/libchrome:libchrome clang++ base/memory/shared_memory_android.cc [arm]
+[ 82% 102204/123809] //external/libchrome:libchrome clang++ base/memory/shared_memory_handle_android.cc [arm]
+[ 82% 102205/123809] //external/libchrome:libchrome clang++ base/os_compat_android.cc [arm]
+[ 82% 102206/123809] //external/oj-libjdwp:libdt_socket clang src/share/transport/socket/socketTransport.c [apex31]
+[ 82% 102207/123809] //external/oj-libjdwp:libdt_socket clang src/solaris/transport/socket/socket_md.c [apex31]
+[ 82% 102208/123809] //external/oj-libjdwp:libdt_socket clang src/share/transport/socket/socketTransport.c [arm apex31]
+[ 82% 102209/123809] //external/libchrome:libchrome clang++ base/time/time_android.cc [arm]
+[ 82% 102210/123809] //external/oj-libjdwp:libdt_socket clang src/solaris/transport/socket/socket_md.c [arm apex31]
+[ 82% 102211/123809] //external/iptables/extensions:libext_srcs merge shards
+[ 82% 102212/123809] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_AUDIT.c
+[ 82% 102213/123809] //system/bt/embdrv/g722:libg722codec clang++ g722_decode.cc
+[ 82% 102214/123809] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_CHECKSUM.c
+[ 82% 102215/123809] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_CLASSIFY.c
+[ 82% 102216/123809] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_CONNSECMARK.c
+[ 82% 102217/123809] //external/libchrome:libchrome clang++ base/sys_info_android.cc [arm]
+[ 82% 102218/123809] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_CONNMARK.c
+[ 82% 102219/123809] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_DSCP.c
+[ 82% 102220/123809] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_HMARK.c
+[ 82% 102221/123809] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_LED.c
+[ 82% 102222/123809] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_IDLETIMER.c
+[ 82% 102223/123809] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_CT.c
+[ 82% 102224/123809] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_NFLOG.c
+[ 82% 102225/123809] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_NFQUEUE.c
+[ 82% 102226/123809] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_MARK.c
+[ 82% 102227/123809] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_RATEEST.c
+[ 82% 102228/123809] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_SECMARK.c
+[ 82% 102229/123809] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_SYNPROXY.c
+[ 82% 102230/123809] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_TCPMSS.c
+[ 82% 102231/123809] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_TEE.c
+[ 82% 102232/123809] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_TOS.c
+[ 82% 102233/123809] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_TPROXY.c
+[ 82% 102234/123809] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_SET.c
+[ 82% 102235/123809] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_TRACE.c
+[ 82% 102236/123809] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_addrtype.c
+[ 82% 102237/123809] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_cluster.c
+[ 82% 102238/123809] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_bpf.c
+[ 82% 102239/123809] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_comment.c
+[ 82% 102240/123809] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_connbytes.c
+[ 82% 102241/123809] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_connlimit.c
+[ 82% 102242/123809] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_connmark.c
+[ 82% 102243/123809] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_cpu.c
+[ 82% 102244/123809] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_devgroup.c
+[ 82% 102245/123809] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_dscp.c
+[ 82% 102246/123809] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_ecn.c
+[ 82% 102247/123809] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_esp.c
+[ 82% 102248/123809] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_helper.c
+[ 82% 102249/123809] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_conntrack.c
+[ 82% 102250/123809] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_ipcomp.c
+[ 82% 102251/123809] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_iprange.c
+[ 82% 102252/123809] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_length.c
+[ 82% 102253/123809] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_hashlimit.c
+[ 82% 102254/123809] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_mac.c
+[ 82% 102255/123809] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_limit.c
+[ 82% 102256/123809] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_mark.c
+[ 82% 102257/123809] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_nfacct.c
+[ 82% 102258/123809] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_osf.c
+[ 82% 102259/123809] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_multiport.c
+[ 82% 102260/123809] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_physdev.c
+[ 82% 102261/123809] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_owner.c
+[ 82% 102262/123809] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_quota.c
+[ 82% 102263/123809] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_pkttype.c
+[ 82% 102264/123809] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_quota2.c
+[ 82% 102265/123809] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_policy.c
+[ 82% 102266/123809] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_rateest.c
+[ 82% 102267/123809] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_rpfilter.c
+[ 82% 102268/123809] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_recent.c
+[ 82% 102269/123809] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_socket.c
+[ 82% 102270/123809] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_standard.c
+[ 82% 102271/123809] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_sctp.c
+[ 82% 102272/123809] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_set.c
+[ 82% 102273/123809] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_statistic.c
+[ 82% 102274/123809] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_string.c
+[ 82% 102275/123809] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_tcpmss.c
+[ 82% 102276/123809] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_tcp.c
+[ 82% 102277/123809] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_tos.c
+[ 82% 102278/123809] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_u32.c
+[ 82% 102279/123809] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_udp.c
+[ 82% 102280/123809] //external/iptables/extensions:libext clang gensrcs/external/iptables/extensions/libxt_time.c
+[ 82% 102281/123809] //external/iptables/extensions:libext static link libext.a
+[ 82% 102282/123809] //system/bt/embdrv/g722:libg722codec clang++ g722_encode.cc
+[ 82% 102283/123809] //system/bt/embdrv/g722:libg722codec static link libg722codec.a
+[ 82% 102284/123809] //system/bt/embdrv/g722:libg722codec clang++ g722_decode.cc [arm]
+[ 82% 102285/123809] //system/bt/embdrv/g722:libg722codec clang++ g722_encode.cc [arm]
+[ 82% 102286/123809] //system/bt/embdrv/g722:libg722codec static link libg722codec.a [arm]
+[ 82% 102287/123809] //external/oj-libjdwp:libjdwp clang src/share/back/ClassLoaderReferenceImpl.c [apex31]
+[ 82% 102288/123809] //external/oj-libjdwp:libjdwp clang src/share/back/ArrayReferenceImpl.c [apex31]
+[ 82% 102289/123809] //external/oj-libjdwp:libjdwp clang src/share/back/ArrayTypeImpl.c [apex31]
+[ 82% 102290/123809] //external/oj-libjdwp:libjdwp clang src/share/back/ClassObjectReferenceImpl.c [apex31]
+[ 82% 102291/123809] //external/oj-libjdwp:libjdwp clang src/share/back/ClassTypeImpl.c [apex31]
+[ 82% 102292/123809] //external/oj-libjdwp:libjdwp clang src/share/back/FieldImpl.c [apex31]
+[ 82% 102293/123809] //external/oj-libjdwp:libjdwp clang src/share/back/DDMImpl.c [apex31]
+[ 82% 102294/123809] //external/oj-libjdwp:libjdwp clang src/share/back/EventRequestImpl.c [apex31]
+[ 82% 102295/123809] //external/oj-libjdwp:libjdwp clang src/share/back/FrameID.c [apex31]
+[ 82% 102296/123809] //external/oj-libjdwp:libjdwp clang src/share/back/InterfaceTypeImpl.c [apex31]
+[ 82% 102297/123809] //external/oj-libjdwp:libjdwp clang src/share/back/MethodImpl.c [apex31]
+[ 82% 102298/123809] //external/oj-libjdwp:libjdwp clang src/share/back/ObjectReferenceImpl.c [apex31]
+[ 82% 102299/123809] //external/oj-libjdwp:libjdwp clang src/share/back/ReferenceTypeImpl.c [apex31]
+[ 82% 102300/123809] //external/oj-libjdwp:libjdwp clang src/share/back/StringReferenceImpl.c [apex31]
+[ 82% 102301/123809] //external/oj-libjdwp:libjdwp clang src/share/back/StackFrameImpl.c [apex31]
+[ 82% 102302/123809] //external/oj-libjdwp:libjdwp clang src/share/back/ThreadGroupReferenceImpl.c [apex31]
+[ 82% 102303/123809] //external/oj-libjdwp:libjdwp clang src/share/back/ThreadReferenceImpl.c [apex31]
+[ 82% 102304/123809] //external/oj-libjdwp:libjdwp clang src/share/back/VirtualMachineImpl.c [apex31]
+[ 82% 102305/123809] //external/oj-libjdwp:libjdwp clang src/share/back/SDE.c [apex31]
+[ 82% 102306/123809] //external/oj-libjdwp:libjdwp clang src/share/back/bag.c [apex31]
+[ 82% 102307/123809] //external/oj-libjdwp:libjdwp clang src/share/back/debugDispatch.c [apex31]
+[ 82% 102308/123809] //external/oj-libjdwp:libjdwp clang src/share/back/classTrack.c [apex31]
+[ 82% 102309/123809] //external/oj-libjdwp:libjdwp clang src/share/back/commonRef.c [apex31]
+[ 82% 102310/123809] //external/oj-libjdwp:libjdwp clang src/share/back/debugLoop.c [apex31]
+[ 82% 102311/123809] //external/oj-libjdwp:libjdwp clang src/share/back/error_messages.c [apex31]
+[ 82% 102312/123809] //external/oj-libjdwp:libjdwp clang src/share/back/eventFilter.c [apex31]
+[ 82% 102313/123809] //external/oj-libjdwp:libjdwp clang src/share/back/debugInit.c [apex31]
+[ 82% 102314/123809] //external/oj-libjdwp:libjdwp clang src/share/back/inStream.c [apex31]
+[ 82% 102315/123809] //external/oj-libjdwp:libjdwp clang src/share/back/eventHandler.c [apex31]
+[ 82% 102316/123809] //external/oj-libjdwp:libjdwp clang src/share/back/eventHelper.c [apex31]
+[ 82% 102317/123809] //external/oj-libjdwp:libjdwp clang src/share/back/log_messages.c [apex31]
+[ 82% 102318/123809] //external/oj-libjdwp:libjdwp clang src/share/back/outStream.c [apex31]
+[ 82% 102319/123809] //external/oj-libjdwp:libjdwp clang src/share/back/standardHandlers.c [apex31]
+[ 82% 102320/123809] //external/oj-libjdwp:libjdwp clang src/share/back/invoker.c [apex31]
+[ 82% 102321/123809] //external/oj-libjdwp:libjdwp clang src/share/back/stream.c [apex31]
+[ 82% 102322/123809] //external/oj-libjdwp:libjdwp clang src/share/back/stepControl.c [apex31]
+[ 82% 102323/123809] //external/oj-libjdwp:libjdwp clang src/share/back/transport.c [apex31]
+[ 82% 102324/123809] //external/oj-libjdwp:libjdwp clang src/share/back/vmDebug.c [apex31]
+[ 82% 102325/123809] //external/oj-libjdwp:libjdwp clang src/share/back/threadControl.c [apex31]
+[ 82% 102326/123809] //external/oj-libjdwp:libjdwp clang src/solaris/back/exec_md.c [apex31]
+[ 82% 102327/123809] //external/oj-libjdwp:libjdwp clang src/solaris/back/linker_md.c [apex31]
+[ 82% 102328/123809] //external/oj-libjdwp:libjdwp clang src/share/back/ArrayTypeImpl.c [arm apex31]
+[ 82% 102329/123809] //external/oj-libjdwp:libjdwp clang src/share/back/util.c [apex31]
+[ 82% 102330/123809] //external/oj-libjdwp:libjdwp clang src/share/back/ArrayReferenceImpl.c [arm apex31]
+[ 82% 102331/123809] //external/oj-libjdwp:libjdwp clang src/share/back/ClassObjectReferenceImpl.c [arm apex31]
+[ 82% 102332/123809] //external/oj-libjdwp:libjdwp clang src/share/back/ClassLoaderReferenceImpl.c [arm apex31]
+[ 82% 102333/123809] //external/oj-libjdwp:libjdwp clang src/share/back/ClassTypeImpl.c [arm apex31]
+[ 82% 102334/123809] //external/oj-libjdwp:libjdwp clang src/share/back/FieldImpl.c [arm apex31]
+[ 82% 102335/123809] //external/oj-libjdwp:libjdwp clang src/share/back/DDMImpl.c [arm apex31]
+[ 82% 102336/123809] //external/oj-libjdwp:libjdwp clang src/share/back/EventRequestImpl.c [arm apex31]
+[ 82% 102337/123809] //external/oj-libjdwp:libjdwp clang src/share/back/FrameID.c [arm apex31]
+[ 82% 102338/123809] //external/oj-libjdwp:libjdwp clang src/share/back/InterfaceTypeImpl.c [arm apex31]
+[ 82% 102339/123809] //external/oj-libjdwp:libjdwp clang src/share/back/MethodImpl.c [arm apex31]
+[ 82% 102340/123809] //external/oj-libjdwp:libjdwp clang src/share/back/ObjectReferenceImpl.c [arm apex31]
+[ 82% 102341/123809] //external/oj-libjdwp:libjdwp clang src/share/back/ReferenceTypeImpl.c [arm apex31]
+[ 82% 102342/123809] //external/oj-libjdwp:libjdwp clang src/share/back/StringReferenceImpl.c [arm apex31]
+[ 82% 102343/123809] //external/oj-libjdwp:libjdwp clang src/share/back/StackFrameImpl.c [arm apex31]
+[ 82% 102344/123809] //external/oj-libjdwp:libjdwp clang src/share/back/ThreadGroupReferenceImpl.c [arm apex31]
+[ 82% 102345/123809] //external/oj-libjdwp:libjdwp clang src/share/back/SDE.c [arm apex31]
+[ 82% 102346/123809] //external/oj-libjdwp:libjdwp clang src/share/back/ThreadReferenceImpl.c [arm apex31]
+[ 82% 102347/123809] //external/oj-libjdwp:libjdwp clang src/share/back/VirtualMachineImpl.c [arm apex31]
+[ 82% 102348/123809] //external/oj-libjdwp:libjdwp clang src/share/back/bag.c [arm apex31]
+[ 82% 102349/123809] //external/oj-libjdwp:libjdwp clang src/share/back/classTrack.c [arm apex31]
+[ 82% 102350/123809] //external/oj-libjdwp:libjdwp clang src/share/back/debugDispatch.c [arm apex31]
+[ 82% 102351/123809] //external/oj-libjdwp:libjdwp clang src/share/back/commonRef.c [arm apex31]
+[ 82% 102352/123809] //external/oj-libjdwp:libjdwp clang src/share/back/error_messages.c [arm apex31]
+[ 82% 102353/123809] //external/oj-libjdwp:libjdwp clang src/share/back/debugLoop.c [arm apex31]
+[ 82% 102354/123809] //external/oj-libjdwp:libjdwp clang src/share/back/debugInit.c [arm apex31]
+[ 82% 102355/123809] //external/oj-libjdwp:libjdwp clang src/share/back/eventFilter.c [arm apex31]
+[ 82% 102356/123809] //external/oj-libjdwp:libjdwp clang src/share/back/eventHelper.c [arm apex31]
+[ 82% 102357/123809] //external/oj-libjdwp:libjdwp clang src/share/back/eventHandler.c [arm apex31]
+[ 82% 102358/123809] //external/oj-libjdwp:libjdwp clang src/share/back/inStream.c [arm apex31]
+[ 82% 102359/123809] //external/oj-libjdwp:libjdwp clang src/share/back/log_messages.c [arm apex31]
+[ 82% 102360/123809] //external/oj-libjdwp:libjdwp clang src/share/back/standardHandlers.c [arm apex31]
+[ 82% 102361/123809] //external/oj-libjdwp:libjdwp clang src/share/back/outStream.c [arm apex31]
+[ 82% 102362/123809] //external/oj-libjdwp:libjdwp clang src/share/back/stepControl.c [arm apex31]
+[ 82% 102363/123809] //external/oj-libjdwp:libjdwp clang src/share/back/invoker.c [arm apex31]
+[ 82% 102364/123809] //external/oj-libjdwp:libjdwp clang src/share/back/stream.c [arm apex31]
+[ 82% 102365/123809] //external/oj-libjdwp:libjdwp clang src/share/back/transport.c [arm apex31]
+[ 82% 102366/123809] //external/oj-libjdwp:libjdwp clang src/share/back/vmDebug.c [arm apex31]
+[ 82% 102367/123809] //external/oj-libjdwp:libjdwp clang src/share/back/threadControl.c [arm apex31]
+[ 82% 102368/123809] //external/oj-libjdwp:libjdwp clang src/solaris/back/exec_md.c [arm apex31]
+[ 82% 102369/123809] //external/oj-libjdwp:libjdwp clang src/solaris/back/linker_md.c [arm apex31]
+[ 82% 102370/123809] //external/oj-libjdwp:libjdwp clang src/share/back/util.c [arm apex31]
+[ 82% 102371/123809] //system/nfc/src:libnfc-nci clang++ nfa/ce/nfa_ce_api.cc
+[ 82% 102372/123809] //system/nfc/src:libnfc-nci clang++ nfa/ce/nfa_ce_act.cc
+[ 82% 102373/123809] //system/nfc/src:libnfc-nci clang++ nfa/ce/nfa_ce_main.cc
+[ 82% 102374/123809] //system/nfc/src:libnfc-nci clang++ nfa/dm/nfa_dm_cfg.cc
+[ 82% 102375/123809] //system/nfc/src:libnfc-nci clang++ nfa/dm/nfa_dm_api.cc
+[ 82% 102376/123809] //system/nfc/src:libnfc-nci clang++ nfa/dm/nfa_dm_act.cc
+[ 82% 102377/123809] //system/nfc/src:libnfc-nci clang++ nfa/dm/nfa_dm_main.cc
+[ 82% 102378/123809] //system/nfc/src:libnfc-nci clang++ nfa/dm/nfa_dm_ndef.cc
+[ 82% 102379/123809] //system/nfc/src:libnfc-nci clang++ nfa/dm/nfa_dm_discover.cc
+[ 82% 102380/123809] //system/nfc/src:libnfc-nci clang++ nfa/ee/nfa_ee_act.cc
+[ 82% 102381/123809] //system/nfc/src:libnfc-nci clang++ nfa/ee/nfa_ee_api.cc
+[ 82% 102382/123809] //system/nfc/src:libnfc-nci clang++ nfa/ee/nfa_ee_main.cc
+[ 82% 102383/123809] //system/nfc/src:libnfc-nci clang++ nfa/hci/nfa_hci_act.cc
+[ 82% 102384/123809] //system/nfc/src:libnfc-nci clang++ nfa/hci/nfa_hci_ci.cc
+[ 82% 102385/123809] //system/nfc/src:libnfc-nci clang++ nfa/hci/nfa_hci_api.cc
+[ 82% 102386/123809] //system/nfc/src:libnfc-nci clang++ nfa/hci/nfa_hci_utils.cc
+[ 82% 102387/123809] //system/nfc/src:libnfc-nci clang++ nfa/hci/nfa_hci_main.cc
+[ 82% 102388/123809] //system/nfc/src:libnfc-nci clang++ nfa/p2p/nfa_p2p_act.cc
+[ 82% 102389/123809] //system/nfc/src:libnfc-nci clang++ nfa/p2p/nfa_p2p_main.cc
+[ 82% 102390/123809] //system/nfc/src:libnfc-nci clang++ nfa/p2p/nfa_p2p_api.cc
+[ 82% 102391/123809] //system/nfc/src:libnfc-nci clang++ nfa/rw/nfa_rw_act.cc
+[ 82% 102392/123809] //system/nfc/src:libnfc-nci clang++ nfa/rw/nfa_rw_main.cc
+[ 82% 102393/123809] //system/nfc/src:libnfc-nci clang++ nfa/sys/nfa_sys_cfg.cc
+[ 82% 102394/123809] //system/nfc/src:libnfc-nci clang++ nfa/sys/nfa_sys_cback.cc
+[ 82% 102395/123809] //system/nfc/src:libnfc-nci clang++ nfa/rw/nfa_rw_api.cc
+[ 82% 102396/123809] //system/nfc/src:libnfc-nci clang++ nfa/sys/nfa_sys_ptim.cc
+[ 82% 102397/123809] //system/nfc/src:libnfc-nci clang++ nfa/sys/nfa_sys_main.cc
+[ 82% 102398/123809] //system/nfc/src:libnfc-nci clang++ nfc/llcp/llcp_api.cc
+[ 82% 102399/123809] //system/nfc/src:libnfc-nci clang++ nfc/llcp/llcp_dlc.cc
+[ 82% 102400/123809] //system/nfc/src:libnfc-nci clang++ nfc/llcp/llcp_link.cc
+[ 82% 102401/123809] //system/nfc/src:libnfc-nci clang++ nfc/llcp/llcp_sdp.cc
+[ 82% 102402/123809] //system/nfc/src:libnfc-nci clang++ nfc/llcp/llcp_main.cc
+[ 82% 102403/123809] //system/nfc/src:libnfc-nci clang++ nfc/nci/nci_hmsgs.cc
+[ 82% 102404/123809] //system/nfc/src:libnfc-nci clang++ nfc/ndef/ndef_utils.cc
+[ 82% 102405/123809] //system/nfc/src:libnfc-nci clang++ nfc/llcp/llcp_util.cc
+[ 82% 102406/123809] //system/nfc/src:libnfc-nci clang++ nfc/nci/nci_hrcv.cc
+[ 82% 102407/123809] //system/nfc/src:libnfc-nci clang++ nfc/nfc/nfc_ee.cc
+[ 82% 102408/123809] //system/nfc/src:libnfc-nci clang++ nfc/nfc/nfc_main.cc
+[ 82% 102409/123809] //system/nfc/src:libnfc-nci clang++ nfc/nfc/nfc_task.cc
+[ 82% 102410/123809] //system/nfc/src:libnfc-nci clang++ nfc/nfc/nfc_test.cc
+[ 82% 102411/123809] //system/nfc/src:libnfc-nci clang++ nfc/nfc/nfc_ncif.cc
+[ 82% 102412/123809] //system/nfc/src:libnfc-nci clang++ nfc/nfc/nfc_utils.cc
+[ 82% 102413/123809] //system/nfc/src:libnfc-nci clang++ nfc/nfc/nfc_vs.cc
+[ 82% 102414/123809] //system/nfc/src:libnfc-nci clang++ nfc/tags/ce_main.cc
+[ 82% 102415/123809] //system/nfc/src:libnfc-nci clang++ nfc/tags/ce_t3t.cc
+[ 82% 102416/123809] //system/nfc/src:libnfc-nci clang++ nfc/tags/ce_t4t.cc
+[ 82% 102417/123809] //system/nfc/src:libnfc-nci clang++ nfc/tags/rw_main.cc
+[ 82% 102418/123809] //system/nfc/src:libnfc-nci clang++ nfc/tags/rw_i93.cc
+[ 82% 102419/123809] //system/nfc/src:libnfc-nci clang++ nfc/tags/rw_t1t.cc
+[ 82% 102420/123809] //system/nfc/src:libnfc-nci clang++ nfc/tags/rw_mfc.cc
+[ 82% 102421/123809] //system/nfc/src:libnfc-nci clang++ nfc/tags/rw_t1t_ndef.cc
+[ 82% 102422/123809] //system/nfc/src:libnfc-nci clang++ nfc/tags/rw_t2t.cc
+[ 82% 102423/123809] //system/nfc/src:libnfc-nci clang++ nfc/tags/rw_t2t_ndef.cc
+[ 82% 102424/123809] //system/nfc/src:libnfc-nci clang++ nfc/tags/rw_t3t.cc
+[ 82% 102425/123809] //system/nfc/src:libnfc-nci clang++ nfc/tags/rw_t4t.cc
+[ 82% 102426/123809] //system/nfc/src:libnfc-nci clang++ nfc/tags/rw_t5t.cc
+[ 82% 102427/123809] //system/nfc/src:libnfc-nci clang++ nfc/tags/tags_int.cc
+[ 82% 102428/123809] //system/nfc/src:libnfc-nci clang++ adaptation/debug_nfcsnoop.cc
+[ 82% 102429/123809] //system/nfc/src:libnfc-nci clang++ adaptation/CrcChecksum.cc
+[ 82% 102430/123809] //system/nfc/src:libnfc-nci clang++ adaptation/libmain.cc
+[ 82% 102431/123809] //system/nfc/src:libnfc-nci clang++ gki/common/gki_buffer.cc
+[ 82% 102432/123809] //system/nfc/src:libnfc-nci clang++ adaptation/nfc_config.cc
+[ 82% 102433/123809] //system/nfc/src:libnfc-nci clang++ gki/common/gki_time.cc
+[ 82% 102434/123809] //system/nfc/src:libnfc-nci clang++ gki/ulinux/gki_ulinux.cc
+[ 82% 102435/123809] //system/nfc/src:libnfc-nci clang++ adaptation/NfcAdaptation.cc
+[ 82% 102436/123809] //packages/apps/Nfc/nci/jni:libnfc_nci_jni clang++ CondVar.cpp
+[ 82% 102437/123809] //packages/apps/Nfc/nci/jni:libnfc_nci_jni clang++ DataQueue.cpp
+[ 82% 102438/123809] //packages/apps/Nfc/nci/jni:libnfc_nci_jni clang++ HciEventManager.cpp
+[ 82% 102439/123809] //packages/apps/Nfc/nci/jni:libnfc_nci_jni clang++ IntervalTimer.cpp
+[ 82% 102440/123809] //packages/apps/Nfc/nci/jni:libnfc_nci_jni clang++ Mutex.cpp
+[ 82% 102441/123809] //packages/apps/Nfc/nci/jni:libnfc_nci_jni clang++ NativeLlcpConnectionlessSocket.cpp
+[ 82% 102442/123809] //packages/apps/Nfc/nci/jni:libnfc_nci_jni clang++ NativeLlcpSocket.cpp
+[ 82% 102443/123809] //packages/apps/Nfc/nci/jni:libnfc_nci_jni clang++ NativeLlcpServiceSocket.cpp
+[ 82% 102444/123809] //packages/apps/Nfc/nci/jni:libnfc_nci_jni clang++ NativeP2pDevice.cpp
+[ 82% 102445/123809] //packages/apps/Nfc/nci/jni:libnfc_nci_jni clang++ NativeNfcTag.cpp
+[ 82% 102446/123809] //packages/apps/Nfc/nci/jni:libnfc_nci_jni clang++ NativeNfcManager.cpp
+[ 82% 102447/123809] //packages/apps/Nfc/nci/jni:libnfc_nci_jni clang++ NfcJniUtil.cpp
+[ 82% 102448/123809] //packages/apps/Nfc/nci/jni:libnfc_nci_jni clang++ NfcTag.cpp
+[ 82% 102449/123809] //packages/apps/Nfc/nci/jni:libnfc_nci_jni clang++ PowerSwitch.cpp
+[ 82% 102450/123809] //packages/apps/Nfc/nci/jni:libnfc_nci_jni clang++ RouteDataSet.cpp
+[ 82% 102451/123809] //packages/apps/Nfc/nci/jni:libnfc_nci_jni clang++ PeerToPeer.cpp
+[ 82% 102452/123809] //packages/apps/Nfc/nci/jni:libnfc_nci_jni clang++ extns/pn54x/src/phNxpExtns.cpp
+[ 82% 102453/123809] //packages/apps/Nfc/nci/jni:libnfc_nci_jni clang++ extns/pn54x/src/mifare/phFriNfc_MifStdFormat.cpp
+[ 82% 102454/123809] //packages/apps/Nfc/nci/jni:libnfc_nci_jni clang++ extns/pn54x/src/mifare/phFriNfc_SmtCrdFmt.cpp
+[ 82% 102455/123809] //packages/apps/Nfc/nci/jni:libnfc_nci_jni clang++ RoutingManager.cpp
+[ 82% 102456/123809] //packages/apps/Nfc/nci/jni:libnfc_nci_jni clang++ extns/pn54x/src/mifare/phFriNfc_MifareStdMap.cpp
+[ 82% 102457/123809] //packages/apps/Nfc/nci/jni:libnfc_nci_jni clang++ extns/pn54x/src/mifare/phNxpExtns_MifareStd.cpp
+[ 82% 102458/123809] //system/bt/osi:libosi clang++ src/allocation_tracker.cc
+[ 82% 102459/123809] //system/bt/osi:libosi clang++ src/allocator.cc
+[ 82% 102460/123809] //system/bt/osi:libosi clang++ src/alarm.cc
+[ 82% 102461/123809] //system/bt/osi:libosi clang++ src/compat.cc
+[ 82% 102462/123809] //system/bt/osi:libosi clang++ src/buffer.cc
+[ 82% 102463/123809] //system/bt/osi:libosi clang++ src/array.cc
+[ 82% 102464/123809] //system/bt/osi:libosi clang++ src/fixed_queue.cc
+[ 82% 102465/123809] //system/bt/osi:libosi clang++ src/future.cc
+[ 82% 102466/123809] //system/bt/osi:libosi clang++ src/list.cc
+[ 82% 102467/123809] //system/bt/osi:libosi clang++ src/config.cc
+[ 82% 102468/123809] //system/bt/osi:libosi clang++ src/mutex.cc
+[ 82% 102469/123809] //system/bt/osi:libosi clang++ src/properties.cc
+[ 82% 102470/123809] //system/bt/osi:libosi clang++ src/hash_map_utils.cc
+[ 82% 102471/123809] //system/bt/osi:libosi clang++ src/osi.cc
+[ 82% 102472/123809] //system/bt/osi:libosi clang++ src/reactor.cc
+[ 82% 102473/123809] //system/bt/osi:libosi clang++ src/ringbuffer.cc
+[ 82% 102474/123809] //system/bt/osi:libosi clang++ src/socket_utils/socket_local_client.cc
+[ 82% 102475/123809] //system/bt/osi:libosi clang++ src/socket_utils/socket_local_server.cc
+[ 82% 102476/123809] //system/bt/osi:libosi clang++ src/semaphore.cc
+[ 82% 102477/123809] //system/bt/osi:libosi clang++ src/socket.cc
+[ 82% 102478/123809] //system/bt/osi:libosi clang++ src/thread.cc
+[ 82% 102479/123809] //system/bt/osi:libosi clang++ src/wakelock.cc
+[ 82% 102480/123809] //system/bt/osi:libosi static link libosi.a
+[ 82% 102481/123809] //system/bt/osi:libosi clang++ src/allocation_tracker.cc
+[ 82% 102482/123809] //system/bt/osi:libosi clang++ src/alarm.cc
+[ 82% 102483/123809] //system/bt/osi:libosi clang++ src/allocator.cc
+[ 82% 102484/123809] //system/bt/osi:libosi clang++ src/compat.cc
+[ 82% 102485/123809] //system/bt/osi:libosi clang++ src/array.cc
+[ 82% 102486/123809] //system/bt/osi:libosi clang++ src/buffer.cc
+[ 82% 102487/123809] //system/bt/osi:libosi clang++ src/fixed_queue.cc
+[ 82% 102488/123809] //system/bt/osi:libosi clang++ src/config.cc
+[ 82% 102489/123809] //system/bt/osi:libosi clang++ src/future.cc
+[ 82% 102490/123809] //system/bt/osi:libosi clang++ src/mutex.cc
+[ 82% 102491/123809] //system/bt/osi:libosi clang++ src/list.cc
+[ 82% 102492/123809] //system/bt/osi:libosi clang++ src/properties.cc
+[ 82% 102493/123809] //system/bt/osi:libosi clang++ src/hash_map_utils.cc
+[ 82% 102494/123809] //system/bt/osi:libosi clang++ src/reactor.cc
+[ 82% 102495/123809] //system/bt/osi:libosi clang++ src/osi.cc
+[ 82% 102496/123809] //system/bt/osi:libosi clang++ src/ringbuffer.cc
+[ 82% 102497/123809] //system/bt/osi:libosi clang++ src/socket_utils/socket_local_client.cc
+[ 82% 102498/123809] //system/bt/osi:libosi clang++ src/semaphore.cc
+[ 82% 102499/123809] //system/bt/osi:libosi clang++ src/socket_utils/socket_local_server.cc
+[ 82% 102500/123809] //system/bt/osi:libosi clang++ src/socket.cc
+[ 82% 102501/123809] //system/bt/osi:libosi clang++ src/thread.cc
+[ 82% 102502/123809] //system/bt/osi:libosi clang++ src/wakelock.cc
+[ 82% 102503/123809] //system/bt/osi:libosi static link libosi.a
+[ 82% 102504/123809] //system/bt/osi:libosi clang++ src/allocator.cc [arm]
+[ 82% 102505/123809] //system/bt/osi:libosi clang++ src/allocation_tracker.cc [arm]
+[ 82% 102506/123809] //system/bt/osi:libosi clang++ src/alarm.cc [arm]
+[ 82% 102507/123809] //system/bt/osi:libosi clang++ src/compat.cc [arm]
+[ 82% 102508/123809] //system/bt/osi:libosi clang++ src/array.cc [arm]
+[ 82% 102509/123809] //system/bt/osi:libosi clang++ src/buffer.cc [arm]
+[ 82% 102510/123809] //system/bt/osi:libosi clang++ src/fixed_queue.cc [arm]
+[ 82% 102511/123809] //system/bt/osi:libosi clang++ src/future.cc [arm]
+[ 82% 102512/123809] //system/bt/osi:libosi clang++ src/config.cc [arm]
+[ 82% 102513/123809] //system/bt/osi:libosi clang++ src/mutex.cc [arm]
+[ 82% 102514/123809] //system/bt/osi:libosi clang++ src/hash_map_utils.cc [arm]
+[ 82% 102515/123809] //system/bt/osi:libosi clang++ src/properties.cc [arm]
+[ 82% 102516/123809] //system/bt/osi:libosi clang++ src/list.cc [arm]
+[ 82% 102517/123809] //system/bt/osi:libosi clang++ src/osi.cc [arm]
+[ 82% 102518/123809] //system/bt/osi:libosi clang++ src/ringbuffer.cc [arm]
+[ 82% 102519/123809] //system/bt/osi:libosi clang++ src/reactor.cc [arm]
+[ 82% 102520/123809] //system/bt/osi:libosi clang++ src/socket_utils/socket_local_client.cc [arm]
+[ 82% 102521/123809] //system/bt/osi:libosi clang++ src/socket_utils/socket_local_server.cc [arm]
+[ 82% 102522/123809] //system/bt/osi:libosi clang++ src/semaphore.cc [arm]
+[ 82% 102523/123809] //system/bt/osi:libosi clang++ src/socket.cc [arm]
+[ 82% 102524/123809] //system/bt/osi:libosi clang++ src/thread.cc [arm]
+[ 82% 102525/123809] //system/bt/osi:libosi clang++ src/wakelock.cc [arm]
+[ 82% 102526/123809] //system/bt/osi:libosi static link libosi.a [arm]
+[ 82% 102527/123809] //external/libphonenumber:libphonenumber javac [common]
+[ 82% 102528/123809] //external/libphonenumber:libphonenumber for resources [common]
+[ 82% 102529/123809] Copy: out/target/common/obj/JAVA_LIBRARIES/libphonenumber_intermediates/classes.jar
+[ 82% 102530/123809] //external/libphonenumber:libphonenumber-nogeocoder javac [common]
+[ 82% 102531/123809] //external/protobuf:libprotobuf-java-micro javac [common]
+[ 82% 102532/123809] //external/protobuf:libprotobuf-java-nano javac [common]
+[ 82% 102533/123809] //frameworks/native/services/sensorservice:libsensorservice clang++ BatteryService.cpp
+[ 82% 102534/123809] //external/protobuf:libprotobuf-java-nano javac [common apex30]
+[ 82% 102535/123809] //frameworks/native/services/sensorservice:libsensorservice clang++ Fusion.cpp
+[ 82% 102536/123809] //frameworks/native/services/sensorservice:libsensorservice clang++ CorrectedGyroSensor.cpp
+[ 82% 102537/123809] //frameworks/native/services/sensorservice:libsensorservice clang++ GravitySensor.cpp
+[ 82% 102538/123809] //frameworks/native/services/sensorservice:libsensorservice clang++ LinearAccelerationSensor.cpp
+[ 82% 102539/123809] //frameworks/native/services/sensorservice:libsensorservice clang++ OrientationSensor.cpp
+[ 82% 102540/123809] //frameworks/native/services/sensorservice:libsensorservice clang++ RecentEventLogger.cpp
+[ 82% 102541/123809] //external/protobuf:libprotobuf-java-full javac [linux_glibc common]
+[ 82% 102542/123809] //frameworks/native/services/sensorservice:libsensorservice clang++ RotationVectorSensor.cpp
+[ 82% 102543/123809] //frameworks/native/services/sensorservice:libsensorservice clang++ SensorDeviceUtils.cpp
+[ 82% 102544/123809] //frameworks/native/services/sensorservice:libsensorservice clang++ SensorDevice.cpp
+[ 82% 102545/123809] //frameworks/native/services/sensorservice:libsensorservice clang++ SensorDirectConnection.cpp
+[ 82% 102546/123809] //frameworks/native/services/sensorservice:libsensorservice clang++ SensorFusion.cpp
+[ 82% 102547/123809] //frameworks/native/services/sensorservice:libsensorservice clang++ SensorEventConnection.cpp
+[ 82% 102548/123809] //frameworks/native/services/sensorservice:libsensorservice clang++ SensorInterface.cpp
+[ 82% 102549/123809] //frameworks/native/services/sensorservice:libsensorservice clang++ SensorList.cpp
+[ 82% 102550/123809] //frameworks/native/services/sensorservice:libsensorservice clang++ SensorRecord.cpp
+[ 82% 102551/123809] //frameworks/native/services/sensorservice:libsensorservice clang++ SensorServiceUtils.cpp
+[ 82% 102552/123809] //frameworks/native/services/sensorservice:libsensorservice clang++ BatteryService.cpp [arm]
+[ 82% 102553/123809] //frameworks/native/services/sensorservice:libsensorservice clang++ CorrectedGyroSensor.cpp [arm]
+[ 82% 102554/123809] //frameworks/native/services/sensorservice:libsensorservice clang++ Fusion.cpp [arm]
+[ 82% 102555/123809] //external/dagger2:dagger2-compiler-lib javac [linux_glibc common]
+[ 82% 102556/123809] //external/dagger2:dagger2-compiler-lib for javac [linux_glibc common]
+[ 82% 102557/123809] //frameworks/native/services/sensorservice:libsensorservice clang++ SensorService.cpp
+[ 82% 102558/123809] //frameworks/native/services/sensorservice:libsensorservice clang++ GravitySensor.cpp [arm]
+[ 82% 102559/123809] //frameworks/native/services/sensorservice:libsensorservice clang++ OrientationSensor.cpp [arm]
+[ 82% 102560/123809] //frameworks/native/services/sensorservice:libsensorservice clang++ LinearAccelerationSensor.cpp [arm]
+[ 82% 102561/123809] //frameworks/native/services/sensorservice:libsensorservice clang++ RecentEventLogger.cpp [arm]
+[ 82% 102562/123809] //frameworks/native/services/sensorservice:libsensorservice clang++ RotationVectorSensor.cpp [arm]
+[ 82% 102563/123809] //frameworks/native/services/sensorservice:libsensorservice clang++ SensorDeviceUtils.cpp [arm]
+[ 82% 102564/123809] //frameworks/native/services/sensorservice:libsensorservice clang++ SensorDirectConnection.cpp [arm]
+[ 82% 102565/123809] //frameworks/native/services/sensorservice:libsensorservice clang++ SensorDevice.cpp [arm]
+[ 82% 102566/123809] //frameworks/native/services/sensorservice:libsensorservice clang++ SensorFusion.cpp [arm]
+[ 82% 102567/123809] //frameworks/native/services/sensorservice:libsensorservice clang++ SensorEventConnection.cpp [arm]
+[ 82% 102568/123809] //external/dagger2:dagger2-compiler jarjar [linux_glibc common]
+[ 82% 102569/123809] //external/dagger2:dagger2-compiler for resources [linux_glibc common]
+[ 82% 102570/123809] //frameworks/native/services/sensorservice:libsensorservice clang++ SensorInterface.cpp [arm]
