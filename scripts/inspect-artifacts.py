@@ -23,7 +23,7 @@ def align4(n):
 
 
 def run(cmd, timeout=600):
-    p = subprocess.run(cmd, stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
+    p = subprocess.run(cmd, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, timeout=timeout)
     return p.returncode, p.stdout.decode('utf-8', 'replace')
 
 
@@ -52,7 +52,9 @@ def inspect_boot(path, out):
     out.append('## boot.img')
     out.append('- size: %d (%s)' % (len(b), hashlib.sha256(b).hexdigest()))
     out.append('- magic: %r' % b[:8])
-    if b[:8] != b'ANDROID!':
+    if len(b) > 33554432:
+        out.append('ERROR: boot image exceeds C7 boot partition (33554432 bytes)')
+    if len(b) < 608 or b[:8] != b'ANDROID!':
         out.append('ERROR: not an Android boot image')
         return
     ksize, kaddr, rsize, raddr, secsize, secaddr, tags, page, hdrver = struct.unpack_from('<9I', b, 8)
@@ -60,6 +62,14 @@ def inspect_boot(path, out):
     out.append('- daemon: ends_with_SEANDROIDENFORCE=%s tail=%r' % (b.endswith(b'SEANDROIDENFORCE'), b[-32:]))
     cmdline = b[64:64+512].split(b'\0')[0].decode('utf-8', 'replace')
     out.append('- cmdline: %s' % cmdline)
+    if page != 2048 or hdrver != 0 or not ksize or not rsize:
+        out.append('ERROR: unsupported C7 boot header or empty payload')
+        return
+    if page + ((ksize + page - 1) // page) * page + rsize > len(b):
+        out.append('ERROR: truncated boot payload')
+        return
+    if not b.endswith(b'SEANDROIDENFORCE'):
+        out.append('ERROR: SEANDROIDENFORCE trailer missing')
     koff = page
     kdata = b[koff:koff+ksize]
     out.append('- kernel sha256: %s' % hashlib.sha256(kdata).hexdigest())
@@ -86,12 +96,13 @@ def inspect_boot(path, out):
         with tempfile.NamedTemporaryFile(delete=False) as f:
             f.write(rdata)
             tmp = f.name
-        rc, outtxt = run(['lz4', '-dc', tmp])
+        decoded = subprocess.run(['lz4', '-dc', tmp], stdout=subprocess.PIPE, stderr=subprocess.PIPE, timeout=600)
+        rc, outtxt = decoded.returncode, decoded.stdout
         os.unlink(tmp)
         if rc != 0:
             out.append('ERROR lz4 decompress: %s' % outtxt[:500])
             return
-        uncomp = outtxt.encode('latin1')
+        uncomp = outtxt
     elif rdata[:2] == b'\xfd\x37':
         import lzma
         uncomp = lzma.decompress(rdata)
@@ -100,6 +111,9 @@ def inspect_boot(path, out):
     out.append('- ramdisk uncompressed=%d magic=%r' % (len(uncomp), uncomp[:6]))
     entries = list_cpio(uncomp)
     names = [e[0] for e in entries]
+    init = next((e for e in entries if e[0] in ('init', './init')), None)
+    if init is None or (init[1] & 0o170000) != 0o100000 or not init[3].startswith(b'\x7fELF'):
+        out.append('ERROR: ramdisk init must be a regular ELF executable')
     out.append('- ramdisk entries=%d' % len(entries))
     for req in REQUIRED_RAMDISK:
         out.append('- ramdisk required %-14s %s' % (req, 'PRESENT' if req in names else 'MISSING'))
@@ -151,6 +165,13 @@ def inspect_system(gzpath, work, out):
         os.replace(raw2, raw)
         with open(raw, 'rb') as f:
             out.append('- after simg2img magic: %s' % f.read(4).hex())
+    if os.path.getsize(raw) > 3774873600:
+        out.append('ERROR: system image exceeds C7 system partition (3774873600 bytes)')
+    with open(raw, 'rb') as f:
+        f.seek(1080)
+        if f.read(2) != b'\x53\xef':
+            out.append('ERROR: system image has no ext filesystem superblock')
+            return
     rc, txt = run(['file', raw])
     out.append('- file: %s' % txt.strip())
     rc, txt = run(['dumpe2fs', '-h', raw])
@@ -242,7 +263,8 @@ def main():
         out.append('ERROR: system.img.gz/system.img missing')
     open(report, 'w').write('\n'.join(out) + '\n')
     print('\n'.join(out))
-    return 0
+    shutil.rmtree(work)
+    return 1 if any(line.startswith('ERROR') for line in out) else 0
 
 
 if __name__ == '__main__':
