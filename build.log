@@ -1,328 +1,3 @@
- 118340/123798] target Prebuilt: libbootanimation (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libbootanimation_intermediates/libbootanimation.so)
-[ 95% 118341/123798] //frameworks/base/cmds/bootanimation:libbootanimation generate toc libbootanimation.so
-[ 95% 118342/123798] //frameworks/base/media/mca/filterfw:libfilterfw link libfilterfw.so
-[ 95% 118343/123798] Copy: out/target/product/c7ltechn/symbols/system/lib64/libfilterfw.so
-[ 95% 118344/123798] //frameworks/base/media/mca/filterfw:libfilterfw strip libfilterfw.so
-[ 95% 118345/123798] target Prebuilt: libfilterfw (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libfilterfw_intermediates/libfilterfw.so)
-[ 95% 118346/123798] //frameworks/base/media/mca/filterfw:libfilterfw generate toc libfilterfw.so
-[ 95% 118347/123798] //frameworks/av/camera/ndk:libcamera2ndk link libcamera2ndk.so
-[ 95% 118348/123798] //frameworks/base/media/mca/filterpacks:libfilterpack_imageproc link libfilterpack_imageproc.so
-[ 95% 118349/123798] Copy: out/target/product/c7ltechn/symbols/system/lib64/libfilterpack_imageproc.so
-[ 95% 118350/123798] Copy: out/target/product/c7ltechn/symbols/system/lib64/libcamera2ndk.so
-[ 95% 118351/123798] //frameworks/base/media/mca/filterpacks:libfilterpack_imageproc strip libfilterpack_imageproc.so
-[ 95% 118352/123798] target Prebuilt: libfilterpack_imageproc (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libfilterpack_imageproc_intermediates/libfilterpack_imageproc.so)
-[ 95% 118353/123798] //frameworks/av/camera/ndk:libcamera2ndk strip libcamera2ndk.so
-[ 95% 118354/123798] //frameworks/ex/framesequence/jni:libframesequence link libframesequence.so
-[ 95% 118355/123798] Copy: out/target/product/c7ltechn/symbols/system/product/lib64/libframesequence.so
-[ 95% 118356/123798] //frameworks/ex/framesequence/jni:libframesequence strip libframesequence.so
-[ 95% 118357/123798] target Prebuilt: libframesequence (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libframesequence_intermediates/libframesequence.so)
-[ 95% 118358/123798] //frameworks/av/camera/ndk:libcamera2ndk header-abi-linker libcamera2ndk.so.lsdump
-[ 95% 118359/123798] //packages/apps/Gallery2/jni:libjni_filtershow_filters link libjni_filtershow_filters.so
-[ 95% 118360/123798] Copy: out/target/product/c7ltechn/symbols/system/product/lib64/libjni_filtershow_filters.so
-[ 95% 118361/123798] //frameworks/av/camera/ndk:libcamera2ndk header-abi-diff libcamera2ndk.so.abidiff
-[ 95% 118362/123798] target Prebuilt: libcamera2ndk (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libcamera2ndk_intermediates/libcamera2ndk.so)
-[ 95% 118363/123798] Install: out/target/product/c7ltechn/system/lib64/libcamera2ndk.so
-[ 95% 118364/123798] //packages/apps/Gallery2/jni:libjni_filtershow_filters strip libjni_filtershow_filters.so
-[ 95% 118365/123798] target Prebuilt: libjni_filtershow_filters (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libjni_filtershow_filters_intermediates/libjni_filtershow_filters.so)
-[ 95% 118366/123798] //frameworks/base/media/jni:libmedia_jni link libmedia_jni.so
-[ 95% 118367/123798] Copy: out/target/product/c7ltechn/symbols/system/lib64/libmedia_jni.so
-[ 95% 118368/123798] //frameworks/base/media/jni:libmedia_jni strip libmedia_jni.so
-[ 95% 118369/123798] target Prebuilt: libmedia_jni (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libmedia_jni_intermediates/libmedia_jni.so)
-[ 95% 118370/123798] Install: out/target/product/c7ltechn/system/lib64/libmedia_jni.so
-[ 95% 118371/123798] //frameworks/base/packages/PrintSpooler/jni:libprintspooler_jni link libprintspooler_jni.so
-[ 95% 118372/123798] Copy: out/target/product/c7ltechn/symbols/system/lib64/libprintspooler_jni.so
-[ 95% 118373/123798] //frameworks/base/packages/PrintSpooler/jni:libprintspooler_jni strip libprintspooler_jni.so
-[ 95% 118374/123798] target Prebuilt: libprintspooler_jni (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libprintspooler_jni_intermediates/libprintspooler_jni.so)
-[ 95% 118375/123798] //frameworks/opt/net/voip/src/jni/rtp:librtp_jni link librtp_jni.so
-[ 95% 118376/123798] Copy: out/target/product/c7ltechn/symbols/system/lib64/librtp_jni.so
-[ 95% 118377/123798] //frameworks/opt/net/voip/src/jni/rtp:librtp_jni strip librtp_jni.so
-[ 95% 118378/123798] target Prebuilt: librtp_jni (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/librtp_jni_intermediates/librtp_jni.so)
-[ 95% 118379/123798] Install: out/target/product/c7ltechn/system/lib64/librtp_jni.so
-[ 95% 118380/123798] //frameworks/base/media/jni/soundpool:libsoundpool link libsoundpool.so
-[ 95% 118381/123798] Copy: out/target/product/c7ltechn/symbols/system/lib64/libsoundpool.so
-[ 95% 118382/123798] //frameworks/base/media/jni/soundpool:libsoundpool strip libsoundpool.so
-[ 95% 118383/123798] target Prebuilt: libsoundpool (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libsoundpool_intermediates/libsoundpool.so)
-[ 95% 118384/123798] Install: out/target/product/c7ltechn/system/lib64/libsoundpool.so
-[ 95% 118385/123798] //frameworks/av/media/libstagefright/http:libstagefright_http_support link libstagefright_http_support.so
-[ 95% 118386/123798] Copy: out/target/product/c7ltechn/symbols/system/lib64/libstagefright_http_support.so
-[ 95% 118387/123798] //frameworks/av/media/libstagefright/http:libstagefright_http_support strip libstagefright_http_support.so
-[ 95% 118388/123798] target Prebuilt: libstagefright_http_support (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libstagefright_http_support_intermediates/libstagefright_http_support.so)
-[ 95% 118389/123798] Install: out/target/product/c7ltechn/system/lib64/libstagefright_http_support.so
-[ 95% 118390/123798] //frameworks/base/native/graphics/jni:libjnigraphics header-abi-linker libjnigraphics.so.lsdump
-[ 95% 118391/123798] //frameworks/av/media/libstagefright/http:libstagefright_http_support generate toc libstagefright_http_support.so
-[ 95% 118392/123798] //frameworks/av/media/libstagefright/wifi-display:libstagefright_wfd strip libstagefright_wfd.so [arm]
-[ 95% 118393/123798] target Prebuilt: libstagefright_wfd_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libstagefright_wfd_intermediates/libstagefright_wfd.so)
-[ 95% 118394/123798] Install: out/target/product/c7ltechn/system/lib/libstagefright_wfd.so
-[ 95% 118395/123798] //frameworks/av/media/libstagefright/wifi-display:libstagefright_wfd generate toc libstagefright_wfd.so [arm]
-[ 95% 118396/123798] //frameworks/base/native/graphics/jni:libjnigraphics header-abi-diff libjnigraphics.so.abidiff
-[ 95% 118397/123798] target Prebuilt: libjnigraphics (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libjnigraphics_intermediates/libjnigraphics.so)
-[ 95% 118398/123798] Copy: out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libjnigraphics_intermediates/libjnigraphics.so.toc
-[ 95% 118399/123798] target SharedLib: librs_jni (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/librs_jni_intermediates/LINKED/librs_jni.so)
-[ 95% 118400/123798] target Symbolic: librs_jni (out/target/product/c7ltechn/symbols/system/lib64/librs_jni.so)
-[ 95% 118401/123798] target Strip: librs_jni (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/librs_jni_intermediates/librs_jni.so)
-[ 95% 118402/123798] Install: out/target/product/c7ltechn/system/lib64/libjnigraphics.so
-[ 95% 118403/123798] Install: out/target/product/c7ltechn/system/lib64/libprintspooler_jni.so
-[ 95% 118404/123798] Symlink: out/target/product/c7ltechn/system/app/PrintSpooler/lib/arm64/libprintspooler_jni.so ->  /system/lib64/libprintspooler_jni.so
-[ 95% 118405/123798] Install: out/target/product/c7ltechn/system/lib64/libbootanimation.so
-[ 95% 118406/123798] Install: out/target/product/c7ltechn/system/lib64/libFFTEm.so
-[ 95% 118407/123798] Install: out/target/product/c7ltechn/system/lib64/libfilterfw.so
-[ 95% 118408/123798] Install: out/target/product/c7ltechn/system/lib64/libfilterpack_imageproc.so
-[ 95% 118409/123798] Install: out/target/product/c7ltechn/system/lib64/librs_jni.so
-[ 95% 118410/123798] Install: out/target/product/c7ltechn/system/product/lib64/libjni_filtershow_filters.so
-[ 95% 118411/123798] Symlink: out/target/product/c7ltechn/system/product/app/Gallery2/lib/arm64/libjni_eglfence.so ->  /system/product/lib64/libjni_eglfence.so
-[ 95% 118412/123798] Symlink: out/target/product/c7ltechn/system/product/app/Gallery2/lib/arm64/libjni_filtershow_filters.so ->  /system/product/lib64/libjni_filtershow_filters.so
-[ 95% 118413/123798] Symlink: out/target/product/c7ltechn/system/product/app/Gallery2/lib/arm64/libjni_jpegstream.so ->  /system/product/lib64/libjni_jpegstream.so
-[ 95% 118414/123798] Install: out/target/product/c7ltechn/system/product/lib64/libframesequence.so
-[ 95% 118415/123798] //frameworks/base/cmds/uinput/jni:libuinputcommand_jni link libuinputcommand_jni.so
-[ 95% 118416/123798] Copy: out/target/product/c7ltechn/symbols/system/lib64/libuinputcommand_jni.so
-[ 95% 118417/123798] //frameworks/base/cmds/uinput/jni:libuinputcommand_jni strip libuinputcommand_jni.so
-[ 95% 118418/123798] target Prebuilt: libuinputcommand_jni (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libuinputcommand_jni_intermediates/libuinputcommand_jni.so)
-[ 95% 118419/123798] Install: out/target/product/c7ltechn/system/lib64/libuinputcommand_jni.so
-[ 95% 118420/123798] //frameworks/base/native/webview/plat_support:libwebviewchromium_plat_support link libwebviewchromium_plat_support.so
-[ 95% 118421/123798] Copy: out/target/product/c7ltechn/symbols/system/lib64/libwebviewchromium_plat_support.so
-[ 95% 118422/123798] //frameworks/base/native/webview/plat_support:libwebviewchromium_plat_support strip libwebviewchromium_plat_support.so
-[ 95% 118423/123798] target Prebuilt: libwebviewchromium_plat_support (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libwebviewchromium_plat_support_intermediates/libwebviewchromium_plat_support.so)
-[ 95% 118424/123798] Install: out/target/product/c7ltechn/system/lib64/libwebviewchromium_plat_support.so
-[ 95% 118425/123798] //frameworks/wilhelm/src:libwilhelm link libwilhelm.so
-[ 95% 118426/123798] Copy: out/target/product/c7ltechn/symbols/system/lib64/libwilhelm.so
-[ 95% 118427/123798] //frameworks/wilhelm/src:libwilhelm strip libwilhelm.so
-[ 95% 118428/123798] target Prebuilt: libwilhelm (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libwilhelm_intermediates/libwilhelm.so)
-[ 95% 118429/123798] Install: out/target/product/c7ltechn/system/lib64/libwilhelm.so
-[ 95% 118430/123798] //frameworks/wilhelm/src:libwilhelm generate toc libwilhelm.so
-[ 95% 118431/123798] //frameworks/base/cmds/app_process:app_process link app_process64
-[ 95% 118432/123798] Copy: out/target/product/c7ltechn/symbols/system/bin/app_process64
-[ 95% 118433/123798] //frameworks/base/cmds/app_process:app_process strip app_process64
-[ 95% 118434/123798] target Prebuilt: app_process (out/target/product/c7ltechn/obj/EXECUTABLES/app_process_intermediates/app_process64)
-[ 95% 118435/123798] Install: out/target/product/c7ltechn/system/bin/app_process64
-[ 95% 118436/123798] Symlink: out/target/product/c7ltechn/system/bin/app_process -> app_process64
-[ 95% 118437/123798] //frameworks/wilhelm/src:libOpenMAXAL link libOpenMAXAL.so
-[ 95% 118438/123798] Copy: out/target/product/c7ltechn/symbols/system/lib64/libOpenMAXAL.so
-[ 95% 118439/123798] //frameworks/wilhelm/src:libOpenMAXAL strip libOpenMAXAL.so
-[ 95% 118440/123798] //frameworks/wilhelm/src:libOpenMAXAL header-abi-linker libOpenMAXAL.so.lsdump
-[ 95% 118441/123798] //frameworks/wilhelm/src:libOpenMAXAL header-abi-diff libOpenMAXAL.so.abidiff
-[ 95% 118442/123798] target Prebuilt: libOpenMAXAL (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libOpenMAXAL_intermediates/libOpenMAXAL.so)
-[ 95% 118443/123798] Install: out/target/product/c7ltechn/system/lib64/libOpenMAXAL.so
-[ 95% 118444/123798] //frameworks/wilhelm/src:libOpenSLES link libOpenSLES.so
-[ 95% 118445/123798] Copy: out/target/product/c7ltechn/symbols/system/lib64/libOpenSLES.so
-[ 95% 118446/123798] //frameworks/wilhelm/src:libOpenSLES strip libOpenSLES.so
-[ 95% 118447/123798] //frameworks/wilhelm/src:libOpenSLES generate toc libOpenSLES.so
-[ 95% 118448/123798] //frameworks/base/cmds/bootanimation:bootanimation link bootanimation
-[ 95% 118449/123798] Copy: out/target/product/c7ltechn/symbols/system/bin/bootanimation
-[ 95% 118450/123798] //frameworks/base/cmds/bootanimation:bootanimation strip bootanimation
-[ 95% 118451/123798] target Prebuilt: bootanimation (out/target/product/c7ltechn/obj/EXECUTABLES/bootanimation_intermediates/bootanimation)
-[ 95% 118452/123798] //frameworks/wilhelm/src:libOpenSLES header-abi-linker libOpenSLES.so.lsdump
-[ 95% 118453/123798] //frameworks/wilhelm/src:libOpenSLES header-abi-diff libOpenSLES.so.abidiff
-[ 95% 118454/123798] target Prebuilt: libOpenSLES (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libOpenSLES_intermediates/libOpenSLES.so)
-[ 95% 118455/123798] Install: out/target/product/c7ltechn/system/lib64/libOpenSLES.so
-[ 95% 118456/123798] Install: out/target/product/c7ltechn/system/bin/bootanimation
-[ 95% 118457/123798] //frameworks/base/cmds/screencap:screencap link screencap
-[ 95% 118458/123798] Copy: out/target/product/c7ltechn/symbols/system/bin/screencap
-[ 95% 118459/123798] //frameworks/base/cmds/screencap:screencap strip screencap
-[ 95% 118460/123798] target Prebuilt: screencap (out/target/product/c7ltechn/obj/EXECUTABLES/screencap_intermediates/screencap)
-[ 95% 118461/123798] Install: out/target/product/c7ltechn/system/bin/screencap
-[ 95% 118462/123798] //frameworks/native/services/surfaceflinger:surfaceflinger strip surfaceflinger
-[ 95% 118463/123798] target Prebuilt: surfaceflinger (out/target/product/c7ltechn/obj/EXECUTABLES/surfaceflinger_intermediates/surfaceflinger)
-[ 95% 118464/123798] Install: out/target/product/c7ltechn/system/bin/surfaceflinger
-[ 95% 118465/123798] //external/iproute2/tc:tc link tc
-[ 95% 118466/123798] Copy: out/target/product/c7ltechn/symbols/system/bin/tc
-[ 95% 118467/123798] //external/iproute2/tc:tc strip tc
-[ 95% 118468/123798] target Prebuilt: tc (out/target/product/c7ltechn/obj/EXECUTABLES/tc_intermediates/tc)
-[ 95% 118469/123798] Install: out/target/product/c7ltechn/system/bin/tc
-[ 95% 118470/123798] //external/tcpdump:tcpdump link tcpdump
-[ 95% 118471/123798] Copy: out/target/product/c7ltechn/symbols/system/bin/tcpdump
-[ 95% 118472/123798] //external/tcpdump:tcpdump strip tcpdump
-[ 95% 118473/123798] target Prebuilt: tcpdump (out/target/product/c7ltechn/obj/EXECUTABLES/tcpdump_intermediates/tcpdump)
-[ 95% 118474/123798] Install: out/target/product/c7ltechn/system/bin/tcpdump
-[ 95% 118475/123798] //system/core/debuggerd:tombstoned link tombstoned
-[ 95% 118476/123798] Copy: out/target/product/c7ltechn/symbols/system/bin/tombstoned
-[ 95% 118477/123798] //system/core/debuggerd:tombstoned strip tombstoned
-[ 95% 118478/123798] target Prebuilt: tombstoned (out/target/product/c7ltechn/obj/EXECUTABLES/tombstoned_intermediates/tombstoned)
-[ 95% 118479/123798] Install: out/target/product/c7ltechn/system/bin/tombstoned
-[ 95% 118480/123798] //system/core/toolbox:toolbox link toolbox
-[ 95% 118481/123798] Copy: out/target/product/c7ltechn/symbols/system/bin/toolbox
-[ 95% 118482/123798] //system/core/toolbox:toolbox strip toolbox
-[ 95% 118483/123798] target Prebuilt: toolbox (out/target/product/c7ltechn/obj/EXECUTABLES/toolbox_intermediates/toolbox)
-[ 95% 118484/123798] Install: out/target/product/c7ltechn/system/bin/toolbox
-[ 95% 118485/123798] Symlink: out/target/product/c7ltechn/system/bin/getevent -> toolbox
-[ 95% 118486/123798] Symlink: out/target/product/c7ltechn/system/bin/getprop -> toolbox
-[ 95% 118487/123798] Symlink: out/target/product/c7ltechn/system/bin/modprobe -> toolbox
-[ 95% 118488/123798] Symlink: out/target/product/c7ltechn/system/bin/setprop -> toolbox
-[ 95% 118489/123798] Symlink: out/target/product/c7ltechn/system/bin/start -> toolbox
-[ 95% 118490/123798] Symlink: out/target/product/c7ltechn/system/bin/stop -> toolbox
-[ 95% 118491/123798] //system/core/toolbox:toolbox link toolbox
-[ 95% 118492/123798] Copy: out/target/product/c7ltechn/symbols/recovery/root/system/bin/toolbox
-[ 95% 118493/123798] //system/core/toolbox:toolbox strip toolbox
-[ 95% 118494/123798] target Prebuilt: toolbox.recovery (out/target/product/c7ltechn/obj/EXECUTABLES/toolbox.recovery_intermediates/toolbox)
-[ 95% 118495/123798] Install: out/target/product/c7ltechn/recovery/root/system/bin/toolbox
-[ 95% 118496/123798] Symlink: out/target/product/c7ltechn/recovery/root/system/bin/getevent -> toolbox
-[ 95% 118497/123798] Symlink: out/target/product/c7ltechn/recovery/root/system/bin/getprop -> toolbox
-[ 95% 118498/123798] Symlink: out/target/product/c7ltechn/recovery/root/system/bin/modprobe -> toolbox
-[ 95% 118499/123798] Symlink: out/target/product/c7ltechn/recovery/root/system/bin/setprop -> toolbox
-[ 95% 118500/123798] Symlink: out/target/product/c7ltechn/recovery/root/system/bin/start -> toolbox
-[ 95% 118501/123798] Symlink: out/target/product/c7ltechn/recovery/root/system/bin/stop -> toolbox
-[ 95% 118502/123798] //system/core/toolbox:toolbox_vendor link toolbox
-[ 95% 118503/123798] Copy: out/target/product/c7ltechn/symbols/system/vendor/bin/toolbox
-[ 95% 118504/123798] //system/core/toolbox:toolbox_vendor strip toolbox
-[ 95% 118505/123798] target Prebuilt: toolbox_vendor (out/target/product/c7ltechn/obj/EXECUTABLES/toolbox_vendor_intermediates/toolbox)
-[ 95% 118506/123798] Install: out/target/product/c7ltechn/system/vendor/bin/toolbox
-[ 95% 118507/123798] Symlink: out/target/product/c7ltechn/system/vendor/bin/getevent -> toolbox
-[ 95% 118508/123798] Symlink: out/target/product/c7ltechn/system/vendor/bin/getprop -> toolbox
-[ 95% 118509/123798] Symlink: out/target/product/c7ltechn/system/vendor/bin/modprobe -> toolbox
-[ 95% 118510/123798] Symlink: out/target/product/c7ltechn/system/vendor/bin/setprop -> toolbox
-[ 95% 118511/123798] Symlink: out/target/product/c7ltechn/system/vendor/bin/start -> toolbox
-[ 95% 118512/123798] Symlink: out/target/product/c7ltechn/system/vendor/bin/stop -> toolbox
-[ 95% 118513/123798] //external/toybox:toybox link toybox
-[ 95% 118514/123798] Copy: out/target/product/c7ltechn/symbols/system/bin/toybox
-[ 95% 118515/123798] //external/toybox:toybox strip toybox
-[ 95% 118516/123798] target Prebuilt: toybox (out/target/product/c7ltechn/obj/EXECUTABLES/toybox_intermediates/toybox)
-[ 95% 118517/123798] Install: out/target/product/c7ltechn/system/bin/toybox
-[ 95% 118518/123798] Symlink: out/target/product/c7ltechn/system/bin/[ -> toybox
-[ 95% 118519/123798] Symlink: out/target/product/c7ltechn/system/bin/acpi -> toybox
-[ 95% 118520/123798] Symlink: out/target/product/c7ltechn/system/bin/base64 -> toybox
-[ 95% 118521/123798] Symlink: out/target/product/c7ltechn/system/bin/basename -> toybox
-[ 95% 118522/123798] Symlink: out/target/product/c7ltechn/system/bin/blockdev -> toybox
-[ 95% 118523/123798] Symlink: out/target/product/c7ltechn/system/bin/cal -> toybox
-[ 95% 118524/123798] Symlink: out/target/product/c7ltechn/system/bin/cat -> toybox
-[ 95% 118525/123798] Symlink: out/target/product/c7ltechn/system/bin/chattr -> toybox
-[ 95% 118526/123798] Symlink: out/target/product/c7ltechn/system/bin/chcon -> toybox
-[ 95% 118527/123798] Symlink: out/target/product/c7ltechn/system/bin/chgrp -> toybox
-[ 95% 118528/123798] Symlink: out/target/product/c7ltechn/system/bin/chmod -> toybox
-[ 95% 118529/123798] Symlink: out/target/product/c7ltechn/system/bin/chown -> toybox
-[ 95% 118530/123798] Symlink: out/target/product/c7ltechn/system/bin/chroot -> toybox
-[ 95% 118531/123798] Symlink: out/target/product/c7ltechn/system/bin/chrt -> toybox
-[ 95% 118532/123798] Symlink: out/target/product/c7ltechn/system/bin/cksum -> toybox
-[ 95% 118533/123798] Symlink: out/target/product/c7ltechn/system/bin/clear -> toybox
-[ 95% 118534/123798] Symlink: out/target/product/c7ltechn/system/bin/cmp -> toybox
-[ 95% 118535/123798] Symlink: out/target/product/c7ltechn/system/bin/comm -> toybox
-[ 95% 118536/123798] Symlink: out/target/product/c7ltechn/system/bin/cp -> toybox
-[ 95% 118537/123798] Symlink: out/target/product/c7ltechn/system/bin/cpio -> toybox
-[ 95% 118538/123798] Symlink: out/target/product/c7ltechn/system/bin/cut -> toybox
-[ 95% 118539/123798] Symlink: out/target/product/c7ltechn/system/bin/date -> toybox
-[ 95% 118540/123798] Symlink: out/target/product/c7ltechn/system/bin/dd -> toybox
-[ 95% 118541/123798] Symlink: out/target/product/c7ltechn/system/bin/devmem -> toybox
-[ 95% 118542/123798] Symlink: out/target/product/c7ltechn/system/bin/df -> toybox
-[ 95% 118543/123798] Symlink: out/target/product/c7ltechn/system/bin/diff -> toybox
-[ 95% 118544/123798] Symlink: out/target/product/c7ltechn/system/bin/dirname -> toybox
-[ 95% 118545/123798] Symlink: out/target/product/c7ltechn/system/bin/dmesg -> toybox
-[ 95% 118546/123798] Symlink: out/target/product/c7ltechn/system/bin/dos2unix -> toybox
-[ 95% 118547/123798] Symlink: out/target/product/c7ltechn/system/bin/du -> toybox
-[ 95% 118548/123798] Symlink: out/target/product/c7ltechn/system/bin/echo -> toybox
-[ 95% 118549/123798] Symlink: out/target/product/c7ltechn/system/bin/egrep -> toybox
-[ 95% 118550/123798] Symlink: out/target/product/c7ltechn/system/bin/env -> toybox
-[ 95% 118551/123798] Symlink: out/target/product/c7ltechn/system/bin/expand -> toybox
-[ 95% 118552/123798] Symlink: out/target/product/c7ltechn/system/bin/expr -> toybox
-[ 95% 118553/123798] Symlink: out/target/product/c7ltechn/system/bin/fallocate -> toybox
-[ 95% 118554/123798] Symlink: out/target/product/c7ltechn/system/bin/false -> toybox
-[ 95% 118555/123798] Symlink: out/target/product/c7ltechn/system/bin/fgrep -> toybox
-[ 95% 118556/123798] Symlink: out/target/product/c7ltechn/system/bin/file -> toybox
-[ 95% 118557/123798] Symlink: out/target/product/c7ltechn/system/bin/find -> toybox
-[ 95% 118558/123798] Symlink: out/target/product/c7ltechn/system/bin/flock -> toybox
-[ 95% 118559/123798] Symlink: out/target/product/c7ltechn/system/bin/fmt -> toybox
-[ 95% 118560/123798] Symlink: out/target/product/c7ltechn/system/bin/free -> toybox
-[ 95% 118561/123798] Symlink: out/target/product/c7ltechn/system/bin/fsync -> toybox
-[ 95% 118562/123798] Symlink: out/target/product/c7ltechn/system/bin/getconf -> toybox
-[ 95% 118563/123798] Symlink: out/target/product/c7ltechn/system/bin/getenforce -> toybox
-[ 95% 118564/123798] Symlink: out/target/product/c7ltechn/system/bin/grep -> toybox
-[ 95% 118565/123798] Symlink: out/target/product/c7ltechn/system/bin/groups -> toybox
-[ 95% 118566/123798] Symlink: out/target/product/c7ltechn/system/bin/gunzip -> toybox
-[ 95% 118567/123798] Symlink: out/target/product/c7ltechn/system/bin/gzip -> toybox
-[ 95% 118568/123798] Symlink: out/target/product/c7ltechn/system/bin/head -> toybox
-[ 95% 118569/123798] Symlink: out/target/product/c7ltechn/system/bin/hostname -> toybox
-[ 95% 118570/123798] Symlink: out/target/product/c7ltechn/system/bin/hwclock -> toybox
-[ 95% 118571/123798] Symlink: out/target/product/c7ltechn/system/bin/i2cdetect -> toybox
-[ 95% 118572/123798] Symlink: out/target/product/c7ltechn/system/bin/i2cdump -> toybox
-[ 95% 118573/123798] Symlink: out/target/product/c7ltechn/system/bin/i2cget -> toybox
-[ 95% 118574/123798] Symlink: out/target/product/c7ltechn/system/bin/i2cset -> toybox
-[ 95% 118575/123798] Symlink: out/target/product/c7ltechn/system/bin/iconv -> toybox
-[ 95% 118576/123798] Symlink: out/target/product/c7ltechn/system/bin/id -> toybox
-[ 95% 118577/123798] Symlink: out/target/product/c7ltechn/system/bin/ifconfig -> toybox
-[ 95% 118578/123798] Symlink: out/target/product/c7ltechn/system/bin/inotifyd -> toybox
-[ 95% 118579/123798] Symlink: out/target/product/c7ltechn/system/bin/insmod -> toybox
-[ 95% 118580/123798] Symlink: out/target/product/c7ltechn/system/bin/install -> toybox
-[ 95% 118581/123798] Symlink: out/target/product/c7ltechn/system/bin/ionice -> toybox
-[ 95% 118582/123798] Symlink: out/target/product/c7ltechn/system/bin/iorenice -> toybox
-[ 95% 118583/123798] Symlink: out/target/product/c7ltechn/system/bin/kill -> toybox
-[ 95% 118584/123798] Symlink: out/target/product/c7ltechn/system/bin/killall -> toybox
-[ 95% 118585/123798] Symlink: out/target/product/c7ltechn/system/bin/load_policy -> toybox
-[ 95% 118586/123798] Symlink: out/target/product/c7ltechn/system/bin/ln -> toybox
-[ 95% 118587/123798] Symlink: out/target/product/c7ltechn/system/bin/log -> toybox
-[ 95% 118588/123798] Symlink: out/target/product/c7ltechn/system/bin/logname -> toybox
-[ 95% 118589/123798] Symlink: out/target/product/c7ltechn/system/bin/losetup -> toybox
-[ 95% 118590/123798] Symlink: out/target/product/c7ltechn/system/bin/ls -> toybox
-[ 95% 118591/123798] Symlink: out/target/product/c7ltechn/system/bin/lsattr -> toybox
-[ 95% 118592/123798] //frameworks/av/media/libmediaplayerservice:libmediaplayerservice link libmediaplayerservice.so [arm]
-[ 95% 118593/123798] Symlink: out/target/product/c7ltechn/system/bin/lsmod -> toybox
-[ 95% 118594/123798] Symlink: out/target/product/c7ltechn/system/bin/lsof -> toybox
-[ 95% 118595/123798] Symlink: out/target/product/c7ltechn/system/bin/lspci -> toybox
-[ 95% 118596/123798] Symlink: out/target/product/c7ltechn/system/bin/lsusb -> toybox
-[ 95% 118597/123798] Symlink: out/target/product/c7ltechn/system/bin/md5sum -> toybox
-[ 95% 118598/123798] Symlink: out/target/product/c7ltechn/system/bin/mkfifo -> toybox
-[ 95% 118599/123798] Symlink: out/target/product/c7ltechn/system/bin/mkdir -> toybox
-[ 95% 118600/123798] Symlink: out/target/product/c7ltechn/system/bin/mknod -> toybox
-[ 95% 118601/123798] Symlink: out/target/product/c7ltechn/system/bin/mkswap -> toybox
-[ 95% 118602/123798] Symlink: out/target/product/c7ltechn/system/bin/microcom -> toybox
-[ 95% 118603/123798] Symlink: out/target/product/c7ltechn/system/bin/modinfo -> toybox
-[ 95% 118604/123798] Symlink: out/target/product/c7ltechn/system/bin/more -> toybox
-[ 95% 118605/123798] Symlink: out/target/product/c7ltechn/system/bin/mktemp -> toybox
-[ 95% 118606/123798] Symlink: out/target/product/c7ltechn/system/bin/mount -> toybox
-[ 95% 118607/123798] Symlink: out/target/product/c7ltechn/system/bin/mountpoint -> toybox
-[ 95% 118608/123798] Symlink: out/target/product/c7ltechn/system/bin/mv -> toybox
-[ 95% 118609/123798] Symlink: out/target/product/c7ltechn/system/bin/nc -> toybox
-[ 95% 118610/123798] Symlink: out/target/product/c7ltechn/system/bin/netcat -> toybox
-[ 95% 118611/123798] Symlink: out/target/product/c7ltechn/system/bin/netstat -> toybox
-[ 95% 118612/123798] Symlink: out/target/product/c7ltechn/system/bin/nice -> toybox
-[ 95% 118613/123798] Symlink: out/target/product/c7ltechn/system/bin/nl -> toybox
-[ 95% 118614/123798] Symlink: out/target/product/c7ltechn/system/bin/nohup -> toybox
-[ 95% 118615/123798] Symlink: out/target/product/c7ltechn/system/bin/nproc -> toybox
-[ 95% 118616/123798] Symlink: out/target/product/c7ltechn/system/bin/nsenter -> toybox
-[ 95% 118617/123798] Symlink: out/target/product/c7ltechn/system/bin/od -> toybox
-[ 95% 118618/123798] Symlink: out/target/product/c7ltechn/system/bin/patch -> toybox
-[ 95% 118619/123798] Symlink: out/target/product/c7ltechn/system/bin/pgrep -> toybox
-[ 95% 118620/123798] Symlink: out/target/product/c7ltechn/system/bin/paste -> toybox
-[ 95% 118621/123798] Symlink: out/target/product/c7ltechn/system/bin/pkill -> toybox
-[ 95% 118622/123798] Symlink: out/target/product/c7ltechn/system/bin/pidof -> toybox
-[ 95% 118623/123798] Symlink: out/target/product/c7ltechn/system/bin/pmap -> toybox
-[ 95% 118624/123798] Symlink: out/target/product/c7ltechn/system/bin/printf -> toybox
-[ 95% 118625/123798] Symlink: out/target/product/c7ltechn/system/bin/printenv -> toybox
-[ 95% 118626/123798] Symlink: out/target/product/c7ltechn/system/bin/ps -> toybox
-[ 95% 118627/123798] Symlink: out/target/product/c7ltechn/system/bin/pwd -> toybox
-[ 95% 118628/123798] Symlink: out/target/product/c7ltechn/system/bin/readelf -> toybox
-[ 95% 118629/123798] Symlink: out/target/product/c7ltechn/system/bin/readlink -> toybox
-[ 95% 118630/123798] Symlink: out/target/product/c7ltechn/system/bin/realpath -> toybox
-[ 95% 118631/123798] Symlink: out/target/product/c7ltechn/system/bin/renice -> toybox
-[ 95% 118632/123798] Symlink: out/target/product/c7ltechn/system/bin/restorecon -> toybox
-[ 95% 118633/123798] Symlink: out/target/product/c7ltechn/system/bin/rm -> toybox
-[ 95% 118634/123798] Symlink: out/target/product/c7ltechn/system/bin/rmmod -> toybox
-[ 95% 118635/123798] Symlink: out/target/product/c7ltechn/system/bin/rmdir -> toybox
-[ 95% 118636/123798] Symlink: out/target/product/c7ltechn/system/bin/rtcwake -> toybox
-[ 95% 118637/123798] Symlink: out/target/product/c7ltechn/system/bin/runcon -> toybox
-[ 95% 118638/123798] Symlink: out/target/product/c7ltechn/system/bin/sed -> toybox
-[ 95% 118639/123798] Symlink: out/target/product/c7ltechn/system/bin/sendevent -> toybox
-[ 95% 118640/123798] Symlink: out/target/product/c7ltechn/system/bin/setenforce -> toybox
-[ 95% 118641/123798] Symlink: out/target/product/c7ltechn/system/bin/seq -> toybox
-[ 95% 118642/123798] Symlink: out/target/product/c7ltechn/system/bin/setsid -> toybox
-[ 95% 118643/123798] Symlink: out/target/product/c7ltechn/system/bin/sha1sum -> toybox
-[ 95% 118644/123798] Symlink: out/target/product/c7ltechn/system/bin/sha224sum -> toybox
-[ 95% 118645/123798] Symlink: out/target/product/c7ltechn/system/bin/sha256sum -> toybox
-[ 95% 118646/123798] Symlink: out/target/product/c7ltechn/system/bin/sha384sum -> toybox
-[ 95% 118647/123798] Symlink: out/target/product/c7ltechn/system/bin/sha512sum -> toybox
-[ 95% 118648/123798] Symlink: out/target/product/c7ltechn/system/bin/sort -> toybox
-[ 95% 118649/123798] Symlink: out/target/product/c7ltechn/system/bin/sleep -> toybox
-[ 95% 118650/123798] Symlink: out/target/product/c7ltechn/system/bin/stat -> toybox
-[ 95% 118651/123798] Symlink: out/target/product/c7ltechn/system/bin/split -> toybox
-[ 95% 118652/123798] Symlink: out/target/product/c7ltechn/system/bin/strings -> toybox
-[ 95% 118653/123798] Symlink: out/target/product/c7ltechn/system/bin/stty -> toybox
-[ 95% 118654/123798] Symlink: out/target/product/c7ltechn/system/bin/swapon -> toybox
-[ 95% 118655/123798] Symlink: out/target/product/c7ltechn/system/bin/swapoff -> toybox
-[ 95% 118656/123798] Symlink: out/target/product/c7ltechn/system/bin/sync -> toybox
-[ 95% 118657/123798] Symlink: out/target/product/c7ltechn/system/bin/sysctl -> toybox
-[ 95% 118658/123798] Symlink: out/target/product/c7ltechn/system/bin/tac -> toybox
-[ 95% 118659/123798] Symlink: out/target/product/c7ltechn/system/bin/tail -> toybox
-[ 95% 118660/123798] Symlink: out/target/product/c7ltechn/system/bin/tar -> toybox
-[ 95% 118661/123798] Symlink: out/target/product/c7ltechn/system/bin/taskset -> toybox
-[ 95% 118662/123798] Symlink: out/target/product/c7ltechn/system/bin/tee -> toybox
-[ 95% 118663/123798] Symlink: out/target/product/c7ltechn/system/bin/test -> toybox
-[ 95% 118664/123798] Symlink: out/target/product/c7ltechn/system/bin/time -> toybox
 [ 95% 118665/123798] Symlink: out/target/product/c7ltechn/system/bin/timeout -> toybox
 [ 95% 118666/123798] Symlink: out/target/product/c7ltechn/system/bin/top -> toybox
 [ 95% 118667/123798] Symlink: out/target/product/c7ltechn/system/bin/touch -> toybox
@@ -2771,3 +2446,302 @@ WARNING: All illegal access operations will be denied in a future release
 [ 97% 120979/123798] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-support-v13 javac [common apex30]
 [ 97% 120980/123798] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-support-v4 turbine [common apex30]
 [ 97% 120981/123798] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-support-v4 javac [common]
+[ 97% 120982/123798] //packages/apps/SettingsIntelligence:SettingsIntelligence-core turbine [common]
+[ 97% 120983/123798] //packages/apps/SettingsIntelligence:SettingsIntelligence-core for turbine [common]
+[ 97% 120984/123798] //packages/apps/ExactCalculator:ExactCalculator javac [common]
+[ 97% 120985/123798] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-support-v13 for javac [common apex30]
+[ 97% 120986/123798] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-support-v4 for javac [common]
+[ 97% 120987/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/androidx.legacy_legacy-support-v4_intermediates/classes.jar
+[ 97% 120988/123798] //packages/apps/ExactCalculator:ExactCalculator for javac [common]
+[ 97% 120989/123798] Copy: out/target/common/obj/APPS/ExactCalculator_intermediates/classes.jar
+[ 97% 120990/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/ExactCalculator_intermediates/classes.jar
+[ 97% 120991/123798] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-support-v4 for turbine [common apex30]
+[ 97% 120992/123798] //packages/apps/SettingsIntelligence:SettingsIntelligence-core javac [common]
+[ 97% 120993/123798] //packages/apps/SettingsIntelligence:SettingsIntelligence-core for javac [common]
+[ 97% 120994/123798] //packages/modules/Wifi/OsuLogin:OsuLogin javac [common apex30]
+[ 97% 120995/123798] //packages/apps/SettingsIntelligence:SettingsIntelligence javac [common]
+[ 97% 120996/123798] //packages/apps/SettingsIntelligence:SettingsIntelligence for javac [common]
+[ 97% 120997/123798] Copy: out/target/common/obj/APPS/SettingsIntelligence_intermediates/classes.jar
+[ 97% 120998/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/SettingsIntelligence_intermediates/classes.jar
+[ 97% 120999/123798] //packages/inputmethods/LatinIME/java:LatinIME javac [common]
+[ 97% 121000/123798] //packages/inputmethods/LatinIME/java:LatinIME for javac [common]
+[ 97% 121001/123798] //prebuilts/sdk/current/androidx-legacy:androidx.lifecycle_lifecycle-extensions turbine [common]
+[ 97% 121002/123798] Copy: out/target/common/obj/APPS/LatinIME_intermediates/classes.jar
+[ 97% 121003/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/LatinIME_intermediates/classes.jar
+[ 97% 121004/123798] //prebuilts/sdk/current/androidx-legacy:androidx.lifecycle_lifecycle-extensions for turbine [common]
+[ 97% 121005/123798] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-support-v4 javac [common apex30]
+[ 97% 121006/123798] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-support-v4 for javac [common apex30]
+[ 97% 121007/123798] //packages/modules/Wifi/OsuLogin:OsuLogin for javac [common apex30]
+[ 97% 121008/123798] //prebuilts/sdk/current/androidx-legacy:androidx.lifecycle_lifecycle-extensions javac [common]
+[ 97% 121009/123798] //prebuilts/sdk/current/androidx-legacy:androidx.lifecycle_lifecycle-extensions for javac [common]
+[ 97% 121010/123798] //prebuilts/sdk/current/androidx-legacy:androidx.lifecycle_lifecycle-extensions turbine [common apex30]
+[ 97% 121011/123798] //prebuilts/sdk/current/androidx-legacy:androidx.lifecycle_lifecycle-extensions for turbine [common apex30]
+[ 97% 121012/123798] //frameworks/base/media:audio_common-aidl-java turbine [common]
+[ 97% 121013/123798] //frameworks/base/media:audio_common-aidl-java for turbine [common]
+[ 97% 121014/123798] //prebuilts/sdk/current/androidx-legacy:androidx.lifecycle_lifecycle-extensions javac [common apex30]
+[ 97% 121015/123798] //frameworks/av:av-types-aidl-java turbine [common]
+[ 97% 121016/123798] //frameworks/av:av-types-aidl-java for turbine [common]
+[ 97% 121017/123798] //prebuilts/sdk/current/androidx-legacy:androidx.lifecycle_lifecycle-extensions for javac [common apex30]
+[ 97% 121018/123798] //frameworks/base/media:audio_common-aidl-java javac [common]
+[ 97% 121019/123798] //frameworks/av:av-types-aidl-java javac [common]
+[ 97% 121020/123798] //external/brotli:brotli-java turbine [common]
+[ 97% 121021/123798] //external/brotli:brotli-java for turbine [common]
+[ 97% 121022/123798] //packages/modules/NetworkStack/common/captiveportal:captiveportal-lib turbine [common]
+[ 97% 121023/123798] //packages/modules/NetworkStack/common/captiveportal:captiveportal-lib for turbine [common]
+[ 97% 121024/123798] //frameworks/av/media/libaudioclient:capture_state_listener-aidl-java turbine [common]
+[ 97% 121025/123798] //frameworks/av/media/libaudioclient:capture_state_listener-aidl-java for turbine [common]
+[ 97% 121026/123798] //packages/modules/NetworkStack/common/captiveportal:captiveportal-lib javac [common]
+[ 97% 121027/123798] //external/brotli:brotli-java javac [common]
+[ 97% 121028/123798] //frameworks/av/media/libaudioclient:capture_state_listener-aidl-java javac [common]
+[ 97% 121029/123798] //packages/apps/Car/libs/car-ui-lib/car-rotary-lib:car-rotary-lib-resources turbine [common apex30]
+[ 97% 121030/123798] //packages/apps/Car/libs/car-ui-lib/car-rotary-lib:car-rotary-lib-resources for turbine [common apex30]
+[ 97% 121031/123798] //packages/apps/Car/libs/car-ui-lib/oem-apis:car-ui-lib-oem-apis turbine [common]
+[ 97% 121032/123798] //packages/apps/Car/libs/car-ui-lib/car-rotary-lib:car-rotary-lib-resources javac [common apex30]
+[ 97% 121033/123798] //packages/apps/Car/libs/car-ui-lib/car-rotary-lib:car-rotary-lib-resources for javac [common apex30]
+[ 97% 121034/123798] //packages/apps/Car/libs/car-ui-lib/oem-apis:car-ui-lib-oem-apis for turbine [common]
+[ 97% 121035/123798] //frameworks/opt/colorpicker:colorpicker turbine [common]
+[ 97% 121036/123798] //packages/apps/Car/libs/car-ui-lib/car-rotary-lib:car-rotary-lib turbine [common apex30]
+[ 97% 121037/123798] //packages/apps/Car/libs/car-ui-lib/car-rotary-lib:car-rotary-lib for turbine [common apex30]
+[ 97% 121038/123798] //frameworks/opt/colorpicker:colorpicker for turbine [common]
+[ 97% 121039/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/colorpicker_intermediates/classes-header.jar
+[ 97% 121040/123798] //packages/apps/Car/libs/car-ui-lib:car-ui-lib-resources turbine [common apex30]
+[ 97% 121041/123798] //packages/apps/Car/libs/car-ui-lib:car-ui-lib-resources for turbine [common apex30]
+[ 97% 121042/123798] //packages/apps/PhoneCommon:com.android.phone.common-lib turbine [common]
+[ 97% 121043/123798] //packages/apps/PhoneCommon:com.android.phone.common-lib for turbine [common]
+[ 97% 121044/123798] //packages/apps/Car/libs/car-ui-lib:car-ui-lib-resources javac [common apex30]
+[ 97% 121045/123798] //packages/apps/Car/libs/car-ui-lib/car-rotary-lib:car-rotary-lib javac [common apex30]
+[ 97% 121046/123798] //packages/apps/Car/libs/car-ui-lib:car-ui-lib-resources for javac [common apex30]
+[ 97% 121047/123798] //packages/apps/Car/libs/car-ui-lib/car-rotary-lib:car-rotary-lib for javac [common apex30]
+[ 97% 121048/123798] //frameworks/opt/colorpicker:colorpicker javac [common]
+[ 97% 121049/123798] //frameworks/opt/colorpicker:colorpicker for javac [common]
+[ 97% 121050/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/colorpicker_intermediates/classes.jar
+[ 97% 121051/123798] //packages/apps/PhoneCommon:com.android.phone.common-lib javac [common]
+[ 97% 121052/123798] //prebuilts/sdk/current/extras/material-design-x:com.google.android.material_material turbine [common]
+[ 97% 121053/123798] //prebuilts/sdk/current/extras/material-design-x:com.google.android.material_material turbine [common apex30]
+[ 97% 121054/123798] //prebuilts/sdk/current/extras/material-design-x:com.google.android.material_material for turbine [common]
+[ 97% 121055/123798] //prebuilts/sdk/current/extras/material-design-x:com.google.android.material_material for turbine [common apex30]
+[ 97% 121056/123798] //prebuilts/sdk/current/extras/material-design-x:com.google.android.material_material javac [common]
+[ 97% 121057/123798] //prebuilts/sdk/current/extras/material-design-x:com.google.android.material_material javac [common apex30]
+[ 97% 121058/123798] //packages/apps/DeskClock:DeskClock javac [common]
+[ 97% 121059/123798] //packages/apps/Recorder/app/src/main:Recorder javac [common]
+[ 97% 121060/123798] //frameworks/base/packages/SettingsLib/SettingsTransition:SettingsLibSettingsTransition turbine [common]
+[ 97% 121061/123798] //packages/apps/Contacts:Contacts javac [common]
+[ 97% 121062/123798] //frameworks/base/packages/SettingsLib/SettingsTransition:SettingsLibSettingsTransition for turbine [common]
+[ 97% 121063/123798] //frameworks/base/packages/SettingsLib/SettingsTransition:SettingsLibSettingsTransition javac [common]
+[ 97% 121064/123798] //frameworks/base/packages/SettingsLib/CollapsingToolbarBaseActivity:SettingsLibCollapsingToolbarBaseActivity turbine [common]
+[ 97% 121065/123798] //frameworks/base/packages/SettingsLib/SettingsTransition:SettingsLibSettingsTransition turbine [common apex30]
+[ 97% 121066/123798] //frameworks/base/packages/SettingsLib/SettingsTransition:SettingsLibSettingsTransition for turbine [common apex30]
+[ 97% 121067/123798] //frameworks/base/packages/SettingsLib/CollapsingToolbarBaseActivity:SettingsLibCollapsingToolbarBaseActivity for turbine [common]
+[ 97% 121068/123798] //frameworks/base/packages/SettingsLib/CollapsingToolbarBaseActivity:SettingsLibCollapsingToolbarBaseActivity javac [common]
+[ 97% 121069/123798] //frameworks/base/packages/SettingsLib/CollapsingToolbarBaseActivity:SettingsLibCollapsingToolbarBaseActivity turbine [common apex30]
+[ 97% 121070/123798] //frameworks/base/packages/SettingsLib/CollapsingToolbarBaseActivity:SettingsLibCollapsingToolbarBaseActivity for turbine [common apex30]
+[ 97% 121071/123798] //frameworks/base/packages/SettingsLib/CollapsingToolbarBaseActivity:SettingsLibCollapsingToolbarBaseActivity javac [common apex30]
+[ 97% 121072/123798] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-ui turbine [common apex30]
+[ 97% 121073/123798] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-ui for turbine [common apex30]
+[ 97% 121074/123798] //frameworks/base/packages/SettingsLib/SettingsTransition:SettingsLibSettingsTransition javac [common apex30]
+[ 97% 121075/123798] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-ui javac [common apex30]
+[ 97% 121076/123798] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-ui-ktx turbine [common apex30]
+[ 97% 121077/123798] //prebuilts/sdk/current/extras/material-design-x:com.google.android.material_material for javac [common]
+[ 97% 121078/123798] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-ui-ktx for turbine [common apex30]
+[ 97% 121079/123798] //packages/apps/Contacts:Contacts for javac [common]
+[ 97% 121080/123798] //packages/apps/DeskClock:DeskClock for javac [common]
+[ 97% 121081/123798] Copy: out/target/common/obj/APPS/DeskClock_intermediates/classes.jar
+[ 97% 121082/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/DeskClock_intermediates/classes.jar
+[ 97% 121083/123798] //packages/apps/Recorder/app/src/main:Recorder for javac [common]
+[ 97% 121084/123798] Copy: out/target/common/obj/APPS/Recorder_intermediates/classes.jar
+[ 97% 121085/123798] //packages/apps/Contacts:Contacts for resources [common]
+[ 97% 121086/123798] Copy: out/target/common/obj/APPS/Contacts_intermediates/classes.jar
+[ 97% 121087/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/Recorder_intermediates/classes.jar
+[ 97% 121088/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/Contacts_intermediates/classes.jar
+[ 97% 121089/123798] //frameworks/base/packages/SettingsLib/SettingsTransition:SettingsLibSettingsTransition for javac [common]
+[ 97% 121090/123798] //prebuilts/sdk/current/extras/material-design-x:com.google.android.material_material for javac [common apex30]
+[ 97% 121091/123798] //frameworks/base/packages/SettingsLib/CollapsingToolbarBaseActivity:SettingsLibCollapsingToolbarBaseActivity for javac [common]
+[ 97% 121092/123798] //frameworks/base/packages/SettingsLib/SettingsTransition:SettingsLibSettingsTransition for javac [common apex30]
+[ 97% 121093/123798] //frameworks/base/packages/SettingsLib/CollapsingToolbarBaseActivity:SettingsLibCollapsingToolbarBaseActivity for javac [common apex30]
+[ 97% 121094/123798] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-ui for javac [common apex30]
+[ 97% 121095/123798] //frameworks/proto_logging/stats/enums/server/connectivity:datastallprotosnano turbine [common]
+[ 97% 121096/123798] //frameworks/proto_logging/stats/enums/server/connectivity:datastallprotosnano for turbine [common]
+[ 97% 121097/123798] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-ui-ktx javac [common apex30]
+[ 97% 121098/123798] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-ui-ktx for javac [common apex30]
+[ 97% 121099/123798] //packages/apps/Jelly/app/src/main:Jelly kotlinc [common]
+warning: some JAR files in the classpath have the Kotlin Runtime library bundled into them. This may cause difficult to debug problems if there's a different version of the Kotlin Runtime library in the classpath. Consider removing these libraries from the classpath
+out/soong/.intermediates/prebuilts/tools/common/m2/kotlinx-coroutines-core/android_common/turbine-combined/kotlinx-coroutines-core.jar: warning: library has Kotlin runtime bundled into it
+packages/apps/Jelly/app/src/main/java/org/lineageos/jelly/history/HistoryCallBack.kt:74:24: warning: 'getter for adapterPosition: Int' is deprecated. Deprecated in Java
+        if (viewHolder.adapterPosition == -1) {
+                       ^
+[ 97% 121100/123798] //frameworks/proto_logging/stats/enums/server/connectivity:datastallprotosnano javac [common]
+[ 97% 121101/123798] //frameworks/proto_logging/stats/enums/server/connectivity:datastallprotosnano for javac [common]
+[ 97% 121102/123798] //packages/services/Telephony/ecc/conversion_toolset_v1/proto:ecc-protos-lite turbine [common]
+[ 97% 121103/123798] //packages/services/Telephony/ecc/conversion_toolset_v1/proto:ecc-protos-lite for turbine [common]
+[ 97% 121104/123798] //packages/services/Telephony/ecc/conversion_toolset_v1/proto:ecc-protos-lite jarjar [common]
+[ 97% 121105/123798] //packages/services/Telephony/ecc/conversion_toolset_v1/proto:ecc-protos-lite javac [common]
+[ 97% 121106/123798] //packages/services/Telephony/ecc/conversion_toolset_v1/proto:ecc-protos-lite for javac [common]
+[ 97% 121107/123798] //frameworks/native/libs/permission:framework-permission-aidl-java turbine [common]
+[ 97% 121108/123798] //frameworks/native/libs/permission:framework-permission-aidl-java for turbine [common]
+[ 97% 121109/123798] //packages/services/Telephony/ecc/conversion_toolset_v1/proto:ecc-protos-lite jarjar [common]
+[ 97% 121110/123798] //frameworks/native/libs/permission:framework-permission-aidl-java javac [common]
+[ 97% 121111/123798] //frameworks/av/media/libaudioclient:audioclient-types-aidl-java turbine [common]
+[ 97% 121112/123798] //frameworks/av/media/libaudioclient:audioclient-types-aidl-java for turbine [common]
+[ 97% 121113/123798] //frameworks/av/media/libaudioclient:audiopolicy-types-aidl-java turbine [common]
+[ 97% 121114/123798] //frameworks/av/media/libaudioclient:audiopolicy-types-aidl-java for turbine [common]
+[ 97% 121115/123798] //frameworks/av/media/libaudioclient:audioclient-types-aidl-java javac [common]
+[ 97% 121116/123798] //frameworks/av/media/libaudioclient:audioclient-types-aidl-java for javac [common]
+[ 97% 121117/123798] //packages/modules/Wifi/framework:framework-wifi.stubs d8 [common]
+[ 97% 121118/123798] //packages/apps/Jelly/app/src/main:Jelly javac [common]
+[ 97% 121119/123798] //frameworks/av/media/libaudioclient:audiopolicy-types-aidl-java javac [common]
+[ 97% 121120/123798] //frameworks/av/media/libaudioclient:audiopolicy-types-aidl-java for javac [common]
+[ 97% 121121/123798] //packages/apps/Jelly/app/src/main:Jelly for javac [common]
+[ 97% 121122/123798] Copy: out/target/common/obj/APPS/Jelly_intermediates/classes.jar
+[ 97% 121123/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/Jelly_intermediates/classes.jar
+[ 97% 121124/123798] //frameworks/base/api:frameworks-base-api-removed.txt generate removed.txt
+[ 97% 121125/123798] //frameworks/base/api:frameworks-base-api-system-removed.txt generate system-removed.txt
+[ 97% 121126/123798] //frameworks/base/api:frameworks-base-api-current.txt generate current.txt
+[ 97% 121127/123798] //packages/modules/Wifi/framework:framework-wifi.stubs.system d8 [common]
+[ 97% 121128/123798] //external/glide:glide turbine [common]
+[ 97% 121129/123798] //external/glide:glide for turbine [common]
+[ 97% 121130/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/glide_intermediates/classes-header.jar
+[ 97% 121131/123798] //frameworks/libs/systemui/iconloaderlib:iconloader turbine [common]
+[ 97% 121132/123798] //frameworks/libs/systemui/iconloaderlib:iconloader for turbine [common]
+[ 97% 121133/123798] //frameworks/libs/systemui/iconloaderlib:iconloader turbine [common apex30]
+[ 97% 121134/123798] //frameworks/libs/systemui/iconloaderlib:iconloader for turbine [common apex30]
+[ 97% 121135/123798] //frameworks/libs/systemui/iconloaderlib:iconloader javac [common]
+[ 97% 121136/123798] //frameworks/libs/systemui/iconloaderlib:iconloader for javac [common]
+[ 97% 121137/123798] //frameworks/libs/systemui/iconloaderlib:iconloader_base turbine [common]
+[ 97% 121138/123798] //frameworks/libs/systemui/iconloaderlib:iconloader_base for turbine [common]
+[ 97% 121139/123798] //external/glide:glide javac [common]
+[ 97% 121140/123798] //external/glide:glide for javac [common]
+[ 97% 121141/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/glide_intermediates/classes.jar
+[ 97% 121142/123798] //frameworks/libs/systemui/iconloaderlib:iconloader javac [common apex30]
+[ 97% 121143/123798] //frameworks/libs/systemui/iconloaderlib:iconloader for javac [common apex30]
+[ 97% 121144/123798] //packages/modules/NetworkStack/common/networkstackclient:ipmemorystore-aidl-interfaces-V10-java turbine [common]
+[ 97% 121145/123798] //packages/modules/NetworkStack/common/networkstackclient:ipmemorystore-aidl-interfaces-V10-java for turbine [common]
+[ 97% 121146/123798] //packages/modules/NetworkStack/common/networkstackclient:ipmemorystore-aidl-interfaces-V10-java turbine [common apex30]
+[ 97% 121147/123798] //packages/modules/NetworkStack/common/networkstackclient:ipmemorystore-aidl-interfaces-V10-java for turbine [common apex30]
+[ 97% 121148/123798] //frameworks/libs/systemui/iconloaderlib:iconloader_base javac [common]
+[ 97% 121149/123798] //frameworks/libs/systemui/iconloaderlib:iconloader_base for javac [common]
+[ 97% 121150/123798] //external/ksoap2:ksoap2 turbine [common apex30]
+[ 97% 121151/123798] //external/ksoap2:ksoap2 for turbine [common apex30]
+[ 97% 121152/123798] //packages/modules/NetworkStack/common/networkstackclient:ipmemorystore-aidl-interfaces-V10-java javac [common]
+[ 97% 121153/123798] //packages/modules/NetworkStack/common/networkstackclient:ipmemorystore-aidl-interfaces-V10-java javac [common apex30]
+[ 97% 121154/123798] //external/ksoap2:ksoap2 javac [common apex30]
+[ 97% 121155/123798] //packages/apps/Trebuchet:launcher_log_protos_lite turbine [common]
+[ 97% 121156/123798] //packages/apps/Trebuchet:launcher_log_protos_lite for turbine [common]
+[ 97% 121157/123798] //external/libbackup:libbackup turbine [common]
+[ 97% 121158/123798] //packages/apps/Trebuchet:launcher_quickstep_log_protos_lite turbine [common]
+[ 97% 121159/123798] //packages/apps/Trebuchet:launcher_quickstep_log_protos_lite for turbine [common]
+[ 97% 121160/123798] //external/libbackup:libbackup javac [common]
+[ 97% 121161/123798] //packages/apps/Trebuchet:launcher_quickstep_log_protos_lite javac [common]
+[ 97% 121162/123798] //external/libbackup:libbackup for turbine [common]
+[ 97% 121163/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/libbackup_intermediates/classes-header.jar
+[ 97% 121164/123798] //external/libbackup:libbackup for javac [common]
+[ 97% 121165/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/libbackup_intermediates/classes.jar
+[ 97% 121166/123798] //packages/apps/Trebuchet:launcher_log_protos_lite javac [common]
+[ 97% 121167/123798] //packages/apps/Trebuchet:launcher_log_protos_lite for javac [common]
+[ 97% 121168/123798] //packages/apps/Trebuchet:launcher_quickstep_log_protos_lite for javac [common]
+[ 97% 121169/123798] //frameworks/opt/chips:libchips turbine [common]
+[ 97% 121170/123798] //frameworks/opt/chips:libchips for turbine [common]
+[ 97% 121171/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/libchips_intermediates/classes-header.jar
+[ 97% 121172/123798] //packages/apps/Trebuchet:Launcher3ResLib turbine [common]
+[ 97% 121173/123798] //packages/apps/Trebuchet:Launcher3ResLib for turbine [common]
+[ 97% 121174/123798] //frameworks/opt/chips:libchips javac [common]
+[ 97% 121175/123798] //packages/apps/Trebuchet:Launcher3ResLib javac [common]
+[ 97% 121176/123798] //packages/apps/Trebuchet:Launcher3ResLib for javac [common]
+[ 97% 121177/123798] //frameworks/opt/chips:libchips for javac [common]
+[ 97% 121178/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/libchips_intermediates/classes.jar
+[ 97% 121179/123798] //packages/apps/Trebuchet:Launcher3CommonDepsLib turbine [common]
+[ 97% 121180/123798] //external/icing/java:libicing-java turbine [common apex10000]
+[ 97% 121181/123798] //external/icing/java:libicing-java for turbine [common apex10000]
+[ 97% 121182/123798] //packages/apps/Trebuchet:Launcher3CommonDepsLib for turbine [common]
+[ 97% 121183/123798] //external/nanohttpd:libnanohttpd turbine [common apex30]
+[ 97% 121184/123798] //external/nanohttpd:libnanohttpd for turbine [common apex30]
+[ 97% 121185/123798] //external/icing/java:libicing-java javac [common apex10000]
+[ 97% 121186/123798] //external/icing/java:libicing-java for javac [common apex10000]
+[ 97% 121187/123798] //packages/apps/Trebuchet:Launcher3CommonDepsLib javac [common]
+[ 97% 121188/123798] //packages/apps/Trebuchet:Launcher3CommonDepsLib for javac [common]
+[ 97% 121189/123798] //external/nanohttpd:libnanohttpd javac [common apex30]
+[ 97% 121190/123798] //frameworks/opt/photoviewer:libphotoviewer turbine [common]
+[ 97% 121191/123798] //frameworks/opt/photoviewer:libphotoviewer for turbine [common]
+[ 97% 121192/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/libphotoviewer_intermediates/classes-header.jar
+[ 97% 121193/123798] //external/libtextclassifier/jni:libtextclassifier-java turbine [common apex30]
+[ 97% 121194/123798] //external/libtextclassifier/jni:libtextclassifier-java for turbine [common apex30]
+[ 97% 121195/123798] //frameworks/opt/photoviewer:libphotoviewer javac [common]
+[ 97% 121196/123798] //frameworks/opt/photoviewer:libphotoviewer for javac [common]
+[ 97% 121197/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/libphotoviewer_intermediates/classes.jar
+[ 97% 121198/123798] //external/libtextclassifier/jni:libtextclassifier-java javac [common apex30]
+[ 97% 121199/123798] //external/libtextclassifier/jni:libtextclassifier-java for javac [common apex30]
+[ 97% 121200/123798] //frameworks/base/media:media_permission-aidl-java turbine [common]
+[ 97% 121201/123798] //frameworks/base/media:media_permission-aidl-java for turbine [common]
+[ 97% 121202/123798] //frameworks/av/media/libmediatranscoding:mediatranscoding_aidl_interface-java turbine [common apex29]
+[ 97% 121203/123798] //frameworks/base/media:media_permission-aidl-java javac [common]
+[ 97% 121204/123798] //frameworks/av/media/libmediatranscoding:mediatranscoding_aidl_interface-java for turbine [common apex29]
+[ 97% 121205/123798] //frameworks/base/proto:metrics-constants-protos turbine [common]
+[ 97% 121206/123798] //frameworks/base/proto:metrics-constants-protos for turbine [common]
+[ 97% 121207/123798] //frameworks/av/media/libmediatranscoding:mediatranscoding_aidl_interface-java javac [common apex29]
+[ 97% 121208/123798] //frameworks/base/proto:metrics-constants-protos javac [common]
+[ 97% 121209/123798] //frameworks/base/proto:metrics-constants-protos for javac [common]
+[ 97% 121210/123798] //packages/modules/CaptivePortalLogin:CaptivePortalLogin javac [common]
+[ 97% 121211/123798] //frameworks/libs/modules-utils/java/com/android/modules/utils/build:modules-utils-build_system turbine [common]
+[ 97% 121212/123798] //frameworks/libs/modules-utils/java/com/android/modules/utils/build:modules-utils-build_system for turbine [common]
+[ 97% 121213/123798] //packages/modules/CaptivePortalLogin:CaptivePortalLogin for javac [common]
+[ 97% 121214/123798] Copy: out/target/common/obj/APPS/CaptivePortalLogin_intermediates/classes.jar
+[ 97% 121215/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/CaptivePortalLogin_intermediates/classes.jar
+[ 97% 121216/123798] //frameworks/libs/modules-utils/java/com/android/modules/utils/build:modules-utils-build_system turbine [common apex30]
+[ 97% 121217/123798] //frameworks/libs/modules-utils/java/com/android/modules/utils/build:modules-utils-build_system for turbine [common apex30]
+[ 97% 121218/123798] //frameworks/libs/modules-utils/java/com/android/modules/utils/build:modules-utils-build_system javac [common]
+[ 97% 121219/123798] //frameworks/libs/modules-utils/java/com/android/modules/utils/build:modules-utils-build_system javac [common apex30]
+[ 97% 121220/123798] Target Java: out/target/common/obj/APPS/messaging_intermediates/classes-full-debug.jar
+[ 97% 121221/123798] build out/target/common/obj/APPS/messaging_intermediates/classes-combined.jar
+[ 97% 121222/123798] Copy: out/target/common/obj/APPS/messaging_intermediates/classes.jar
+[ 97% 121223/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/messaging_intermediates/classes.jar
+[ 97% 121224/123798] //frameworks/libs/modules-utils/java/com/android/modules/utils:modules-utils-os javac [common apex30]
+[ 97% 121225/123798] //packages/modules/Wifi/framework:framework-wifi for javac [common apex30]
+[ 97% 121226/123798] //frameworks/libs/net/common:net-utils-framework-common turbine [common]
+[ 97% 121227/123798] //frameworks/libs/net/common:net-utils-framework-common for turbine [common]
+[ 97% 121228/123798] //frameworks/libs/net/common:net-utils-framework-common jarjar [common]
+[ 97% 121229/123798] //packages/apps/Etar:Etar kotlinc [common]
+warning: some JAR files in the classpath have the Kotlin Runtime library bundled into them. This may cause difficult to debug problems if there's a different version of the Kotlin Runtime library in the classpath. Consider removing these libraries from the classpath
+out/soong/.intermediates/prebuilts/tools/common/m2/kotlinx-coroutines-core/android_common/turbine-combined/kotlinx-coroutines-core.jar: warning: library has Kotlin runtime bundled into it
+packages/apps/Etar/app/src/main/java/com/android/calendar/settings/CalendarPreferences.kt:62:15: warning: 'onActivityCreated(Bundle?): Unit' is deprecated. Deprecated in Java
+        super.onActivityCreated(savedInstanceState)
+              ^
+packages/apps/Etar/app/src/main/java/com/android/calendar/settings/GeneralPreferences.kt:100:15: warning: 'onActivityCreated(Bundle?): Unit' is deprecated. Deprecated in Java
+        super.onActivityCreated(savedInstanceState)
+              ^
+packages/apps/Etar/app/src/main/java/com/android/calendar/settings/GeneralPreferences.kt:132:71: warning: 'VIBRATOR_SERVICE: String' is deprecated. Deprecated in Java
+            val vibrator = requireActivity().getSystemService(Context.VIBRATOR_SERVICE) as Vibrator
+                                                                      ^
+packages/apps/Etar/app/src/main/java/com/android/calendar/settings/GeneralPreferences.kt:407:25: warning: unnecessary non-null assertion (!!) on a non-null receiver of type Preference
+        when (preference!!.key) {
+                        ^
+packages/apps/Etar/app/src/main/java/com/android/calendar/settings/GeneralPreferences.kt:486:9: warning: 'startActivityForResult(Intent!, Int): Unit' is deprecated. Deprecated in Java
+        startActivityForResult(intent, REQUEST_CODE_ALERT_RINGTONE)
+        ^
+packages/apps/Etar/app/src/main/java/com/android/calendar/settings/GeneralPreferences.kt:499:19: warning: 'onActivityResult(Int, Int, Intent?): Unit' is deprecated. Deprecated in Java
+            super.onActivityResult(requestCode, resultCode, data)
+                  ^
+packages/apps/Etar/app/src/main/java/com/android/calendar/settings/MainListPreferences.kt:203:13: warning: 'startActivityForResult(Intent!, Int): Unit' is deprecated. Deprecated in Java
+            startActivityForResult(davX5Intent, ACTION_REQUEST_CODE_DAVX5_SETUP)
+            ^
+packages/apps/Etar/app/src/main/java/com/android/calendar/settings/MainListPreferences.kt:272:15: warning: 'onActivityResult(Int, Int, Intent?): Unit' is deprecated. Deprecated in Java
+        super.onActivityResult(requestCode, resultCode, data)
+              ^
+packages/apps/Etar/app/src/main/java/com/android/calendar/settings/QuickResponsePreferences.kt:46:15: warning: 'onActivityCreated(Bundle?): Unit' is deprecated. Deprecated in Java
+        super.onActivityCreated(savedInstanceState)
+              ^
+packages/apps/Etar/app/src/main/java/com/android/calendar/settings/SettingsActivity.kt:88:13: warning: 'setTargetFragment(Fragment?, Int): Unit' is deprecated. Deprecated in Java
+            setTargetFragment(caller, 0)
+            ^
+packages/apps/Etar/app/src/main/java/com/android/calendar/settings/ViewDetailsPreferences.kt:58:15: warning: 'onActivityCreated(Bundle?): Unit' is deprecated. Deprecated in Java
+        super.onActivityCreated(savedInstanceState)
+              ^
+[ 97% 121230/123798] //frameworks/libs/net/common:net-utils-device-common turbine [common]
+[ 97% 121231/123798] //frameworks/libs/net/common:net-utils-device-common for turbine [common]
+[ 97% 121232/123798] //packages/modules/Wifi/framework:framework-wifi jarjar [common apex30]
+[ 97% 121233/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/framework-wifi.com.android.wifi_intermediates/classes.jar
+[ 97% 121234/123798] //packages/modules/Connectivity/framework:framework-connectivity.impl turbine [common]
+[ 97% 121235/123798] //packages/modules/Connectivity/framework:framework-connectivity.impl for turbine [common]
+[ 97% 121236/123798] //packages/modules/Connectivity/framework:framework-connectivity.impl jarjar [common]
+[ 97% 121237/123798] //packages/apps/CellBroadcastReceiver:CellBroadcastApp javac [common apex30]
+[ 97% 121238/123798] //packages/apps/CellBroadcastReceiver:CellBroadcastApp for javac [common apex30]
+[ 97% 121239/123798] //frameworks/libs/net/common:net-utils-device-common javac [common]
+[ 97% 121240/123798] //frameworks/libs/net/common:net-utils-framework-common javac [common]
