@@ -1,680 +1,4 @@
-scard]] [modernize-use-nodiscard]
-  const std::vector<std::unique_ptr<const IdmapData>>& GetData() const {
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:285:3: warning: prefer deleting copy constructor and assignment operator over using macro 'DISALLOW_COPY_AND_ASSIGN' [modernize-replace-disallow-copy-and-assign-macro]
-  DISALLOW_COPY_AND_ASSIGN(Idmap);
-  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/LogInfo.h:69:3: warning: function 'GetString' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  inline std::string GetString() const {
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Result.h:32:12: warning: copy constructor should not be declared explicit [google-explicit-constructor]
-  explicit Error(const Error& parent) = default;
-  ~~~~~~~~~^
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Result.h:41:3: warning: function 'GetMessage' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  inline std::string GetMessage() const {
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Result.h:52:3: warning: single-argument constructors must be marked explicit to avoid unintentional implicit conversions [google-explicit-constructor]
-  Result(const T& value);      // NOLINT(runtime/explicit)
-  ^
-  explicit 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Result.h:53:3: warning: single-argument constructors must be marked explicit to avoid unintentional implicit conversions [google-explicit-constructor]
-  Result(T&& value) noexcept;  // NOLINT(runtime/explicit)
-  ^
-  explicit 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Result.h:55:3: warning: single-argument constructors must be marked explicit to avoid unintentional implicit conversions [google-explicit-constructor]
-  Result(const Error& error);      // NOLINT(runtime/explicit)
-  ^
-  explicit 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Result.h:56:3: warning: single-argument constructors must be marked explicit to avoid unintentional implicit conversions [google-explicit-constructor]
-  Result(Error&& error) noexcept;  // NOLINT(runtime/explicit)
-  ^
-  explicit 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Result.h:71:3: warning: function 'GetErrorMessage' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  std::string GetErrorMessage() const;
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Result.h:72:3: warning: function 'GetError' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  Error GetError() const;
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Result.h:75:3: warning: function 'is_ok' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  bool is_ok() const;
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/XmlParser.h:39:5: warning: function 'event' should be marked [[nodiscard]] [modernize-use-nodiscard]
-    Event event() const;
-    ^
-    [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/XmlParser.h:40:5: warning: function 'name' should be marked [[nodiscard]] [modernize-use-nodiscard]
-    std::string name() const;
-    ^
-    [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/XmlParser.h:42:5: warning: function 'GetAttributeValue' should be marked [[nodiscard]] [modernize-use-nodiscard]
-    Result<Res_value> GetAttributeValue(const std::string& name) const;
-    ^
-    [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/XmlParser.h:43:5: warning: function 'GetAttributeValue' should be marked [[nodiscard]] [modernize-use-nodiscard]
-    Result<Res_value> GetAttributeValue(ResourceId attr, const std::string& label) const;
-    ^
-    [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/XmlParser.h:45:5: warning: function 'GetAttributeStringValue' should be marked [[nodiscard]] [modernize-use-nodiscard]
-    Result<std::string> GetAttributeStringValue(const std::string& name) const;
-    ^
-    [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/XmlParser.h:46:5: warning: function 'GetAttributeStringValue' should be marked [[nodiscard]] [modernize-use-nodiscard]
-    Result<std::string> GetAttributeStringValue(ResourceId attr, const std::string& label) const;
-    ^
-    [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/XmlParser.h:56:5: warning: function 'get_position' should be marked [[nodiscard]] [modernize-use-nodiscard]
-    ResXMLParser::ResXMLPosition get_position() const;
-    ^
-    [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/XmlParser.h:73:22: warning: operator=() does not handle self-assignment properly [cert-oop54-cpp]
-    inline iterator& operator=(const iterator& rhs) {
-                     ^
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/XmlParser.h:92:5: warning: function 'begin' should be marked [[nodiscard]] [modernize-use-nodiscard]
-    iterator begin() const {
-    ^
-    [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/XmlParser.h:99:5: warning: function 'end' should be marked [[nodiscard]] [modernize-use-nodiscard]
-    iterator end() const {
-    ^
-    [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/XmlParser.h:108:5: warning: return type 'const android::idmap2::XmlParser::Node' is 'const'-qualified at the top level, which may reduce code readability without improving const correctness [readability-const-return-type]
-    inline const Node operator*() {
-    ^      ~~~~~~
-frameworks/base/cmds/idmap2/libidmap2_policies/include/idmap2/Policies.h:29:1: warning: using declarations in the global namespace in headers are prohibited [google-global-names-in-headers]
-using android::base::StringPrintf;
-^
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/linux_glibc_x86_64_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:92:11: warning: prefer using 'override' or (rarely) 'final' instead of 'virtual' [modernize-use-override]
-  virtual ~FabricatedOverlay();
-  ~~~~~~~~^
-                               override
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/linux_glibc_x86_64_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:100:29: warning: operator=() does not handle self-assignment properly [cert-oop54-cpp]
-  inline FabricatedOverlay& operator=(const FabricatedOverlay& from) {
-                            ^
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/linux_glibc_x86_64_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:106:25: warning: statement should be inside braces [readability-braces-around-statements]
-      if (this != &from) InternalSwap(&from);
-                        ^
-                         {
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/linux_glibc_x86_64_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:127:23: warning: statement should be inside braces [readability-braces-around-statements]
-    if (other == this) return;
-                      ^
-                       {
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/linux_glibc_x86_64_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:168:3: warning: redundant access specifier has the same accessibility as the previous access specifier [readability-redundant-access-specifiers]
-  private:
-  ^~~~~~~~
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/linux_glibc_x86_64_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:159:3: note: previously declared here
-  private:
-  ^
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/linux_glibc_x86_64_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:169:42: warning: method 'GetArenaNoVirtual' can be made static [readability-convert-member-functions-to-static]
-  inline ::PROTOBUF_NAMESPACE_ID::Arena* GetArenaNoVirtual() const {
-                                         ^                   ~~~~~~
-  static 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/linux_glibc_x86_64_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:172:16: warning: method 'MaybeArenaPtr' can be made static [readability-convert-member-functions-to-static]
-  inline void* MaybeArenaPtr() const {
-               ^               ~~~~~~
-  static 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/linux_glibc_x86_64_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:264:11: warning: prefer using 'override' or (rarely) 'final' instead of 'virtual' [modernize-use-override]
-  virtual ~ResourcePackage();
-  ~~~~~~~~^
-                             override
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/linux_glibc_x86_64_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:272:27: warning: operator=() does not handle self-assignment properly [cert-oop54-cpp]
-  inline ResourcePackage& operator=(const ResourcePackage& from) {
-                          ^
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/linux_glibc_x86_64_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:278:25: warning: statement should be inside braces [readability-braces-around-statements]
-      if (this != &from) InternalSwap(&from);
-                        ^
-                         {
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/linux_glibc_x86_64_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:299:23: warning: statement should be inside braces [readability-braces-around-statements]
-    if (other == this) return;
-                      ^
-                       {
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/linux_glibc_x86_64_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:340:3: warning: redundant access specifier has the same accessibility as the previous access specifier [readability-redundant-access-specifiers]
-  private:
-  ^~~~~~~~
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/linux_glibc_x86_64_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:331:3: note: previously declared here
-  private:
-  ^
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/linux_glibc_x86_64_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:341:42: warning: method 'GetArenaNoVirtual' can be made static [readability-convert-member-functions-to-static]
-  inline ::PROTOBUF_NAMESPACE_ID::Arena* GetArenaNoVirtual() const {
-                                         ^                   ~~~~~~
-  static 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/linux_glibc_x86_64_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:344:16: warning: method 'MaybeArenaPtr' can be made static [readability-convert-member-functions-to-static]
-  inline void* MaybeArenaPtr() const {
-               ^               ~~~~~~
-  static 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/linux_glibc_x86_64_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:397:11: warning: prefer using 'override' or (rarely) 'final' instead of 'virtual' [modernize-use-override]
-  virtual ~ResourceType();
-  ~~~~~~~~^
-                          override
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/linux_glibc_x86_64_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:405:24: warning: operator=() does not handle self-assignment properly [cert-oop54-cpp]
-  inline ResourceType& operator=(const ResourceType& from) {
-                       ^
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/linux_glibc_x86_64_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:411:25: warning: statement should be inside braces [readability-braces-around-statements]
-      if (this != &from) InternalSwap(&from);
-                        ^
-                         {
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/linux_glibc_x86_64_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:432:23: warning: statement should be inside braces [readability-braces-around-statements]
-    if (other == this) return;
-                      ^
-                       {
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/linux_glibc_x86_64_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:473:3: warning: redundant access specifier has the same accessibility as the previous access specifier [readability-redundant-access-specifiers]
-  private:
-  ^~~~~~~~
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/linux_glibc_x86_64_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:464:3: note: previously declared here
-  private:
-  ^
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/linux_glibc_x86_64_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:474:42: warning: method 'GetArenaNoVirtual' can be made static [readability-convert-member-functions-to-static]
-  inline ::PROTOBUF_NAMESPACE_ID::Arena* GetArenaNoVirtual() const {
-                                         ^                   ~~~~~~
-  static 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/linux_glibc_x86_64_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:477:16: warning: method 'MaybeArenaPtr' can be made static [readability-convert-member-functions-to-static]
-  inline void* MaybeArenaPtr() const {
-               ^               ~~~~~~
-  static 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/linux_glibc_x86_64_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:530:11: warning: prefer using 'override' or (rarely) 'final' instead of 'virtual' [modernize-use-override]
-  virtual ~ResourceEntry();
-  ~~~~~~~~^
-                           override
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/linux_glibc_x86_64_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:538:25: warning: operator=() does not handle self-assignment properly [bugprone-unhandled-self-assignment,cert-oop54-cpp]
-  inline ResourceEntry& operator=(const ResourceEntry& from) {
-                        ^
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/linux_glibc_x86_64_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:544:25: warning: statement should be inside braces [readability-braces-around-statements]
-      if (this != &from) InternalSwap(&from);
-                        ^
-                         {
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/linux_glibc_x86_64_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:570:23: warning: statement should be inside braces [readability-braces-around-statements]
-    if (other == this) return;
-                      ^
-                       {
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/linux_glibc_x86_64_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:611:3: warning: redundant access specifier has the same accessibility as the previous access specifier [readability-redundant-access-specifiers]
-  private:
-  ^~~~~~~~
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/linux_glibc_x86_64_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:602:3: note: previously declared here
-  private:
-  ^
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/linux_glibc_x86_64_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:612:42: warning: method 'GetArenaNoVirtual' can be made static [readability-convert-member-functions-to-static]
-  inline ::PROTOBUF_NAMESPACE_ID::Arena* GetArenaNoVirtual() const {
-                                         ^                   ~~~~~~
-  static 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/linux_glibc_x86_64_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:615:16: warning: method 'MaybeArenaPtr' can be made static [readability-convert-member-functions-to-static]
-  inline void* MaybeArenaPtr() const {
-               ^               ~~~~~~
-  static 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/linux_glibc_x86_64_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:662:5: warning: use '= default' to define a trivial default constructor [modernize-use-equals-default]
-    ValueUnion() {}
-    ^            ~~
-                 = default;
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/linux_glibc_x86_64_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:676:11: warning: prefer using 'override' or (rarely) 'final' instead of 'virtual' [modernize-use-override]
-  virtual ~ResourceValue();
-  ~~~~~~~~^
-                           override
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/linux_glibc_x86_64_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:684:25: warning: operator=() does not handle self-assignment properly [cert-oop54-cpp]
-  inline ResourceValue& operator=(const ResourceValue& from) {
-                        ^
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/linux_glibc_x86_64_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:690:25: warning: statement should be inside braces [readability-braces-around-statements]
-      if (this != &from) InternalSwap(&from);
-                        ^
-                         {
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/linux_glibc_x86_64_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:711:23: warning: statement should be inside braces [readability-braces-around-statements]
-    if (other == this) return;
-                      ^
-                       {
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/linux_glibc_x86_64_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:752:3: warning: redundant access specifier has the same accessibility as the previous access specifier [readability-redundant-access-specifiers]
-  private:
-  ^~~~~~~~
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/linux_glibc_x86_64_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:743:3: note: previously declared here
-  private:
-  ^
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/linux_glibc_x86_64_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:753:42: warning: method 'GetArenaNoVirtual' can be made static [readability-convert-member-functions-to-static]
-  inline ::PROTOBUF_NAMESPACE_ID::Arena* GetArenaNoVirtual() const {
-                                         ^                   ~~~~~~
-  static 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/linux_glibc_x86_64_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:756:16: warning: method 'MaybeArenaPtr' can be made static [readability-convert-member-functions-to-static]
-  inline void* MaybeArenaPtr() const {
-               ^               ~~~~~~
-  static 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/linux_glibc_x86_64_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:1281:5: warning: do not use 'else' after 'return' [readability-else-after-return]
-  } else {
-    ^~~~~~
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/linux_glibc_x86_64_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:1317:16: warning: integer literal has suffix 'u', which is not uppercase [readability-uppercase-literal-suffix]
-  data_type_ = 0u;
-               ^~
-                U
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/linux_glibc_x86_64_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:1331:17: warning: integer literal has suffix 'u', which is not uppercase [readability-uppercase-literal-suffix]
-  data_value_ = 0u;
-                ^~
-                 U
-[ 51% 63424/123809] //frameworks/base/cmds/idmap2:libidmap2 clang++ libidmap2/ResourceContainer.cpp [linux_glibc]
-[ 51% 63425/123809] //frameworks/base/cmds/idmap2:libidmap2 clang-tidy libidmap2/PrettyPrintVisitor.cpp [linux_glibc]
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:91:3: warning: function 'GetMagic' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  inline uint32_t GetMagic() const {
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:95:3: warning: function 'GetVersion' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  inline uint32_t GetVersion() const {
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:99:3: warning: function 'GetTargetCrc' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  inline uint32_t GetTargetCrc() const {
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:103:3: warning: function 'GetOverlayCrc' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  inline uint32_t GetOverlayCrc() const {
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:107:3: warning: function 'GetFulfilledPolicies' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  inline uint32_t GetFulfilledPolicies() const {
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:111:3: warning: function 'GetEnforceOverlayable' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  bool GetEnforceOverlayable() const {
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:115:3: warning: function 'GetTargetPath' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  const std::string& GetTargetPath() const {
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:119:3: warning: function 'GetOverlayPath' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  const std::string& GetOverlayPath() const {
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:123:3: warning: function 'GetOverlayName' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  const std::string& GetOverlayName() const {
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:127:3: warning: function 'GetDebugInfo' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  const std::string& GetDebugInfo() const {
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:134:3: warning: function 'IsUpToDate' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  Result<Unit> IsUpToDate(const TargetResourceContainer& target,
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:138:3: warning: function 'IsUpToDate' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  Result<Unit> IsUpToDate(const std::string& target_path, const std::string& overlay_path,
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:160:3: warning: prefer deleting copy constructor and assignment operator over using macro 'DISALLOW_COPY_AND_ASSIGN' [modernize-replace-disallow-copy-and-assign-macro]
-  DISALLOW_COPY_AND_ASSIGN(IdmapHeader);
-  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:168:5: warning: function 'GetTargetEntryCount' should be marked [[nodiscard]] [modernize-use-nodiscard]
-    inline uint32_t GetTargetEntryCount() const {
-    ^
-    [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:172:5: warning: function 'GetTargetInlineEntryCount' should be marked [[nodiscard]] [modernize-use-nodiscard]
-    inline uint32_t GetTargetInlineEntryCount() const {
-    ^
-    [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:176:5: warning: function 'GetOverlayEntryCount' should be marked [[nodiscard]] [modernize-use-nodiscard]
-    inline uint32_t GetOverlayEntryCount() const {
-    ^
-    [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:180:5: warning: function 'GetStringPoolIndexOffset' should be marked [[nodiscard]] [modernize-use-nodiscard]
-    inline uint32_t GetStringPoolIndexOffset() const {
-    ^
-    [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:195:5: warning: prefer deleting copy constructor and assignment operator over using macro 'DISALLOW_COPY_AND_ASSIGN' [modernize-replace-disallow-copy-and-assign-macro]
-    DISALLOW_COPY_AND_ASSIGN(Header);
-    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:218:3: warning: function 'GetHeader' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  const std::unique_ptr<const Header>& GetHeader() const {
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:222:3: warning: function 'GetTargetEntries' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  const std::vector<TargetEntry>& GetTargetEntries() const {
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:226:3: warning: function 'GetTargetInlineEntries' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  const std::vector<TargetInlineEntry>& GetTargetInlineEntries() const {
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:230:3: warning: function 'GetOverlayEntries' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  const std::vector<OverlayEntry>& GetOverlayEntries() const {
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:234:3: warning: function 'GetStringPoolData' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  const std::string& GetStringPoolData() const {
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:250:3: warning: prefer deleting copy constructor and assignment operator over using macro 'DISALLOW_COPY_AND_ASSIGN' [modernize-replace-disallow-copy-and-assign-macro]
-  DISALLOW_COPY_AND_ASSIGN(IdmapData);
-  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:269:3: warning: function 'GetHeader' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  const std::unique_ptr<const IdmapHeader>& GetHeader() const {
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:273:3: warning: function 'GetData' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  const std::vector<std::unique_ptr<const IdmapData>>& GetData() const {
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:285:3: warning: prefer deleting copy constructor and assignment operator over using macro 'DISALLOW_COPY_AND_ASSIGN' [modernize-replace-disallow-copy-and-assign-macro]
-  DISALLOW_COPY_AND_ASSIGN(Idmap);
-  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/LogInfo.h:69:3: warning: function 'GetString' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  inline std::string GetString() const {
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Result.h:32:12: warning: copy constructor should not be declared explicit [google-explicit-constructor]
-  explicit Error(const Error& parent) = default;
-  ~~~~~~~~~^
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Result.h:41:3: warning: function 'GetMessage' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  inline std::string GetMessage() const {
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Result.h:52:3: warning: single-argument constructors must be marked explicit to avoid unintentional implicit conversions [google-explicit-constructor]
-  Result(const T& value);      // NOLINT(runtime/explicit)
-  ^
-  explicit 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Result.h:53:3: warning: single-argument constructors must be marked explicit to avoid unintentional implicit conversions [google-explicit-constructor]
-  Result(T&& value) noexcept;  // NOLINT(runtime/explicit)
-  ^
-  explicit 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Result.h:55:3: warning: single-argument constructors must be marked explicit to avoid unintentional implicit conversions [google-explicit-constructor]
-  Result(const Error& error);      // NOLINT(runtime/explicit)
-  ^
-  explicit 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Result.h:56:3: warning: single-argument constructors must be marked explicit to avoid unintentional implicit conversions [google-explicit-constructor]
-  Result(Error&& error) noexcept;  // NOLINT(runtime/explicit)
-  ^
-  explicit 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Result.h:71:3: warning: function 'GetErrorMessage' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  std::string GetErrorMessage() const;
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Result.h:72:3: warning: function 'GetError' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  Error GetError() const;
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Result.h:75:3: warning: function 'is_ok' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  bool is_ok() const;
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/XmlParser.h:39:5: warning: function 'event' should be marked [[nodiscard]] [modernize-use-nodiscard]
-    Event event() const;
-    ^
-    [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/XmlParser.h:40:5: warning: function 'name' should be marked [[nodiscard]] [modernize-use-nodiscard]
-    std::string name() const;
-    ^
-    [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/XmlParser.h:42:5: warning: function 'GetAttributeValue' should be marked [[nodiscard]] [modernize-use-nodiscard]
-    Result<Res_value> GetAttributeValue(const std::string& name) const;
-    ^
-    [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/XmlParser.h:43:5: warning: function 'GetAttributeValue' should be marked [[nodiscard]] [modernize-use-nodiscard]
-    Result<Res_value> GetAttributeValue(ResourceId attr, const std::string& label) const;
-    ^
-    [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/XmlParser.h:45:5: warning: function 'GetAttributeStringValue' should be marked [[nodiscard]] [modernize-use-nodiscard]
-    Result<std::string> GetAttributeStringValue(const std::string& name) const;
-    ^
-    [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/XmlParser.h:46:5: warning: function 'GetAttributeStringValue' should be marked [[nodiscard]] [modernize-use-nodiscard]
-    Result<std::string> GetAttributeStringValue(ResourceId attr, const std::string& label) const;
-    ^
-    [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/XmlParser.h:56:5: warning: function 'get_position' should be marked [[nodiscard]] [modernize-use-nodiscard]
-    ResXMLParser::ResXMLPosition get_position() const;
-    ^
-    [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/XmlParser.h:73:22: warning: operator=() does not handle self-assignment properly [cert-oop54-cpp]
-    inline iterator& operator=(const iterator& rhs) {
-                     ^
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/XmlParser.h:92:5: warning: function 'begin' should be marked [[nodiscard]] [modernize-use-nodiscard]
-    iterator begin() const {
-    ^
-    [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/XmlParser.h:99:5: warning: function 'end' should be marked [[nodiscard]] [modernize-use-nodiscard]
-    iterator end() const {
-    ^
-    [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/XmlParser.h:108:5: warning: return type 'const android::idmap2::XmlParser::Node' is 'const'-qualified at the top level, which may reduce code readability without improving const correctness [readability-const-return-type]
-    inline const Node operator*() {
-    ^      ~~~~~~
-frameworks/base/cmds/idmap2/libidmap2_policies/include/idmap2/Policies.h:29:1: warning: using declarations in the global namespace in headers are prohibited [google-global-names-in-headers]
-using android::base::StringPrintf;
-^
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/linux_glibc_x86_64_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:92:11: warning: prefer using 'override' or (rarely) 'final' instead of 'virtual' [modernize-use-override]
-  virtual ~FabricatedOverlay();
-  ~~~~~~~~^
-                               override
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/linux_glibc_x86_64_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:100:29: warning: operator=() does not handle self-assignment properly [cert-oop54-cpp]
-  inline FabricatedOverlay& operator=(const FabricatedOverlay& from) {
-                            ^
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/linux_glibc_x86_64_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:106:25: warning: statement should be inside braces [readability-braces-around-statements]
-      if (this != &from) InternalSwap(&from);
-                        ^
-                         {
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/linux_glibc_x86_64_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:127:23: warning: statement should be inside braces [readability-braces-around-statements]
-    if (other == this) return;
-                      ^
-                       {
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/linux_glibc_x86_64_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:168:3: warning: redundant access specifier has the same accessibility as the previous access specifier [readability-redundant-access-specifiers]
-  private:
-  ^~~~~~~~
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/linux_glibc_x86_64_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:159:3: note: previously declared here
-  private:
-  ^
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/linux_glibc_x86_64_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:169:42: warning: method 'GetArenaNoVirtual' can be made static [readability-convert-member-functions-to-static]
-  inline ::PROTOBUF_NAMESPACE_ID::Arena* GetArenaNoVirtual() const {
-                                         ^                   ~~~~~~
-  static 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/linux_glibc_x86_64_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:172:16: warning: method 'MaybeArenaPtr' can be made static [readability-convert-member-functions-to-static]
-  inline void* MaybeArenaPtr() const {
-               ^               ~~~~~~
-  static 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/linux_glibc_x86_64_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:264:11: warning: prefer using 'override' or (rarely) 'final' instead of 'virtual' [modernize-use-override]
-  virtual ~ResourcePackage();
-  ~~~~~~~~^
-                             override
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/linux_glibc_x86_64_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:272:27: warning: operator=() does not handle self-assignment properly [cert-oop54-cpp]
-  inline ResourcePackage& operator=(const ResourcePackage& from) {
-                          ^
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/linux_glibc_x86_64_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:278:25: warning: statement should be inside braces [readability-braces-around-statements]
-      if (this != &from) InternalSwap(&from);
-                        ^
-                         {
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/linux_glibc_x86_64_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:299:23: warning: statement should be inside braces [readability-braces-around-statements]
-    if (other == this) return;
-                      ^
-                       {
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/linux_glibc_x86_64_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:340:3: warning: redundant access specifier has the same accessibility as the previous access specifier [readability-redundant-access-specifiers]
-  private:
-  ^~~~~~~~
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/linux_glibc_x86_64_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:331:3: note: previously declared here
-  private:
-  ^
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/linux_glibc_x86_64_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:341:42: warning: method 'GetArenaNoVirtual' can be made static [readability-convert-member-functions-to-static]
-  inline ::PROTOBUF_NAMESPACE_ID::Arena* GetArenaNoVirtual() const {
-                                         ^                   ~~~~~~
-  static 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/linux_glibc_x86_64_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:344:16: warning: method 'MaybeArenaPtr' can be made static [readability-convert-member-functions-to-static]
-  inline void* MaybeArenaPtr() const {
-               ^               ~~~~~~
-  static 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/linux_glibc_x86_64_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:397:11: warning: prefer using 'override' or (rarely) 'final' instead of 'virtual' [modernize-use-override]
-  virtual ~ResourceType();
-  ~~~~~~~~^
-                          override
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/linux_glibc_x86_64_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:405:24: warning: operator=() does not handle self-assignment properly [cert-oop54-cpp]
-  inline ResourceType& operator=(const ResourceType& from) {
-                       ^
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/linux_glibc_x86_64_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:411:25: warning: statement should be inside braces [readability-braces-around-statements]
-      if (this != &from) InternalSwap(&from);
-                        ^
-                         {
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/linux_glibc_x86_64_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:432:23: warning: statement should be inside braces [readability-braces-around-statements]
-    if (other == this) return;
-                      ^
-                       {
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/linux_glibc_x86_64_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:473:3: warning: redundant access specifier has the same accessibility as the previous access specifier [readability-redundant-access-specifiers]
-  private:
-  ^~~~~~~~
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/linux_glibc_x86_64_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:464:3: note: previously declared here
-  private:
-  ^
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/linux_glibc_x86_64_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:474:42: warning: method 'GetArenaNoVirtual' can be made static [readability-convert-member-functions-to-static]
-  inline ::PROTOBUF_NAMESPACE_ID::Arena* GetArenaNoVirtual() const {
-                                         ^                   ~~~~~~
-  static 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/linux_glibc_x86_64_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:477:16: warning: method 'MaybeArenaPtr' can be made static [readability-convert-member-functions-to-static]
-  inline void* MaybeArenaPtr() const {
-               ^               ~~~~~~
-  static 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/linux_glibc_x86_64_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:530:11: warning: prefer using 'override' or (rarely) 'final' instead of 'virtual' [modernize-use-override]
-  virtual ~ResourceEntry();
-  ~~~~~~~~^
-                           override
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/linux_glibc_x86_64_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:538:25: warning: operator=() does not handle self-assignment properly [bugprone-unhandled-self-assignment,cert-oop54-cpp]
-  inline ResourceEntry& operator=(const ResourceEntry& from) {
-                        ^
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/linux_glibc_x86_64_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:544:25: warning: statement should be inside braces [readability-braces-around-statements]
-      if (this != &from) InternalSwap(&from);
-                        ^
-                         {
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/linux_glibc_x86_64_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:570:23: warning: statement should be inside braces [readability-braces-around-statements]
-    if (other == this) return;
-                      ^
-                       {
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/linux_glibc_x86_64_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:611:3: warning: redundant access specifier has the same accessibility as the previous access specifier [readability-redundant-access-specifiers]
-  private:
-  ^~~~~~~~
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/linux_glibc_x86_64_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:602:3: note: previously declared here
-  private:
-  ^
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/linux_glibc_x86_64_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:612:42: warning: method 'GetArenaNoVirtual' can be made static [readability-convert-member-functions-to-static]
-  inline ::PROTOBUF_NAMESPACE_ID::Arena* GetArenaNoVirtual() const {
-                                         ^                   ~~~~~~
-  static 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/linux_glibc_x86_64_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:615:16: warning: method 'MaybeArenaPtr' can be made static [readability-convert-member-functions-to-static]
-  inline void* MaybeArenaPtr() const {
-               ^               ~~~~~~
-  static 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/linux_glibc_x86_64_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:662:5: warning: use '= default' to define a trivial default constructor [modernize-use-equals-default]
-    ValueUnion() {}
-    ^            ~~
-                 = default;
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/linux_glibc_x86_64_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:676:11: warning: prefer using 'override' or (rarely) 'final' instead of 'virtual' [modernize-use-override]
-  virtual ~ResourceValue();
-  ~~~~~~~~^
-                           override
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/linux_glibc_x86_64_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:684:25: warning: operator=() does not handle self-assignment properly [cert-oop54-cpp]
-  inline ResourceValue& operator=(const ResourceValue& from) {
-                        ^
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/linux_glibc_x86_64_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:690:25: warning: statement should be inside braces [readability-braces-around-statements]
-      if (this != &from) InternalSwap(&from);
-                        ^
-                         {
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/linux_glibc_x86_64_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:711:23: warning: statement should be inside braces [readability-braces-around-statements]
-    if (other == this) return;
-                      ^
-                       {
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/linux_glibc_x86_64_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:752:3: warning: redundant access specifier has the same accessibility as the previous access specifier [readability-redundant-access-specifiers]
-  private:
-  ^~~~~~~~
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/linux_glibc_x86_64_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:743:3: note: previously declared here
-  private:
-  ^
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/linux_glibc_x86_64_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:753:42: warning: method 'GetArenaNoVirtual' can be made static [readability-convert-member-functions-to-static]
-  inline ::PROTOBUF_NAMESPACE_ID::Arena* GetArenaNoVirtual() const {
-                                         ^                   ~~~~~~
-  static 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/linux_glibc_x86_64_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:756:16: warning: method 'MaybeArenaPtr' can be made static [readability-convert-member-functions-to-static]
-  inline void* MaybeArenaPtr() const {
-               ^               ~~~~~~
-  static 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/linux_glibc_x86_64_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:1281:5: warning: do not use 'else' after 'return' [readability-else-after-return]
-  } else {
-    ^~~~~~
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/linux_glibc_x86_64_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:1317:16: warning: integer literal has suffix 'u', which is not uppercase [readability-uppercase-literal-suffix]
-  data_type_ = 0u;
-               ^~
-                U
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/linux_glibc_x86_64_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:1331:17: warning: integer literal has suffix 'u', which is not uppercase [readability-uppercase-literal-suffix]
-  data_value_ = 0u;
-                ^~
-                 U
-[ 51% 63426/123809] //frameworks/base/cmds/idmap2:libidmap2 clang++ libidmap2/ResourceMapping.cpp [linux_glibc]
-[ 51% 63427/123809] //frameworks/base/cmds/idmap2:libidmap2 clang-tidy libidmap2/RawPrintVisitor.cpp [linux_glibc]
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:91:3: warning: function 'GetMagic' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  inline uint32_t GetMagic() const {
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:95:3: warning: function 'GetVersion' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  inline uint32_t GetVersion() const {
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:99:3: warning: function 'GetTargetCrc' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  inline uint32_t GetTargetCrc() const {
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:103:3: warning: function 'GetOverlayCrc' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  inline uint32_t GetOverlayCrc() const {
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:107:3: warning: function 'GetFulfilledPolicies' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  inline uint32_t GetFulfilledPolicies() const {
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:111:3: warning: function 'GetEnforceOverlayable' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  bool GetEnforceOverlayable() const {
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:115:3: warning: function 'GetTargetPath' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  const std::string& GetTargetPath() const {
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:119:3: warning: function 'GetOverlayPath' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  const std::string& GetOverlayPath() const {
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:123:3: warning: function 'GetOverlayName' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  const std::string& GetOverlayName() const {
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:127:3: warning: function 'GetDebugInfo' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  const std::string& GetDebugInfo() const {
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:134:3: warning: function 'IsUpToDate' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  Result<Unit> IsUpToDate(const TargetResourceContainer& target,
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:138:3: warning: function 'IsUpToDate' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  Result<Unit> IsUpToDate(const std::string& target_path, const std::string& overlay_path,
-  ^
-  [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:160:3: warning: prefer deleting copy constructor and assignment operator over using macro 'DISALLOW_COPY_AND_ASSIGN' [modernize-replace-disallow-copy-and-assign-macro]
-  DISALLOW_COPY_AND_ASSIGN(IdmapHeader);
-  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:168:5: warning: function 'GetTargetEntryCount' should be marked [[nodiscard]] [modernize-use-nodiscard]
-    inline uint32_t GetTargetEntryCount() const {
-    ^
-    [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:172:5: warning: function 'GetTargetInlineEntryCount' should be marked [[nodiscard]] [modernize-use-nodiscard]
-    inline uint32_t GetTargetInlineEntryCount() const {
-    ^
-    [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:176:5: warning: function 'GetOverlayEntryCount' should be marked [[nodiscard]] [modernize-use-nodiscard]
-    inline uint32_t GetOverlayEntryCount() const {
-    ^
-    [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:180:5: warning: function 'GetStringPoolIndexOffset' should be marked [[nodiscard]] [modernize-use-nodiscard]
-    inline uint32_t GetStringPoolIndexOffset() const {
-    ^
-    [[nodiscard]] 
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:195:5: warning: prefer deleting copy constructor and assignment operator over using macro 'DISALLOW_COPY_AND_ASSIGN' [modernize-replace-disallow-copy-and-assign-macro]
-    DISALLOW_COPY_AND_ASSIGN(Header);
-    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:218:3: warning: function 'GetHeader' should be marked [[nodiscard]] [modernize-use-nodiscard]
-  const std::unique_ptr<const Header>& GetHeader() const {
-  ^
-  [[nodiscard]] 
+scard]] 
 /home/runner/work/c7ltechn-los19/c7ltechn-los19/src/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:222:3: warning: function 'GetTargetEntries' should be marked [[nodiscard]] [modernize-use-nodiscard]
   const std::vector<TargetEntry>& GetTargetEntries() const {
   ^
@@ -2875,3 +2199,474 @@ frameworks/base/core/proto/android/view/imeinsetssourceconsumer.proto:19:1: warn
 [ 52% 64706/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/view/imefocuscontroller.pb.cc [arm]
 [ 52% 64707/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/view/imeinsetssourceconsumer.pb.cc [arm]
 [ 52% 64708/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/view/displayinfo.pb.cc [arm]
+[ 52% 64709/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/view/insetscontroller.pb.cc [arm]
+[ 52% 64710/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/view/insetsanimationcontrolimpl.pb.cc [arm]
+[ 52% 64711/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/view/insetssource.pb.cc [arm]
+[ 52% 64712/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/view/insetssourceconsumer.pb.cc [arm]
+[ 52% 64713/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/view/insetssourcecontrol.pb.cc [arm]
+[ 52% 64714/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/view/remote_animation_target.pb.cc [arm]
+[ 52% 64715/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/view/insetsstate.pb.cc [arm]
+[ 52% 64716/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/view/surface.pb.cc [arm]
+[ 52% 64717/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/view/viewrootimpl.pb.cc [arm]
+[ 52% 64718/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/view/surfacecontrol.pb.cc [arm]
+[ 52% 64719/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/view/inputmethod/editorinfo.pb.cc [arm]
+[ 52% 64720/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/view/windowlayoutparams.pb.cc [arm]
+[ 52% 64721/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/view/inputmethod/inputmethodmanager.pb.cc [arm]
+[ 52% 64722/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/view/inputmethod/inputconnection.pb.cc [arm]
+[ 52% 64723/123809] //frameworks/base:libplatformprotos protoc enums/app/media_output_enum.proto [linux_glibc]
+[ 52% 64724/123809] //frameworks/base:libplatformprotos protoc enums/app/settings_enums.proto [linux_glibc]
+[ 52% 64725/123809] //frameworks/base:libplatformprotos protoc enums/app/tvsettings_enums.proto [linux_glibc]
+[ 52% 64726/123809] //frameworks/base:libplatformprotos protoc enums/app/job/enums.proto [linux_glibc]
+[ 52% 64727/123809] //frameworks/base:libplatformprotos protoc enums/bluetooth/enums.proto [linux_glibc]
+[ 52% 64728/123809] //frameworks/base:libplatformprotos protoc enums/bluetooth/a2dp/enums.proto [linux_glibc]
+[ 52% 64729/123809] //frameworks/base:libplatformprotos protoc enums/bluetooth/hci/enums.proto [linux_glibc]
+[ 52% 64730/123809] //frameworks/base:libplatformprotos protoc enums/bluetooth/hfp/enums.proto [linux_glibc]
+[ 52% 64731/123809] //frameworks/base:libplatformprotos protoc enums/bluetooth/smp/enums.proto [linux_glibc]
+[ 52% 64732/123809] //frameworks/base:libplatformprotos protoc enums/debug/enums.proto [linux_glibc]
+[ 52% 64733/123809] //frameworks/base:libplatformprotos protoc enums/hardware/biometrics/enums.proto [linux_glibc]
+[ 52% 64734/123809] //frameworks/base:libplatformprotos protoc enums/hardware/sensor/assist/enums.proto [linux_glibc]
+[ 52% 64735/123809] //frameworks/base:libplatformprotos protoc enums/hotword/enums.proto [linux_glibc]
+[ 52% 64736/123809] //frameworks/base:libplatformprotos protoc enums/net/enums.proto [linux_glibc]
+[ 52% 64737/123809] //frameworks/base:libplatformprotos protoc enums/os/enums.proto [linux_glibc]
+[ 52% 64738/123809] //frameworks/base:libplatformprotos protoc enums/server/enums.proto [linux_glibc]
+[ 52% 64739/123809] //frameworks/base:libplatformprotos protoc enums/server/connectivity/data_stall_event.proto [linux_glibc]
+[ 52% 64740/123809] //frameworks/base:libplatformprotos protoc enums/server/job/enums.proto [linux_glibc]
+[ 52% 64741/123809] //frameworks/base:libplatformprotos protoc enums/server/location/enums.proto [linux_glibc]
+[ 52% 64742/123809] //frameworks/base:libplatformprotos protoc enums/service/enums.proto [linux_glibc]
+[ 52% 64743/123809] //frameworks/base:libplatformprotos protoc enums/service/procstats_enum.proto [linux_glibc]
+[ 52% 64744/123809] //frameworks/base:libplatformprotos protoc enums/stats/enums.proto [linux_glibc]
+[ 52% 64745/123809] //frameworks/base:libplatformprotos protoc enums/stats/accessibility/accessibility_enums.proto [linux_glibc]
+[ 52% 64746/123809] //frameworks/base:libplatformprotos protoc enums/stats/connectivity/network_stack.proto [linux_glibc]
+[ 52% 64747/123809] //frameworks/base:libplatformprotos protoc enums/stats/connectivity/tethering.proto [linux_glibc]
+[ 52% 64748/123809] //frameworks/base:libplatformprotos protoc enums/stats/devicepolicy/device_policy.proto [linux_glibc]
+[ 52% 64749/123809] //frameworks/base:libplatformprotos protoc enums/stats/devicepolicy/device_policy_enums.proto [linux_glibc]
+[ 52% 64750/123809] //frameworks/base:libplatformprotos protoc enums/stats/dnsresolver/dns_resolver.proto [linux_glibc]
+[ 52% 64751/123809] //frameworks/base:libplatformprotos protoc enums/stats/docsui/docsui_enums.proto [linux_glibc]
+[ 52% 64752/123809] //frameworks/base:libplatformprotos protoc enums/stats/hdmi/enums.proto [linux_glibc]
+[ 52% 64753/123809] //frameworks/base:libplatformprotos protoc enums/stats/intelligence/enums.proto [linux_glibc]
+[ 52% 64754/123809] //frameworks/base:libplatformprotos protoc enums/stats/launcher/launcher.proto [linux_glibc]
+[ 52% 64755/123809] //frameworks/base:libplatformprotos protoc enums/stats/location/location_enums.proto [linux_glibc]
+[ 52% 64756/123809] //frameworks/base:libplatformprotos protoc enums/stats/mediametrics/mediametrics.proto [linux_glibc]
+[ 52% 64757/123809] //frameworks/base:libplatformprotos protoc enums/stats/mediaprovider/mediaprovider_enums.proto [linux_glibc]
+[ 52% 64758/123809] //frameworks/base:libplatformprotos protoc enums/stats/otaupdate/updateengine_enums.proto [linux_glibc]
+[ 52% 64759/123809] //frameworks/base:libplatformprotos protoc enums/stats/storage/storage_enums.proto [linux_glibc]
+[ 52% 64760/123809] //frameworks/base:libplatformprotos protoc enums/stats/style/style_enums.proto [linux_glibc]
+[ 52% 64761/123809] //frameworks/base:libplatformprotos protoc enums/stats/sysui/notification_enums.proto [linux_glibc]
+[ 52% 64762/123809] //frameworks/base:libplatformprotos protoc enums/stats/textclassifier/textclassifier_enums.proto [linux_glibc]
+[ 52% 64763/123809] //frameworks/base:libplatformprotos protoc enums/stats/tls/enums.proto [linux_glibc]
+[ 52% 64764/123809] //frameworks/base:libplatformprotos protoc enums/stats/tv/tif_enums.proto [linux_glibc]
+[ 52% 64765/123809] //frameworks/base:libplatformprotos protoc enums/stats/wm/enums.proto [linux_glibc]
+[ 52% 64766/123809] //frameworks/base:libplatformprotos protoc enums/system/security/keystore2/enums.proto [linux_glibc]
+[ 52% 64767/123809] //frameworks/base:libplatformprotos protoc enums/telecomm/enums.proto [linux_glibc]
+[ 52% 64768/123809] //frameworks/base:libplatformprotos protoc enums/telephony/enums.proto [linux_glibc]
+[ 52% 64769/123809] //frameworks/base:libplatformprotos protoc enums/view/enums.proto [linux_glibc]
+[ 52% 64770/123809] //frameworks/base:libplatformprotos protoc enums/wifi/enums.proto [linux_glibc]
+[ 52% 64771/123809] //frameworks/base:libplatformprotos protoc message/mediametrics_message.proto [linux_glibc]
+[ 52% 64772/123809] //frameworks/base:libplatformprotos protoc core/proto/android/privacy.proto [linux_glibc]
+[ 52% 64773/123809] //frameworks/base:libplatformprotos protoc core/proto/android/section.proto [linux_glibc]
+[ 52% 64774/123809] //frameworks/base:libplatformprotos protoc core/proto/android/typedef.proto [linux_glibc]
+[ 52% 64775/123809] //frameworks/base:libplatformprotos protoc core/proto/android/app/activitymanager.proto [linux_glibc]
+[ 52% 64776/123809] //frameworks/base:libplatformprotos protoc core/proto/android/app/alarmmanager.proto [linux_glibc]
+[ 52% 64777/123809] //frameworks/base:libplatformprotos protoc core/proto/android/app/appexitinfo.proto [linux_glibc]
+[ 52% 64778/123809] //frameworks/base:libplatformprotos protoc core/proto/android/app/location_time_zone_manager.proto [linux_glibc]
+[ 52% 64779/123809] //frameworks/base:libplatformprotos protoc core/proto/android/app/notification.proto [linux_glibc]
+[ 52% 64780/123809] //frameworks/base:libplatformprotos protoc core/proto/android/app/notification_channel.proto [linux_glibc]
+[ 52% 64781/123809] //frameworks/base:libplatformprotos protoc core/proto/android/app/notification_channel_group.proto [linux_glibc]
+[ 52% 64782/123809] //frameworks/base:libplatformprotos protoc core/proto/android/app/notificationmanager.proto [linux_glibc]
+[ 52% 64783/123809] //frameworks/base:libplatformprotos protoc core/proto/android/app/pendingintent.proto [linux_glibc]
+[ 52% 64784/123809] //frameworks/base:libplatformprotos protoc core/proto/android/app/profilerinfo.proto [linux_glibc]
+[ 52% 64785/123809] //frameworks/base:libplatformprotos protoc core/proto/android/app/statusbarmanager.proto [linux_glibc]
+[ 52% 64786/123809] //frameworks/base:libplatformprotos protoc core/proto/android/app/time_zone_detector.proto [linux_glibc]
+[ 52% 64787/123809] //frameworks/base:libplatformprotos protoc core/proto/android/app/window_configuration.proto [linux_glibc]
+[ 52% 64788/123809] //frameworks/base:libplatformprotos protoc core/proto/android/content/activityinfo.proto [linux_glibc]
+[ 52% 64789/123809] //frameworks/base:libplatformprotos protoc core/proto/android/content/clipdata.proto [linux_glibc]
+[ 52% 64790/123809] //frameworks/base:libplatformprotos protoc core/proto/android/content/clipdescription.proto [linux_glibc]
+[ 52% 64791/123809] //frameworks/base:libplatformprotos protoc core/proto/android/content/component_name.proto [linux_glibc]
+[ 52% 64792/123809] //frameworks/base:libplatformprotos protoc core/proto/android/content/configuration.proto [linux_glibc]
+[ 52% 64793/123809] //frameworks/base:libplatformprotos protoc core/proto/android/content/featureinfo.proto [linux_glibc]
+[ 52% 64794/123809] //frameworks/base:libplatformprotos protoc core/proto/android/content/intent.proto [linux_glibc]
+[ 52% 64795/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/view/inputmethod/inputmethodeditortrace.pb.cc [arm]
+[ 52% 64796/123809] //frameworks/base:libplatformprotos protoc core/proto/android/content/locale.proto [linux_glibc]
+[ 52% 64797/123809] //frameworks/base:libplatformprotos protoc core/proto/android/content/locusid.proto [linux_glibc]
+[ 52% 64798/123809] //frameworks/base:libplatformprotos protoc core/proto/android/graphics/pixelformat.proto [linux_glibc]
+[ 52% 64799/123809] //frameworks/base:libplatformprotos protoc core/proto/android/graphics/point.proto [linux_glibc]
+[ 52% 64800/123809] //frameworks/base:libplatformprotos protoc core/proto/android/graphics/rect.proto [linux_glibc]
+[ 52% 64801/123809] //frameworks/base:libplatformprotos protoc core/proto/android/content/package_item_info.proto [linux_glibc]
+[ 52% 64802/123809] //frameworks/base:libplatformprotos protoc core/proto/android/hardware/sensorprivacy.proto [linux_glibc]
+[ 52% 64803/123809] //frameworks/base:libplatformprotos protoc core/proto/android/hardware/location/context_hub_info.proto [linux_glibc]
+[ 52% 64804/123809] //frameworks/base:libplatformprotos protoc core/proto/android/inputmethodservice/inputmethodservice.proto [linux_glibc]
+[ 52% 64805/123809] //frameworks/base:libplatformprotos protoc core/proto/android/inputmethodservice/softinputwindow.proto [linux_glibc]
+[ 52% 64806/123809] //frameworks/base:libplatformprotos protoc core/proto/android/internal/locallog.proto [linux_glibc]
+[ 52% 64807/123809] //frameworks/base:libplatformprotos protoc core/proto/android/internal/binder_latency.proto [linux_glibc]
+[ 52% 64808/123809] //frameworks/base:libplatformprotos protoc core/proto/android/internal/processstats.proto [linux_glibc]
+[ 52% 64809/123809] //frameworks/base:libplatformprotos protoc core/proto/android/internal/protolog.proto [linux_glibc]
+[ 52% 64810/123809] //frameworks/base:libplatformprotos protoc core/proto/android/internal/powerprofile.proto [linux_glibc]
+[ 52% 64811/123809] //frameworks/base:libplatformprotos protoc core/proto/android/media/audioattributes.proto [linux_glibc]
+[ 52% 64812/123809] //frameworks/base:libplatformprotos protoc core/proto/android/net/network.proto [linux_glibc]
+[ 52% 64813/123809] //frameworks/base:libplatformprotos protoc core/proto/android/net/networkcapabilities.proto [linux_glibc]
+[ 52% 64814/123809] //frameworks/base:libplatformprotos protoc core/proto/android/net/networkrequest.proto [linux_glibc]
+[ 52% 64815/123809] //frameworks/base:libplatformprotos protoc core/proto/android/nfc/aid_group.proto [linux_glibc]
+[ 52% 64816/123809] //frameworks/base:libplatformprotos protoc core/proto/android/nfc/apdu_service_info.proto [linux_glibc]
+[ 52% 64817/123809] //frameworks/base:libplatformprotos protoc core/proto/android/nfc/ndef.proto [linux_glibc]
+[ 52% 64818/123809] //frameworks/base:libplatformprotos protoc core/proto/android/nfc/card_emulation.proto [linux_glibc]
+[ 52% 64819/123809] //frameworks/base:libplatformprotos protoc core/proto/android/nfc/nfc_fservice_info.proto [linux_glibc]
+[ 52% 64820/123809] //frameworks/base:libplatformprotos protoc core/proto/android/os/backtrace.proto [linux_glibc]
+[ 52% 64821/123809] //frameworks/base:libplatformprotos protoc core/proto/android/nfc/nfc_service.proto [linux_glibc]
+[ 52% 64822/123809] //frameworks/base:libplatformprotos protoc core/proto/android/os/batterytype.proto [linux_glibc]
+[ 52% 64823/123809] //frameworks/base:libplatformprotos protoc core/proto/android/os/batteryusagestats.proto [linux_glibc]
+frameworks/base/core/proto/android/os/batteryusagestats.proto:22:1: warning: Import frameworks/proto_logging/stats/enums/os/enums.proto but not used.
+[ 52% 64824/123809] //frameworks/base:libplatformprotos protoc core/proto/android/os/bundle.proto [linux_glibc]
+[ 52% 64825/123809] //frameworks/base:libplatformprotos protoc core/proto/android/os/batterystats.proto [linux_glibc]
+[ 52% 64826/123809] //frameworks/base:libplatformprotos protoc core/proto/android/os/cpu_usage.proto [linux_glibc]
+[ 52% 64827/123809] //frameworks/base:libplatformprotos protoc core/proto/android/os/cpufreq.proto [linux_glibc]
+[ 52% 64828/123809] //frameworks/base:libplatformprotos protoc core/proto/android/os/data.proto [linux_glibc]
+[ 52% 64829/123809] //frameworks/base:libplatformprotos protoc core/proto/android/os/cpuinfo.proto [linux_glibc]
+[ 52% 64830/123809] //frameworks/base:libplatformprotos protoc core/proto/android/os/header.proto [linux_glibc]
+[ 52% 64831/123809] //frameworks/base:libplatformprotos protoc core/proto/android/os/kernelwake.proto [linux_glibc]
+[ 52% 64832/123809] //frameworks/base:libplatformprotos protoc core/proto/android/os/looper.proto [linux_glibc]
+[ 52% 64833/123809] //frameworks/base:libplatformprotos protoc core/proto/android/os/message.proto [linux_glibc]
+[ 52% 64834/123809] //frameworks/base:libplatformprotos protoc core/proto/android/os/messagequeue.proto [linux_glibc]
+[ 52% 64835/123809] //frameworks/base:libplatformprotos protoc core/proto/android/os/metadata.proto [linux_glibc]
+[ 52% 64836/123809] //frameworks/base:libplatformprotos protoc core/proto/android/os/pagetypeinfo.proto [linux_glibc]
+[ 52% 64837/123809] //frameworks/base:libplatformprotos protoc core/proto/android/os/patternmatcher.proto [linux_glibc]
+[ 52% 64838/123809] //frameworks/base:libplatformprotos protoc core/proto/android/os/persistablebundle.proto [linux_glibc]
+[ 52% 64839/123809] //frameworks/base:libplatformprotos protoc core/proto/android/os/powermanager.proto [linux_glibc]
+[ 52% 64840/123809] //frameworks/base:libplatformprotos protoc core/proto/android/os/procrank.proto [linux_glibc]
+[ 52% 64841/123809] //frameworks/base:libplatformprotos protoc core/proto/android/os/ps.proto [linux_glibc]
+[ 52% 64842/123809] //frameworks/base:libplatformprotos protoc core/proto/android/os/statsdata.proto [linux_glibc]
+[ 52% 64843/123809] //frameworks/base:libplatformprotos clang++ proto/packages/modules/Permission/service/proto/com/android/role/roleservice.pb.cc [arm]
+[ 52% 64844/123809] //frameworks/base:libplatformprotos protoc core/proto/android/os/system_properties.proto [linux_glibc]
+[ 52% 64845/123809] //frameworks/base:libplatformprotos protoc core/proto/android/os/incident.proto [linux_glibc]
+[ 52% 64846/123809] //frameworks/base:libplatformprotos protoc core/proto/android/os/worksource.proto [linux_glibc]
+[ 52% 64847/123809] //frameworks/base:libplatformprotos protoc core/proto/android/providers/settings/common.proto [linux_glibc]
+[ 52% 64848/123809] //frameworks/base:libplatformprotos protoc core/proto/android/providers/settings/config.proto [linux_glibc]
+[ 52% 64849/123809] //frameworks/base:libplatformprotos protoc core/proto/android/providers/settings.proto [linux_glibc]
+[ 52% 64850/123809] //frameworks/base:libplatformprotos static link libplatformprotos.a [arm]
+[ 52% 64851/123809] //frameworks/base:libplatformprotos protoc core/proto/android/providers/settings/global.proto [linux_glibc]
+[ 52% 64852/123809] //frameworks/base:libplatformprotos protoc core/proto/android/providers/settings/secure.proto [linux_glibc]
+[ 52% 64853/123809] //frameworks/base:libplatformprotos protoc core/proto/android/server/accessibility.proto [linux_glibc]
+[ 52% 64854/123809] //frameworks/base:libplatformprotos protoc core/proto/android/server/accessibilitytrace.proto [linux_glibc]
+[ 52% 64855/123809] //frameworks/base:libplatformprotos protoc core/proto/android/providers/settings/system.proto [linux_glibc]
+[ 52% 64856/123809] //frameworks/base:libplatformprotos protoc core/proto/android/server/animationadapter.proto [linux_glibc]
+[ 52% 64857/123809] //frameworks/base:libplatformprotos protoc core/proto/android/server/apphibernationservice.proto [linux_glibc]
+[ 52% 64858/123809] //frameworks/base:libplatformprotos protoc core/proto/android/server/appstatetracker.proto [linux_glibc]
+[ 52% 64859/123809] //frameworks/base:libplatformprotos protoc core/proto/android/server/biometrics.proto [linux_glibc]
+[ 52% 64860/123809] //frameworks/base:libplatformprotos protoc core/proto/android/server/blobstoremanagerservice.proto [linux_glibc]
+[ 52% 64861/123809] //frameworks/base:libplatformprotos protoc core/proto/android/server/bluetooth_manager_service.proto [linux_glibc]
+[ 52% 64862/123809] //frameworks/base:libplatformprotos protoc core/proto/android/server/face.proto [linux_glibc]
+[ 52% 64863/123809] //frameworks/base:libplatformprotos protoc core/proto/android/server/intentresolver.proto [linux_glibc]
+[ 52% 64864/123809] //frameworks/base:libplatformprotos protoc core/proto/android/server/fingerprint.proto [linux_glibc]
+[ 52% 64865/123809] //frameworks/base:libplatformprotos protoc core/proto/android/server/notificationhistory.proto [linux_glibc]
+[ 52% 64866/123809] //frameworks/base:libplatformprotos protoc core/proto/android/server/peopleservice.proto [linux_glibc]
+[ 52% 64867/123809] //frameworks/base:libplatformprotos protoc core/proto/android/server/activitymanagerservice.proto [linux_glibc]
+[ 52% 64868/123809] //frameworks/base:libplatformprotos protoc core/proto/android/server/powerstatsservice.proto [linux_glibc]
+[ 52% 64869/123809] //frameworks/base:libplatformprotos protoc core/proto/android/server/statlogger.proto [linux_glibc]
+[ 52% 64870/123809] //frameworks/base:libplatformprotos protoc core/proto/android/server/surfaceanimator.proto [linux_glibc]
+[ 52% 64871/123809] //frameworks/base:libplatformprotos protoc core/proto/android/server/syncstorageengine.proto [linux_glibc]
+[ 52% 64872/123809] //frameworks/base:libplatformprotos protoc core/proto/android/server/powermanagerservice.proto [linux_glibc]
+[ 52% 64873/123809] //frameworks/base:libplatformprotos protoc core/proto/android/server/usagestatsservice.proto [linux_glibc]
+[ 52% 64874/123809] //frameworks/base:libplatformprotos protoc core/proto/android/server/jobscheduler.proto [linux_glibc]
+[ 52% 64875/123809] //frameworks/base:libplatformprotos protoc core/proto/android/server/windowcontainerthumbnail.proto [linux_glibc]
+[ 52% 64876/123809] //frameworks/base:libplatformprotos protoc core/proto/android/server/usagestatsservice_v2.proto [linux_glibc]
+[ 52% 64877/123809] //frameworks/base:libplatformprotos protoc core/proto/android/server/wirelesschargerdetector.proto [linux_glibc]
+[ 52% 64878/123809] //frameworks/base:libplatformprotos protoc core/proto/android/server/windowmanagertrace.proto [linux_glibc]
+[ 52% 64879/123809] //frameworks/base:libplatformprotos protoc core/proto/android/server/inputmethod/inputmethodmanagerservice.proto [linux_glibc]
+[ 52% 64880/123809] //frameworks/base:libplatformprotos protoc core/proto/android/server/location/context_hub.proto [linux_glibc]
+[ 52% 64881/123809] //frameworks/base:libplatformprotos protoc core/proto/android/server/alarm/alarmmanagerservice.proto [linux_glibc]
+[ 52% 64882/123809] //frameworks/base:libplatformprotos protoc core/proto/android/server/windowmanagerservice.proto [linux_glibc]
+[ 52% 64883/123809] //frameworks/base:libplatformprotos protoc core/proto/android/service/adb.proto [linux_glibc]
+[ 52% 64884/123809] //frameworks/base:libplatformprotos protoc core/proto/android/service/appwidget.proto [linux_glibc]
+[ 52% 64885/123809] //frameworks/base:libplatformprotos protoc core/proto/android/server/vibrator/vibratormanagerservice.proto [linux_glibc]
+[ 52% 64886/123809] //frameworks/base:libplatformprotos protoc core/proto/android/service/battery.proto [linux_glibc]
+[ 52% 64887/123809] //frameworks/base:libplatformprotos protoc core/proto/android/service/dropbox.proto [linux_glibc]
+[ 52% 64888/123809] //frameworks/base:libplatformprotos protoc core/proto/android/service/diskstats.proto [linux_glibc]
+[ 52% 64889/123809] //frameworks/base:libplatformprotos protoc core/proto/android/service/batterystats.proto [linux_glibc]
+[ 52% 64890/123809] //frameworks/base:libplatformprotos protoc core/proto/android/service/graphicsstats.proto [linux_glibc]
+[ 52% 64891/123809] //frameworks/base:libplatformprotos protoc core/proto/android/service/network_watchlist.proto [linux_glibc]
+[ 52% 64892/123809] //frameworks/base:libplatformprotos protoc core/proto/android/service/netstats.proto [linux_glibc]
+[ 52% 64893/123809] //frameworks/base:libplatformprotos protoc core/proto/android/service/package.proto [linux_glibc]
+[ 52% 64894/123809] //frameworks/base:libplatformprotos protoc core/proto/android/service/notification.proto [linux_glibc]
+[ 52% 64895/123809] //frameworks/base:libplatformprotos protoc core/proto/android/service/print.proto [linux_glibc]
+[ 52% 64896/123809] //frameworks/base:libplatformprotos protoc core/proto/android/service/restricted_image.proto [linux_glibc]
+[ 52% 64897/123809] //frameworks/base:libplatformprotos protoc core/proto/android/service/procstats.proto [linux_glibc]
+[ 52% 64898/123809] //frameworks/base:libplatformprotos protoc core/proto/android/service/runtime.proto [linux_glibc]
+[ 52% 64899/123809] //frameworks/base:libplatformprotos protoc core/proto/android/util/common.proto [linux_glibc]
+[ 52% 64900/123809] //frameworks/base:libplatformprotos protoc core/proto/android/util/event_log_tags.proto [linux_glibc]
+[ 52% 64901/123809] //frameworks/base:libplatformprotos protoc core/proto/android/service/sensor_service.proto [linux_glibc]
+[ 52% 64902/123809] //frameworks/base:libplatformprotos protoc core/proto/android/util/log.proto [linux_glibc]
+[ 52% 64903/123809] //frameworks/base:libplatformprotos protoc core/proto/android/util/quotatracker.proto [linux_glibc]
+[ 52% 64904/123809] //frameworks/base:libplatformprotos protoc core/proto/android/service/usb.proto [linux_glibc]
+[ 52% 64905/123809] //frameworks/base:libplatformprotos protoc core/proto/android/util/textdump.proto [linux_glibc]
+[ 52% 64906/123809] //frameworks/base:libplatformprotos protoc core/proto/android/view/display.proto [linux_glibc]
+[ 52% 64907/123809] //frameworks/base:libplatformprotos protoc core/proto/android/view/displaycutout.proto [linux_glibc]
+[ 52% 64908/123809] //frameworks/base:libplatformprotos protoc core/proto/android/view/displayinfo.proto [linux_glibc]
+[ 52% 64909/123809] //frameworks/base:libplatformprotos protoc core/proto/android/view/imefocuscontroller.proto [linux_glibc]
+[ 52% 64910/123809] //frameworks/base:libplatformprotos protoc core/proto/android/view/insetsanimationcontrolimpl.proto [linux_glibc]
+[ 52% 64911/123809] //frameworks/base:libplatformprotos protoc core/proto/android/view/imeinsetssourceconsumer.proto [linux_glibc]
+frameworks/base/core/proto/android/view/imeinsetssourceconsumer.proto:19:1: warning: Import frameworks/base/core/proto/android/view/inputmethod/editorinfo.proto but not used.
+[ 52% 64912/123809] //frameworks/base:libplatformprotos protoc core/proto/android/view/insetscontroller.proto [linux_glibc]
+[ 52% 64913/123809] //frameworks/base:libplatformprotos protoc core/proto/android/view/insetssource.proto [linux_glibc]
+[ 52% 64914/123809] //frameworks/base:libplatformprotos protoc core/proto/android/view/insetssourceconsumer.proto [linux_glibc]
+[ 52% 64915/123809] //frameworks/base:libplatformprotos protoc core/proto/android/view/insetssourcecontrol.proto [linux_glibc]
+[ 52% 64916/123809] //frameworks/base:libplatformprotos protoc core/proto/android/view/insetsstate.proto [linux_glibc]
+[ 52% 64917/123809] //frameworks/base:libplatformprotos protoc core/proto/android/view/surface.proto [linux_glibc]
+[ 52% 64918/123809] //frameworks/base:libplatformprotos protoc core/proto/android/view/remote_animation_target.proto [linux_glibc]
+[ 52% 64919/123809] //frameworks/base:libplatformprotos protoc core/proto/android/view/surfacecontrol.proto [linux_glibc]
+[ 52% 64920/123809] //frameworks/base:libplatformprotos protoc core/proto/android/view/viewrootimpl.proto [linux_glibc]
+[ 52% 64921/123809] //frameworks/base:libplatformprotos protoc core/proto/android/view/inputmethod/editorinfo.proto [linux_glibc]
+[ 52% 64922/123809] //frameworks/base:libplatformprotos protoc core/proto/android/view/windowlayoutparams.proto [linux_glibc]
+[ 52% 64923/123809] //frameworks/base:libplatformprotos protoc core/proto/android/view/inputmethod/inputmethodmanager.proto [linux_glibc]
+[ 52% 64924/123809] //frameworks/base:libplatformprotos protoc core/proto/android/view/inputmethod/inputconnection.proto [linux_glibc]
+[ 52% 64925/123809] //frameworks/base:libplatformprotos protoc core/proto/android/view/inputmethod/inputmethodeditortrace.proto [linux_glibc]
+[ 52% 64926/123809] //frameworks/base:libplatformprotos protoc proto/com/android/role/roleservice.proto [linux_glibc]
+[ 52% 64927/123809] //packages/modules/common/proto:libsdk_proto protoc sdk.proto [apex30]
+[ 52% 64928/123809] //system/extras/simpleperf:libsimpleperf protoc cmd_report_sample.proto
+[ 52% 64929/123809] //packages/modules/SdkExtensions/derive_sdk:derive_sdk clang++ main.cpp [apex30]
+[ 52% 64930/123809] //frameworks/base/tools/incident_report:incident_report clang++ generic_message.cpp [linux_glibc]
+[ 52% 64931/123809] //frameworks/base/tools/incident_report:incident_report clang++ printer.cpp [linux_glibc]
+[ 52% 64932/123809] //packages/modules/SdkExtensions/derive_sdk:libderive_sdk clang++ derive_sdk.cpp [apex30]
+[ 52% 64933/123809] //packages/modules/SdkExtensions/derive_sdk:libderive_sdk static link libderive_sdk.a [apex30]
+[ 52% 64934/123809] //frameworks/base/tools/incident_section_gen:incident-section-gen clang++ main.cpp [linux_glibc]
+[ 52% 64935/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/app/enums.pb.cc [linux_glibc]
+[ 52% 64936/123809] //frameworks/base/tools/incident_report:incident_report clang++ main.cpp [linux_glibc]
+[ 52% 64937/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/app/media_output_enum.pb.cc [linux_glibc]
+[ 52% 64938/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/app/settings_enums.pb.cc [linux_glibc]
+[ 52% 64939/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/proto/src/ipconnectivity.pb.cc [linux_glibc]
+[ 52% 64940/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/app/job/enums.pb.cc [linux_glibc]
+[ 52% 64941/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/app/tvsettings_enums.pb.cc [linux_glibc]
+[ 52% 64942/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/bluetooth/enums.pb.cc [linux_glibc]
+[ 52% 64943/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/bluetooth/hci/enums.pb.cc [linux_glibc]
+[ 52% 64944/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/bluetooth/a2dp/enums.pb.cc [linux_glibc]
+[ 52% 64945/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/bluetooth/hfp/enums.pb.cc [linux_glibc]
+[ 52% 64946/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/bluetooth/smp/enums.pb.cc [linux_glibc]
+[ 52% 64947/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/debug/enums.pb.cc [linux_glibc]
+[ 52% 64948/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/hardware/biometrics/enums.pb.cc [linux_glibc]
+[ 52% 64949/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/hotword/enums.pb.cc [linux_glibc]
+[ 52% 64950/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/hardware/sensor/assist/enums.pb.cc [linux_glibc]
+[ 52% 64951/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/net/enums.pb.cc [linux_glibc]
+[ 52% 64952/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/os/enums.pb.cc [linux_glibc]
+[ 52% 64953/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/server/enums.pb.cc [linux_glibc]
+[ 52% 64954/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/server/job/enums.pb.cc [linux_glibc]
+[ 52% 64955/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/server/connectivity/data_stall_event.pb.cc [linux_glibc]
+[ 52% 64956/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/service/enums.pb.cc [linux_glibc]
+[ 52% 64957/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/server/location/enums.pb.cc [linux_glibc]
+[ 52% 64958/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/stats/enums.pb.cc [linux_glibc]
+[ 52% 64959/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/service/procstats_enum.pb.cc [linux_glibc]
+[ 52% 64960/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/stats/accessibility/accessibility_enums.pb.cc [linux_glibc]
+[ 52% 64961/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/stats/connectivity/network_stack.pb.cc [linux_glibc]
+[ 52% 64962/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/stats/connectivity/tethering.pb.cc [linux_glibc]
+[ 52% 64963/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/stats/devicepolicy/device_policy_enums.pb.cc [linux_glibc]
+[ 52% 64964/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/stats/devicepolicy/device_policy.pb.cc [linux_glibc]
+[ 52% 64965/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/stats/docsui/docsui_enums.pb.cc [linux_glibc]
+[ 52% 64966/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/stats/hdmi/enums.pb.cc [linux_glibc]
+[ 52% 64967/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/stats/dnsresolver/dns_resolver.pb.cc [linux_glibc]
+[ 52% 64968/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/stats/intelligence/enums.pb.cc [linux_glibc]
+[ 52% 64969/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/stats/launcher/launcher.pb.cc [linux_glibc]
+[ 52% 64970/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/stats/location/location_enums.pb.cc [linux_glibc]
+[ 52% 64971/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/stats/mediametrics/mediametrics.pb.cc [linux_glibc]
+[ 52% 64972/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/stats/mediaprovider/mediaprovider_enums.pb.cc [linux_glibc]
+[ 52% 64973/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/stats/otaupdate/updateengine_enums.pb.cc [linux_glibc]
+[ 52% 64974/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/stats/storage/storage_enums.pb.cc [linux_glibc]
+[ 52% 64975/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/stats/style/style_enums.pb.cc [linux_glibc]
+[ 52% 64976/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/stats/textclassifier/textclassifier_enums.pb.cc [linux_glibc]
+[ 52% 64977/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/stats/sysui/notification_enums.pb.cc [linux_glibc]
+[ 52% 64978/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/stats/tls/enums.pb.cc [linux_glibc]
+[ 52% 64979/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/stats/tv/tif_enums.pb.cc [linux_glibc]
+[ 52% 64980/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/stats/wm/enums.pb.cc [linux_glibc]
+[ 52% 64981/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/system/security/keystore2/enums.pb.cc [linux_glibc]
+[ 52% 64982/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/telephony/enums.pb.cc [linux_glibc]
+[ 52% 64983/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/telecomm/enums.pb.cc [linux_glibc]
+[ 52% 64984/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/view/enums.pb.cc [linux_glibc]
+[ 52% 64985/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/wifi/enums.pb.cc [linux_glibc]
+[ 52% 64986/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/section.pb.cc [linux_glibc]
+[ 52% 64987/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/privacy.pb.cc [linux_glibc]
+[ 52% 64988/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/typedef.pb.cc [linux_glibc]
+[ 52% 64989/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/app/activitymanager.pb.cc [linux_glibc]
+[ 52% 64990/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/message/mediametrics_message.pb.cc [linux_glibc]
+[ 52% 64991/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/app/alarmmanager.pb.cc [linux_glibc]
+[ 52% 64992/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/app/appexitinfo.pb.cc [linux_glibc]
+[ 52% 64993/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/app/location_time_zone_manager.pb.cc [linux_glibc]
+[ 52% 64994/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/app/notification.pb.cc [linux_glibc]
+[ 52% 64995/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/app/notification_channel_group.pb.cc [linux_glibc]
+[ 52% 64996/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/app/notification_channel.pb.cc [linux_glibc]
+[ 52% 64997/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/app/notificationmanager.pb.cc [linux_glibc]
+[ 52% 64998/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/app/profilerinfo.pb.cc [linux_glibc]
+[ 52% 64999/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/app/pendingintent.pb.cc [linux_glibc]
+[ 52% 65000/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/app/statusbarmanager.pb.cc [linux_glibc]
+[ 52% 65001/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/app/time_zone_detector.pb.cc [linux_glibc]
+[ 52% 65002/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/content/activityinfo.pb.cc [linux_glibc]
+[ 52% 65003/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/app/window_configuration.pb.cc [linux_glibc]
+[ 52% 65004/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/content/clipdata.pb.cc [linux_glibc]
+[ 52% 65005/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/content/clipdescription.pb.cc [linux_glibc]
+[ 52% 65006/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/content/component_name.pb.cc [linux_glibc]
+[ 52% 65007/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/content/configuration.pb.cc [linux_glibc]
+[ 52% 65008/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/content/featureinfo.pb.cc [linux_glibc]
+[ 52% 65009/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/content/intent.pb.cc [linux_glibc]
+[ 52% 65010/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/content/locale.pb.cc [linux_glibc]
+[ 52% 65011/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/content/locusid.pb.cc [linux_glibc]
+[ 52% 65012/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/graphics/pixelformat.pb.cc [linux_glibc]
+[ 52% 65013/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/content/package_item_info.pb.cc [linux_glibc]
+[ 52% 65014/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/graphics/point.pb.cc [linux_glibc]
+[ 52% 65015/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/graphics/rect.pb.cc [linux_glibc]
+[ 52% 65016/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/hardware/location/context_hub_info.pb.cc [linux_glibc]
+[ 52% 65017/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/hardware/sensorprivacy.pb.cc [linux_glibc]
+[ 52% 65018/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/inputmethodservice/softinputwindow.pb.cc [linux_glibc]
+[ 52% 65019/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/inputmethodservice/inputmethodservice.pb.cc [linux_glibc]
+[ 52% 65020/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/internal/locallog.pb.cc [linux_glibc]
+[ 52% 65021/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/internal/binder_latency.pb.cc [linux_glibc]
+[ 52% 65022/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/internal/processstats.pb.cc [linux_glibc]
+[ 52% 65023/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/internal/powerprofile.pb.cc [linux_glibc]
+[ 52% 65024/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/internal/protolog.pb.cc [linux_glibc]
+[ 52% 65025/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/media/audioattributes.pb.cc [linux_glibc]
+[ 52% 65026/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/net/network.pb.cc [linux_glibc]
+[ 52% 65027/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/net/networkcapabilities.pb.cc [linux_glibc]
+[ 52% 65028/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/net/networkrequest.pb.cc [linux_glibc]
+[ 52% 65029/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/nfc/aid_group.pb.cc [linux_glibc]
+[ 52% 65030/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/nfc/apdu_service_info.pb.cc [linux_glibc]
+[ 52% 65031/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/nfc/ndef.pb.cc [linux_glibc]
+[ 52% 65032/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/nfc/nfc_fservice_info.pb.cc [linux_glibc]
+[ 52% 65033/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/nfc/card_emulation.pb.cc [linux_glibc]
+[ 52% 65034/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/os/backtrace.pb.cc [linux_glibc]
+[ 52% 65035/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/nfc/nfc_service.pb.cc [linux_glibc]
+[ 52% 65036/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/os/batterytype.pb.cc [linux_glibc]
+[ 52% 65037/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/os/batteryusagestats.pb.cc [linux_glibc]
+[ 52% 65038/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/os/bundle.pb.cc [linux_glibc]
+[ 52% 65039/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/os/cpu_usage.pb.cc [linux_glibc]
+[ 52% 65040/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/os/cpufreq.pb.cc [linux_glibc]
+[ 52% 65041/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/os/data.pb.cc [linux_glibc]
+[ 52% 65042/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/os/batterystats.pb.cc [linux_glibc]
+[ 52% 65043/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/os/cpuinfo.pb.cc [linux_glibc]
+[ 52% 65044/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/os/header.pb.cc [linux_glibc]
+[ 52% 65045/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/os/kernelwake.pb.cc [linux_glibc]
+[ 52% 65046/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/os/looper.pb.cc [linux_glibc]
+[ 52% 65047/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/os/message.pb.cc [linux_glibc]
+[ 52% 65048/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/os/messagequeue.pb.cc [linux_glibc]
+[ 52% 65049/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/os/pagetypeinfo.pb.cc [linux_glibc]
+[ 52% 65050/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/os/metadata.pb.cc [linux_glibc]
+[ 52% 65051/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/os/persistablebundle.pb.cc [linux_glibc]
+[ 52% 65052/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/os/patternmatcher.pb.cc [linux_glibc]
+[ 52% 65053/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/os/powermanager.pb.cc [linux_glibc]
+[ 52% 65054/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/os/procrank.pb.cc [linux_glibc]
+[ 52% 65055/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/os/statsdata.pb.cc [linux_glibc]
+[ 52% 65056/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/os/incident.pb.cc [linux_glibc]
+[ 52% 65057/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/os/ps.pb.cc [linux_glibc]
+[ 52% 65058/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/os/worksource.pb.cc [linux_glibc]
+[ 52% 65059/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/providers/settings/common.pb.cc [linux_glibc]
+[ 52% 65060/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/providers/settings.pb.cc [linux_glibc]
+[ 52% 65061/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/os/system_properties.pb.cc [linux_glibc]
+[ 52% 65062/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/providers/settings/config.pb.cc [linux_glibc]
+[ 52% 65063/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/providers/settings/system.pb.cc [linux_glibc]
+[ 52% 65064/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/accessibility.pb.cc [linux_glibc]
+[ 52% 65065/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/providers/settings/secure.pb.cc [linux_glibc]
+[ 52% 65066/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/accessibilitytrace.pb.cc [linux_glibc]
+[ 52% 65067/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/animationadapter.pb.cc [linux_glibc]
+[ 52% 65068/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/apphibernationservice.pb.cc [linux_glibc]
+[ 52% 65069/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/appstatetracker.pb.cc [linux_glibc]
+[ 52% 65070/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/providers/settings/global.pb.cc [linux_glibc]
+[ 52% 65071/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/biometrics.pb.cc [linux_glibc]
+[ 52% 65072/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/blobstoremanagerservice.pb.cc [linux_glibc]
+[ 52% 65073/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/bluetooth_manager_service.pb.cc [linux_glibc]
+[ 52% 65074/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/face.pb.cc [linux_glibc]
+[ 52% 65075/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/fingerprint.pb.cc [linux_glibc]
+[ 52% 65076/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/intentresolver.pb.cc [linux_glibc]
+[ 52% 65077/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/notificationhistory.pb.cc [linux_glibc]
+[ 52% 65078/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/activitymanagerservice.pb.cc [linux_glibc]
+[ 52% 65079/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/peopleservice.pb.cc [linux_glibc]
+[ 52% 65080/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/powerstatsservice.pb.cc [linux_glibc]
+[ 52% 65081/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/powermanagerservice.pb.cc [linux_glibc]
+[ 52% 65082/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/statlogger.pb.cc [linux_glibc]
+[ 52% 65083/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/surfaceanimator.pb.cc [linux_glibc]
+[ 52% 65084/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/syncstorageengine.pb.cc [linux_glibc]
+[ 52% 65085/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/usagestatsservice.pb.cc [linux_glibc]
+[ 52% 65086/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/jobscheduler.pb.cc [linux_glibc]
+[ 52% 65087/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/windowcontainerthumbnail.pb.cc [linux_glibc]
+[ 52% 65088/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/usagestatsservice_v2.pb.cc [linux_glibc]
+[ 52% 65089/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/windowmanagertrace.pb.cc [linux_glibc]
+[ 52% 65090/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/wirelesschargerdetector.pb.cc [linux_glibc]
+[ 52% 65091/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/inputmethod/inputmethodmanagerservice.pb.cc [linux_glibc]
+[ 52% 65092/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/location/context_hub.pb.cc [linux_glibc]
+[ 52% 65093/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/alarm/alarmmanagerservice.pb.cc [linux_glibc]
+[ 52% 65094/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/vibrator/vibratormanagerservice.pb.cc [linux_glibc]
+[ 52% 65095/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/service/adb.pb.cc [linux_glibc]
+[ 52% 65096/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/windowmanagerservice.pb.cc [linux_glibc]
+[ 52% 65097/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/service/appwidget.pb.cc [linux_glibc]
+[ 52% 65098/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/service/batterystats.pb.cc [linux_glibc]
+[ 52% 65099/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/service/battery.pb.cc [linux_glibc]
+[ 52% 65100/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/service/dropbox.pb.cc [linux_glibc]
+[ 52% 65101/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/service/diskstats.pb.cc [linux_glibc]
+[ 52% 65102/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/service/graphicsstats.pb.cc [linux_glibc]
+[ 52% 65103/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/service/network_watchlist.pb.cc [linux_glibc]
+[ 52% 65104/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/service/netstats.pb.cc [linux_glibc]
+[ 52% 65105/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/service/package.pb.cc [linux_glibc]
+[ 52% 65106/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/service/notification.pb.cc [linux_glibc]
+[ 52% 65107/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/service/restricted_image.pb.cc [linux_glibc]
+[ 52% 65108/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/service/print.pb.cc [linux_glibc]
+[ 52% 65109/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/service/procstats.pb.cc [linux_glibc]
+[ 52% 65110/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/service/runtime.pb.cc [linux_glibc]
+[ 52% 65111/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/util/common.pb.cc [linux_glibc]
+[ 52% 65112/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/service/sensor_service.pb.cc [linux_glibc]
+[ 52% 65113/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/util/event_log_tags.pb.cc [linux_glibc]
+[ 52% 65114/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/util/log.pb.cc [linux_glibc]
+[ 52% 65115/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/util/textdump.pb.cc [linux_glibc]
+[ 52% 65116/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/view/display.pb.cc [linux_glibc]
+[ 52% 65117/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/util/quotatracker.pb.cc [linux_glibc]
+[ 52% 65118/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/view/displaycutout.pb.cc [linux_glibc]
+[ 52% 65119/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/service/usb.pb.cc [linux_glibc]
+[ 52% 65120/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/view/displayinfo.pb.cc [linux_glibc]
+[ 52% 65121/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/view/imefocuscontroller.pb.cc [linux_glibc]
+[ 52% 65122/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/view/imeinsetssourceconsumer.pb.cc [linux_glibc]
+[ 52% 65123/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/view/insetsanimationcontrolimpl.pb.cc [linux_glibc]
+[ 52% 65124/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/view/insetssource.pb.cc [linux_glibc]
+[ 52% 65125/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/view/insetscontroller.pb.cc [linux_glibc]
+[ 52% 65126/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/view/insetsstate.pb.cc [linux_glibc]
+[ 52% 65127/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/view/insetssourceconsumer.pb.cc [linux_glibc]
+[ 52% 65128/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/view/insetssourcecontrol.pb.cc [linux_glibc]
+[ 52% 65129/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/view/surface.pb.cc [linux_glibc]
+[ 52% 65130/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/view/remote_animation_target.pb.cc [linux_glibc]
+[ 52% 65131/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/view/surfacecontrol.pb.cc [linux_glibc]
+[ 52% 65132/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/view/viewrootimpl.pb.cc [linux_glibc]
+[ 52% 65133/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/view/inputmethod/editorinfo.pb.cc [linux_glibc]
+[ 52% 65134/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/view/windowlayoutparams.pb.cc [linux_glibc]
+[ 52% 65135/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/view/inputmethod/inputconnection.pb.cc [linux_glibc]
+[ 52% 65136/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/view/inputmethod/inputmethodmanager.pb.cc [linux_glibc]
+[ 52% 65137/123809] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/view/inputmethod/inputmethodeditortrace.pb.cc [linux_glibc]
+[ 52% 65138/123809] //system/extras/simpleperf:libsimpleperf protoc etm_branch_list.proto
+[ 52% 65139/123809] //system/extras/simpleperf:libsimpleperf protoc record_file.proto
+[ 52% 65140/123809] //packages/modules/common/proto:libsdk_proto clang++ proto/packages/modules/common/proto/sdk.pb.cc [apex30]
+[ 52% 65141/123809] //packages/modules/common/proto:libsdk_proto static link libsdk_proto.a [apex30]
+[ 52% 65142/123809] //system/extras/simpleperf:libsimpleperf clang++ cmd_help.cpp
+[ 52% 65143/123809] //frameworks/base:libplatformprotos clang++ proto/packages/modules/Permission/service/proto/com/android/role/roleservice.pb.cc [linux_glibc]
+[ 52% 65144/123809] //frameworks/base:libplatformprotos link libplatformprotos.so [linux_glibc]
+[ 52% 65145/123809] //frameworks/base:libplatformprotos generate toc libplatformprotos.so [linux_glibc]
+[ 52% 65146/123809] //frameworks/base/tools/incident_section_gen:incident-section-gen link incident-section-gen [linux_glibc]
+[ 52% 65147/123809] //frameworks/base/tools/incident_report:incident_report link incident_report [linux_glibc]
+[ 52% 65148/123809] //frameworks/base:libplatformprotos install libplatformprotos.so [linux_glibc]
+[ 52% 65149/123809] host Prebuilt: libplatformprotos (out/host/linux-x86/obj/SHARED_LIBRARIES/libplatformprotos_intermediates/libplatformprotos.so)
+[ 52% 65150/123809] Install: out/host/linux-x86/lib64/libplatformprotos.so
+[ 52% 65151/123809] //frameworks/base/tools/incident_report:incident_report install incident_report [linux_glibc]
+[ 52% 65152/123809] host Prebuilt: incident_report (out/host/linux-x86/obj/EXECUTABLES/incident_report_intermediates/incident_report)
+[ 52% 65153/123809] Install: out/host/linux-x86/bin/incident_report
+[ 52% 65154/123809] //system/extras/simpleperf:libsimpleperf clang++ cmd_dumprecord.cpp
+[ 52% 65155/123809] //system/extras/simpleperf:libsimpleperf clang++ cmd_kmem.cpp
+[ 52% 65156/123809] //system/extras/simpleperf:libsimpleperf clang++ cmd_inject.cpp
+[ 52% 65157/123809] //system/extras/simpleperf:libsimpleperf clang++ cmd_merge.cpp
+[ 52% 65158/123809] //system/extras/simpleperf:libsimpleperf clang++ proto/system/extras/simpleperf/cmd_report_sample.pb.cc
+[ 52% 65159/123809] //system/extras/simpleperf:libsimpleperf clang++ command.cpp
+[ 52% 65160/123809] //system/extras/simpleperf:libsimpleperf clang++ cmd_report_sample.cpp
+[ 52% 65161/123809] //system/extras/simpleperf:libsimpleperf clang++ cmd_report.cpp
+[ 52% 65162/123809] //system/extras/simpleperf:libsimpleperf clang++ dso.cpp
+[ 52% 65163/123809] //system/extras/simpleperf:libsimpleperf clang++ proto/system/extras/simpleperf/etm_branch_list.pb.cc
+[ 52% 65164/123809] //system/extras/simpleperf:libsimpleperf clang++ event_attr.cpp
+[ 52% 65165/123809] //system/extras/simpleperf:libsimpleperf clang++ perf_regs.cpp
+[ 52% 65166/123809] //system/extras/simpleperf:libsimpleperf clang++ kallsyms.cpp
+[ 52% 65167/123809] //system/extras/simpleperf:libsimpleperf clang++ read_apk.cpp
+[ 52% 65168/123809] //system/extras/simpleperf:libsimpleperf clang++ read_symbol_map.cpp
+[ 52% 65169/123809] //system/extras/simpleperf:libsimpleperf clang++ read_elf.cpp
+[ 52% 65170/123809] //system/extras/simpleperf:libsimpleperf clang++ record.cpp
+[ 52% 65171/123809] //system/extras/simpleperf:libsimpleperf clang++ proto/system/extras/simpleperf/record_file.pb.cc
+[ 52% 65172/123809] //system/extras/simpleperf:libsimpleperf clang++ event_type.cpp
+[ 52% 65173/123809] //system/extras/simpleperf:libsimpleperf clang++ record_file_writer.cpp
+[ 52% 65174/123809] //system/extras/simpleperf:libsimpleperf clang++ report_utils.cpp
+[ 52% 65175/123809] //system/extras/simpleperf:libsimpleperf clang++ record_file_reader.cpp
+[ 52% 65176/123809] //system/extras/simpleperf:libsimpleperf clang++ thread_tree.cpp
+[ 52% 65177/123809] //system/extras/simpleperf:libsimpleperf clang++ CallChainJoiner.cpp
