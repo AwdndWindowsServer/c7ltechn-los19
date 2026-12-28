@@ -1,277 +1,4 @@
-s/framework:framework-sdkextensions.stubs.source.system metalava merged [common]
-[ 95% 118002/123798] //packages/modules/SdkExtensions:com.android.sdkext-bootclasspath-fragment modular hiddenapi removed dex signatures [common apex30]
-WARNING: An illegal reflective access operation has occurred
-WARNING: Illegal reflective access by com.intellij.util.ReflectionUtil (file:/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/host/linux-x86/framework/metalava.jar) to method java.util.ResourceBundle.setParent(java.util.ResourceBundle)
-WARNING: Please consider reporting this to the maintainers of com.intellij.util.ReflectionUtil
-WARNING: Use --illegal-access=warn to enable warnings of further illegal reflective access operations
-WARNING: All illegal access operations will be denied in a future release
-[ 95% 118003/123798] //frameworks/av/media/ndk:libmediandk link libmediandk.so
-[ 95% 118004/123798] Copy: out/target/product/c7ltechn/symbols/system/lib64/libmediandk.so
-[ 95% 118005/123798] //packages/modules/SdkExtensions/framework:framework-sdkextensions.stubs.system turbine [common]
-[ 95% 118006/123798] //packages/modules/SdkExtensions/framework:framework-sdkextensions.stubs.system for turbine [common]
-[ 95% 118007/123798] //frameworks/av/media/ndk:libmediandk strip libmediandk.so
-[ 95% 118008/123798] //frameworks/av/media/ndk:libmediandk generate toc libmediandk.so
-[ 95% 118009/123798] //frameworks/rs:libRS_internal link libRS_internal.so
-[ 95% 118010/123798] Copy: out/target/product/c7ltechn/symbols/system/lib64/libRS_internal.so
-[ 95% 118011/123798] //frameworks/rs:libRS_internal strip libRS_internal.so
-[ 95% 118012/123798] target Prebuilt: libRS_internal (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libRS_internal_intermediates/libRS_internal.so)
-[ 95% 118013/123798] //frameworks/rs:libRS_internal generate toc libRS_internal.so
-[ 95% 118014/123798] //frameworks/rs/cpu_ref:libRSCpuRef link libRSCpuRef.so
-[ 95% 118015/123798] Copy: out/target/product/c7ltechn/symbols/system/lib64/libRSCpuRef.so
-[ 95% 118016/123798] //frameworks/rs/cpu_ref:libRSCpuRef strip libRSCpuRef.so
-[ 95% 118017/123798] target Prebuilt: libRSCpuRef (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libRSCpuRef_intermediates/libRSCpuRef.so)
-[ 95% 118018/123798] //frameworks/rs/cpu_ref:libRSCpuRef generate toc libRSCpuRef.so
-[ 95% 118019/123798] //frameworks/rs:libRSDriver link libRSDriver.so
-[ 95% 118020/123798] Copy: out/target/product/c7ltechn/symbols/system/lib64/libRSDriver.so
-[ 95% 118021/123798] //frameworks/rs:libRSDriver strip libRSDriver.so
-[ 95% 118022/123798] target Prebuilt: libRSDriver (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libRSDriver_intermediates/libRSDriver.so)
-[ 95% 118023/123798] //packages/modules/SdkExtensions/framework:framework-sdkextensions.stubs.system javac [common]
-[ 95% 118024/123798] //packages/modules/SdkExtensions/framework:framework-sdkextensions.stubs.system d8 [common]
-[ 95% 118025/123798] //frameworks/av/media/ndk:libmediandk header-abi-linker libmediandk.so.lsdump
-[ 95% 118026/123798] //frameworks/av/media/ndk:libmediandk header-abi-diff libmediandk.so.abidiff
-[ 95% 118027/123798] target Prebuilt: libmediandk (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libmediandk_intermediates/libmediandk.so)
-[ 95% 118028/123798] Install: out/target/product/c7ltechn/system/lib64/libmediandk.so
-[ 95% 118029/123798] Install: out/target/product/c7ltechn/system/lib64/libRS_internal.so
-[ 95% 118030/123798] Install: out/target/product/c7ltechn/system/lib64/libRSCpuRef.so
-[ 95% 118031/123798] Install: out/target/product/c7ltechn/system/lib64/libRSDriver.so
-[ 95% 118032/123798] //frameworks/av/services/mediaextractor:mediaextractor link mediaextractor
-[ 95% 118033/123798] Copy: out/target/product/c7ltechn/symbols/system/bin/mediaextractor
-[ 95% 118034/123798] //frameworks/av/services/mediaextractor:mediaextractor strip mediaextractor
-[ 95% 118035/123798] target Prebuilt: mediaextractor (out/target/product/c7ltechn/obj/EXECUTABLES/mediaextractor_intermediates/mediaextractor)
-[ 95% 118036/123798] Install: out/target/product/c7ltechn/system/bin/mediaextractor
-[ 95% 118037/123798] //art/compiler:libart-compiler link libart-compiler.so [arm apex31]
-[ 95% 118038/123798] Copy: out/target/product/c7ltechn/symbols/apex/com.android.art/lib/libart-compiler.so
-[ 95% 118039/123798] //art/compiler:libart-compiler strip libart-compiler.so [arm apex31]
-[ 95% 118040/123798] target Prebuilt: libart-compiler.com.android.art_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libart-compiler.com.android.art_intermediates/libart-compiler.so)
-[ 95% 118041/123798] Install: out/target/product/c7ltechn/system/apex/com.android.art/lib/libart-compiler.so
-[ 95% 118042/123798] //art/compiler:libart-compiler generate toc libart-compiler.so [arm apex31]
-[ 95% 118043/123798] //frameworks/libs/modules-utils/java/com/android/modules/utils/build:modules-utils-build javac [common]
-[ 95% 118044/123798] //art/openjdkjvmti:libopenjdkjvmti link libopenjdkjvmti.so [arm apex31]
-[ 95% 118045/123798] Copy: out/target/product/c7ltechn/symbols/apex/com.android.art/lib/libopenjdkjvmti.so
-[ 95% 118046/123798] //art/openjdkjvmti:libopenjdkjvmti strip libopenjdkjvmti.so [arm apex31]
-[ 95% 118047/123798] target Prebuilt: libopenjdkjvmti.com.android.art_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libopenjdkjvmti.com.android.art_intermediates/libopenjdkjvmti.so)
-[ 95% 118048/123798] Install: out/target/product/c7ltechn/system/apex/com.android.art/lib/libopenjdkjvmti.so
-[ 95% 118049/123798] //frameworks/libs/modules-utils/java/com/android/modules/utils/build:modules-utils-build turbine [common apex29]
-[ 95% 118050/123798] //frameworks/libs/modules-utils/java/com/android/modules/utils/build:modules-utils-build for turbine [common apex29]
-[ 95% 118051/123798] //frameworks/libs/modules-utils/java/com/android/modules/utils/build:modules-utils-build javac [common apex29]
-[ 95% 118052/123798] //frameworks/libs/modules-utils/java/com/android/modules/utils/build:modules-utils-build turbine [common apex30]
-[ 95% 118053/123798] //frameworks/libs/modules-utils/java/com/android/modules/utils/build:modules-utils-build for turbine [common apex30]
-[ 95% 118054/123798] //frameworks/av/services/camera/libcameraservice:libcameraservice link libcameraservice.so
-[ 95% 118055/123798] Copy: out/target/product/c7ltechn/symbols/system/lib64/libcameraservice.so
-[ 95% 118056/123798] //packages/modules/SdkExtensions/framework:framework-sdkextensions turbine [common apex30]
-[ 95% 118057/123798] //packages/modules/SdkExtensions/framework:framework-sdkextensions for turbine [common apex30]
-[ 95% 118058/123798] //packages/modules/SdkExtensions/framework:framework-sdkextensions jarjar [common apex30]
-[ 95% 118059/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/framework-sdkextensions.com.android.sdkext_intermediates/classes-header.jar
-[ 95% 118060/123798] //packages/modules/IPsec:ike-internals for turbine [common apex30]
-[ 95% 118061/123798] //frameworks/av/services/camera/libcameraservice:libcameraservice strip libcameraservice.so
-[ 95% 118062/123798] target Prebuilt: libcameraservice (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libcameraservice_intermediates/libcameraservice.so)
-[ 95% 118063/123798] Install: out/target/product/c7ltechn/system/lib64/libcameraservice.so
-[ 95% 118064/123798] //frameworks/av/services/camera/libcameraservice:libcameraservice generate toc libcameraservice.so
-[ 95% 118065/123798] //frameworks/av/camera/cameraserver:cameraserver link cameraserver
-[ 95% 118066/123798] Copy: out/target/product/c7ltechn/symbols/system/bin/cameraserver
-[ 95% 118067/123798] //frameworks/av/camera/cameraserver:cameraserver strip cameraserver
-[ 95% 118068/123798] target Prebuilt: cameraserver (out/target/product/c7ltechn/obj/EXECUTABLES/cameraserver_intermediates/cameraserver)
-[ 95% 118069/123798] Install: out/target/product/c7ltechn/system/bin/cameraserver
-[ 95% 118070/123798] //packages/modules/SdkExtensions/framework:framework-sdkextensions javac [common apex30]
-[ 95% 118071/123798] //frameworks/libs/modules-utils/java/com/android/modules/utils/build:modules-utils-build javac [common apex30]
-[ 95% 118072/123798] //packages/modules/SdkExtensions/framework:framework-sdkextensions for javac [common apex30]
-[ 95% 118073/123798] //packages/modules/SdkExtensions/framework:framework-sdkextensions jarjar [common apex30]
-[ 95% 118074/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/framework-sdkextensions.com.android.sdkext_intermediates/classes.jar
-[ 95% 118075/123798] //frameworks/libs/modules-utils/java/com/android/internal/util:modules-utils-preconditions turbine [common]
-[ 95% 118076/123798] //packages/modules/IPsec:ike-internals for javac [common apex30]
-[ 95% 118077/123798] //frameworks/libs/modules-utils/java/com/android/internal/util:modules-utils-preconditions for turbine [common]
-[ 95% 118078/123798] //packages/modules/SdkExtensions/framework:framework-sdkextensions d8 [common apex30]
-[ 95% 118079/123798] //packages/modules/SdkExtensions/framework:framework-sdkextensions align [common apex30]
-[ 95% 118080/123798] //frameworks/libs/modules-utils/java/com/android/internal/util:modules-utils-preconditions javac [common]
-[ 95% 118081/123798] //packages/modules/SdkExtensions:com.android.sdkext-bootclasspath-fragment modular hiddenapi stub flags [common apex30]
-[ 95% 118082/123798] //packages/modules/SdkExtensions:com.android.sdkext-bootclasspath-fragment modular hiddenapi annotation flags [common apex30]
-[ 95% 118083/123798] //frameworks/libs/modules-utils/java/com/android/internal/util:modules-utils-preconditions turbine [common apex10000]
-[ 95% 118084/123798] //frameworks/libs/modules-utils/java/com/android/internal/util:modules-utils-preconditions for turbine [common apex10000]
-[ 95% 118085/123798] //packages/modules/SdkExtensions:com.android.sdkext-bootclasspath-fragment modular hiddenapi all flags [common apex30]
-[ 95% 118086/123798] //packages/modules/SdkExtensions:com.android.sdkext-bootclasspath-fragment hiddenapi encode dex [common apex30]
-[ 95% 118087/123798] //packages/modules/SdkExtensions:com.android.sdkext-bootclasspath-fragment align [common apex30]
-[ 95% 118088/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/framework-sdkextensions.com.android.sdkext_intermediates/javalib.jar
-[ 95% 118089/123798] Copy: out/target/product/c7ltechn/obj/JAVA_LIBRARIES/framework-sdkextensions.com.android.sdkext_intermediates/javalib.jar
-[ 95% 118090/123798] Install: out/target/product/c7ltechn/system/apex/com.android.sdkext/javalib/framework-sdkextensions.jar
-[ 95% 118091/123798] Install: out/target/product/c7ltechn/fake_packages/com.android.sdkext-timestamp
-[ 95% 118092/123798] //art/oatdump:oatdump link oatdump [apex31]
-[ 95% 118093/123798] Copy: out/target/product/c7ltechn/symbols/apex/com.android.art/bin/oatdump
-[ 95% 118094/123798] //art/oatdump:oatdump strip oatdump [apex31]
-[ 95% 118095/123798] target Prebuilt: oatdump.com.android.art (out/target/product/c7ltechn/obj/EXECUTABLES/oatdump.com.android.art_intermediates/oatdump)
-[ 95% 118096/123798] Install: out/target/product/c7ltechn/system/apex/com.android.art/bin/oatdump
-[ 95% 118097/123798] //frameworks/av/cmds/screenrecord:screenrecord link screenrecord
-[ 95% 118098/123798] Copy: out/target/product/c7ltechn/symbols/system/bin/screenrecord
-[ 95% 118099/123798] //frameworks/av/cmds/screenrecord:screenrecord strip screenrecord
-[ 95% 118100/123798] target Prebuilt: screenrecord (out/target/product/c7ltechn/obj/EXECUTABLES/screenrecord_intermediates/screenrecord)
-[ 95% 118101/123798] Install: out/target/product/c7ltechn/system/bin/screenrecord
-[ 95% 118102/123798] //frameworks/av/media/libaudioclient:spatializer-aidl-cpp link spatializer-aidl-cpp.so [arm]
-[ 95% 118103/123798] Copy: out/target/product/c7ltechn/symbols/system/lib/spatializer-aidl-cpp.so
-[ 95% 118104/123798] //frameworks/av/media/libaudioclient:spatializer-aidl-cpp strip spatializer-aidl-cpp.so [arm]
-[ 95% 118105/123798] target Prebuilt: spatializer-aidl-cpp_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/spatializer-aidl-cpp_intermediates/spatializer-aidl-cpp.so)
-[ 95% 118106/123798] Install: out/target/product/c7ltechn/system/lib/spatializer-aidl-cpp.so
-[ 95% 118107/123798] //frameworks/av/media/libaudioclient:spatializer-aidl-cpp generate toc spatializer-aidl-cpp.so [arm]
-[ 95% 118108/123798] //frameworks/av/media/libaudioclient:audiopolicy-aidl-cpp link audiopolicy-aidl-cpp.so [arm]
-[ 95% 118109/123798] Copy: out/target/product/c7ltechn/symbols/system/lib/audiopolicy-aidl-cpp.so
-[ 95% 118110/123798] //frameworks/av/media/libaudioclient:audiopolicy-aidl-cpp strip audiopolicy-aidl-cpp.so [arm]
-[ 95% 118111/123798] target Prebuilt: audiopolicy-aidl-cpp_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/audiopolicy-aidl-cpp_intermediates/audiopolicy-aidl-cpp.so)
-[ 95% 118112/123798] Install: out/target/product/c7ltechn/system/lib/audiopolicy-aidl-cpp.so
-[ 95% 118113/123798] //frameworks/av/media/libaudioclient:audiopolicy-aidl-cpp generate toc audiopolicy-aidl-cpp.so [arm]
-[ 95% 118114/123798] //frameworks/av/media/libaudioclient:libaudiopolicy link libaudiopolicy.so [arm]
-[ 95% 118115/123798] Copy: out/target/product/c7ltechn/symbols/system/lib/libaudiopolicy.so
-[ 95% 118116/123798] //frameworks/av/media/libaudioclient:libaudiopolicy strip libaudiopolicy.so [arm]
-[ 95% 118117/123798] target Prebuilt: libaudiopolicy_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libaudiopolicy_intermediates/libaudiopolicy.so)
-[ 95% 118118/123798] Install: out/target/product/c7ltechn/system/lib/libaudiopolicy.so
-[ 95% 118119/123798] //frameworks/av/media/libaudioclient:libaudiopolicy generate toc libaudiopolicy.so [arm]
-[ 95% 118120/123798] //frameworks/av/media/libaudioclient:libaudioclient link libaudioclient.so [arm]
-[ 95% 118121/123798] Copy: out/target/product/c7ltechn/symbols/system/lib/libaudioclient.so
-[ 95% 118122/123798] //frameworks/av/media/libaudioclient:libaudioclient strip libaudioclient.so [arm]
-[ 95% 118123/123798] target Prebuilt: libaudioclient_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libaudioclient_intermediates/libaudioclient.so)
-[ 95% 118124/123798] Install: out/target/product/c7ltechn/system/lib/libaudioclient.so
-[ 95% 118125/123798] //frameworks/av/media/libaudioclient:libaudioclient generate toc libaudioclient.so [arm]
-[ 95% 118126/123798] //frameworks/av/media/libaaudio/src:libaaudio_internal link libaaudio_internal.so [arm]
-[ 95% 118127/123798] Copy: out/target/product/c7ltechn/symbols/system/lib/libaaudio_internal.so
-[ 95% 118128/123798] //frameworks/av/media/libaaudio/src:libaaudio_internal strip libaaudio_internal.so [arm]
-[ 95% 118129/123798] target Prebuilt: libaaudio_internal_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libaaudio_internal_intermediates/libaaudio_internal.so)
-[ 95% 118130/123798] Install: out/target/product/c7ltechn/system/lib/libaaudio_internal.so
-[ 95% 118131/123798] //frameworks/av/media/libaaudio/src:libaaudio_internal generate toc libaaudio_internal.so [arm]
-[ 95% 118132/123798] //frameworks/av/media/libaaudio/src:libaaudio link libaaudio.so [arm]
-[ 95% 118133/123798] Copy: out/target/product/c7ltechn/symbols/system/lib/libaaudio.so
-[ 95% 118134/123798] //frameworks/av/media/libaaudio/src:libaaudio strip libaaudio.so [arm]
-[ 95% 118135/123798] //frameworks/av/media/libaaudio/src:libaaudio generate toc libaaudio.so [arm]
-[ 95% 118136/123798] //frameworks/libs/modules-utils/java/com/android/internal/util:modules-utils-preconditions javac [common apex10000]
-[ 95% 118137/123798] //frameworks/av/media/libaaudio/src:libaaudio header-abi-linker libaaudio.so.lsdump [arm]
-[ 95% 118138/123798] //frameworks/av/media/libaaudio/src:libaaudio header-abi-diff libaaudio.so.abidiff [arm]
-[ 95% 118139/123798] target Prebuilt: libaaudio_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libaaudio_intermediates/libaaudio.so)
-[ 95% 118140/123798] Install: out/target/product/c7ltechn/system/lib/libaaudio.so
-[ 95% 118141/123798] //system/bt/main:libbluetooth link libbluetooth.so [arm]
-[ 95% 118142/123798] Copy: out/target/product/c7ltechn/symbols/system/lib/libbluetooth.so
-[ 95% 118143/123798] //system/bt/main:libbluetooth strip libbluetooth.so [arm]
-[ 95% 118144/123798] target Prebuilt: libbluetooth_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libbluetooth_intermediates/libbluetooth.so)
-[ 95% 118145/123798] Install: out/target/product/c7ltechn/system/lib/libbluetooth.so
-[ 95% 118146/123798] Symlink: out/target/product/c7ltechn/system/app/Bluetooth/lib/arm64/libbluetooth_jni.so ->  /system/lib64/libbluetooth_jni.so
-[ 95% 118147/123798] //external/sqlite/dist:sqlite3 link sqlite3
-[ 95% 118148/123798] Copy: out/target/product/c7ltechn/symbols/system/bin/sqlite3
-[ 95% 118149/123798] //external/sqlite/dist:sqlite3 strip sqlite3
-[ 95% 118150/123798] target Prebuilt: sqlite3 (out/target/product/c7ltechn/obj/EXECUTABLES/sqlite3_intermediates/sqlite3)
-[ 95% 118151/123798] Install: out/target/product/c7ltechn/system/bin/sqlite3
-[ 95% 118152/123798] //external/iproute2/misc:ss link ss
-[ 95% 118153/123798] Copy: out/target/product/c7ltechn/symbols/system/bin/ss
-[ 95% 118154/123798] //external/iproute2/misc:ss strip ss
-[ 95% 118155/123798] target Prebuilt: ss (out/target/product/c7ltechn/obj/EXECUTABLES/ss_intermediates/ss)
-[ 95% 118156/123798] Install: out/target/product/c7ltechn/system/bin/ss
-[ 95% 118157/123798] //external/openssh:ssh link ssh
-[ 95% 118158/123798] Copy: out/target/product/c7ltechn/symbols/system/product/bin/ssh
-[ 95% 118159/123798] //external/openssh:ssh strip ssh
-[ 95% 118160/123798] target Prebuilt: ssh (out/target/product/c7ltechn/obj/EXECUTABLES/ssh_intermediates/ssh)
-[ 95% 118161/123798] Install: out/target/product/c7ltechn/system/product/bin/ssh
-[ 95% 118162/123798] //external/openssh:ssh-keygen link ssh-keygen
-[ 95% 118163/123798] Copy: out/target/product/c7ltechn/symbols/system/product/bin/ssh-keygen
-[ 95% 118164/123798] //external/openssh:ssh-keygen strip ssh-keygen
-[ 95% 118165/123798] target Prebuilt: ssh-keygen (out/target/product/c7ltechn/obj/EXECUTABLES/ssh-keygen_intermediates/ssh-keygen)
-[ 95% 118166/123798] Install: out/target/product/c7ltechn/system/product/bin/ssh-keygen
-[ 95% 118167/123798] //external/openssh:sshd link sshd
-[ 95% 118168/123798] Copy: out/target/product/c7ltechn/symbols/system/product/bin/sshd
-[ 95% 118169/123798] //external/openssh:sshd strip sshd
-[ 95% 118170/123798] target Prebuilt: sshd (out/target/product/c7ltechn/obj/EXECUTABLES/sshd_intermediates/sshd)
-[ 95% 118171/123798] Install: out/target/product/c7ltechn/system/product/bin/sshd
-[ 95% 118172/123798] //packages/modules/StatsD/statsd:statsd link statsd [com.android.os.statsd]
-[ 95% 118173/123798] Copy: out/target/product/c7ltechn/symbols/apex/com.android.os.statsd/bin/statsd
-[ 95% 118174/123798] //packages/modules/StatsD/statsd:statsd strip statsd [com.android.os.statsd]
-[ 95% 118175/123798] target Prebuilt: statsd.com.android.os.statsd (out/target/product/c7ltechn/obj/EXECUTABLES/statsd.com.android.os.statsd_intermediates/statsd)
-[ 95% 118176/123798] Install: out/target/product/c7ltechn/system/apex/com.android.os.statsd/bin/statsd
-[ 95% 118177/123798] //system/core/storaged:storaged link storaged
-[ 95% 118178/123798] Copy: out/target/product/c7ltechn/symbols/system/bin/storaged
-[ 95% 118179/123798] //system/core/storaged:storaged strip storaged
-[ 95% 118180/123798] target Prebuilt: storaged (out/target/product/c7ltechn/obj/EXECUTABLES/storaged_intermediates/storaged)
-[ 95% 118181/123798] Install: out/target/product/c7ltechn/system/bin/storaged
-[ 95% 118182/123798] //external/strace:strace link strace
-[ 95% 118183/123798] Copy: out/target/product/c7ltechn/symbols/system/bin/strace
-[ 95% 118184/123798] //frameworks/av/media/libmedia:libmedia link libmedia.so [arm]
-[ 95% 118185/123798] Copy: out/target/product/c7ltechn/symbols/system/lib/libmedia.so
-[ 95% 118186/123798] //external/strace:strace strip strace
-[ 95% 118187/123798] target Prebuilt: strace (out/target/product/c7ltechn/obj/EXECUTABLES/strace_intermediates/strace)
-[ 95% 118188/123798] Install: out/target/product/c7ltechn/system/bin/strace
-[ 95% 118189/123798] //frameworks/av/media/libmedia:libmedia strip libmedia.so [arm]
-[ 95% 118190/123798] target Prebuilt: libmedia_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libmedia_intermediates/libmedia.so)
-[ 95% 118191/123798] Install: out/target/product/c7ltechn/system/lib/libmedia.so
-[ 95% 118192/123798] //frameworks/av/media/libmedia:libmedia generate toc libmedia.so [arm]
-[ 95% 118193/123798] //frameworks/av/media/libheif:libheif link libheif.so [arm]
-[ 95% 118194/123798] Copy: out/target/product/c7ltechn/symbols/system/lib/libheif.so
-[ 95% 118195/123798] //frameworks/av/media/libheif:libheif strip libheif.so [arm]
-[ 95% 118196/123798] target Prebuilt: libheif_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libheif_intermediates/libheif.so)
-[ 95% 118197/123798] Install: out/target/product/c7ltechn/system/lib/libheif.so
-[ 95% 118198/123798] //frameworks/av/media/libheif:libheif generate toc libheif.so [arm]
-[ 95% 118199/123798] //frameworks/av/drm/libmediadrm:libmediadrm link libmediadrm.so [arm]
-[ 95% 118200/123798] Copy: out/target/product/c7ltechn/symbols/system/lib/libmediadrm.so
-[ 95% 118201/123798] //frameworks/av/drm/libmediadrm:libmediadrm strip libmediadrm.so [arm]
-[ 95% 118202/123798] target Prebuilt: libmediadrm_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libmediadrm_intermediates/libmediadrm.so)
-[ 95% 118203/123798] Install: out/target/product/c7ltechn/system/lib/libmediadrm.so
-[ 95% 118204/123798] //frameworks/av/drm/libmediadrm:libmediadrm generate toc libmediadrm.so [arm]
-[ 95% 118205/123798] //frameworks/av/drm/libmediadrm:libmediadrmmetrics_consumer link libmediadrmmetrics_consumer.so [arm]
-[ 95% 118206/123798] Copy: out/target/product/c7ltechn/symbols/system/lib/libmediadrmmetrics_consumer.so
-[ 95% 118207/123798] //frameworks/av/drm/libmediadrm:libmediadrmmetrics_consumer strip libmediadrmmetrics_consumer.so [arm]
-[ 95% 118208/123798] target Prebuilt: libmediadrmmetrics_consumer_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libmediadrmmetrics_consumer_intermediates/libmediadrmmetrics_consumer.so)
-[ 95% 118209/123798] Install: out/target/product/c7ltechn/system/lib/libmediadrmmetrics_consumer.so
-[ 95% 118210/123798] //frameworks/av/drm/libmediadrm:libmediadrmmetrics_consumer generate toc libmediadrmmetrics_consumer.so [arm]
-[ 95% 118211/123798] //frameworks/av/services/mediaresourcemanager:libresourcemanagerservice link libresourcemanagerservice.so [arm]
-[ 95% 118212/123798] Copy: out/target/product/c7ltechn/symbols/system/lib/libresourcemanagerservice.so
-[ 95% 118213/123798] //frameworks/av/services/mediaresourcemanager:libresourcemanagerservice strip libresourcemanagerservice.so [arm]
-[ 95% 118214/123798] target Prebuilt: libresourcemanagerservice_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libresourcemanagerservice_intermediates/libresourcemanagerservice.so)
-[ 95% 118215/123798] //art/dex2oat:dex2oat link dex2oat32 [arm apex31]
-[ 95% 118216/123798] Install: out/target/product/c7ltechn/system/lib/libresourcemanagerservice.so
-[ 95% 118217/123798] Copy: out/target/product/c7ltechn/symbols/apex/com.android.art/bin/dex2oat32
-[ 95% 118218/123798] //frameworks/av/services/mediaresourcemanager:libresourcemanagerservice generate toc libresourcemanagerservice.so [arm]
-[ 95% 118219/123798] //art/dex2oat:dex2oat strip dex2oat32 [arm apex31]
-[ 95% 118220/123798] target Prebuilt: dex2oat.com.android.art_32 (out/target/product/c7ltechn/obj_arm/EXECUTABLES/dex2oat.com.android.art_intermediates/dex2oat32)
-[ 95% 118221/123798] Install: out/target/product/c7ltechn/system/apex/com.android.art/bin/dex2oat32
-[ 95% 118222/123798] Install: out/target/product/c7ltechn/fake_packages/com.android.art-timestamp
-[ 95% 118223/123798] //frameworks/av/media/libstagefright:libstagefright link libstagefright.so [arm]
-[ 95% 118224/123798] Copy: out/target/product/c7ltechn/symbols/system/lib/libstagefright.so
-[ 95% 118225/123798] //frameworks/av/media/libstagefright:libstagefright strip libstagefright.so [arm]
-[ 95% 118226/123798] target Prebuilt: libstagefright_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libstagefright_intermediates/libstagefright.so)
-[ 95% 118227/123798] Install: out/target/product/c7ltechn/system/lib/libstagefright.so
-[ 95% 118228/123798] //frameworks/av/media/libstagefright:libstagefright generate toc libstagefright.so [arm]
-[ 95% 118229/123798] //frameworks/av/media/ndk:libmediandk link libmediandk.so [arm]
-[ 95% 118230/123798] Copy: out/target/product/c7ltechn/symbols/system/lib/libmediandk.so
-[ 95% 118231/123798] //frameworks/av/media/ndk:libmediandk strip libmediandk.so [arm]
-[ 95% 118232/123798] //frameworks/av/media/ndk:libmediandk generate toc libmediandk.so [arm]
-[ 95% 118233/123798] //frameworks/rs:libRS_internal link libRS_internal.so [arm]
-[ 95% 118234/123798] Copy: out/target/product/c7ltechn/symbols/system/lib/libRS_internal.so
-[ 95% 118235/123798] //frameworks/rs:libRS_internal strip libRS_internal.so [arm]
-[ 95% 118236/123798] target Prebuilt: libRS_internal_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libRS_internal_intermediates/libRS_internal.so)
-[ 95% 118237/123798] //frameworks/rs:libRS_internal generate toc libRS_internal.so [arm]
-[ 95% 118238/123798] //frameworks/rs/cpu_ref:libRSCpuRef link libRSCpuRef.so [arm]
-[ 95% 118239/123798] Copy: out/target/product/c7ltechn/symbols/system/lib/libRSCpuRef.so
-[ 95% 118240/123798] //frameworks/rs/cpu_ref:libRSCpuRef strip libRSCpuRef.so [arm]
-[ 95% 118241/123798] target Prebuilt: libRSCpuRef_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libRSCpuRef_intermediates/libRSCpuRef.so)
-[ 95% 118242/123798] //frameworks/rs/cpu_ref:libRSCpuRef generate toc libRSCpuRef.so [arm]
-[ 95% 118243/123798] //frameworks/rs:libRSDriver link libRSDriver.so [arm]
-[ 95% 118244/123798] Copy: out/target/product/c7ltechn/symbols/system/lib/libRSDriver.so
-[ 95% 118245/123798] //frameworks/rs:libRSDriver strip libRSDriver.so [arm]
-[ 95% 118246/123798] target Prebuilt: libRSDriver_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libRSDriver_intermediates/libRSDriver.so)
-[ 95% 118247/123798] //frameworks/native/services/surfaceflinger:surfaceflinger link surfaceflinger
-[ 95% 118248/123798] Copy: out/target/product/c7ltechn/symbols/system/bin/surfaceflinger
-[ 95% 118249/123798] //frameworks/base/libs/hwui:libhwui link libhwui.so
-[ 95% 118250/123798] Copy: out/target/product/c7ltechn/symbols/system/lib64/libhwui.so
-[ 95% 118251/123798] //frameworks/base/libs/hwui:libhwui strip libhwui.so
-[ 95% 118252/123798] target Prebuilt: libhwui (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libhwui_intermediates/libhwui.so)
-[ 95% 118253/123798] Install: out/target/product/c7ltechn/system/lib64/libhwui.so
-[ 95% 118254/123798] //frameworks/base/libs/hwui:libhwui generate toc libhwui.so
-[ 95% 118255/123798] Copy: out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libhwui_intermediates/libhwui.so.toc
-[ 95% 118256/123798] //frameworks/av/media/ndk:libmediandk header-abi-linker libmediandk.so.lsdump [arm]
-[ 95% 118257/123798] //frameworks/av/media/ndk:libmediandk header-abi-diff libmediandk.so.abidiff [arm]
-[ 95% 118258/123798] target Prebuilt: libmediandk_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libmediandk_intermediates/libmediandk.so)
-[ 95% 118259/123798] Install: out/target/product/c7ltechn/system/lib/libmediandk.so
-[ 95% 118260/123798] Install: out/target/product/c7ltechn/system/lib/libRS_internal.so
-[ 95% 118261/123798] Install: out/target/product/c7ltechn/system/lib/libRSCpuRef.so
-[ 95% 118262/123798] Install: out/target/product/c7ltechn/system/lib/libRSDriver.so
-[ 95% 118263/123798] //frameworks/base/core/jni:libandroid_runtime link libandroid_runtime.so
-[ 95% 118264/123798] Copy: out/target/product/c7ltechn/symbols/system/lib64/libandroid_runtime.so
-[ 95% 118265/123798] //frameworks/base/core/jni:libandroid_runtime strip libandroid_runtime.so
-[ 95% 118266/123798] target Prebuilt: libandroid_runtime (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libandroid_runtime_intermediates/libandroid_runtime.so)
-[ 95% 118267/123798] Install: out/target/product/c7ltechn/system/lib64/libandroid_runtime.so
-[ 95% 118268/123798] //frameworks/base/core/jni:libandroid_runtime generate toc libandroid_runtime.so
-[ 95% 118269/123798] Copy: out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libandroid_runtime_intermediates/libandroid_runtime.so.toc
+_intermediates/libandroid_runtime.so.toc
 [ 95% 118270/123798] //frameworks/rs:libRSCacheDir link libRSCacheDir.so
 [ 95% 118271/123798] Copy: out/target/product/c7ltechn/symbols/system/lib64/libRSCacheDir.so
 [ 95% 118272/123798] //frameworks/rs:libRSCacheDir strip libRSCacheDir.so
@@ -2803,3 +2530,267 @@ WARNING: All illegal access operations will be denied in a future release
 [ 97% 120665/123798] //prebuilts/sdk/current/support:android-support-localbroadcastmanager for javac [common]
 [ 97% 120666/123798] //prebuilts/sdk/current/support:android-support-print javac [common]
 [ 97% 120667/123798] //prebuilts/sdk/current/support:android-support-print for javac [common]
+[ 97% 120668/123798] //prebuilts/sdk/current/support:android-support-v7-cardview turbine [common]
+[ 97% 120669/123798] //prebuilts/sdk/current/support:android-support-v7-cardview for turbine [common]
+[ 97% 120670/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/android-support-v7-cardview_intermediates/classes-header.jar
+[ 97% 120671/123798] //prebuilts/sdk/current/support:android-support-v7-cardview javac [common]
+[ 97% 120672/123798] //prebuilts/sdk/current/support:android-support-v7-cardview for javac [common]
+[ 97% 120673/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/android-support-v7-cardview_intermediates/classes.jar
+[ 97% 120674/123798] //prebuilts/sdk/current/support:android-versionedparcelable turbine [common]
+[ 97% 120675/123798] //prebuilts/sdk/current/support:android-versionedparcelable for turbine [common]
+[ 97% 120676/123798] //frameworks/base:android_stubs_current for javac [common]
+[ 97% 120677/123798] //frameworks/base:android-non-updatable.stubs d8 [common]
+[ 97% 120678/123798] //prebuilts/sdk/current/support:android-versionedparcelable javac [common]
+[ 97% 120679/123798] //prebuilts/sdk/current/support:android-versionedparcelable for javac [common]
+[ 97% 120680/123798] //prebuilts/sdk/current/support:android-support-compat turbine [common]
+[ 97% 120681/123798] //prebuilts/sdk/current/support:android-support-compat for turbine [common]
+[ 97% 120682/123798] //prebuilts/sdk/current/support:android-support-compat javac [common]
+[ 97% 120683/123798] //prebuilts/sdk/current/support:android-support-asynclayoutinflater turbine [common]
+[ 97% 120684/123798] //prebuilts/sdk/current/support:android-support-asynclayoutinflater for turbine [common]
+[ 97% 120685/123798] //prebuilts/sdk/current/support:android-support-compat for javac [common]
+[ 97% 120686/123798] //prebuilts/sdk/current/support:android-support-customview turbine [common]
+[ 97% 120687/123798] //prebuilts/sdk/current/support:android-support-customview for turbine [common]
+[ 97% 120688/123798] //prebuilts/sdk/current/support:android-support-asynclayoutinflater javac [common]
+[ 97% 120689/123798] //prebuilts/sdk/current/extras/constraint-layout-x:androidx-constraintlayout_constraintlayout turbine [common]
+[ 97% 120690/123798] //prebuilts/sdk/current/support:android-support-asynclayoutinflater for javac [common]
+[ 97% 120691/123798] //prebuilts/sdk/current/support:android-support-coordinatorlayout turbine [common]
+[ 97% 120692/123798] //prebuilts/sdk/current/support:android-support-coordinatorlayout for turbine [common]
+[ 97% 120693/123798] //prebuilts/sdk/current/support:android-support-customview javac [common]
+[ 97% 120694/123798] //prebuilts/sdk/current/support:android-support-customview for javac [common]
+[ 97% 120695/123798] //prebuilts/sdk/current/support:android-support-coordinatorlayout javac [common]
+[ 97% 120696/123798] //prebuilts/sdk/current/support:android-support-coordinatorlayout for javac [common]
+[ 97% 120697/123798] //prebuilts/sdk/current/support:android-support-drawerlayout turbine [common]
+[ 97% 120698/123798] //prebuilts/sdk/current/support:android-support-drawerlayout for turbine [common]
+[ 97% 120699/123798] //prebuilts/sdk/current/support:android-support-loader turbine [common]
+[ 97% 120700/123798] //prebuilts/sdk/current/support:android-support-loader for turbine [common]
+[ 97% 120701/123798] //prebuilts/sdk/current/support:android-support-drawerlayout javac [common]
+[ 97% 120702/123798] //prebuilts/sdk/current/support:android-support-loader javac [common]
+[ 97% 120703/123798] //prebuilts/sdk/current/support:android-support-drawerlayout for javac [common]
+[ 97% 120704/123798] //prebuilts/sdk/current/support:android-support-loader for javac [common]
+[ 97% 120705/123798] //prebuilts/sdk/current/support:android-support-core-utils turbine [common]
+[ 97% 120706/123798] //prebuilts/sdk/current/support:android-support-core-utils for turbine [common]
+[ 97% 120707/123798] //prebuilts/sdk/current/support:android-support-media-compat turbine [common]
+[ 97% 120708/123798] //prebuilts/sdk/current/support:android-support-core-utils javac [common]
+[ 97% 120709/123798] //prebuilts/sdk/current/support:android-support-core-utils for javac [common]
+[ 97% 120710/123798] //prebuilts/sdk/current/support:android-support-dynamic-animation turbine [common]
+[ 97% 120711/123798] //prebuilts/sdk/current/support:android-support-media-compat for turbine [common]
+[ 97% 120712/123798] //prebuilts/sdk/current/support:android-support-dynamic-animation for turbine [common]
+[ 97% 120713/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/android-support-dynamic-animation_intermediates/classes-header.jar
+[ 97% 120714/123798] //prebuilts/sdk/current/support:android-support-slidingpanelayout turbine [common]
+[ 97% 120715/123798] //prebuilts/sdk/current/support:android-support-slidingpanelayout for turbine [common]
+[ 97% 120716/123798] //prebuilts/sdk/current/support:android-support-dynamic-animation javac [common]
+[ 97% 120717/123798] //prebuilts/sdk/current/support:android-support-dynamic-animation for javac [common]
+[ 97% 120718/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/android-support-dynamic-animation_intermediates/classes.jar
+[ 97% 120719/123798] //prebuilts/sdk/current/support:android-support-media-compat javac [common]
+[ 97% 120720/123798] //prebuilts/sdk/current/support:android-support-media-compat for javac [common]
+[ 97% 120721/123798] //prebuilts/sdk/current/support:android-support-swiperefreshlayout turbine [common]
+[ 97% 120722/123798] //prebuilts/sdk/current/support:android-support-swiperefreshlayout for turbine [common]
+[ 97% 120723/123798] //prebuilts/sdk/current/support:android-support-slidingpanelayout javac [common]
+[ 97% 120724/123798] //prebuilts/sdk/current/support:android-support-slidingpanelayout for javac [common]
+[ 97% 120725/123798] //prebuilts/sdk/current/support:android-support-swiperefreshlayout javac [common]
+[ 97% 120726/123798] //prebuilts/sdk/current/support:android-support-swiperefreshlayout for javac [common]
+[ 97% 120727/123798] //prebuilts/sdk/current/support:android-support-transition turbine [common]
+[ 97% 120728/123798] //prebuilts/sdk/current/support:android-support-transition for turbine [common]
+[ 97% 120729/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/android-support-transition_intermediates/classes-header.jar
+[ 97% 120730/123798] //prebuilts/sdk/current/support:android-support-vectordrawable turbine [common]
+[ 97% 120731/123798] //prebuilts/sdk/current/support:android-support-transition javac [common]
+[ 97% 120732/123798] //prebuilts/sdk/current/support:android-support-transition for javac [common]
+[ 97% 120733/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/android-support-transition_intermediates/classes.jar
+[ 97% 120734/123798] //prebuilts/sdk/current/support:android-support-vectordrawable for turbine [common]
+[ 97% 120735/123798] //prebuilts/sdk/current/support:android-support-vectordrawable javac [common]
+[ 97% 120736/123798] //prebuilts/sdk/current/support:android-support-vectordrawable for javac [common]
+[ 97% 120737/123798] //prebuilts/sdk/current/extras/constraint-layout-x:androidx-constraintlayout_constraintlayout for turbine [common]
+[ 97% 120738/123798] //prebuilts/sdk/current/support:android-support-viewpager turbine [common]
+[ 97% 120739/123798] //prebuilts/sdk/current/support:android-support-viewpager for turbine [common]
+[ 97% 120740/123798] //prebuilts/sdk/current/support:android-support-viewpager javac [common]
+[ 97% 120741/123798] //frameworks/base:android_stubs_current d8 [common]
+[ 97% 120742/123798] //prebuilts/sdk/current/support:android-support-viewpager for javac [common]
+[ 97% 120743/123798] //prebuilts/sdk/current/support:android-support-core-ui turbine [common]
+[ 97% 120744/123798] //prebuilts/sdk/current/support:android-support-core-ui for turbine [common]
+[ 97% 120745/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/android-support-core-ui_intermediates/classes-header.jar
+[ 97% 120746/123798] //prebuilts/sdk/current/support:android-support-core-ui javac [common]
+[ 97% 120747/123798] //prebuilts/sdk/current/support:android-support-animatedvectordrawable turbine [common]
+[ 97% 120748/123798] //prebuilts/sdk/current/support:android-support-animatedvectordrawable for turbine [common]
+[ 97% 120749/123798] //prebuilts/sdk/current/support:android-support-core-ui for javac [common]
+[ 97% 120750/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/android-support-core-ui_intermediates/classes.jar
+[ 97% 120751/123798] //prebuilts/sdk/current/extras/constraint-layout-x:androidx-constraintlayout_constraintlayout javac [common]
+[ 97% 120752/123798] //prebuilts/sdk/current/extras/constraint-layout-x:androidx-constraintlayout_constraintlayout turbine [common apex30]
+[ 97% 120753/123798] //prebuilts/sdk/current/support:android-support-fragment turbine [common]
+[ 97% 120754/123798] //prebuilts/sdk/current/support:android-support-fragment for turbine [common]
+[ 97% 120755/123798] //prebuilts/sdk/current/support:android-support-animatedvectordrawable javac [common]
+[ 97% 120756/123798] //prebuilts/sdk/current/support:android-support-animatedvectordrawable for javac [common]
+[ 97% 120757/123798] //prebuilts/sdk/current/support:android-support-v7-recyclerview turbine [common]
+[ 97% 120758/123798] //prebuilts/sdk/current/support:android-support-v4 turbine [common]
+[ 97% 120759/123798] //prebuilts/sdk/current/support:android-support-v4 for turbine [common]
+[ 97% 120760/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/android-support-v4_intermediates/classes-header.jar
+[ 97% 120761/123798] //prebuilts/sdk/current/support:android-support-fragment javac [common]
+[ 97% 120762/123798] //prebuilts/sdk/current/support:android-support-fragment for javac [common]
+[ 97% 120763/123798] //prebuilts/sdk/current/support:android-support-v13 turbine [common]
+[ 97% 120764/123798] //prebuilts/sdk/current/support:android-support-v13 for turbine [common]
+[ 97% 120765/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/android-support-v13_intermediates/classes-header.jar
+[ 97% 120766/123798] //prebuilts/sdk/current/support:android-support-v4 javac [common]
+[ 97% 120767/123798] //prebuilts/sdk/current/support:android-support-v4 for javac [common]
+[ 97% 120768/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/android-support-v4_intermediates/classes.jar
+[ 97% 120769/123798] //prebuilts/sdk/current/support:android-support-v7-recyclerview for turbine [common]
+[ 97% 120770/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/android-support-v7-recyclerview_intermediates/classes-header.jar
+[ 97% 120771/123798] //prebuilts/sdk/current/support:android-support-v13 javac [common]
+[ 97% 120772/123798] //prebuilts/sdk/current/support:android-support-v7-appcompat turbine [common]
+[ 97% 120773/123798] //prebuilts/sdk/current/support:android-support-v13 for javac [common]
+[ 97% 120774/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/android-support-v13_intermediates/classes.jar
+[ 97% 120775/123798] //prebuilts/sdk/current/support:android-support-v7-appcompat for turbine [common]
+[ 97% 120776/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/android-support-v7-appcompat_intermediates/classes-header.jar
+[ 97% 120777/123798] //prebuilts/sdk/current/extras/constraint-layout-x:androidx-constraintlayout_constraintlayout for javac [common]
+[ 97% 120778/123798] //prebuilts/sdk/current/support:android-support-v7-recyclerview javac [common]
+[ 97% 120779/123798] //prebuilts/sdk/current/support:android-support-v7-recyclerview for javac [common]
+[ 97% 120780/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/android-support-v7-recyclerview_intermediates/classes.jar
+[ 97% 120781/123798] //prebuilts/sdk/current/extras/constraint-layout-x:androidx-constraintlayout_constraintlayout for turbine [common apex30]
+[ 97% 120782/123798] //prebuilts/sdk/current/support:android-support-v7-appcompat javac [common]
+[ 97% 120783/123798] //prebuilts/sdk/current/support:android-support-v7-appcompat for javac [common]
+[ 97% 120784/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/android-support-v7-appcompat_intermediates/classes.jar
+[ 97% 120785/123798] //prebuilts/sdk/current/extras/material-design:android-support-design turbine [common]
+[ 97% 120786/123798] //prebuilts/sdk/current/extras/material-design:android-support-design for turbine [common]
+[ 97% 120787/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/android-support-design_intermediates/classes-header.jar
+[ 97% 120788/123798] //frameworks/ex/camera2/extensions/stub:androidx.camera.extensions.stub turbine [common]
+[ 97% 120789/123798] //frameworks/ex/camera2/extensions/stub:androidx.camera.extensions.stub for turbine [common]
+[ 97% 120790/123798] //prebuilts/sdk/current/extras/material-design:android-support-design javac [common]
+[ 97% 120791/123798] //prebuilts/sdk/current/extras/material-design:android-support-design for javac [common]
+[ 97% 120792/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/android-support-design_intermediates/classes.jar
+[ 97% 120793/123798] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-preference-v14 turbine [common]
+[ 97% 120794/123798] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-preference-v14 for turbine [common]
+[ 97% 120795/123798] //prebuilts/sdk/current/extras/constraint-layout-x:androidx-constraintlayout_constraintlayout javac [common apex30]
+[ 97% 120796/123798] //prebuilts/sdk/current/extras/constraint-layout-x:androidx-constraintlayout_constraintlayout for javac [common apex30]
+[ 97% 120797/123798] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-preference-v14 turbine [common apex30]
+[ 97% 120798/123798] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-support-core-ui turbine [common]
+[ 97% 120799/123798] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-preference-v14 for turbine [common apex30]
+[ 97% 120800/123798] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-support-core-ui for turbine [common]
+[ 97% 120801/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/androidx.legacy_legacy-support-core-ui_intermediates/classes-header.jar
+[ 97% 120802/123798] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-preference-v14 javac [common]
+[ 97% 120803/123798] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-preference-v14 for javac [common]
+[ 97% 120804/123798] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-support-core-ui turbine [common apex30]
+[ 97% 120805/123798] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-support-core-ui for turbine [common apex30]
+[ 97% 120806/123798] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-support-core-ui javac [common]
+[ 97% 120807/123798] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-support-core-ui for javac [common]
+[ 97% 120808/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/androidx.legacy_legacy-support-core-ui_intermediates/classes.jar
+[ 97% 120809/123798] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-preference-v14 javac [common apex30]
+[ 97% 120810/123798] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-preference-v14 for javac [common apex30]
+[ 97% 120811/123798] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-support-v13 turbine [common]
+[ 97% 120812/123798] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-support-core-ui javac [common apex30]
+[ 97% 120813/123798] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-support-v13 for turbine [common]
+[ 97% 120814/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/androidx.legacy_legacy-support-v13_intermediates/classes-header.jar
+[ 97% 120815/123798] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-support-core-ui for javac [common apex30]
+[ 97% 120816/123798] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-support-v13 turbine [common apex30]
+[ 97% 120817/123798] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-support-v13 for turbine [common apex30]
+[ 97% 120818/123798] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-support-v13 javac [common]
+[ 97% 120819/123798] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-support-v13 for javac [common]
+[ 97% 120820/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/androidx.legacy_legacy-support-v13_intermediates/classes.jar
+[ 97% 120821/123798] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-support-v4 turbine [common]
+[ 97% 120822/123798] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-support-v4 for turbine [common]
+[ 97% 120823/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/androidx.legacy_legacy-support-v4_intermediates/classes-header.jar
+[ 97% 120824/123798] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-support-v13 javac [common apex30]
+[ 97% 120825/123798] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-support-v4 turbine [common apex30]
+[ 97% 120826/123798] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-support-v13 for javac [common apex30]
+[ 97% 120827/123798] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-support-v4 for turbine [common apex30]
+[ 97% 120828/123798] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-support-v4 javac [common]
+[ 97% 120829/123798] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-support-v4 for javac [common]
+[ 97% 120830/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/androidx.legacy_legacy-support-v4_intermediates/classes.jar
+[ 97% 120831/123798] //prebuilts/sdk/current/androidx-legacy:androidx.lifecycle_lifecycle-extensions turbine [common]
+[ 97% 120832/123798] //prebuilts/sdk/current/androidx-legacy:androidx.lifecycle_lifecycle-extensions for turbine [common]
+[ 97% 120833/123798] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-support-v4 javac [common apex30]
+[ 97% 120834/123798] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-support-v4 for javac [common apex30]
+[ 97% 120835/123798] //prebuilts/sdk/current/androidx-legacy:androidx.lifecycle_lifecycle-extensions turbine [common apex30]
+[ 97% 120836/123798] //prebuilts/sdk/current/androidx-legacy:androidx.lifecycle_lifecycle-extensions for turbine [common apex30]
+[ 97% 120837/123798] //prebuilts/sdk/current/androidx-legacy:androidx.lifecycle_lifecycle-extensions javac [common]
+[ 97% 120838/123798] //prebuilts/sdk/current/androidx-legacy:androidx.lifecycle_lifecycle-extensions for javac [common]
+[ 97% 120839/123798] //packages/apps/ExactCalculator:ExactCalculator javac [common]
+[ 97% 120840/123798] //packages/apps/ExactCalculator:ExactCalculator for javac [common]
+[ 97% 120841/123798] Copy: out/target/common/obj/APPS/ExactCalculator_intermediates/classes.jar
+[ 97% 120842/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/ExactCalculator_intermediates/classes.jar
+[ 97% 120843/123798] //external/brotli:brotli-java turbine [common]
+[ 97% 120844/123798] //external/brotli:brotli-java for turbine [common]
+[ 97% 120845/123798] //prebuilts/sdk/current/androidx-legacy:androidx.lifecycle_lifecycle-extensions javac [common apex30]
+[ 97% 120846/123798] //prebuilts/sdk/current/androidx-legacy:androidx.lifecycle_lifecycle-extensions for javac [common apex30]
+[ 97% 120847/123798] //packages/apps/Car/libs/car-ui-lib/car-rotary-lib:car-rotary-lib-resources turbine [common apex30]
+[ 97% 120848/123798] //packages/apps/Car/libs/car-ui-lib/car-rotary-lib:car-rotary-lib-resources for turbine [common apex30]
+[ 97% 120849/123798] //external/brotli:brotli-java javac [common]
+[ 97% 120850/123798] //packages/apps/Car/libs/car-ui-lib/car-rotary-lib:car-rotary-lib-resources javac [common apex30]
+[ 97% 120851/123798] //packages/apps/Car/libs/car-ui-lib/car-rotary-lib:car-rotary-lib-resources for javac [common apex30]
+[ 97% 120852/123798] //packages/apps/Car/libs/car-ui-lib/car-rotary-lib:car-rotary-lib turbine [common apex30]
+[ 97% 120853/123798] //packages/apps/Car/libs/car-ui-lib/car-rotary-lib:car-rotary-lib for turbine [common apex30]
+[ 97% 120854/123798] //packages/inputmethods/LatinIME/java:LatinIME javac [common]
+[ 97% 120855/123798] //packages/apps/Car/libs/car-ui-lib/oem-apis:car-ui-lib-oem-apis turbine [common]
+[ 97% 120856/123798] //packages/apps/Car/libs/car-ui-lib/oem-apis:car-ui-lib-oem-apis for turbine [common]
+[ 97% 120857/123798] //packages/inputmethods/LatinIME/java:LatinIME for javac [common]
+[ 97% 120858/123798] Copy: out/target/common/obj/APPS/LatinIME_intermediates/classes.jar
+[ 97% 120859/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/LatinIME_intermediates/classes.jar
+[ 97% 120860/123798] //frameworks/opt/colorpicker:colorpicker turbine [common]
+[ 97% 120861/123798] //frameworks/opt/colorpicker:colorpicker for turbine [common]
+[ 97% 120862/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/colorpicker_intermediates/classes-header.jar
+[ 97% 120863/123798] //packages/apps/Car/libs/car-ui-lib:car-ui-lib-resources turbine [common apex30]
+[ 97% 120864/123798] //packages/apps/Car/libs/car-ui-lib:car-ui-lib-resources for turbine [common apex30]
+[ 97% 120865/123798] //packages/apps/Car/libs/car-ui-lib/car-rotary-lib:car-rotary-lib javac [common apex30]
+[ 97% 120866/123798] //packages/apps/Car/libs/car-ui-lib/car-rotary-lib:car-rotary-lib for javac [common apex30]
+[ 97% 120867/123798] //packages/apps/PhoneCommon:com.android.phone.common-lib turbine [common]
+[ 97% 120868/123798] //packages/apps/PhoneCommon:com.android.phone.common-lib for turbine [common]
+[ 97% 120869/123798] //packages/apps/Car/libs/car-ui-lib:car-ui-lib-resources javac [common apex30]
+[ 97% 120870/123798] //packages/apps/Car/libs/car-ui-lib:car-ui-lib-resources for javac [common apex30]
+[ 97% 120871/123798] //frameworks/opt/colorpicker:colorpicker javac [common]
+[ 97% 120872/123798] //frameworks/opt/colorpicker:colorpicker for javac [common]
+[ 97% 120873/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/colorpicker_intermediates/classes.jar
+[ 97% 120874/123798] //packages/apps/PhoneCommon:com.android.phone.common-lib javac [common]
+[ 97% 120875/123798] //prebuilts/sdk/current/extras/material-design-x:com.google.android.material_material turbine [common]
+[ 97% 120876/123798] //prebuilts/sdk/current/extras/material-design-x:com.google.android.material_material for turbine [common]
+[ 97% 120877/123798] //prebuilts/sdk/current/extras/material-design-x:com.google.android.material_material turbine [common apex30]
+[ 97% 120878/123798] //prebuilts/sdk/current/extras/material-design-x:com.google.android.material_material javac [common]
+[ 97% 120879/123798] //prebuilts/sdk/current/extras/material-design-x:com.google.android.material_material javac [common apex30]
+[ 97% 120880/123798] //prebuilts/sdk/current/extras/material-design-x:com.google.android.material_material for javac [common]
+[ 97% 120881/123798] //prebuilts/sdk/current/extras/material-design-x:com.google.android.material_material for turbine [common apex30]
+[ 97% 120882/123798] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-ui turbine [common apex30]
+[ 97% 120883/123798] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-ui for turbine [common apex30]
+[ 97% 120884/123798] //packages/apps/Recorder/app/src/main:Recorder javac [common]
+[ 97% 120885/123798] //packages/apps/Recorder/app/src/main:Recorder for javac [common]
+[ 97% 120886/123798] Copy: out/target/common/obj/APPS/Recorder_intermediates/classes.jar
+[ 97% 120887/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/Recorder_intermediates/classes.jar
+[ 97% 120888/123798] //packages/apps/DeskClock:DeskClock javac [common]
+[ 97% 120889/123798] //packages/apps/DeskClock:DeskClock for javac [common]
+[ 97% 120890/123798] Copy: out/target/common/obj/APPS/DeskClock_intermediates/classes.jar
+[ 97% 120891/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/DeskClock_intermediates/classes.jar
+[ 97% 120892/123798] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-ui javac [common apex30]
+[ 97% 120893/123798] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-ui-ktx turbine [common apex30]
+[ 97% 120894/123798] //prebuilts/sdk/current/extras/material-design-x:com.google.android.material_material for javac [common apex30]
+[ 97% 120895/123798] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-ui-ktx for turbine [common apex30]
+[ 97% 120896/123798] //packages/modules/Wifi/framework:framework-wifi align [common apex30]
+[ 97% 120897/123798] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-ui for javac [common apex30]
+[ 97% 120898/123798] //packages/modules/Wifi/framework:framework-wifi.stubs.system turbine [common]
+[ 97% 120899/123798] //packages/modules/Wifi/framework:framework-wifi.stubs.system for turbine [common]
+[ 97% 120900/123798] //packages/modules/Wifi/framework:framework-wifi.stubs.system javac [common]
+[ 97% 120901/123798] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-ui-ktx javac [common apex30]
+[ 97% 120902/123798] //frameworks/base:android-non-updatable.stubs.system turbine [common]
+[ 97% 120903/123798] //frameworks/base:android-non-updatable.stubs.system for turbine [common]
+[ 97% 120904/123798] //frameworks/base:android-non-updatable.stubs.test turbine [common]
+[ 97% 120905/123798] //frameworks/base:android-non-updatable.stubs.test for turbine [common]
+[ 97% 120906/123798] //frameworks/base:android_system_stubs_current for turbine [common]
+[ 97% 120907/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/android_system_stubs_current_intermediates/classes-header.jar
+[ 97% 120908/123798] //packages/apps/CellBroadcastReceiver/legacy:CellBroadcastLegacyApp javac [common]
+[ 97% 120909/123798] //packages/apps/CellBroadcastReceiver/legacy:CellBroadcastLegacyApp for javac [common]
+[ 97% 120910/123798] Copy: out/target/common/obj/APPS/CellBroadcastLegacyApp_intermediates/classes.jar
+[ 97% 120911/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/CellBroadcastLegacyApp_intermediates/classes.jar
+[ 97% 120912/123798] //frameworks/base:android-non-updatable.stubs.system javac [common]
+[ 97% 120913/123798] //frameworks/base:android-non-updatable.stubs.test javac [common]
+[ 97% 120914/123798] //packages/modules/CellBroadcastService:CellBroadcastServiceModule javac [common apex30]
+[ 97% 120915/123798] //packages/modules/CellBroadcastService:CellBroadcastServiceModule jarjar [common apex30]
+[ 97% 120916/123798] //packages/modules/Wifi/OsuLogin:OsuLogin javac [common apex30]
+[ 97% 120917/123798] //packages/modules/Wifi/OsuLogin:OsuLogin for javac [common apex30]
+[ 97% 120918/123798] //packages/modules/Wifi/service/ServiceWifiResources:ServiceWifiResources turbine [common apex30]
+[ 97% 120919/123798] //packages/modules/Wifi/service/ServiceWifiResources:ServiceWifiResources for turbine [common apex30]
+[ 97% 120920/123798] //packages/apps/Jelly/app/src/main:Jelly kotlinc [common]
+warning: some JAR files in the classpath have the Kotlin Runtime library bundled into them. This may cause difficult to debug problems if there's a different version of the Kotlin Runtime library in the classpath. Consider removing these libraries from the classpath
+out/soong/.intermediates/prebuilts/tools/common/m2/kotlinx-coroutines-core/android_common/turbine-combined/kotlinx-coroutines-core.jar: warning: library has Kotlin runtime bundled into it
+packages/apps/Jelly/app/src/main/java/org/lineageos/jelly/history/HistoryCallBack.kt:74:24: warning: 'getter for adapterPosition: Int' is deprecated. Deprecated in Java
+        if (viewHolder.adapterPosition == -1) {
+                       ^
+[ 97% 120921/123798] //frameworks/base/packages/PrintRecommendationService:PrintRecommendationService javac [common]
+[ 97% 120922/123798] //frameworks/base/packages/PrintRecommendationService:PrintRecommendationService for javac [common]
+[ 97% 120923/123798] Copy: out/target/common/obj/APPS/PrintRecommendationService_intermediates/classes.jar
+[ 97% 120924/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/PrintRecommendationService_intermediates/classes.jar
+[ 97% 120925/123798] //packages/apps/SettingsIntelligence:SettingsIntelligence-core turbine [common]
+[ 97% 120926/123798] //packages/apps/SettingsIntelligence:SettingsIntelligence-core for turbine [common]
