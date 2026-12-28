@@ -1,64 +1,4 @@
-protozero/scattered_heap_buffer.cc
-[ 62% 77050/123809] //external/perfetto:heapprofd clang++ src/protozero/static_buffer.cc
-[ 62% 77051/123809] //external/perfetto:heapprofd clang++ src/protozero/virtual_destructors.cc
-[ 62% 77052/123809] //external/perfetto:heapprofd clang++ src/traced/probes/packages_list/packages_list_parser.cc
-[ 62% 77053/123809] //external/perfetto:heapprofd clang++ src/tracing/trace_writer_base.cc
-[ 62% 77054/123809] //external/perfetto:heapprofd clang++ src/tracing/core/id_allocator.cc
-[ 62% 77055/123809] //external/perfetto:heapprofd clang++ src/tracing/core/null_trace_writer.cc
-[ 62% 77056/123809] //external/perfetto:heapprofd clang++ src/profiling/memory/heapprofd_producer.cc
-[ 62% 77057/123809] //external/perfetto:heapprofd clang++ src/tracing/core/shared_memory_abi.cc
-[ 62% 77058/123809] //external/perfetto:heapprofd clang++ src/tracing/core/trace_packet.cc
-[ 62% 77059/123809] //external/perfetto:heapprofd clang++ src/tracing/core/trace_writer_impl.cc
-[ 62% 77060/123809] //external/perfetto:heapprofd clang++ src/tracing/core/virtual_destructors.cc
-[ 62% 77061/123809] //external/perfetto:heapprofd clang++ src/tracing/ipc/default_socket.cc
-[ 62% 77062/123809] //external/perfetto:heapprofd clang++ src/tracing/ipc/memfd.cc
-[ 62% 77063/123809] //external/perfetto:heapprofd clang++ src/tracing/ipc/posix_shared_memory.cc
-[ 62% 77064/123809] //external/perfetto:heapprofd clang++ src/tracing/core/shared_memory_arbiter_impl.cc
-[ 62% 77065/123809] //frameworks/native/services/gpuservice/tracing:libgpumemtracer clang++ GpuMemTracer.cpp
-[ 62% 77066/123809] //external/perfetto:heapprofd clang++ src/profiling/memory/main.cc
-[ 62% 77067/123809] //external/perfetto:libperfetto clang++ external/perfetto/protos/perfetto/common/android_energy_consumer_descriptor.gen.cc
-[ 62% 77068/123809] //external/perfetto:heapprofd clang++ src/tracing/ipc/producer/producer_ipc_client_impl.cc
-[ 62% 77069/123809] //frameworks/native/services/gpuservice:libgpuservice clang++ GpuService.cpp
-[ 62% 77070/123809] //external/perfetto:libperfetto clang++ external/perfetto/protos/perfetto/common/android_log_constants.gen.cc
-[ 62% 77071/123809] //external/perfetto:libperfetto clang++ external/perfetto/protos/perfetto/common/builtin_clock.gen.cc
-[ 62% 77072/123809] //external/perfetto:libperfetto clang++ external/perfetto/protos/perfetto/common/data_source_descriptor.gen.cc
-[ 62% 77073/123809] //external/perfetto:libperfetto clang++ external/perfetto/protos/perfetto/common/commit_data_request.gen.cc
-[ 62% 77074/123809] //external/perfetto:libperfetto clang++ external/perfetto/protos/perfetto/common/gpu_counter_descriptor.gen.cc
-[ 62% 77075/123809] //external/perfetto:libperfetto clang++ external/perfetto/protos/perfetto/common/interceptor_descriptor.gen.cc
-[ 62% 77076/123809] //external/perfetto:libperfetto clang++ external/perfetto/protos/perfetto/common/observable_events.gen.cc
-[ 62% 77077/123809] //external/perfetto:libperfetto clang++ external/perfetto/protos/perfetto/common/descriptor.gen.cc
-[ 62% 77078/123809] //external/perfetto:libperfetto clang++ external/perfetto/protos/perfetto/common/sys_stats_counters.gen.cc
-[ 62% 77079/123809] //external/perfetto:libperfetto clang++ external/perfetto/protos/perfetto/common/perf_events.gen.cc
-[ 62% 77080/123809] //external/perfetto:libperfetto clang++ external/perfetto/protos/perfetto/common/tracing_service_capabilities.gen.cc
-[ 62% 77081/123809] //external/perfetto:libperfetto clang++ external/perfetto/protos/perfetto/common/trace_stats.gen.cc
-[ 62% 77082/123809] //external/perfetto:libperfetto clang++ external/perfetto/protos/perfetto/common/android_energy_consumer_descriptor.pbzero.cc
-[ 62% 77083/123809] //external/perfetto:libperfetto clang++ external/perfetto/protos/perfetto/common/android_log_constants.pbzero.cc
-[ 62% 77084/123809] //external/perfetto:libperfetto clang++ external/perfetto/protos/perfetto/common/builtin_clock.pbzero.cc
-[ 62% 77085/123809] //external/perfetto:libperfetto clang++ external/perfetto/protos/perfetto/common/commit_data_request.pbzero.cc
-[ 62% 77086/123809] //external/perfetto:libperfetto clang++ external/perfetto/protos/perfetto/common/data_source_descriptor.pbzero.cc
-[ 62% 77087/123809] //external/perfetto:libperfetto clang++ external/perfetto/protos/perfetto/common/descriptor.pbzero.cc
-[ 62% 77088/123809] //external/perfetto:libperfetto clang++ external/perfetto/protos/perfetto/common/gpu_counter_descriptor.pbzero.cc
-[ 62% 77089/123809] //external/perfetto:libperfetto clang++ external/perfetto/protos/perfetto/common/interceptor_descriptor.pbzero.cc
-[ 62% 77090/123809] //external/perfetto:libperfetto clang++ external/perfetto/protos/perfetto/common/observable_events.pbzero.cc
-[ 62% 77091/123809] //external/perfetto:libperfetto clang++ external/perfetto/protos/perfetto/common/perf_events.pbzero.cc
-[ 62% 77092/123809] //external/perfetto:libperfetto clang++ external/perfetto/protos/perfetto/common/sys_stats_counters.pbzero.cc
-[ 62% 77093/123809] //external/perfetto:libperfetto clang++ external/perfetto/protos/perfetto/common/trace_stats.pbzero.cc
-[ 62% 77094/123809] //external/perfetto:libperfetto clang++ external/perfetto/protos/perfetto/common/tracing_service_capabilities.pbzero.cc
-[ 62% 77095/123809] //external/perfetto:libperfetto clang++ external/perfetto/protos/perfetto/common/tracing_service_state.pbzero.cc
-[ 62% 77096/123809] //external/perfetto:libperfetto clang++ external/perfetto/protos/perfetto/common/track_event_descriptor.pbzero.cc
-[ 62% 77097/123809] //external/perfetto:libperfetto clang++ external/perfetto/protos/perfetto/common/tracing_service_state.gen.cc
-[ 62% 77098/123809] //external/perfetto:libperfetto clang++ external/perfetto/protos/perfetto/common/track_event_descriptor.gen.cc
-[ 62% 77099/123809] //external/perfetto:libperfetto clang++ external/perfetto/protos/perfetto/config/android/android_polled_state_config.gen.cc
-[ 62% 77100/123809] //external/perfetto:libperfetto clang++ external/perfetto/protos/perfetto/config/android/android_log_config.pbzero.cc
-[ 62% 77101/123809] //external/perfetto:libperfetto clang++ external/perfetto/protos/perfetto/config/android/android_log_config.gen.cc
-[ 62% 77102/123809] //external/perfetto:libperfetto clang++ external/perfetto/protos/perfetto/config/android/android_polled_state_config.pbzero.cc
-[ 62% 77103/123809] //external/perfetto:libperfetto clang++ external/perfetto/protos/perfetto/config/android/packages_list_config.pbzero.cc
-[ 62% 77104/123809] //external/perfetto:libperfetto clang++ external/perfetto/protos/perfetto/config/android/packages_list_config.gen.cc
-[ 62% 77105/123809] //external/perfetto:libperfetto clang++ external/perfetto/protos/perfetto/config/data_source_config.gen.cc
-[ 62% 77106/123809] //external/perfetto:libperfetto clang++ external/perfetto/protos/perfetto/config/chrome/chrome_config.gen.cc
-[ 62% 77107/123809] //external/perfetto:libperfetto clang++ external/perfetto/protos/perfetto/config/interceptor_config.gen.cc
-[ 62% 77108/123809] //external/perfetto:libperfetto clang++ external/perfetto/protos/perfetto/config/test_config.gen.cc
-[ 62% 77109/123809] //external/perfetto:libperfetto clang++ external/perfetto/protos/perfetto/config/stress_test_config.gen.cc
+en.cc
 [ 62% 77110/123809] //external/perfetto:libperfetto clang++ external/perfetto/protos/perfetto/config/ftrace/ftrace_config.pbzero.cc
 [ 62% 77111/123809] //external/perfetto:libperfetto clang++ external/perfetto/protos/perfetto/config/ftrace/ftrace_config.gen.cc
 [ 62% 77112/123809] //external/perfetto:libperfetto clang++ external/perfetto/protos/perfetto/config/gpu/gpu_counter_config.gen.cc
@@ -2181,3 +2121,86 @@ frameworks/base/core/proto/android/os/batteryusagestats.proto:22:1: warning: Imp
 [ 63% 79202/123809] //art/runtime:libart clang++ base/mutex.cc [linux_glibc]
 [ 63% 79203/123809] //art/runtime:libart clang++ base/timing_logger.cc [linux_glibc]
 [ 63% 79204/123809] //art/runtime:libart clang++ cha.cc [linux_glibc]
+[ 63% 79205/123809] //art/runtime:libart clang++ class_loader_context.cc [linux_glibc]
+[ 63% 79206/123809] //art/runtime:libart clang++ class_root.cc [linux_glibc]
+[ 63% 79207/123809] //art/runtime:libart clang++ class_table.cc [linux_glibc]
+[ 63% 79208/123809] //art/runtime:libart clang++ class_linker.cc [linux_glibc]
+[ 63% 79209/123809] //art/runtime:libart clang++ compat_framework.cc [linux_glibc]
+[ 63% 79210/123809] //art/runtime:libart clang++ common_throws.cc [linux_glibc]
+[ 63% 79211/123809] //art/runtime:libart clang++ debug_print.cc [linux_glibc]
+[ 63% 79212/123809] //art/runtime:libart clang++ debugger.cc [linux_glibc]
+[ 63% 79213/123809] //art/runtime:libart clang++ dex_register_location.cc [linux_glibc]
+[ 63% 79214/123809] //art/runtime:libart clang++ elf_file.cc [linux_glibc]
+[ 63% 79215/123809] //art/runtime:libart clang++ exec_utils.cc [linux_glibc]
+[ 63% 79216/123809] //art/runtime:libart clang++ dex/dex_file_annotations.cc [linux_glibc]
+[ 63% 79217/123809] //art/runtime:libart clang++ fault_handler.cc [linux_glibc]
+[ 63% 79218/123809] //art/runtime:libart clang++ gc/allocator/dlmalloc.cc [linux_glibc]
+[ 63% 79219/123809] //art/runtime:libart clang++ gc/allocation_record.cc [linux_glibc]
+[ 63% 79220/123809] //art/runtime:libart clang++ gc/accounting/bitmap.cc [linux_glibc]
+[ 63% 79221/123809] //art/runtime:libart clang++ gc/allocator/rosalloc.cc [linux_glibc]
+[ 63% 79222/123809] //art/runtime:libart clang++ gc/accounting/heap_bitmap.cc [linux_glibc]
+[ 63% 79223/123809] //art/runtime:libart clang++ gc/accounting/card_table.cc [linux_glibc]
+[ 63% 79224/123809] //art/runtime:libart clang++ gc/accounting/remembered_set.cc [linux_glibc]
+[ 63% 79225/123809] //art/runtime:libart clang++ gc/accounting/mod_union_table.cc [linux_glibc]
+[ 63% 79226/123809] //art/runtime:libart clang++ gc/accounting/space_bitmap.cc [linux_glibc]
+[ 63% 79227/123809] //art/runtime:libart clang++ gc/collector/garbage_collector.cc [linux_glibc]
+[ 63% 79228/123809] //art/runtime:libart clang++ gc/collector/immune_region.cc [linux_glibc]
+[ 63% 79229/123809] //art/runtime:libart clang++ gc/collector/immune_spaces.cc [linux_glibc]
+[ 63% 79230/123809] //art/runtime:libart clang++ gc/collector/concurrent_copying.cc [linux_glibc]
+[ 63% 79231/123809] //art/runtime:libart clang++ gc/collector/mark_sweep.cc [linux_glibc]
+[ 63% 79232/123809] //art/runtime:libart clang++ gc/collector/partial_mark_sweep.cc [linux_glibc]
+[ 63% 79233/123809] //art/runtime:libart clang++ gc/collector/sticky_mark_sweep.cc [linux_glibc]
+[ 63% 79234/123809] //art/runtime:libart clang++ gc/gc_cause.cc [linux_glibc]
+[ 63% 79235/123809] //art/runtime:libart clang++ gc/collector/semi_space.cc [linux_glibc]
+[ 63% 79236/123809] //art/runtime:libart clang++ gc/reference_processor.cc [linux_glibc]
+[ 63% 79237/123809] //art/runtime:libart clang++ gc/reference_queue.cc [linux_glibc]
+[ 64% 79238/123809] //art/runtime:libart clang++ gc/scoped_gc_critical_section.cc [linux_glibc]
+[ 64% 79239/123809] //art/runtime:libart clang++ gc/space/bump_pointer_space.cc [linux_glibc]
+[ 64% 79240/123809] //art/runtime:libart clang++ gc/heap.cc [linux_glibc]
+[ 64% 79241/123809] //art/runtime:libart clang++ gc/space/dlmalloc_space.cc [linux_glibc]
+[ 64% 79242/123809] //art/runtime:libart clang++ gc/space/large_object_space.cc [linux_glibc]
+[ 64% 79243/123809] //art/runtime:libart clang++ gc/space/malloc_space.cc [linux_glibc]
+[ 64% 79244/123809] //art/runtime:libart clang++ gc/space/image_space.cc [linux_glibc]
+[ 64% 79245/123809] //art/runtime:libart clang++ gc/space/region_space.cc [linux_glibc]
+[ 64% 79246/123809] //art/runtime:libart clang++ gc/space/space.cc [linux_glibc]
+[ 64% 79247/123809] Building bootanimation.zip
+[ 64% 79248/123809] build out/target/product/c7ltechn/obj/ETC/bootanimation.zip_intermediates/bootanimation.zip
+[ 64% 79249/123809] Install: out/target/product/c7ltechn/system/product/media/bootanimation.zip
+[ 64% 79250/123809] //art/runtime:libart clang++ gc/space/zygote_space.cc [linux_glibc]
+[ 64% 79251/123809] //art/runtime:libart clang++ gc/space/rosalloc_space.cc [linux_glibc]
+[ 64% 79252/123809] //art/runtime:libart clang++ gc/task_processor.cc [linux_glibc]
+[ 64% 79253/123809] //art/runtime:libart clang++ handle.cc [linux_glibc]
+[ 64% 79254/123809] //art/runtime:libart clang++ gc/verification.cc [linux_glibc]
+[ 64% 79255/123809] //art/runtime:libart clang++ hidden_api.cc [linux_glibc]
+[ 64% 79256/123809] //art/runtime:libart clang++ index_bss_mapping.cc [linux_glibc]
+[ 64% 79257/123809] //art/runtime:libart clang++ image.cc [linux_glibc]
+[ 64% 79258/123809] //art/runtime:libart clang++ hprof/hprof.cc [linux_glibc]
+[ 64% 79259/123809] //art/runtime:libart clang++ indirect_reference_table.cc [linux_glibc]
+[ 64% 79260/123809] //art/runtime:libart clang++ intern_table.cc [linux_glibc]
+[ 64% 79261/123809] //art/runtime:libart clang++ interpreter/interpreter_cache.cc [linux_glibc]
+[ 64% 79262/123809] //art/runtime:libart clang++ instrumentation.cc [linux_glibc]
+[ 64% 79263/123809] //art/runtime:libart clang++ interpreter/interpreter.cc [linux_glibc]
+[ 64% 79264/123809] //art/runtime:libart clang++ interpreter/interpreter_common.cc [linux_glibc]
+[ 64% 79265/123809] //art/runtime:libart clang++ interpreter/interpreter_intrinsics.cc [linux_glibc]
+[ 64% 79266/123809] //art/runtime:libart clang++ interpreter/interpreter_switch_impl0.cc [linux_glibc]
+[ 64% 79267/123809] //art/runtime:libart clang++ interpreter/interpreter_switch_impl2.cc [linux_glibc]
+[ 64% 79268/123809] //art/runtime:libart clang++ interpreter/interpreter_switch_impl1.cc [linux_glibc]
+[ 64% 79269/123809] //art/runtime:libart clang++ interpreter/lock_count_data.cc [linux_glibc]
+[ 64% 79270/123809] //art/runtime:libart clang++ interpreter/shadow_frame.cc [linux_glibc]
+[ 64% 79271/123809] //art/runtime:libart clang++ java_frame_root_info.cc [linux_glibc]
+[ 64% 79272/123809] //art/runtime:libart clang++ javaheapprof/javaheapsampler.cc [linux_glibc]
+[ 64% 79273/123809] //art/runtime:libart clang++ interpreter/unstarted_runtime.cc [linux_glibc]
+[ 64% 79274/123809] //art/runtime:libart clang++ jit/debugger_interface.cc [linux_glibc]
+[ 64% 79275/123809] //art/runtime:libart clang++ jit/jit.cc [linux_glibc]
+[ 64% 79276/123809] //art/runtime:libart clang++ interpreter/interpreter_switch_impl3.cc [linux_glibc]
+[ 64% 79277/123809] //art/runtime:libart clang++ jit/jit_memory_region.cc [linux_glibc]
+[ 64% 79278/123809] //art/runtime:libart clang++ jit/jit_code_cache.cc [linux_glibc]
+[ 64% 79279/123809] //art/runtime:libart clang++ jit/profiling_info.cc [linux_glibc]
+[ 64% 79280/123809] //art/runtime:libart clang++ jit/profile_saver.cc [linux_glibc]
+[ 64% 79281/123809] //art/runtime:libart clang++ jni/jni_env_ext.cc [linux_glibc]
+[ 64% 79282/123809] //art/runtime:libart clang++ jni/check_jni.cc [linux_glibc]
+[ 64% 79283/123809] //art/runtime:libart clang++ jni/java_vm_ext.cc [linux_glibc]
+[ 64% 79284/123809] //art/runtime:libart clang++ linear_alloc.cc [linux_glibc]
+[ 64% 79285/123809] //art/runtime:libart clang++ jni/jni_id_manager.cc [linux_glibc]
+[ 64% 79286/123809] //art/runtime:libart clang++ metrics/reporter.cc [linux_glibc]
+[ 64% 79287/123809] //art/runtime:libart clang++ method_handles.cc [linux_glibc]
