@@ -1,365 +1,4 @@
-base/1.0/types.hal system/libhidl/transport/base/1.0/IBase.hal system/libhidl/transport/current.txt => srcs.srcjar
-[ 63% 78998/123798] HIDL java: system/libhidl/transport/manager/1.0/IServiceManager.hal system/libhidl/transport/manager/1.0/IServiceNotification.hal system/libhidl/transport/current.txt => srcs.srcjar
-[ 63% 78999/123798] HIDL java: system/libhidl/transport/manager/1.1/IServiceManager.hal system/libhidl/transport/current.txt => srcs.srcjar
-[ 63% 79000/123798] HIDL java: system/libhidl/transport/manager/1.2/IClientCallback.hal system/libhidl/transport/manager/1.2/IServiceManager.hal system/libhidl/transport/current.txt => srcs.srcjar
-[ 63% 79001/123798] HIDL java: system/libhidl/transport/safe_union/1.0/types.hal system/libhidl/transport/current.txt => srcs.srcjar
-[ 63% 79002/123798] //frameworks/base/test-mock:android.test.mock aidl [common]
-[ 63% 79003/123798] //frameworks/base/test-mock:android.test.mock.stubs.source.system aidl [common]
-[ 63% 79004/123798] //external/apache-xml:apache-xml jar [common apex31]
-[ 63% 79005/123798] //system/apex/apexer:apex_manifest python library archive [linux_glibc]
-[ 63% 79006/123798] //system/apex/proto:apex_manifest_proto protoc apex_manifest.proto [linux_glibc]
-[ 63% 79007/123798] //system/apex/proto:apex_manifest_proto protoc apex_manifest.proto [linux_glibc]
-[ 63% 79008/123798] HIDL java: hardware/interfaces/wifi/supplicant/1.4/types.hal hardware/interfaces/wifi/supplicant/1.4/ISupplicant.hal hardware/interfaces/wifi/supplicant/1.4/ISupplicantP2pIface.hal hardware/interfaces/wifi/supplicant/1.4/ISupplicantP2pIfaceCallback.hal hardware/interfaces/wifi/supplicant/1.4/ISupplicantStaIface.hal hardware/interfaces/wifi/supplicant/1.4/ISupplicantStaNetwork.hal hardware/interfaces/wifi/supplicant/1.4/ISupplicantStaNetworkCallback.hal hardware/interfaces/wifi/supplicant/1.4/ISupplicantStaIfaceCallback.hal hardware/interfaces/current.txt => srcs.srcjar
-[ 63% 79009/123798] //frameworks/base:api-stubs-docs-non-updatable aidl 1 [common]
-[ 63% 79010/123798] //frameworks/base:api-stubs-docs-non-updatable aidl 0 [common]
-[ 63% 79011/123798] //frameworks/base:api-stubs-docs-non-updatable aidl 2 [common]
-[ 63% 79012/123798] //frameworks/base:api-stubs-docs-non-updatable aidl 3 [common]
-[ 63% 79013/123798] //frameworks/base:api-stubs-docs-non-updatable aidl 4 [common]
-[ 63% 79014/123798] //frameworks/base:api-stubs-docs-non-updatable aidl 6 [common]
-[ 63% 79015/123798] //frameworks/base:api-stubs-docs-non-updatable aidl 5 [common]
-[ 63% 79016/123798] //frameworks/base:api-stubs-docs-non-updatable aidl 8 [common]
-[ 63% 79017/123798] //frameworks/base:api-stubs-docs-non-updatable aidl 7 [common]
-[ 63% 79018/123798] //frameworks/base:api-stubs-docs-non-updatable aidl 10 [common]
-[ 63% 79019/123798] //frameworks/base:api-stubs-docs-non-updatable aidl 9 [common]
-[ 63% 79020/123798] //frameworks/base:api-stubs-docs-non-updatable aidl 11 [common]
-[ 63% 79021/123798] //frameworks/base:api-stubs-docs-non-updatable aidl 12 [common]
-[ 63% 79022/123798] //frameworks/base:api-stubs-docs-non-updatable aidl 13 [common]
-[ 63% 79023/123798] //frameworks/base:api-stubs-docs-non-updatable aidl 14 [common]
-[ 63% 79024/123798] //frameworks/base:api-stubs-docs-non-updatable aidl 15 [common]
-[ 63% 79025/123798] //frameworks/base:api-stubs-docs-non-updatable aidl 16 [common]
-[ 63% 79026/123798] //frameworks/base:api-stubs-docs-non-updatable aidl 18 [common]
-[ 63% 79027/123798] //frameworks/base:api-stubs-docs-non-updatable aidl 17 [common]
-[ 63% 79028/123798] //frameworks/base:api-stubs-docs-non-updatable aidl 19 [common]
-[ 63% 79029/123798] //frameworks/base:api-stubs-docs-non-updatable aidl 20 [common]
-[ 63% 79030/123798] //frameworks/base:api-stubs-docs-non-updatable aidl 21 [common]
-[ 63% 79031/123798] //frameworks/base:api-stubs-docs-non-updatable aidl 22 [common]
-[ 63% 79032/123798] //frameworks/base:api-stubs-docs-non-updatable aidl 23 [common]
-[ 63% 79033/123798] //frameworks/base:api-stubs-docs-non-updatable aidl 25 [common]
-[ 63% 79034/123798] //frameworks/base:api-stubs-docs-non-updatable aidl 24 [common]
-[ 63% 79035/123798] //frameworks/base:api-stubs-docs-non-updatable aidl 26 [common]
-[ 63% 79036/123798] //frameworks/base:api-stubs-docs-non-updatable aidl 27 [common]
-[ 63% 79037/123798] //frameworks/base:api-stubs-docs-non-updatable aidl 28 [common]
-[ 63% 79038/123798] //frameworks/base:api-stubs-docs-non-updatable aidl 29 [common]
-[ 63% 79039/123798] //frameworks/base:api-stubs-docs-non-updatable aidl 30 [common]
-[ 63% 79040/123798] //frameworks/base:api-stubs-docs-non-updatable aidl 31 [common]
-[ 63% 79041/123798] //frameworks/base:api-stubs-docs-non-updatable aidl 32 [common]
-[ 63% 79042/123798] //frameworks/base:api-stubs-docs-non-updatable aidl 34 [common]
-[ 63% 79043/123798] //tools/asuite/atest:atest python library archive [linux_glibc]
-[ 63% 79044/123798] //tools/asuite/atest:atest_proto protoc proto/clientanalytics.proto [linux_glibc]
-[ 63% 79045/123798] //tools/asuite/atest:atest_proto protoc proto/common.proto [linux_glibc]
-[ 63% 79046/123798] //tools/asuite/atest:atest_proto protoc proto/external_user_log.proto [linux_glibc]
-[ 63% 79047/123798] //tools/asuite/atest:atest_proto protoc proto/internal_user_log.proto [linux_glibc]
-[ 63% 79048/123798] //tools/asuite/atest:atest_proto combine python library archive [linux_glibc]
-[ 63% 79049/123798] //external/avb:avbtool python library archive [linux_glibc]
-[ 63% 79050/123798] //system/bt/gd/proto:bluetooth-protos-lite protoc [common]
-[ 63% 79051/123798] //build/make/tools/releasetools:build_image python library archive [linux_glibc]
-[ 63% 79052/123798] //system/sepolicy/build:build_sepolicy python library archive [linux_glibc]
-[ 63% 79053/123798] //system/sepolicy/build:build_sepolicy host python archive [linux_glibc]
-[ 63% 79054/123798] //system/sepolicy/build:build_sepolicy install build_sepolicy [linux_glibc]
-[ 63% 79055/123798] host Prebuilt: build_sepolicy (out/host/linux-x86/obj/EXECUTABLES/build_sepolicy_intermediates/build_sepolicy)
-[ 63% 79056/123798] //packages/modules/common/proto:classpaths_proto_python protoc classpaths.proto [linux_glibc]
-[ 63% 79057/123798] //system/sepolicy/tests:combine_maps python library archive [linux_glibc]
-[ 63% 79058/123798] //tools/platform-compat/java/android/processor/compat/changeid:compat-changeid-annotation-processor jar [linux_glibc common]
-[ 63% 79059/123798] //system/apex/apexer:conv_apex_manifest python library archive [linux_glibc]
-[ 63% 79060/123798] //packages/modules/common/tools:conv_classpaths_proto python library archive [linux_glibc]
-[ 63% 79061/123798] //build/soong/scripts:conv_linker_config python library archive [linux_glibc]
-[ 63% 79062/123798] //libcore:core-all jar [common]
-[ 63% 79063/123798] //libcore:core-oj jar [common apex31]
-[ 63% 79064/123798] //external/icu/android_icu4j:core-repackaged-icu4j jar [common]
-[ 63% 79065/123798] //external/icu/android_icu4j:core-repackaged-icu4j jar [common apex10000]
-[ 63% 79066/123798] //external/dagger2:dagger2-compiler-lib jar [linux_glibc common]
-[ 63% 79067/123798] //frameworks/proto_logging/stats/enums/server/connectivity:datastallprotosnano protoc [common]
-[ 63% 79068/123798] //system/apex/tools:deapexer python library archive [linux_glibc]
-[ 63% 79069/123798] //packages/modules/adb/fastdeploy:deployagent_lib protoc [common]
-[ 63% 79070/123798] //frameworks/proto_logging/stats/enums/stats/devicepolicy:devicepolicyprotosnano protoc [common]
-[ 63% 79071/123798] //packages/services/Telephony/ecc/conversion_toolset_v1/proto:ecc-protos-lite protoc [common]
-[ 63% 79072/123798] //system/sepolicy/tests:fc_sort python library archive [linux_glibc]
-[ 63% 79073/123798] //frameworks/base:api-stubs-docs-non-updatable aidl 33 [common]
-[ 63% 79074/123798] //frameworks/base:framework-javastream-protos generate 0
-[ 63% 79075/123798] //frameworks/base:framework-javastream-protos generate 1
-[ 63% 79076/123798] //frameworks/base:framework-javastream-protos generate 3
-frameworks/base/core/proto/android/view/imeinsetssourceconsumer.proto:19:1: warning: Import frameworks/base/core/proto/android/view/inputmethod/editorinfo.proto but not used.
-[ 63% 79077/123798] //frameworks/base:framework-javastream-protos generate 2
-frameworks/base/core/proto/android/os/batteryusagestats.proto:22:1: warning: Import frameworks/proto_logging/stats/enums/os/enums.proto but not used.
-[ 63% 79078/123798] //frameworks/base:framework-javastream-protos generate 4
-[ 63% 79079/123798] //frameworks/base:framework-minus-apex aidl 1 [common]
-[ 63% 79080/123798] //frameworks/base:framework-minus-apex aidl 0 [common]
-[ 63% 79081/123798] //frameworks/base:framework-minus-apex aidl 2 [common]
-[ 63% 79082/123798] //frameworks/base:framework-minus-apex aidl 4 [common]
-[ 63% 79083/123798] //frameworks/base:framework-minus-apex aidl 3 [common]
-[ 63% 79084/123798] //frameworks/base:framework-minus-apex aidl 6 [common]
-[ 63% 79085/123798] //frameworks/base:framework-minus-apex aidl 5 [common]
-[ 63% 79086/123798] //frameworks/base:framework-minus-apex aidl 8 [common]
-[ 63% 79087/123798] //frameworks/base:framework-minus-apex aidl 7 [common]
-[ 63% 79088/123798] //frameworks/base:framework-minus-apex aidl 10 [common]
-[ 63% 79089/123798] //frameworks/base:framework-minus-apex aidl 9 [common]
-[ 63% 79090/123798] //frameworks/base:framework-minus-apex aidl 11 [common]
-[ 63% 79091/123798] //frameworks/base:framework-minus-apex aidl 12 [common]
-[ 63% 79092/123798] //frameworks/base:framework-minus-apex aidl 13 [common]
-[ 63% 79093/123798] //frameworks/base:framework-minus-apex aidl 14 [common]
-[ 63% 79094/123798] //frameworks/base:framework-minus-apex aidl 15 [common]
-[ 63% 79095/123798] //frameworks/base:framework-minus-apex aidl 16 [common]
-[ 63% 79096/123798] //frameworks/base:framework-minus-apex aidl 17 [common]
-[ 63% 79097/123798] //frameworks/base:framework-minus-apex aidl 18 [common]
-[ 63% 79098/123798] //frameworks/base:framework-minus-apex aidl 19 [common]
-[ 63% 79099/123798] //frameworks/base:framework-minus-apex aidl 20 [common]
-[ 63% 79100/123798] //frameworks/base:framework-minus-apex aidl 21 [common]
-[ 63% 79101/123798] //frameworks/base:framework-minus-apex aidl 22 [common]
-[ 63% 79102/123798] //frameworks/base:framework-minus-apex aidl 23 [common]
-[ 63% 79103/123798] //frameworks/base:framework-minus-apex aidl 25 [common]
-[ 63% 79104/123798] //frameworks/base:framework-minus-apex aidl 24 [common]
-[ 63% 79105/123798] //frameworks/base:framework-minus-apex aidl 26 [common]
-[ 63% 79106/123798] //frameworks/base:framework-minus-apex aidl 27 [common]
-[ 63% 79107/123798] //frameworks/base:framework-minus-apex aidl 28 [common]
-[ 63% 79108/123798] //frameworks/base:framework-minus-apex aidl 29 [common]
-[ 63% 79109/123798] //frameworks/base:framework-minus-apex aidl 30 [common]
-[ 63% 79110/123798] //frameworks/base:framework-minus-apex aidl 32 [common]
-[ 63% 79111/123798] //frameworks/base:framework-minus-apex aidl 31 [common]
-[ 63% 79112/123798] //frameworks/base:framework-minus-apex aidl 34 [common]
-[ 63% 79113/123798] //frameworks/base/proto:framework-protos protoc [common]
-[ 63% 79114/123798] //build/soong/scripts:gen-kotlin-build-file.py python library archive [linux_glibc]
-[ 63% 79115/123798] //packages/modules/SdkExtensions/gen_sdk:gen_sdk python library archive [linux_glibc]
-[ 63% 79116/123798] //packages/modules/common/tools:gen_sdkinfo python library archive [linux_glibc]
-[ 63% 79117/123798] //build/soong/scripts/hiddenapi:generate_hiddenapi_lists python library archive [linux_glibc]
-[ 63% 79118/123798] //art/tools:generate_operator_out python library archive [linux_glibc]
-[ 63% 79119/123798] //art/tools:generate_operator_out host python archive [linux_glibc]
-[ 63% 79120/123798] //art/odrefresh:art-odrefresh-operator-srcs generate 0
-[ 63% 79121/123798] //frameworks/base:framework-minus-apex aidl 33 [common]
-[ 63% 79122/123798] //art/dex2oat:art_dex2oat_operator_srcs generate 0
-[ 63% 79123/123798] //art/libartbase:art_libartbase_operator_srcs generate 0
-[ 63% 79124/123798] //art/compiler:art_compiler_operator_srcs generate 0
-[ 63% 79125/123798] //art/perfetto_hprof:art_perfetto_hprof_operator_srcs generate 0
-[ 63% 79126/123798] //art/libdexfile:dexfile_operator_srcs generate 0
-[ 63% 79127/123798] //bionic/libc/tools:genfunctosyscallnrs python library archive [linux_glibc]
-[ 63% 79128/123798] //bionic/libc/tools:genfunctosyscallnrs host python archive [linux_glibc]
-[ 63% 79129/123798] //bionic/libc:func_to_syscall_nrs generate func_to_syscall_nrs.h
-[ 63% 79130/123798] //bionic/libc:func_to_syscall_nrs generate func_to_syscall_nrs.h [arm]
-[ 63% 79131/123798] //bionic/libc/tools:genseccomp python library archive [linux_glibc]
-[ 63% 79132/123798] //bionic/libc/tools:genseccomp host python archive [linux_glibc]
-[ 63% 79133/123798] //external/icing/proto:icing-java-proto-lite protoc [common apex10000]
-[ 63% 79134/123798] //external/jarjar:jarjar jar [linux_glibc common]
-[ 63% 79135/123798] //external/libchrome:jni_generator python library archive [linux_glibc]
-[ 63% 79136/123798] //external/libchrome:jni_generator host python archive [linux_glibc]
-[ 63% 79137/123798] //external/libchrome:jni_registration_generator python library archive [linux_glibc]
-[ 63% 79138/123798] //external/libchrome:jni_registration_generator host python archive [linux_glibc]
-[ 63% 79139/123798] //external/jsilver:jsilver jar [linux_glibc common]
-[ 63% 79140/123798] //development/tools/bugreport:BugReport for resources [linux_glibc common]
-[ 63% 79141/123798] //build/soong/scripts:jsonmodify python library archive [linux_glibc]
-[ 63% 79142/123798] //build/soong/scripts:jsonmodify host python archive [linux_glibc]
-[ 63% 79143/123798] //build/soong/scripts:jsonmodify install jsonmodify [linux_glibc]
-[ 63% 79144/123798] //art/runtime:art_operator_srcs generate 0
-[ 63% 79145/123798] prepare out/soong/.intermediates/packages/modules/adb/apex/com.android.adbd/android_common_com.android.adbd_flattened/apex_manifest_full.json
-[ 63% 79146/123798] prepare out/soong/.intermediates/frameworks/base/apex/appsearch/com.android.appsearch/android_common_com.android.appsearch_flattened/apex_manifest_full.json
-[ 63% 79147/123798] prepare out/soong/.intermediates/art/build/apex/com.android.art/android_common_com.android.art_flattened/apex_manifest_full.json
-[ 63% 79148/123798] prepare out/soong/.intermediates/packages/apps/CellBroadcastReceiver/apex/com.android.cellbroadcast/android_common_com.android.cellbroadcast_flattened/apex_manifest_full.json
-[ 63% 79149/123798] prepare out/soong/.intermediates/external/conscrypt/apex/com.android.conscrypt/android_common_com.android.conscrypt_flattened/apex_manifest_full.json
-[ 63% 79150/123798] prepare out/soong/.intermediates/packages/modules/ExtServices/apex/com.android.extservices/android_common_com.android.extservices_flattened/apex_manifest_full.json
-[ 63% 79151/123798] prepare out/soong/.intermediates/packages/modules/RuntimeI18n/apex/com.android.i18n/android_common_com.android.i18n_flattened/apex_manifest_full.json
-[ 63% 79152/123798] prepare out/soong/.intermediates/packages/modules/IPsec/apex/com.android.ipsec/android_common_com.android.ipsec_flattened/apex_manifest_full.json
-[ 63% 79153/123798] prepare out/soong/.intermediates/frameworks/av/apex/com.android.media/android_common_cfi_com.android.media_flattened/apex_manifest_full.json
-[ 63% 79154/123798] prepare out/soong/.intermediates/frameworks/av/apex/com.android.media.swcodec/android_common_cfi_com.android.media.swcodec_flattened/apex_manifest_full.json
-[ 63% 79155/123798] prepare out/soong/.intermediates/packages/modules/NeuralNetworks/apex/com.android.neuralnetworks/android_common_com.android.neuralnetworks_flattened/apex_manifest_full.json
-[ 63% 79156/123798] prepare out/soong/.intermediates/packages/providers/MediaProvider/apex/com.android.mediaprovider/android_common_com.android.mediaprovider_flattened/apex_manifest_full.json
-[ 63% 79157/123798] prepare out/soong/.intermediates/packages/modules/Permission/com.android.permission/android_common_com.android.permission_flattened/apex_manifest_full.json
-[ 63% 79158/123798] prepare out/soong/.intermediates/packages/modules/StatsD/apex/com.android.os.statsd/android_common_com.android.os.statsd_flattened/apex_manifest_full.json
-[ 63% 79159/123798] prepare out/soong/.intermediates/packages/modules/DnsResolver/apex/com.android.resolv/android_common_cfi_com.android.resolv_flattened/apex_manifest_full.json
-[ 63% 79160/123798] prepare out/soong/.intermediates/bionic/apex/com.android.runtime/android_common_com.android.runtime_flattened/apex_manifest_full.json
-[ 63% 79161/123798] prepare out/soong/.intermediates/packages/modules/Scheduling/apex/com.android.scheduling/android_common_com.android.scheduling_flattened/apex_manifest_full.json
-[ 63% 79162/123798] prepare out/soong/.intermediates/packages/modules/SdkExtensions/com.android.sdkext/android_common_com.android.sdkext_flattened/apex_manifest_full.json
-[ 63% 79163/123798] prepare out/soong/.intermediates/system/timezone/apex/com.android.tzdata/android_common_com.android.tzdata_flattened/apex_manifest_full.json
-[ 63% 79164/123798] prepare out/soong/.intermediates/packages/modules/Connectivity/Tethering/apex/com.android.tethering/android_common_com.android.tethering_flattened/apex_manifest_full.json
-[ 63% 79165/123798] //kernel/configs/tools:kconfig_xml_fixup python library archive [linux_glibc]
-[ 63% 79166/123798] //kernel/configs/tools:kconfig_xml_fixup host python archive [linux_glibc]
-[ 63% 79167/123798] //kernel/configs/tools:kconfig_xml_fixup install kconfig_xml_fixup [linux_glibc]
-[ 63% 79168/123798] prepare out/soong/.intermediates/packages/modules/Wifi/apex/com.android.wifi/android_common_com.android.wifi_flattened/apex_manifest_full.json
-[ 63% 79169/123798] //kernel/configs/p/android-4.14:kernel_config_p_4.14 Fixup kernel config meta
-[ 63% 79170/123798] //kernel/configs/p/android-4.4:kernel_config_p_4.4 Fixup kernel config meta
-[ 63% 79171/123798] //kernel/configs/p/android-4.14:kernel_config_p_4.14 Framework Compatibility Matrix kernel fragment
-[ 63% 79172/123798] //kernel/configs/p/android-4.4:kernel_config_p_4.4 Framework Compatibility Matrix kernel fragment
-[ 63% 79173/123798] //kernel/configs/q/android-4.14:kernel_config_q_4.14 Fixup kernel config meta
-[ 63% 79174/123798] //kernel/configs/q/android-4.14:kernel_config_q_4.14 Framework Compatibility Matrix kernel fragment
-[ 63% 79175/123798] //kernel/configs/p/android-4.9:kernel_config_p_4.9 Fixup kernel config meta
-[ 63% 79176/123798] //kernel/configs/p/android-4.9:kernel_config_p_4.9 Framework Compatibility Matrix kernel fragment
-[ 63% 79177/123798] //hardware/interfaces/compatibility_matrices:framework_compatibility_matrix.3.xml Framework Compatibility Matrix [common]
-[ 63% 79178/123798] //kernel/configs/q/android-4.19:kernel_config_q_4.19 Fixup kernel config meta
-[ 63% 79179/123798] //kernel/configs/q/android-4.9:kernel_config_q_4.9 Fixup kernel config meta
-[ 63% 79180/123798] //kernel/configs/q/android-4.19:kernel_config_q_4.19 Framework Compatibility Matrix kernel fragment
-[ 63% 79181/123798] //kernel/configs/q/android-4.9:kernel_config_q_4.9 Framework Compatibility Matrix kernel fragment
-[ 63% 79182/123798] //hardware/interfaces/compatibility_matrices:framework_compatibility_matrix.4.xml Framework Compatibility Matrix [common]
-[ 63% 79183/123798] //kernel/configs/r/android-4.14:kernel_config_r_4.14 Fixup kernel config meta
-[ 63% 79184/123798] //kernel/configs/r/android-4.14:kernel_config_r_4.14 Framework Compatibility Matrix kernel fragment
-[ 63% 79185/123798] //kernel/configs/r/android-4.19:kernel_config_r_4.19 Fixup kernel config meta
-[ 63% 79186/123798] //kernel/configs/r/android-4.19:kernel_config_r_4.19 Framework Compatibility Matrix kernel fragment
-[ 63% 79187/123798] //kernel/configs/r/android-5.4:kernel_config_r_5.4 Fixup kernel config meta
-[ 63% 79188/123798] //kernel/configs/s/android-4.19:kernel_config_s_4.19 Fixup kernel config meta
-[ 63% 79189/123798] //kernel/configs/r/android-5.4:kernel_config_r_5.4 Framework Compatibility Matrix kernel fragment
-[ 63% 79190/123798] //kernel/configs/s/android-4.19:kernel_config_s_4.19 Framework Compatibility Matrix kernel fragment
-[ 63% 79191/123798] //hardware/interfaces/compatibility_matrices:framework_compatibility_matrix.5.xml Framework Compatibility Matrix [common]
-[ 63% 79192/123798] //kernel/configs/s/android-5.10:kernel_config_s_5.10 Fixup kernel config meta
-[ 63% 79193/123798] //kernel/configs/s/android-5.10:kernel_config_s_5.10 Framework Compatibility Matrix kernel fragment
-[ 63% 79194/123798] //kernel/configs/s/android-5.4:kernel_config_s_5.4 Fixup kernel config meta
-[ 63% 79195/123798] //kernel/configs/s/android-5.4:kernel_config_s_5.4 Framework Compatibility Matrix kernel fragment
-[ 63% 79196/123798] //hardware/interfaces/compatibility_matrices:framework_compatibility_matrix.6.xml Framework Compatibility Matrix [common]
-[ 63% 79197/123798] //packages/apps/Trebuchet:launcher_log_protos_lite protoc [common]
-[ 63% 79198/123798] //packages/apps/Trebuchet:launcher_quickstep_log_protos_lite protoc [common]
-[ 63% 79199/123798] //art/runtime:libart clang++ app_info.cc [linux_glibc]
-[ 63% 79200/123798] //art/runtime:libart clang++ aot_class_linker.cc [linux_glibc]
-[ 63% 79201/123798] //art/runtime:libart clang++ art_field.cc [linux_glibc]
-[ 63% 79202/123798] //art/runtime:libart clang++ sdk_checker.cc [linux_glibc]
-[ 63% 79203/123798] //art/runtime:libart clang++ backtrace_helper.cc [linux_glibc]
-[ 63% 79204/123798] //art/runtime:libart clang++ barrier.cc [linux_glibc]
-[ 63% 79205/123798] //art/runtime:libart clang++ art_method.cc [linux_glibc]
-[ 63% 79206/123798] //art/runtime:libart clang++ base/mem_map_arena_pool.cc [linux_glibc]
-[ 63% 79207/123798] //art/runtime:libart clang++ base/locks.cc [linux_glibc]
-[ 63% 79208/123798] //art/runtime:libart clang++ base/quasi_atomic.cc [linux_glibc]
-[ 63% 79209/123798] //art/runtime:libart clang++ base/mutex.cc [linux_glibc]
-[ 63% 79210/123798] //art/runtime:libart clang++ base/timing_logger.cc [linux_glibc]
-[ 63% 79211/123798] //art/runtime:libart clang++ cha.cc [linux_glibc]
-[ 63% 79212/123798] //art/runtime:libart clang++ class_loader_context.cc [linux_glibc]
-[ 63% 79213/123798] //art/runtime:libart clang++ class_root.cc [linux_glibc]
-[ 63% 79214/123798] //art/runtime:libart clang++ class_linker.cc [linux_glibc]
-[ 63% 79215/123798] //art/runtime:libart clang++ class_table.cc [linux_glibc]
-[ 63% 79216/123798] //art/runtime:libart clang++ compat_framework.cc [linux_glibc]
-[ 63% 79217/123798] //art/runtime:libart clang++ common_throws.cc [linux_glibc]
-[ 63% 79218/123798] //art/runtime:libart clang++ debug_print.cc [linux_glibc]
-[ 63% 79219/123798] //art/runtime:libart clang++ debugger.cc [linux_glibc]
-[ 63% 79220/123798] //art/runtime:libart clang++ dex_register_location.cc [linux_glibc]
-[ 63% 79221/123798] //art/runtime:libart clang++ elf_file.cc [linux_glibc]
-[ 63% 79222/123798] //art/runtime:libart clang++ dex/dex_file_annotations.cc [linux_glibc]
-[ 63% 79223/123798] //art/runtime:libart clang++ exec_utils.cc [linux_glibc]
-[ 63% 79224/123798] //art/runtime:libart clang++ gc/allocation_record.cc [linux_glibc]
-[ 63% 79225/123798] //art/runtime:libart clang++ fault_handler.cc [linux_glibc]
-[ 63% 79226/123798] //art/runtime:libart clang++ gc/allocator/dlmalloc.cc [linux_glibc]
-[ 63% 79227/123798] //art/runtime:libart clang++ gc/accounting/bitmap.cc [linux_glibc]
-[ 63% 79228/123798] //art/runtime:libart clang++ gc/accounting/card_table.cc [linux_glibc]
-[ 63% 79229/123798] //art/runtime:libart clang++ gc/accounting/heap_bitmap.cc [linux_glibc]
-[ 63% 79230/123798] //art/runtime:libart clang++ gc/allocator/rosalloc.cc [linux_glibc]
-[ 64% 79231/123798] //art/runtime:libart clang++ gc/accounting/remembered_set.cc [linux_glibc]
-[ 64% 79232/123798] //art/runtime:libart clang++ gc/accounting/mod_union_table.cc [linux_glibc]
-[ 64% 79233/123798] //art/runtime:libart clang++ gc/accounting/space_bitmap.cc [linux_glibc]
-[ 64% 79234/123798] //art/runtime:libart clang++ gc/collector/garbage_collector.cc [linux_glibc]
-[ 64% 79235/123798] //art/runtime:libart clang++ gc/collector/immune_region.cc [linux_glibc]
-[ 64% 79236/123798] //art/runtime:libart clang++ gc/collector/immune_spaces.cc [linux_glibc]
-[ 64% 79237/123798] //art/runtime:libart clang++ gc/collector/concurrent_copying.cc [linux_glibc]
-[ 64% 79238/123798] //art/runtime:libart clang++ gc/collector/partial_mark_sweep.cc [linux_glibc]
-[ 64% 79239/123798] //art/runtime:libart clang++ gc/collector/mark_sweep.cc [linux_glibc]
-[ 64% 79240/123798] //art/runtime:libart clang++ gc/collector/sticky_mark_sweep.cc [linux_glibc]
-[ 64% 79241/123798] //art/runtime:libart clang++ gc/gc_cause.cc [linux_glibc]
-[ 64% 79242/123798] //art/runtime:libart clang++ gc/collector/semi_space.cc [linux_glibc]
-[ 64% 79243/123798] //art/runtime:libart clang++ gc/reference_processor.cc [linux_glibc]
-[ 64% 79244/123798] //art/runtime:libart clang++ gc/reference_queue.cc [linux_glibc]
-[ 64% 79245/123798] //art/runtime:libart clang++ gc/heap.cc [linux_glibc]
-[ 64% 79246/123798] //art/runtime:libart clang++ gc/scoped_gc_critical_section.cc [linux_glibc]
-[ 64% 79247/123798] //art/runtime:libart clang++ gc/space/bump_pointer_space.cc [linux_glibc]
-[ 64% 79248/123798] Building bootanimation.zip
-[ 64% 79249/123798] build out/target/product/c7ltechn/obj/ETC/bootanimation.zip_intermediates/bootanimation.zip
-[ 64% 79250/123798] Install: out/target/product/c7ltechn/system/product/media/bootanimation.zip
-[ 64% 79251/123798] //art/runtime:libart clang++ gc/space/dlmalloc_space.cc [linux_glibc]
-[ 64% 79252/123798] //art/runtime:libart clang++ gc/space/large_object_space.cc [linux_glibc]
-[ 64% 79253/123798] //art/runtime:libart clang++ gc/space/malloc_space.cc [linux_glibc]
-[ 64% 79254/123798] //art/runtime:libart clang++ gc/space/region_space.cc [linux_glibc]
-[ 64% 79255/123798] //art/runtime:libart clang++ gc/space/image_space.cc [linux_glibc]
-[ 64% 79256/123798] //art/runtime:libart clang++ gc/space/rosalloc_space.cc [linux_glibc]
-[ 64% 79257/123798] //art/runtime:libart clang++ gc/space/space.cc [linux_glibc]
-[ 64% 79258/123798] //art/runtime:libart clang++ gc/space/zygote_space.cc [linux_glibc]
-[ 64% 79259/123798] //art/runtime:libart clang++ gc/task_processor.cc [linux_glibc]
-[ 64% 79260/123798] //art/runtime:libart clang++ handle.cc [linux_glibc]
-[ 64% 79261/123798] //art/runtime:libart clang++ hidden_api.cc [linux_glibc]
-[ 64% 79262/123798] //art/runtime:libart clang++ gc/verification.cc [linux_glibc]
-[ 64% 79263/123798] //art/runtime:libart clang++ index_bss_mapping.cc [linux_glibc]
-[ 64% 79264/123798] //art/runtime:libart clang++ image.cc [linux_glibc]
-[ 64% 79265/123798] //art/runtime:libart clang++ indirect_reference_table.cc [linux_glibc]
-[ 64% 79266/123798] //art/runtime:libart clang++ hprof/hprof.cc [linux_glibc]
-[ 64% 79267/123798] //art/runtime:libart clang++ intern_table.cc [linux_glibc]
-[ 64% 79268/123798] //art/runtime:libart clang++ instrumentation.cc [linux_glibc]
-[ 64% 79269/123798] //art/runtime:libart clang++ interpreter/interpreter_cache.cc [linux_glibc]
-[ 64% 79270/123798] //art/runtime:libart clang++ interpreter/interpreter.cc [linux_glibc]
-[ 64% 79271/123798] //art/runtime:libart clang++ interpreter/interpreter_intrinsics.cc [linux_glibc]
-[ 64% 79272/123798] //art/runtime:libart clang++ interpreter/interpreter_common.cc [linux_glibc]
-[ 64% 79273/123798] //art/runtime:libart clang++ interpreter/interpreter_switch_impl0.cc [linux_glibc]
-[ 64% 79274/123798] //art/runtime:libart clang++ interpreter/interpreter_switch_impl1.cc [linux_glibc]
-[ 64% 79275/123798] //art/runtime:libart clang++ interpreter/interpreter_switch_impl2.cc [linux_glibc]
-[ 64% 79276/123798] //art/runtime:libart clang++ interpreter/lock_count_data.cc [linux_glibc]
-[ 64% 79277/123798] //art/runtime:libart clang++ interpreter/shadow_frame.cc [linux_glibc]
-[ 64% 79278/123798] //art/runtime:libart clang++ java_frame_root_info.cc [linux_glibc]
-[ 64% 79279/123798] //art/runtime:libart clang++ javaheapprof/javaheapsampler.cc [linux_glibc]
-[ 64% 79280/123798] //art/runtime:libart clang++ interpreter/unstarted_runtime.cc [linux_glibc]
-[ 64% 79281/123798] //art/runtime:libart clang++ jit/debugger_interface.cc [linux_glibc]
-[ 64% 79282/123798] //art/runtime:libart clang++ interpreter/interpreter_switch_impl3.cc [linux_glibc]
-[ 64% 79283/123798] //art/runtime:libart clang++ jit/jit.cc [linux_glibc]
-[ 64% 79284/123798] //art/runtime:libart clang++ jit/jit_memory_region.cc [linux_glibc]
-[ 64% 79285/123798] //art/runtime:libart clang++ jit/profiling_info.cc [linux_glibc]
-[ 64% 79286/123798] //art/runtime:libart clang++ jit/jit_code_cache.cc [linux_glibc]
-[ 64% 79287/123798] //art/runtime:libart clang++ jit/profile_saver.cc [linux_glibc]
-[ 64% 79288/123798] //art/runtime:libart clang++ jni/java_vm_ext.cc [linux_glibc]
-[ 64% 79289/123798] //art/runtime:libart clang++ jni/check_jni.cc [linux_glibc]
-[ 64% 79290/123798] //art/runtime:libart clang++ jni/jni_env_ext.cc [linux_glibc]
-[ 64% 79291/123798] //art/runtime:libart clang++ jni/jni_id_manager.cc [linux_glibc]
-[ 64% 79292/123798] //art/runtime:libart clang++ linear_alloc.cc [linux_glibc]
-[ 64% 79293/123798] //art/runtime:libart clang++ metrics/reporter.cc [linux_glibc]
-[ 64% 79294/123798] //art/runtime:libart clang++ mirror/array.cc [linux_glibc]
-[ 64% 79295/123798] //art/runtime:libart clang++ method_handles.cc [linux_glibc]
-[ 64% 79296/123798] //art/runtime:libart clang++ mirror/class_ext.cc [linux_glibc]
-[ 64% 79297/123798] //art/runtime:libart clang++ mirror/class.cc [linux_glibc]
-[ 64% 79298/123798] //art/runtime:libart clang++ mirror/dex_cache.cc [linux_glibc]
-[ 64% 79299/123798] //art/runtime:libart clang++ jni/jni_internal.cc [linux_glibc]
-[ 64% 79300/123798] //art/runtime:libart clang++ mirror/executable.cc [linux_glibc]
-[ 64% 79301/123798] //art/runtime:libart clang++ mirror/field.cc [linux_glibc]
-[ 64% 79302/123798] //art/runtime:libart clang++ mirror/method.cc [linux_glibc]
-[ 64% 79303/123798] //art/runtime:libart clang++ mirror/emulated_stack_frame.cc [linux_glibc]
-[ 64% 79304/123798] //art/runtime:libart clang++ mirror/method_handles_lookup.cc [linux_glibc]
-[ 64% 79305/123798] //art/runtime:libart clang++ mirror/method_handle_impl.cc [linux_glibc]
-[ 64% 79306/123798] //art/runtime:libart clang++ mirror/method_type.cc [linux_glibc]
-[ 64% 79307/123798] //art/runtime:libart clang++ mirror/stack_trace_element.cc [linux_glibc]
-[ 64% 79308/123798] //art/runtime:libart clang++ mirror/object.cc [linux_glibc]
-[ 64% 79309/123798] //art/runtime:libart clang++ mirror/string.cc [linux_glibc]
-[ 64% 79310/123798] //art/runtime:libart clang++ mirror/throwable.cc [linux_glibc]
-[ 64% 79311/123798] //art/runtime:libart clang++ monitor_objects_stack_visitor.cc [linux_glibc]
-[ 64% 79312/123798] //art/runtime:libart clang++ mirror/var_handle.cc [linux_glibc]
-[ 64% 79313/123798] //art/runtime:libart clang++ monitor.cc [linux_glibc]
-[ 64% 79314/123798] //art/runtime:libart clang++ native_bridge_art_interface.cc [linux_glibc]
-[ 64% 79315/123798] //art/runtime:libart clang++ native_stack_dump.cc [linux_glibc]
-[ 64% 79316/123798] //art/runtime:libart clang++ native/dalvik_system_BaseDexClassLoader.cc [linux_glibc]
-[ 64% 79317/123798] //art/runtime:libart clang++ native/dalvik_system_VMDebug.cc [linux_glibc]
-[ 64% 79318/123798] //art/runtime:libart clang++ native/dalvik_system_DexFile.cc [linux_glibc]
-[ 64% 79319/123798] //art/runtime:libart clang++ native/dalvik_system_VMRuntime.cc [linux_glibc]
-[ 64% 79320/123798] //art/runtime:libart clang++ native/dalvik_system_VMStack.cc [linux_glibc]
-[ 64% 79321/123798] //art/runtime:libart clang++ native/dalvik_system_ZygoteHooks.cc [linux_glibc]
-[ 64% 79322/123798] //art/runtime:libart clang++ native/java_lang_Object.cc [linux_glibc]
-[ 64% 79323/123798] //art/runtime:libart clang++ native/java_lang_Class.cc [linux_glibc]
-[ 64% 79324/123798] //art/runtime:libart clang++ native/java_lang_StringFactory.cc [linux_glibc]
-[ 64% 79325/123798] //art/runtime:libart clang++ native/java_lang_String.cc [linux_glibc]
-[ 64% 79326/123798] //art/runtime:libart clang++ native/java_lang_Thread.cc [linux_glibc]
-[ 64% 79327/123798] //art/runtime:libart clang++ native/java_lang_Throwable.cc [linux_glibc]
-[ 64% 79328/123798] //art/runtime:libart clang++ native/java_lang_invoke_MethodHandleImpl.cc [linux_glibc]
-[ 64% 79329/123798] //art/runtime:libart clang++ native/java_lang_System.cc [linux_glibc]
-[ 64% 79330/123798] //art/runtime:libart clang++ native/java_lang_VMClassLoader.cc [linux_glibc]
-[ 64% 79331/123798] //art/runtime:libart clang++ native/java_lang_ref_FinalizerReference.cc [linux_glibc]
-[ 64% 79332/123798] //art/runtime:libart clang++ native/java_lang_ref_Reference.cc [linux_glibc]
-[ 64% 79333/123798] //art/runtime:libart clang++ native/java_lang_reflect_Array.cc [linux_glibc]
-[ 64% 79334/123798] //art/runtime:libart clang++ native/java_lang_reflect_Constructor.cc [linux_glibc]
-[ 64% 79335/123798] //art/runtime:libart clang++ native/java_lang_reflect_Executable.cc [linux_glibc]
-[ 64% 79336/123798] //art/runtime:libart clang++ native/java_lang_reflect_Method.cc [linux_glibc]
-[ 64% 79337/123798] //art/runtime:libart clang++ native/java_lang_reflect_Parameter.cc [linux_glibc]
-[ 64% 79338/123798] //art/runtime:libart clang++ native/java_util_concurrent_atomic_AtomicLong.cc [linux_glibc]
-[ 64% 79339/123798] //art/runtime:libart clang++ native/java_lang_reflect_Field.cc [linux_glibc]
-[ 64% 79340/123798] //art/runtime:libart clang++ native/java_lang_reflect_Proxy.cc [linux_glibc]
-[ 64% 79341/123798] //art/runtime:libart clang++ native/org_apache_harmony_dalvik_ddmc_DdmServer.cc [linux_glibc]
-[ 64% 79342/123798] //art/runtime:libart clang++ native/org_apache_harmony_dalvik_ddmc_DdmVmInternal.cc [linux_glibc]
-[ 64% 79343/123798] //art/runtime:libart clang++ native/libcore_util_CharsetUtils.cc [linux_glibc]
-[ 64% 79344/123798] //art/runtime:libart clang++ non_debuggable_classes.cc [linux_glibc]
-[ 64% 79345/123798] //art/runtime:libart clang++ nterp_helpers.cc [linux_glibc]
-[ 64% 79346/123798] //art/runtime:libart clang++ oat.cc [linux_glibc]
-[ 64% 79347/123798] //art/runtime:libart clang++ native/sun_misc_Unsafe.cc [linux_glibc]
-[ 64% 79348/123798] //art/runtime:libart clang++ oat_file_assistant.cc [linux_glibc]
-[ 64% 79349/123798] //art/runtime:libart clang++ oat_quick_method_header.cc [linux_glibc]
-[ 64% 79350/123798] //art/runtime:libart clang++ oat_file.cc [linux_glibc]
-[ 64% 79351/123798] //art/runtime:libart clang++ offsets.cc [linux_glibc]
-[ 64% 79352/123798] //art/runtime:libart clang++ object_lock.cc [linux_glibc]
-[ 64% 79353/123798] //art/runtime:libart clang++ oat_file_manager.cc [linux_glibc]
-[ 64% 79354/123798] //art/runtime:libart clang++ plugin.cc [linux_glibc]
-[ 64% 79355/123798] //art/runtime:libart clang++ read_barrier.cc [linux_glibc]
-[ 64% 79356/123798] //art/runtime:libart clang++ quick_exception_handler.cc [linux_glibc]
+on_handler.cc [linux_glibc]
 [ 64% 79357/123798] //art/runtime:libart clang++ reference_table.cc [linux_glibc]
 [ 64% 79358/123798] //art/runtime:libart clang++ reflective_handle_scope.cc [linux_glibc]
 [ 64% 79359/123798] //art/runtime:libart clang++ reflection.cc [linux_glibc]
@@ -2691,3 +2330,330 @@ WARNING: frameworks/av/media/libaudioclient/aidl/android/media/ISpatializer.aidl
 [ 65% 81678/123798] //frameworks/av/services/audioflinger:libaudioflinger clang++ TypedLogger.cpp
 [ 65% 81679/123798] //frameworks/av/services/audioflinger:libaudioflinger clang++ Tracks.cpp
 [ 65% 81680/123798] //frameworks/av/media/libaudiohal/impl:libaudiohal@4.0 clang++ DeviceHalLocal.cpp
+[ 65% 81681/123798] //frameworks/av/media/libaudiohal/impl:libaudiohal@4.0 clang++ DevicesFactoryHalLocal.cpp
+[ 65% 81682/123798] //frameworks/av/media/libaudiohal/impl:libaudiohal@4.0 clang++ DevicesFactoryHalHybrid.cpp
+[ 65% 81683/123798] //frameworks/av/media/libaudiohal/impl:libaudiohal@4.0 clang++ ConversionHelperHidl.cpp
+[ 65% 81684/123798] //frameworks/av/media/libaudiohal/impl:libaudiohal@4.0 clang++ StreamHalLocal.cpp
+[ 65% 81685/123798] //frameworks/av/media/libaudiohal/impl:libaudiohal@4.0 clang++ DevicesFactoryHalHidl.cpp
+[ 65% 81686/123798] //frameworks/av/media/libaudiohal/impl:libaudiohal@4.0 clang++ DeviceHalHidl.cpp
+[ 65% 81687/123798] //frameworks/av/media/libaudiohal/impl:libaudiohal@4.0 clang++ EffectHalHidl.cpp
+[ 65% 81688/123798] //frameworks/av/media/libaudiohal/impl:libaudiohal@4.0 clang++ EffectBufferHalHidl.cpp
+[ 65% 81689/123798] //frameworks/av/media/libaudiohal/impl:libaudiohal@4.0 clang++ EffectsFactoryHalHidl.cpp
+[ 65% 81690/123798] //frameworks/av/services/audioflinger:libaudioflinger clang++ Threads.cpp
+[ 65% 81691/123798] //frameworks/av/media/libaudiohal/impl:libaudiohal@5.0 clang++ DeviceHalLocal.cpp
+[ 65% 81692/123798] //frameworks/av/media/libaudiohal/impl:libaudiohal@5.0 clang++ DevicesFactoryHalHybrid.cpp
+[ 65% 81693/123798] //frameworks/av/media/libaudiohal/impl:libaudiohal@5.0 clang++ DevicesFactoryHalLocal.cpp
+[ 65% 81694/123798] //frameworks/av/media/libaudiohal/impl:libaudiohal@5.0 clang++ ConversionHelperHidl.cpp
+[ 65% 81695/123798] //frameworks/av/media/libaudiohal/impl:libaudiohal@4.0 clang++ StreamHalHidl.cpp
+[ 65% 81696/123798] //frameworks/av/media/libaudiohal/impl:libaudiohal@5.0 clang++ StreamHalLocal.cpp
+[ 65% 81697/123798] //frameworks/av/media/libaudiohal/impl:libaudiohal@5.0 clang++ DevicesFactoryHalHidl.cpp
+[ 65% 81698/123798] //frameworks/av/media/libaudiohal/impl:libaudiohal@5.0 clang++ EffectBufferHalHidl.cpp
+[ 65% 81699/123798] //frameworks/av/media/libaudiohal/impl:libaudiohal@5.0 clang++ DeviceHalHidl.cpp
+[ 65% 81700/123798] //frameworks/av/media/libaudiohal/impl:libaudiohal@5.0 clang++ EffectHalHidl.cpp
+[ 65% 81701/123798] //frameworks/av/media/libaudiohal/impl:libaudiohal@5.0 clang++ EffectsFactoryHalHidl.cpp
+[ 65% 81702/123798] //frameworks/av/media/libaudiohal/impl:libaudiohal@6.0 clang++ DevicesFactoryHalHybrid.cpp
+[ 65% 81703/123798] //frameworks/av/media/libaudiohal/impl:libaudiohal@6.0 clang++ DeviceHalLocal.cpp
+[ 65% 81704/123798] //frameworks/av/media/libaudiohal/impl:libaudiohal@6.0 clang++ DevicesFactoryHalLocal.cpp
+[ 65% 81705/123798] //frameworks/av/media/libaudiohal/impl:libaudiohal@6.0 clang++ ConversionHelperHidl.cpp
+[ 65% 81706/123798] //frameworks/av/media/libaudiohal/impl:libaudiohal@5.0 clang++ StreamHalHidl.cpp
+[ 66% 81707/123798] //frameworks/av/media/libaudiohal/impl:libaudiohal@6.0 clang++ StreamHalLocal.cpp
+[ 66% 81708/123798] //frameworks/av/media/libaudiohal/impl:libaudiohal@6.0 clang++ EffectBufferHalHidl.cpp
+[ 66% 81709/123798] //frameworks/av/media/libaudiohal/impl:libaudiohal@6.0 clang++ DeviceHalHidl.cpp
+[ 66% 81710/123798] //frameworks/av/media/libaudiohal/impl:libaudiohal@6.0 clang++ DevicesFactoryHalHidl.cpp
+[ 66% 81711/123798] //frameworks/av/media/libaudiohal/impl:libaudiohal@6.0 clang++ EffectsFactoryHalHidl.cpp
+[ 66% 81712/123798] //frameworks/av/media/libaudiohal/impl:libaudiohal@6.0 clang++ EffectHalHidl.cpp
+[ 66% 81713/123798] //frameworks/av/media/libaudiohal/impl:libaudiohal@7.0 clang++ DevicesFactoryHalHybrid.cpp
+[ 66% 81714/123798] //frameworks/av/media/libaudiohal/impl:libaudiohal@7.0 clang++ DeviceHalLocal.cpp
+[ 66% 81715/123798] //frameworks/av/media/libaudiohal/impl:libaudiohal@7.0 clang++ DevicesFactoryHalLocal.cpp
+[ 66% 81716/123798] //frameworks/av/media/libaudiohal/impl:libaudiohal@7.0 clang++ ConversionHelperHidl.cpp
+[ 66% 81717/123798] //frameworks/av/media/libaudiohal/impl:libaudiohal@6.0 clang++ StreamHalHidl.cpp
+[ 66% 81718/123798] //frameworks/av/media/libaudiohal/impl:libaudiohal@7.0 clang++ StreamHalLocal.cpp
+[ 66% 81719/123798] //frameworks/av/media/libaudiohal/impl:libaudiohal@7.0 clang++ DevicesFactoryHalHidl.cpp
+[ 66% 81720/123798] //frameworks/av/media/libaudiohal/impl:libaudiohal@7.0 clang++ EffectBufferHalHidl.cpp
+[ 66% 81721/123798] //frameworks/av/media/libaudiohal/impl:libaudiohal@7.0 clang++ DeviceHalHidl.cpp
+[ 66% 81722/123798] //frameworks/av/media/libaudiohal/impl:libaudiohal@7.0 clang++ EffectHalHidl.cpp
+[ 66% 81723/123798] //frameworks/av/media/libaudiohal/impl:libaudiohal@7.0 clang++ EffectsFactoryHalHidl.cpp
+[ 66% 81724/123798] //frameworks/av/media/libaudioclient:libaudiopolicy clang++ AudioPolicy.cpp
+[ 66% 81725/123798] //frameworks/av/media/libaudioclient:libaudiopolicy clang++ AudioAttributes.cpp
+[ 66% 81726/123798] //frameworks/av/media/libaudioclient:libaudiopolicy clang++ AudioProductStrategy.cpp
+[ 66% 81727/123798] //frameworks/av/media/libaudioclient:libaudiopolicy clang++ AudioVolumeGroup.cpp
+[ 66% 81728/123798] //frameworks/av/media/libaudiohal/impl:libaudiohal@7.0 clang++ StreamHalHidl.cpp
+[ 66% 81729/123798] //frameworks/av/media/libaudioclient:libaudiopolicy clang++ AudioPolicy.cpp [arm]
+[ 66% 81730/123798] //frameworks/av/media/libaudioclient:libaudiopolicy clang++ AudioAttributes.cpp [arm]
+[ 66% 81731/123798] //frameworks/av/media/libaudioclient:libaudiopolicy clang++ AudioProductStrategy.cpp [arm]
+[ 66% 81732/123798] //frameworks/av/media/libaudioclient:libaudiopolicy clang++ PolicyAidlConversion.cpp
+[ 66% 81733/123798] //frameworks/av/media/libaudioclient:libaudiopolicy clang++ AudioVolumeGroup.cpp [arm]
+[ 66% 81734/123798] //frameworks/av/services/audiopolicy/common/managerdefinitions:libaudiopolicycomponents clang++ src/AudioCollections.cpp
+[ 66% 81735/123798] //frameworks/av/media/libaudioclient:libaudiopolicy clang++ PolicyAidlConversion.cpp [arm]
+[ 66% 81736/123798] //frameworks/av/services/audiopolicy/common/managerdefinitions:libaudiopolicycomponents clang++ src/AudioPatch.cpp
+[ 66% 81737/123798] //frameworks/av/services/audiopolicy/common/managerdefinitions:libaudiopolicycomponents clang++ src/AudioInputDescriptor.cpp
+[ 66% 81738/123798] //frameworks/av/services/audiopolicy/common/managerdefinitions:libaudiopolicycomponents clang++ src/AudioPolicyMix.cpp
+[ 66% 81739/123798] //frameworks/av/services/audiopolicy/common/managerdefinitions:libaudiopolicycomponents clang++ src/AudioOutputDescriptor.cpp
+[ 66% 81740/123798] //frameworks/av/services/audiopolicy/common/managerdefinitions:libaudiopolicycomponents clang++ src/AudioProfileVectorHelper.cpp
+[ 66% 81741/123798] //frameworks/av/services/audiopolicy/common/managerdefinitions:libaudiopolicycomponents clang++ src/AudioRoute.cpp
+[ 66% 81742/123798] //frameworks/av/services/audiopolicy/common/managerdefinitions:libaudiopolicycomponents clang++ src/EffectDescriptor.cpp
+[ 66% 81743/123798] //frameworks/av/services/audiopolicy/common/managerdefinitions:libaudiopolicycomponents clang++ src/ClientDescriptor.cpp
+[ 66% 81744/123798] //frameworks/av/services/audiopolicy/common/managerdefinitions:libaudiopolicycomponents clang++ src/DeviceDescriptor.cpp
+[ 66% 81745/123798] //frameworks/av/services/audiopolicy/common/managerdefinitions:libaudiopolicycomponents clang++ src/PolicyAudioPort.cpp
+[ 66% 81746/123798] //frameworks/av/services/audiopolicy/common/managerdefinitions:libaudiopolicycomponents clang++ src/HwModule.cpp
+[ 66% 81747/123798] //frameworks/av/services/audiopolicy/common/managerdefinitions:libaudiopolicycomponents clang++ src/IOProfile.cpp
+[ 66% 81748/123798] //frameworks/av/services/audiopolicy/common/managerdefinitions:libaudiopolicycomponents clang++ src/SoundTriggerSession.cpp
+[ 66% 81749/123798] //frameworks/av/services/audiopolicy/common/managerdefinitions:libaudiopolicycomponents clang++ src/TypeConverter.cpp
+[ 66% 81750/123798] //frameworks/av/services/audiopolicy/engine/common:libaudiopolicyengine_common clang++ src/ProductStrategy.cpp
+[ 66% 81751/123798] //frameworks/av/services/audiopolicy/common/managerdefinitions:libaudiopolicycomponents clang++ src/Serializer.cpp
+[ 66% 81752/123798] //frameworks/av/services/audiopolicy/common/managerdefinitions:libaudiopolicycomponents static link libaudiopolicycomponents.a
+[ 66% 81753/123798] //frameworks/av/services/audiopolicy/engine/common:libaudiopolicyengine_common clang++ src/VolumeCurve.cpp
+[ 66% 81754/123798] //frameworks/av/services/audiopolicy/engine/common:libaudiopolicyengine_common clang++ src/EngineBase.cpp
+[ 66% 81755/123798] //frameworks/av/services/audiopolicy/engine/common:libaudiopolicyengine_common clang++ src/VolumeGroup.cpp
+[ 66% 81756/123798] //frameworks/av/services/audiopolicy/engine/common:libaudiopolicyengine_common clang++ src/LastRemovableMediaDevices.cpp
+[ 66% 81757/123798] //frameworks/av/services/audiopolicy/engine/common:libaudiopolicyengine_common static link libaudiopolicyengine_common.a
+[ 66% 81758/123798] //frameworks/av/services/audiopolicy/engine/config:libaudiopolicyengine_config clang++ src/EngineConfig.cpp
+[ 66% 81759/123798] //frameworks/av/services/audiopolicy/engine/config:libaudiopolicyengine_config static link libaudiopolicyengine_config.a
+[ 66% 81760/123798] //frameworks/av/services/audiopolicy/enginedefault:libaudiopolicyenginedefault clang++ src/Engine.cpp
+[ 66% 81761/123798] //frameworks/av/services/audiopolicy/enginedefault:libaudiopolicyenginedefault clang++ src/EngineInstance.cpp
+[ 66% 81762/123798] //frameworks/av/services/audiopolicy/managerdefault:libaudiopolicymanagerdefault clang++ EngineLibrary.cpp
+[ 66% 81763/123798] //frameworks/av/services/audiopolicy/managerdefault:libaudiopolicymanagerdefault clang++ AudioPolicyManager.cpp
+[ 66% 81764/123798] //frameworks/av/services/audiopolicy/service:libaudiopolicyservice clang++ AudioRecordClient.cpp
+[ 66% 81765/123798] //frameworks/av/services/audiopolicy/service:libaudiopolicyservice clang++ AudioPolicyEffects.cpp
+[ 66% 81766/123798] //frameworks/av/services/audiopolicy/service:libaudiopolicyservice clang++ AudioPolicyClientImpl.cpp
+[ 66% 81767/123798] //frameworks/av/services/audiopolicy/service:libaudiopolicyservice clang++ CaptureStateNotifier.cpp
+[ 66% 81768/123798] //frameworks/av/services/audiopolicy/service:libaudiopolicyservice clang++ AudioPolicyService.cpp
+[ 66% 81769/123798] //frameworks/av/services/audiopolicy/service:libaudiopolicyservice clang++ SpatializerPoseController.cpp
+[ 66% 81770/123798] //frameworks/av/media/libaudioprocessing:libaudioprocessing clang++ AudioMixer.cpp
+[ 66% 81771/123798] //frameworks/av/services/audiopolicy/service:libaudiopolicyservice clang++ Spatializer.cpp
+[ 66% 81772/123798] //frameworks/av/media/libaudioprocessing:libaudioprocessing clang++ BufferProviders.cpp
+[ 66% 81773/123798] //frameworks/av/services/audiopolicy/service:libaudiopolicyservice clang++ AudioPolicyInterfaceImpl.cpp
+[ 66% 81774/123798] //frameworks/av/media/libaudioprocessing:libaudioprocessing clang++ RecordBufferConverter.cpp
+[ 66% 81775/123798] //frameworks/av/media/libaudioprocessing:libaudioprocessing_base clang++ AudioResampler.cpp
+[ 66% 81776/123798] //frameworks/av/media/libaudioprocessing:libaudioprocessing_base clang++ AudioResamplerCubic.cpp
+[ 66% 81777/123798] //frameworks/av/media/libaudioprocessing:libaudioprocessing_base clang++ AudioResamplerSinc.cpp
+[ 66% 81778/123798] //frameworks/av/media/libheif:libheif clang++ HeifDecoderImpl.cpp
+[ 66% 81779/123798] //frameworks/av/media/libheif:libheif clang++ HeifDecoderImpl.cpp [arm]
+[ 66% 81780/123798] //frameworks/av/drm/libmediadrm:libmediadrm clang++ DrmPluginPath.cpp
+[ 66% 81781/123798] //frameworks/av/drm/libmediadrm:libmediadrm clang++ DrmSessionManager.cpp
+[ 66% 81782/123798] //frameworks/av/drm/libmediadrm:libmediadrm clang++ SharedLibrary.cpp
+[ 66% 81783/123798] //frameworks/av/media/libaudioprocessing:libaudioprocessing_base clang++ AudioResamplerDyn.cpp
+[ 66% 81784/123798] //frameworks/av/drm/libmediadrm:libmediadrm clang++ CryptoHal.cpp
+[ 66% 81785/123798] //frameworks/av/media/libaudioprocessing:libaudioprocessing_base clang++ AudioMixerBase.cpp
+[ 66% 81786/123798] //frameworks/av/media/libaudioprocessing:libaudioprocessing_base static link libaudioprocessing_base.a
+[ 66% 81787/123798] //frameworks/av/drm/libmediadrm:libmediadrm clang++ DrmPluginPath.cpp [arm]
+[ 66% 81788/123798] //frameworks/av/drm/libmediadrm:libmediadrm clang++ DrmSessionManager.cpp [arm]
+[ 66% 81789/123798] //frameworks/av/drm/libmediadrm:libmediadrm clang++ SharedLibrary.cpp [arm]
+[ 66% 81790/123798] //frameworks/av/drm/libmediadrm:libmediadrm clang++ DrmHal.cpp
+[ 66% 81791/123798] //frameworks/av/drm/libmediadrm:libmediadrm clang++ DrmUtils.cpp
+[ 66% 81792/123798] //frameworks/av/drm/libmediadrm:libmediadrm clang++ CryptoHal.cpp [arm]
+[ 66% 81793/123798] //frameworks/av/media/libnbaio:libnbaio clang++ MonoPipe.cpp
+[ 66% 81794/123798] //frameworks/av/drm/libmediadrm:libmediadrm clang++ DrmHal.cpp [arm]
+[ 66% 81795/123798] //frameworks/av/media/libnbaio:libnbaio clang++ NBAIO.cpp
+[ 66% 81796/123798] //frameworks/av/media/libnbaio:libnbaio clang++ MonoPipeReader.cpp
+[ 66% 81797/123798] //frameworks/av/media/libnbaio:libnbaio clang++ AudioBufferProviderSource.cpp
+[ 66% 81798/123798] //frameworks/av/drm/libmediadrm:libmediadrm clang++ DrmUtils.cpp [arm]
+[ 66% 81799/123798] //frameworks/av/media/libnbaio:libnbaio clang++ AudioStreamInSource.cpp
+[ 66% 81800/123798] //frameworks/av/media/libnbaio:libnbaio clang++ AudioStreamOutSink.cpp
+[ 66% 81801/123798] //frameworks/av/media/libnbaio:libnbaio clang++ Pipe.cpp
+[ 66% 81802/123798] //frameworks/av/media/libnbaio:libnbaio clang++ PipeReader.cpp
+[ 66% 81803/123798] //frameworks/av/media/libnbaio:libnbaio clang++ SourceAudioBufferProvider.cpp
+[ 66% 81804/123798] //frameworks/av/media/libnbaio:libnbaio_mono clang++ MonoPipeReader.cpp
+[ 66% 81805/123798] //frameworks/av/media/libnbaio:libnbaio_mono clang++ MonoPipe.cpp
+[ 66% 81806/123798] //frameworks/av/media/libnbaio:libnbaio_mono clang++ MonoPipe.cpp [arm]
+[ 66% 81807/123798] //frameworks/av/media/libnbaio:libnbaio_mono clang++ NBAIO.cpp
+[ 66% 81808/123798] //frameworks/av/media/libnbaio:libnbaio_mono clang++ MonoPipeReader.cpp [arm]
+[ 66% 81809/123798] //frameworks/av/media/libnbaio:libnbaio_mono clang++ NBAIO.cpp [arm]
+[ 66% 81810/123798] //frameworks/av/services/mediaresourcemanager:libresourcemanagerservice clang++ ServiceLog.cpp [arm]
+[ 66% 81811/123798] //frameworks/av/services/mediaresourcemanager:libresourcemanagerservice clang++ IMediaResourceMonitor.cpp [arm]
+[ 66% 81812/123798] //frameworks/opt/net/voip/src/jni/rtp:librtp_jni clang++ AudioCodec.cpp
+[ 66% 81813/123798] //frameworks/av/services/mediaresourcemanager:libresourcemanagerservice clang++ ResourceObserverService.cpp [arm]
+[ 66% 81814/123798] //frameworks/av/services/mediaresourcemanager:libresourcemanagerservice clang++ ResourceManagerService.cpp [arm]
+[ 66% 81815/123798] //frameworks/opt/net/voip/src/jni/rtp:librtp_jni clang++ EchoSuppressor.cpp
+[ 66% 81816/123798] //frameworks/opt/net/voip/src/jni/rtp:librtp_jni clang++ RtpStream.cpp
+[ 66% 81817/123798] //frameworks/opt/net/voip/src/jni/rtp:librtp_jni clang++ util.cpp
+[ 66% 81818/123798] //frameworks/opt/net/voip/src/jni/rtp:librtp_jni clang++ rtp_jni.cpp
+[ 66% 81819/123798] //frameworks/opt/net/voip/src/jni/rtp:librtp_jni clang++ AmrCodec.cpp
+[ 66% 81820/123798] //frameworks/opt/net/voip/src/jni/rtp:librtp_jni clang++ G711Codec.cpp
+[ 66% 81821/123798] //frameworks/opt/net/voip/src/jni/rtp:librtp_jni clang++ GsmCodec.cpp
+[ 66% 81822/123798] //frameworks/opt/net/voip/src/jni/rtp:librtp_jni clang++ AudioCodec.cpp [arm]
+[ 66% 81823/123798] //frameworks/opt/net/voip/src/jni/rtp:librtp_jni clang++ EchoSuppressor.cpp [arm]
+[ 66% 81824/123798] //frameworks/opt/net/voip/src/jni/rtp:librtp_jni clang++ RtpStream.cpp [arm]
+[ 66% 81825/123798] //frameworks/opt/net/voip/src/jni/rtp:librtp_jni clang++ util.cpp [arm]
+[ 66% 81826/123798] //frameworks/opt/net/voip/src/jni/rtp:librtp_jni clang++ rtp_jni.cpp [arm]
+[ 66% 81827/123798] //frameworks/opt/net/voip/src/jni/rtp:librtp_jni clang++ AmrCodec.cpp [arm]
+[ 66% 81828/123798] //frameworks/opt/net/voip/src/jni/rtp:librtp_jni clang++ G711Codec.cpp [arm]
+[ 66% 81829/123798] //frameworks/opt/net/voip/src/jni/rtp:librtp_jni clang++ GsmCodec.cpp [arm]
+[ 66% 81830/123798] //frameworks/av/media/libstagefright/http:libstagefright_http_support clang++ HTTPHelper.cpp
+[ 66% 81831/123798] //frameworks/av/media/libstagefright/http:libstagefright_http_support clang++ HTTPHelper.cpp [arm]
+[ 66% 81832/123798] //frameworks/opt/net/voip/src/jni/rtp:librtp_jni clang++ AudioGroup.cpp
+[ 66% 81833/123798] //frameworks/av/media/libstagefright:libstagefright_metadatautils clang++ MetaDataUtils.cpp
+[ 66% 81834/123798] //frameworks/av/media/libstagefright:libstagefright_metadatautils static link libstagefright_metadatautils.a
+[ 66% 81835/123798] //frameworks/av/media/libstagefright:libstagefright_metadatautils clang++ MetaDataUtils.cpp [com.android.media]
+[ 66% 81836/123798] //frameworks/av/media/libstagefright:libstagefright_metadatautils static link libstagefright_metadatautils.a [com.android.media]
+[ 66% 81837/123798] //frameworks/av/media/libstagefright:libstagefright_metadatautils clang++ MetaDataUtils.cpp [arm]
+[ 66% 81838/123798] //frameworks/av/media/libstagefright:libstagefright_metadatautils static link libstagefright_metadatautils.a [arm]
+[ 66% 81839/123798] //frameworks/av/media/libstagefright:libstagefright_metadatautils clang++ MetaDataUtils.cpp [arm]
+[ 66% 81840/123798] //frameworks/av/media/libstagefright:libstagefright_metadatautils static link libstagefright_metadatautils.a [arm]
+[ 66% 81841/123798] //frameworks/opt/net/voip/src/jni/rtp:librtp_jni clang++ AudioGroup.cpp [arm]
+[ 66% 81842/123798] //frameworks/av/media/libstagefright:libstagefright_mpeg2extractor clang++ MediaSource.cpp [com.android.media]
+[ 66% 81843/123798] //frameworks/av/media/libstagefright:libstagefright_mpeg2extractor clang++ HevcUtils.cpp [com.android.media]
+[ 66% 81844/123798] //frameworks/av/media/libstagefright/mpeg2ts:libstagefright_mpeg2support clang++ AnotherPacketSource.cpp [arm]
+[ 66% 81845/123798] //frameworks/av/media/libstagefright/mpeg2ts:libstagefright_mpeg2support clang++ ATSParser.cpp [arm]
+[ 66% 81846/123798] //frameworks/av/media/libstagefright/mpeg2ts:libstagefright_mpeg2support clang++ ESQueue.cpp [arm]
+[ 66% 81847/123798] //frameworks/av/media/libstagefright:libstagefright_mpeg2extractor clang++ Utils.cpp [com.android.media]
+[ 66% 81848/123798] //frameworks/av/media/libstagefright:libstagefright_mpeg2extractor static link libstagefright_mpeg2extractor.a [com.android.media]
+[ 66% 81849/123798] //frameworks/av/media/libstagefright/mpeg2ts:libstagefright_mpeg2support clang++ CasManager.cpp [arm]
+[ 66% 81850/123798] //frameworks/av/media/libstagefright/mpeg2ts:libstagefright_mpeg2support clang++ HlsSampleDecryptor.cpp [arm]
+[ 66% 81851/123798] //frameworks/av/media/libstagefright/mpeg2ts:libstagefright_mpeg2support static link libstagefright_mpeg2support.a [arm]
+[ 66% 81852/123798] //frameworks/av/media/libstagefright/mpeg2ts:libstagefright_mpeg2support_nocrypto clang++ CasManager.cpp [com.android.media]
+[ 66% 81853/123798] //frameworks/av/media/libstagefright/mpeg2ts:libstagefright_mpeg2support_nocrypto clang++ AnotherPacketSource.cpp [com.android.media]
+[ 66% 81854/123798] //frameworks/av/media/libstagefright/mpeg2ts:libstagefright_mpeg2support_nocrypto clang++ ATSParser.cpp [com.android.media]
+[ 66% 81855/123798] //frameworks/av/media/libstagefright/mpeg2ts:libstagefright_mpeg2support_nocrypto clang++ ESQueue.cpp [com.android.media]
+[ 66% 81856/123798] //frameworks/av/media/libstagefright/mpeg2ts:libstagefright_mpeg2support_nocrypto static link libstagefright_mpeg2support_nocrypto.a [com.android.media]
+[ 66% 81857/123798] //frameworks/av/media/libstagefright/rtsp:libstagefright_rtsp clang++ AHEVCAssembler.cpp [arm]
+[ 66% 81858/123798] //frameworks/av/media/libstagefright/rtsp:libstagefright_rtsp clang++ AAVCAssembler.cpp [arm]
+[ 66% 81859/123798] //frameworks/av/media/libstagefright/rtsp:libstagefright_rtsp clang++ AMPEG2TSAssembler.cpp [arm]
+[ 66% 81860/123798] //frameworks/av/media/libstagefright/rtsp:libstagefright_rtsp clang++ AH263Assembler.cpp [arm]
+[ 66% 81861/123798] //frameworks/av/media/libstagefright/rtsp:libstagefright_rtsp clang++ AAMRAssembler.cpp [arm]
+[ 66% 81862/123798] //frameworks/av/media/libstagefright/rtsp:libstagefright_rtsp clang++ AMPEG4AudioAssembler.cpp [arm]
+[ 66% 81863/123798] //frameworks/av/media/libstagefright/rtsp:libstagefright_rtsp clang++ AMPEG4ElementaryAssembler.cpp [arm]
+[ 66% 81864/123798] //frameworks/av/media/libstagefright/rtsp:libstagefright_rtsp clang++ APacketSource.cpp [arm]
+[ 66% 81865/123798] //frameworks/av/media/libstagefright/rtsp:libstagefright_rtsp clang++ ARTPAssembler.cpp [arm]
+[ 66% 81866/123798] //frameworks/av/media/libstagefright/rtsp:libstagefright_rtsp clang++ ARTPConnection.cpp [arm]
+[ 66% 81867/123798] //frameworks/av/media/libstagefright/rtsp:libstagefright_rtsp clang++ ARawAudioAssembler.cpp [arm]
+[ 66% 81868/123798] //frameworks/av/media/libstagefright/rtsp:libstagefright_rtsp clang++ ARTPSource.cpp [arm]
+[ 66% 81869/123798] //frameworks/av/media/libstagefright/rtsp:libstagefright_rtsp clang++ ASessionDescription.cpp [arm]
+[ 66% 81870/123798] //frameworks/av/media/libstagefright/rtsp:libstagefright_rtsp clang++ JitterCalculator.cpp [arm]
+[ 66% 81871/123798] //frameworks/av/media/libstagefright/rtsp:libstagefright_rtsp clang++ ARTPWriter.cpp [arm]
+[ 66% 81872/123798] //frameworks/av/media/libstagefright/rtsp:libstagefright_rtsp clang++ ARTSPConnection.cpp [arm]
+[ 66% 81873/123798] //frameworks/av/media/libstagefright/rtsp:libstagefright_rtsp clang++ NetworkUtils.cpp [arm]
+[ 66% 81874/123798] //frameworks/av/media/libstagefright/timedtext:libstagefright_timedtext clang++ TextDescriptions.cpp [arm]
+[ 66% 81875/123798] //frameworks/av/media/libstagefright/timedtext:libstagefright_timedtext static link libstagefright_timedtext.a [arm]
+[ 66% 81876/123798] //frameworks/av/media/libstagefright/timedtext:libstagefright_timedtext clang++ TextDescriptions.cpp
+[ 66% 81877/123798] //frameworks/av/media/libstagefright/timedtext:libstagefright_timedtext static link libstagefright_timedtext.a
+[ 66% 81878/123798] //frameworks/av/media/libstagefright/rtsp:libstagefright_rtsp clang++ SDPLoader.cpp [arm]
+[ 66% 81879/123798] //frameworks/av/media/libstagefright/rtsp:libstagefright_rtsp static link libstagefright_rtsp.a [arm]
+[ 66% 81880/123798] //frameworks/av/services/mediaextractor:mediaextractor clang++ main_extractorservice.cpp
+[ 66% 81881/123798] //frameworks/av/media/libaudioclient:spatializer-aidl-cpp clang++ android/media/INativeSpatializerCallback.cpp
+[ 66% 81882/123798] //frameworks/av/media/libaudioclient:spatializer-aidl-cpp clang++ android/media/ISpatializer.cpp
+[ 66% 81883/123798] //frameworks/av/media/mediaserver:mediaserver clang++ main_mediaserver.cpp [arm]
+[ 66% 81884/123798] //frameworks/av/media/libaudioclient:spatializer-aidl-cpp clang-tidy android/media/INativeSpatializerCallback.cpp
+[ 66% 81885/123798] //frameworks/av/media/libaudioclient:spatializer-aidl-cpp clang++ android/media/INativeSpatializerCallback.cpp [arm]
+[ 66% 81886/123798] //frameworks/av/media/libaudioclient:spatializer-aidl-cpp clang++ android/media/ISpatializerHeadTrackingCallback.cpp
+[ 66% 81887/123798] //frameworks/av/media/libaudioclient:spatializer-aidl-cpp clang-tidy android/media/ISpatializer.cpp
+[ 66% 81888/123798] //frameworks/av/media/libaudioclient:spatializer-aidl-cpp clang++ android/media/ISpatializer.cpp [arm]
+[ 66% 81889/123798] //frameworks/av/media/libaudioclient:spatializer-aidl-cpp clang-tidy android/media/INativeSpatializerCallback.cpp [arm]
+[ 66% 81890/123798] //frameworks/av/media/libaudioclient:spatializer-aidl-cpp clang-tidy android/media/ISpatializerHeadTrackingCallback.cpp
+[ 66% 81891/123798] create out/soong/.intermediates/frameworks/av/media/libaudioclient/spatializer-aidl-java-source/gen/timestamp
+[ 66% 81892/123798] AIDL Java frameworks/av/media/libaudioclient/aidl/android/media/INativeSpatializerCallback.aidl
+[ 66% 81893/123798] AIDL Java frameworks/av/media/libaudioclient/aidl/android/media/ISpatializer.aidl
+WARNING: frameworks/av/media/libaudioclient/aidl/android/media/ISpatializer.aidl:132.45-51: value is 'inout'. Avoid inout parameters. This is somewhat confusing for clients because although the parameters are 'in', they look out 'out' parameters. [-Winout-parameter]
+WARNING: frameworks/av/media/libaudioclient/aidl/android/media/ISpatializer.aidl:132.10-23: The method 'getParameter' an array output parameter 'value'. Instead prefer APIs like 'byte[] getParameter(...). [-Wout-array]
+[ 66% 81894/123798] AIDL Java frameworks/av/media/libaudioclient/aidl/android/media/ISpatializerHeadTrackingCallback.aidl
+[ 66% 81895/123798] //frameworks/av/media/libaudioclient:spatializer-aidl-cpp clang++ android/media/ISpatializerHeadTrackingCallback.cpp [arm]
+[ 66% 81896/123798] //frameworks/av/media/libaudioclient:spatializer-aidl-cpp clang-tidy android/media/ISpatializer.cpp [arm]
+[ 66% 81897/123798] //external/sqlite/dist:sqlite3 clang shell.c
+[ 66% 81898/123798] //external/rust/crates/libsqlite3-sys/android:sqlite3_bindgen_build clippy build.rs [linux_glibc]
+[ 66% 81899/123798] //frameworks/av/media/libaudioclient:spatializer-aidl-cpp clang-tidy android/media/ISpatializerHeadTrackingCallback.cpp [arm]
+[ 66% 81900/123798] //external/iproute2/misc:ss write yacc.sbox.textproto
+[ 66% 81901/123798] //external/iproute2/misc:ss gen yacc
+external/iproute2/misc/ssfilter.y: warning: 35 shift/reduce conflicts [-Wconflicts-sr]
+[ 66% 81902/123798] //external/iproute2/misc:ss clang ss.c
+[ 66% 81903/123798] //external/iproute2/misc:ss clang yacc/external/iproute2/misc/ssfilter.c
+[ 66% 81904/123798] //external/openssh:ssh clang clientloop.c
+[ 66% 81905/123798] //external/openssh:ssh clang mux.c
+[ 66% 81906/123798] //external/sqlite/dist:sqlite3 clang shell.c [linux_glibc]
+[ 66% 81907/123798] //external/sqlite/dist:sqlite3 link sqlite3 [linux_glibc]
+[ 66% 81908/123798] //external/sqlite/dist:sqlite3 install sqlite3 [linux_glibc]
+[ 66% 81909/123798] host Prebuilt: sqlite3 (out/host/linux-x86/obj/EXECUTABLES/sqlite3_intermediates/sqlite3)
+[ 66% 81910/123798] Install: out/host/linux-x86/bin/sqlite3
+[ 66% 81911/123798] //external/openssh:ssh clang readconf.c
+[ 66% 81912/123798] //external/openssh:ssh clang sshconnect.c
+[ 66% 81913/123798] //external/openssh:ssh clang ssh.c
+[ 66% 81914/123798] //external/openssh:ssh clang sshtty.c
+[ 66% 81915/123798] //external/openssh:ssh clang sshconnect2.c
+[ 66% 81916/123798] //external/openssh:ssh-keygen clang sshsig.c
+[ 66% 81917/123798] //external/openssh:sshd clang audit-bsm.c
+[ 66% 81918/123798] //external/openssh:sshd clang audit-linux.c
+[ 66% 81919/123798] //external/openssh:sshd clang audit.c
+[ 66% 81920/123798] //external/openssh:sshd clang auth-bsdauth.c
+[ 66% 81921/123798] //external/openssh:ssh-keygen clang ssh-keygen.c
+[ 66% 81922/123798] //external/openssh:sshd clang auth-krb5.c
+[ 66% 81923/123798] //external/openssh:sshd clang auth-pam.c
+[ 66% 81924/123798] //external/openssh:sshd clang auth-rhosts.c
+[ 66% 81925/123798] //external/openssh:sshd clang auth-options.c
+[ 66% 81926/123798] //external/openssh:sshd clang auth-shadow.c
+[ 66% 81927/123798] //external/openssh:sshd clang auth-sia.c
+[ 66% 81928/123798] //external/openssh:sshd clang auth2-chall.c
+[ 66% 81929/123798] //external/openssh:sshd clang auth2-gss.c
+[ 66% 81930/123798] //external/openssh:sshd clang auth.c
+[ 66% 81931/123798] //external/openssh:sshd clang auth2-kbdint.c
+[ 66% 81932/123798] //external/openssh:sshd clang auth2-hostbased.c
+[ 66% 81933/123798] //external/openssh:sshd clang auth2-passwd.c
+[ 66% 81934/123798] //external/openssh:sshd clang auth2-none.c
+[ 66% 81935/123798] //external/openssh:sshd clang auth2.c
+[ 66% 81936/123798] //external/openssh:sshd clang auth2-pubkey.c
+[ 66% 81937/123798] //external/openssh:sshd clang groupaccess.c
+[ 66% 81938/123798] //external/openssh:sshd clang gss-serv-krb5.c
+[ 66% 81939/123798] //external/openssh:sshd clang gss-serv.c
+[ 66% 81940/123798] //external/openssh:sshd clang kexgexs.c
+[ 66% 81941/123798] //external/openssh:sshd clang md5crypt.c
+[ 66% 81942/123798] //external/openssh:sshd clang loginrec.c
+[ 66% 81943/123798] //external/openssh:sshd clang monitor.c
+[ 66% 81944/123798] //external/openssh:sshd clang monitor_wrap.c
+[ 66% 81945/123798] //external/openssh:sshd clang platform-tracing.c
+[ 66% 81946/123798] //external/openssh:sshd clang platform.c
+[ 66% 81947/123798] //external/openssh:sshd clang sandbox-null.c
+[ 66% 81948/123798] //external/openssh:sshd clang sandbox-rlimit.c
+[ 66% 81949/123798] //external/openssh:sshd clang sandbox-systrace.c
+[ 66% 81950/123798] //external/openssh:sshd clang serverloop.c
+[ 66% 81951/123798] //external/openssh:sshd clang session.c
+[ 66% 81952/123798] //external/openssh:sshd clang sftp-common.c
+[ 66% 81953/123798] //external/openssh:sshd clang sftp-realpath.c
+[ 66% 81954/123798] //external/openssh:sshd clang servconf.c
+[ 66% 81955/123798] //external/openssh:sshd clang sftp-server.c
+[ 66% 81956/123798] //external/openssh:sshd clang sshd.c
+[ 66% 81957/123798] //external/openssh:sshd clang sshlogin.c
+[ 66% 81958/123798] cp out/soong/.intermediates/external/openssh/sshd_config/android_arm64_armv8-a_cortex-a53/sshd_config
+[ 66% 81959/123798] //external/openssh:sshd clang sshpty.c
+[ 66% 81960/123798] target Prebuilt: sshd_config (out/target/product/c7ltechn/obj/ETC/sshd_config_intermediates/sshd_config)
+[ 66% 81961/123798] Install: out/target/product/c7ltechn/system/product/etc/ssh/sshd_config
+[ 66% 81962/123798] //external/icu/android_icu4j:stable.i18n.module.platform.api.stubs.source write metalava.sbox..textproto.1 [common]
+[ 66% 81963/123798] //external/icu/android_icu4j:stable.i18n.module.platform.api.stubs.source write metalava.sbox..textproto.0 [common]
+[ 66% 81964/123798] //frameworks/base/tools/processors/staledataclass:staledataclass-annotation-processor jar [linux_glibc common]
+[ 66% 81965/123798] //external/icu/android_icu4j:stable.i18n.module.platform.api.stubs.source Merging to metalava.sbox.textproto [common]
+[ 66% 81966/123798] cp out/soong/.intermediates/external/openssh/start-ssh/android_arm64_armv8-a_cortex-a53/start-ssh
+[ 66% 81967/123798] cp out/soong/.intermediates/frameworks/base/tools/lock_agent/start_with_lockagent/android_arm64_armv8-a_cortex-a53/start_with_lockagent
+[ 66% 81968/123798] target Prebuilt: start-ssh (out/target/product/c7ltechn/obj/EXECUTABLES/start-ssh_intermediates/start-ssh)
+[ 66% 81969/123798] target Prebuilt: start_with_lockagent (out/target/product/c7ltechn/obj/EXECUTABLES/start_with_lockagent_intermediates/start_with_lockagent)
+[ 66% 81970/123798] Install: out/target/product/c7ltechn/system/product/bin/start-ssh
+[ 66% 81971/123798] //frameworks/proto_logging/stats/stats_log_api_gen:stats-log-api-gen clang++ java_writer.cpp [linux_glibc]
+[ 66% 81972/123798] //frameworks/proto_logging/stats/stats_log_api_gen:stats-log-api-gen clang++ java_writer_q.cpp [linux_glibc]
+[ 66% 81973/123798] //frameworks/proto_logging/stats/stats_log_api_gen:stats-log-api-gen clang++ Collation.cpp [linux_glibc]
+[ 66% 81974/123798] //frameworks/proto_logging/stats/stats_log_api_gen:stats-log-api-gen clang++ native_writer.cpp [linux_glibc]
+[ 66% 81975/123798] //frameworks/proto_logging/stats/stats_log_api_gen:stats-log-api-gen clang++ rust_writer.cpp [linux_glibc]
+[ 66% 81976/123798] //frameworks/proto_logging/stats/stats_log_api_gen:stats-log-api-gen clang++ main.cpp [linux_glibc]
+[ 66% 81977/123798] //packages/modules/DnsResolver:stats_proto protoc stats.proto [apex29]
+[ 66% 81978/123798] //frameworks/proto_logging/stats/stats_log_api_gen:stats-log-api-gen clang++ utils.cpp [linux_glibc]
+[ 66% 81979/123798] //frameworks/proto_logging/stats/stats_log_api_gen:stats-log-api-gen link stats-log-api-gen [linux_glibc]
+[ 66% 81980/123798] //packages/apps/Bluetooth:statslog-bluetooth-java-gen generate BluetoothStatsLog.java
+[ 66% 81981/123798] //packages/modules/StatsD/statsd:statsd protoc src/active_config_list.proto [com.android.os.statsd]
+[ 66% 81982/123798] //packages/modules/StatsD/statsd:statsd protoc src/experiment_ids.proto [com.android.os.statsd]
+[ 66% 81983/123798] //packages/modules/StatsD/statsd:statsd protoc src/shell/shell_config.proto [com.android.os.statsd]
+[ 66% 81984/123798] //packages/modules/StatsD/statsd:statsd protoc src/statsd_config.proto [com.android.os.statsd]
+[ 66% 81985/123798] //packages/modules/StatsD/statsd:statsd protoc src/statsd_metadata.proto [com.android.os.statsd]
+[ 66% 81986/123798] //packages/modules/StatsD/statsd:statsd protoc src/uid_data.proto [com.android.os.statsd]
+[ 66% 81987/123798] create out/soong/.intermediates/packages/modules/StatsD/aidl/statsd-aidl-ndk_platform-source/gen/timestamp
+[ 66% 81988/123798] AIDL ndk packages/modules/StatsD/aidl/android/os/IPendingIntentRef.aidl
+[ 66% 81989/123798] AIDL ndk packages/modules/StatsD/aidl/android/os/IPullAtomCallback.aidl
+[ 66% 81990/123798] AIDL ndk packages/modules/StatsD/aidl/android/os/IPullAtomResultReceiver.aidl
+[ 66% 81991/123798] AIDL ndk packages/modules/StatsD/aidl/android/os/IStatsCompanionService.aidl
+WARNING: packages/modules/StatsD/aidl/android/os/IStatsCompanionService.aidl:23.1-10: The interface 'IStatsCompanionService' has both one-way and two-way methods. This makes it hard to reason about threading of client code. [-Wmixed-oneway]
+[ 66% 81992/123798] AIDL ndk packages/modules/StatsD/aidl/android/os/IStatsd.aidl
+WARNING: packages/modules/StatsD/aidl/android/os/IStatsd.aidl:27.1-10: The interface 'IStatsd' has both one-way and two-way methods. This makes it hard to reason about threading of client code. [-Wmixed-oneway]
+[ 66% 81993/123798] AIDL ndk packages/modules/StatsD/aidl/android/os/StatsDimensionsValueParcel.aidl
+[ 66% 81994/123798] AIDL ndk packages/modules/StatsD/aidl/android/util/StatsEventParcel.aidl
+[ 66% 81995/123798] //packages/modules/DnsResolver:stats_proto clang++ proto/packages/modules/DnsResolver/stats.pb.cc [apex29]
+[ 66% 81996/123798] //packages/modules/StatsD/lib/libstatspull:libstatspull clang++ stats_pull_atom_callback.cpp
+[ 66% 81997/123798] //packages/modules/StatsD/lib/libstatspull:libstatspull clang++ stats_pull_atom_callback.cpp [com.android.os.statsd]
+[ 66% 81998/123798] //packages/modules/StatsD/lib/libstatspull:libstatspull clang++ stats_pull_atom_callback.cpp [arm com.android.os.statsd]
+[ 66% 81999/123798] //packages/modules/DnsResolver:stats_proto header-abi-dumper proto/packages/modules/DnsResolver/stats.pb.cc [apex29]
+[ 66% 82000/123798] //packages/modules/StatsD/aidl:statsd-aidl-ndk_platform clang++ android/os/IPendingIntentRef.cpp
+[ 66% 82001/123798] //packages/modules/StatsD/aidl:statsd-aidl-ndk_platform clang-tidy android/os/IPendingIntentRef.cpp
+[ 66% 82002/123798] //packages/modules/StatsD/aidl:statsd-aidl-ndk_platform clang++ android/os/IPullAtomCallback.cpp
