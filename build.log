@@ -1,631 +1,4 @@
-t/1.0:android.hardware.renderscript@1.0 clang++ android/hardware/renderscript/1.0/DeviceAll.cpp [arm]
-[ 58% 72571/123797] //hardware/interfaces/renderscript/1.0:android.hardware.renderscript@1.0 clang++ android/hardware/renderscript/1.0/types.cpp [arm]
-[ 58% 72572/123797] //hardware/interfaces/renderscript/1.0:android.hardware.renderscript@1.0 clang++ android/hardware/renderscript/1.0/ContextAll.cpp
-[ 58% 72573/123797] //hardware/interfaces/sensors/1.0:android.hardware.sensors@1.0 clang++ android/hardware/sensors/1.0/types.cpp
-[ 58% 72574/123797] //hardware/interfaces/sensors/1.0:android.hardware.sensors@1.0 clang++ android/hardware/sensors/1.0/SensorsAll.cpp
-[ 58% 72575/123797] //hardware/interfaces/sensors/1.0:android.hardware.sensors@1.0 clang++ android/hardware/sensors/1.0/types.cpp [arm]
-[ 58% 72576/123797] //hardware/interfaces/sensors/1.0:android.hardware.sensors@1.0 clang++ android/hardware/sensors/1.0/SensorsAll.cpp [arm]
-[ 58% 72577/123797] //hardware/interfaces/sensors/1.0/default:android.hardware.sensors@1.0-convert clang++ convert.cpp
-[ 58% 72578/123797] //hardware/interfaces/sensors/1.0/default:android.hardware.sensors@1.0-convert static link android.hardware.sensors@1.0-convert.a
-[ 58% 72579/123797] //hardware/interfaces/renderscript/1.0:android.hardware.renderscript@1.0 clang++ android/hardware/renderscript/1.0/ContextAll.cpp [arm]
-[ 58% 72580/123797] //hardware/interfaces/sensors/1.0/default:android.hardware.sensors@1.0-convert clang++ convert.cpp [arm]
-[ 58% 72581/123797] //hardware/interfaces/sensors/1.0/default:android.hardware.sensors@1.0-convert static link android.hardware.sensors@1.0-convert.a [arm]
-[ 58% 72582/123797] //hardware/interfaces/sensors/2.0:android.hardware.sensors@2.0 clang++ android/hardware/sensors/2.0/types.cpp
-[ 58% 72583/123797] //hardware/interfaces/radio/1.1:android.hardware.radio@1.1 clang++ android/hardware/radio/1.1/RadioResponseAll.cpp [arm]
-[ 58% 72584/123797] //hardware/interfaces/sensors/2.0:android.hardware.sensors@2.0 clang++ android/hardware/sensors/2.0/SensorsCallbackAll.cpp
-[ 58% 72585/123797] //hardware/interfaces/sensors/2.0:android.hardware.sensors@2.0 clang++ android/hardware/sensors/2.0/types.cpp [arm]
-[ 58% 72586/123797] //hardware/interfaces/sensors/2.0:android.hardware.sensors@2.0 clang++ android/hardware/sensors/2.0/SensorsAll.cpp
-[ 58% 72587/123797] //hardware/interfaces/sensors/2.0:android.hardware.sensors@2.0 clang++ android/hardware/sensors/2.0/SensorsCallbackAll.cpp [arm]
-[ 58% 72588/123797] //hardware/interfaces/sensors/2.1:android.hardware.sensors@2.1 clang++ android/hardware/sensors/2.1/types.cpp
-[ 58% 72589/123797] //hardware/interfaces/sensors/2.0:android.hardware.sensors@2.0 clang++ android/hardware/sensors/2.0/SensorsAll.cpp [arm]
-[ 58% 72590/123797] //hardware/interfaces/sensors/2.1:android.hardware.sensors@2.1 clang++ android/hardware/sensors/2.1/SensorsAll.cpp
-[ 58% 72591/123797] //hardware/interfaces/sensors/2.1:android.hardware.sensors@2.1 clang++ android/hardware/sensors/2.1/SensorsCallbackAll.cpp
-[ 58% 72592/123797] //hardware/interfaces/sensors/2.1:android.hardware.sensors@2.1 clang++ android/hardware/sensors/2.1/types.cpp [arm]
-[ 58% 72593/123797] //hardware/interfaces/thermal/1.0:android.hardware.thermal@1.0 clang++ android/hardware/thermal/1.0/types.cpp
-[ 58% 72594/123797] //hardware/interfaces/sensors/2.1:android.hardware.sensors@2.1 clang++ android/hardware/sensors/2.1/SensorsCallbackAll.cpp [arm]
-[ 58% 72595/123797] //hardware/interfaces/sensors/2.1:android.hardware.sensors@2.1 clang++ android/hardware/sensors/2.1/SensorsAll.cpp [arm]
-[ 58% 72596/123797] //hardware/interfaces/thermal/1.0:android.hardware.thermal@1.0 clang++ android/hardware/thermal/1.0/types.cpp [arm]
-[ 58% 72597/123797] //hardware/interfaces/thermal/1.0/default:android.hardware.thermal@1.0-impl clang++ Thermal.cpp
-[ 58% 72598/123797] //hardware/interfaces/thermal/1.0/default:android.hardware.thermal@1.0-impl clang++ Thermal.cpp [arm]
-[ 58% 72599/123797] //hardware/interfaces/thermal/1.0/default:android.hardware.thermal@1.0-service clang++ service.cpp
-[ 58% 72600/123797] //hardware/interfaces/thermal/1.0:android.hardware.thermal@1.0 clang++ android/hardware/thermal/1.0/ThermalAll.cpp
-[ 58% 72601/123797] //hardware/interfaces/tv/input/1.0:android.hardware.tv.input@1.0 clang++ android/hardware/tv/input/1.0/types.cpp
-[ 58% 72602/123797] //hardware/interfaces/thermal/1.0:android.hardware.thermal@1.0 clang++ android/hardware/thermal/1.0/ThermalAll.cpp [arm]
-[ 58% 72603/123797] //hardware/interfaces/tv/input/1.0:android.hardware.tv.input@1.0 clang++ android/hardware/tv/input/1.0/TvInputCallbackAll.cpp
-[ 58% 72604/123797] //hardware/interfaces/tv/input/1.0:android.hardware.tv.input@1.0 clang++ android/hardware/tv/input/1.0/TvInputAll.cpp
-[ 58% 72605/123797] //hardware/interfaces/tv/input/1.0:android.hardware.tv.input@1.0 clang++ android/hardware/tv/input/1.0/types.cpp [arm]
-[ 58% 72606/123797] //hardware/interfaces/tv/input/1.0:android.hardware.tv.input@1.0 clang++ android/hardware/tv/input/1.0/TvInputCallbackAll.cpp [arm]
-[ 58% 72607/123797] //hardware/interfaces/usb/gadget/1.0:android.hardware.usb.gadget@1.0 clang++ android/hardware/usb/gadget/1.0/types.cpp
-[ 58% 72608/123797] //hardware/interfaces/tv/input/1.0:android.hardware.tv.input@1.0 clang++ android/hardware/tv/input/1.0/TvInputAll.cpp [arm]
-[ 58% 72609/123797] //hardware/interfaces/usb/gadget/1.0:android.hardware.usb.gadget@1.0 clang++ android/hardware/usb/gadget/1.0/UsbGadgetCallbackAll.cpp
-[ 58% 72610/123797] //hardware/interfaces/usb/gadget/1.0:android.hardware.usb.gadget@1.0 clang++ android/hardware/usb/gadget/1.0/UsbGadgetAll.cpp
-[ 58% 72611/123797] //hardware/interfaces/usb/1.0:android.hardware.usb@1.0 clang++ android/hardware/usb/1.0/types.cpp
-[ 58% 72612/123797] //hardware/interfaces/usb/1.0/default:android.hardware.usb@1.0-service clang++ service.cpp
-[ 58% 72613/123797] //hardware/interfaces/usb/1.0/default:android.hardware.usb@1.0-service clang++ Usb.cpp
-[ 58% 72614/123797] //hardware/interfaces/usb/1.0:android.hardware.usb@1.0 clang++ android/hardware/usb/1.0/UsbAll.cpp
-[ 58% 72615/123797] //hardware/interfaces/usb/1.0:android.hardware.usb@1.0 clang++ android/hardware/usb/1.0/UsbCallbackAll.cpp
-[ 58% 72616/123797] //hardware/interfaces/vibrator/1.0:android.hardware.vibrator@1.0 clang++ android/hardware/vibrator/1.0/types.cpp
-[ 58% 72617/123797] //hardware/interfaces/vibrator/1.0:android.hardware.vibrator@1.0 clang++ android/hardware/vibrator/1.0/types.cpp [arm]
-[ 58% 72618/123797] //hardware/interfaces/vibrator/1.1:android.hardware.vibrator@1.1 clang++ android/hardware/vibrator/1.1/types.cpp
-[ 58% 72619/123797] //hardware/interfaces/vibrator/1.0:android.hardware.vibrator@1.0 clang++ android/hardware/vibrator/1.0/VibratorAll.cpp
-[ 58% 72620/123797] //hardware/interfaces/vibrator/1.1:android.hardware.vibrator@1.1 clang++ android/hardware/vibrator/1.1/types.cpp [arm]
-[ 58% 72621/123797] //hardware/interfaces/vibrator/1.0:android.hardware.vibrator@1.0 clang++ android/hardware/vibrator/1.0/VibratorAll.cpp [arm]
-[ 58% 72622/123797] //hardware/interfaces/vibrator/1.1:android.hardware.vibrator@1.1 clang++ android/hardware/vibrator/1.1/VibratorAll.cpp
-[ 58% 72623/123797] //hardware/interfaces/vibrator/1.2:android.hardware.vibrator@1.2 clang++ android/hardware/vibrator/1.2/types.cpp
-[ 58% 72624/123797] //hardware/interfaces/vibrator/1.2:android.hardware.vibrator@1.2 clang++ android/hardware/vibrator/1.2/types.cpp [arm]
-[ 58% 72625/123797] //hardware/interfaces/vibrator/1.1:android.hardware.vibrator@1.1 clang++ android/hardware/vibrator/1.1/VibratorAll.cpp [arm]
-[ 58% 72626/123797] //hardware/interfaces/vibrator/1.3:android.hardware.vibrator@1.3 clang++ android/hardware/vibrator/1.3/types.cpp
-[ 58% 72627/123797] //hardware/interfaces/vibrator/1.2:android.hardware.vibrator@1.2 clang++ android/hardware/vibrator/1.2/VibratorAll.cpp
-[ 58% 72628/123797] //hardware/interfaces/vibrator/1.3:android.hardware.vibrator@1.3 clang++ android/hardware/vibrator/1.3/types.cpp [arm]
-[ 58% 72629/123797] //hardware/interfaces/vibrator/1.2:android.hardware.vibrator@1.2 clang++ android/hardware/vibrator/1.2/VibratorAll.cpp [arm]
-[ 58% 72630/123797] //hardware/interfaces/vibrator/1.3:android.hardware.vibrator@1.3 clang++ android/hardware/vibrator/1.3/VibratorAll.cpp
-[ 58% 72631/123797] //hardware/interfaces/vibrator/1.3:android.hardware.vibrator@1.3 clang++ android/hardware/vibrator/1.3/VibratorAll.cpp [arm]
-[ 58% 72632/123797] //hardware/interfaces/vr/1.0:android.hardware.vr@1.0 clang++ android/hardware/vr/1.0/VrAll.cpp
-[ 58% 72633/123797] //hardware/interfaces/vr/1.0:android.hardware.vr@1.0 clang++ android/hardware/vr/1.0/VrAll.cpp [arm]
-[ 58% 72634/123797] //system/libhidl/transport/allocator/1.0:android.hidl.allocator@1.0 clang++ android/hidl/allocator/1.0/AllocatorAll.cpp
-[ 58% 72635/123797] //system/libhidl/transport/allocator/1.0:android.hidl.allocator@1.0 clang++ android/hidl/allocator/1.0/AllocatorAll.cpp [apex30]
-[ 58% 72636/123797] //system/libhidl/transport/allocator/1.0:android.hidl.allocator@1.0 clang++ android/hidl/allocator/1.0/AllocatorAll.cpp [apex29]
-[ 58% 72637/123797] //system/libhidl/transport/allocator/1.0:android.hidl.allocator@1.0 static link android.hidl.allocator@1.0.a [apex30]
-[ 58% 72638/123797] //system/libhidl/transport/allocator/1.0:android.hidl.allocator@1.0 static link android.hidl.allocator@1.0.a [apex29]
-[ 58% 72639/123797] //system/libhidl/transport/allocator/1.0/default:android.hidl.allocator@1.0-service clang++ AshmemAllocator.cpp
-[ 58% 72640/123797] //system/libhidl/transport/allocator/1.0:android.hidl.allocator@1.0 clang++ android/hidl/allocator/1.0/AllocatorAll.cpp [arm]
-[ 58% 72641/123797] //system/libhidl/transport/allocator/1.0/default:android.hidl.allocator@1.0-service clang++ service.cpp
-[ 58% 72642/123797] //system/libhidl/transport/allocator/1.0:android.hidl.allocator@1.0 header-abi-dumper android/hidl/allocator/1.0/AllocatorAll.cpp [apex30]
-[ 58% 72643/123797] //system/libhidl/transport/allocator/1.0:android.hidl.allocator@1.0 clang++ android/hidl/allocator/1.0/AllocatorAll.cpp [arm apex30]
-[ 58% 72644/123797] //system/libhidl/transport/memory/token/1.0:android.hidl.memory.token@1.0 clang++ android/hidl/memory/token/1.0/MemoryTokenAll.cpp
-[ 58% 72645/123797] //system/libhidl/transport/allocator/1.0:android.hidl.allocator@1.0 static link android.hidl.allocator@1.0.a [arm apex30]
-[ 58% 72646/123797] HIDL c++-headers: system/libhidl/transport/memory/1.0/IMapper.hal system/libhidl/transport/memory/1.0/IMemory.hal system/libhidl/transport/current.txt => 'out/soong/.intermediates/system/libhidl/transport/memory/1.0/android.hidl.memory@1.0_genc++_headers/gen/android/hidl/memory/1.0/IMapper.h'
-[ 58% 72647/123797] //system/libhidl/transport/memory/token/1.0:android.hidl.memory.token@1.0 clang++ android/hidl/memory/token/1.0/MemoryTokenAll.cpp [apex29]
-[ 58% 72648/123797] //system/libhidl/transport/memory/token/1.0:android.hidl.memory.token@1.0 clang++ android/hidl/memory/token/1.0/MemoryTokenAll.cpp [arm]
-[ 58% 72649/123797] //system/libhidl/transport/allocator/1.0:android.hidl.allocator@1.0 header-abi-dumper android/hidl/allocator/1.0/AllocatorAll.cpp [arm apex30]
-[ 58% 72650/123797] //hardware/interfaces/cas/1.2/default:android.hardware.cas@1.2-service clang++ CasImpl.cpp [arm]
-[ 58% 72651/123797] //hardware/interfaces/cas/1.2/default:android.hardware.cas@1.2-service clang++ DescramblerImpl.cpp [arm]
-[ 58% 72652/123797] //hardware/interfaces/cas/1.2/default:android.hardware.cas@1.2-service clang++ service.cpp [arm]
-[ 58% 72653/123797] //hardware/interfaces/cas/1.2/default:android.hardware.cas@1.2-service clang++ SharedLibrary.cpp [arm]
-[ 58% 72654/123797] //hardware/interfaces/cas/1.2/default:android.hardware.cas@1.2-service clang++ MediaCasService.cpp [arm]
-[ 58% 72655/123797] //hardware/interfaces/cas/1.2/default:android.hardware.cas@1.2-service clang++ TypeConvert.cpp [arm]
-[ 58% 72656/123797] //frameworks/av/services/mediacodec:android.hardware.media.omx@1.0-service clang++ main_codecservice.cpp [arm]
-[ 58% 72657/123797] //system/libhidl/transport/memory/1.0:android.hidl.memory@1.0 clang++ android/hidl/memory/1.0/MapperAll.cpp
-[ 58% 72658/123797] //system/libhidl/transport/memory/1.0:android.hidl.memory@1.0 clang++ android/hidl/memory/1.0/MapperAll.cpp [apex29]
-[ 58% 72659/123797] //system/libhidl/transport/memory/1.0:android.hidl.memory@1.0 clang++ android/hidl/memory/1.0/MemoryAll.cpp
-[ 58% 72660/123797] //system/libhidl/transport/memory/1.0:android.hidl.memory@1.0 clang++ android/hidl/memory/1.0/MemoryAll.cpp [apex29]
-[ 58% 72661/123797] //system/libhidl/transport/memory/1.0:android.hidl.memory@1.0 clang++ android/hidl/memory/1.0/MapperAll.cpp [apex30]
-[ 58% 72662/123797] //system/libhidl/transport/memory/1.0:android.hidl.memory@1.0 clang++ android/hidl/memory/1.0/MapperAll.cpp [apex29]
-[ 58% 72663/123797] //system/libhidl/transport/memory/1.0:android.hidl.memory@1.0 clang++ android/hidl/memory/1.0/MemoryAll.cpp [apex30]
-[ 58% 72664/123797] //system/libhidl/transport/memory/1.0:android.hidl.memory@1.0 clang++ android/hidl/memory/1.0/MemoryAll.cpp [apex29]
-[ 58% 72665/123797] //system/libhidl/transport/memory/1.0:android.hidl.memory@1.0 static link android.hidl.memory@1.0.a [apex30]
-[ 58% 72666/123797] //system/libhidl/transport/memory/1.0:android.hidl.memory@1.0 static link android.hidl.memory@1.0.a [apex29]
-[ 58% 72667/123797] //system/libhidl/transport/memory/1.0:android.hidl.memory@1.0 header-abi-dumper android/hidl/memory/1.0/MapperAll.cpp [apex30]
-[ 58% 72668/123797] //system/libhidl/transport/memory/1.0:android.hidl.memory@1.0 header-abi-dumper android/hidl/memory/1.0/MemoryAll.cpp [apex30]
-[ 58% 72669/123797] //system/libhidl/transport/memory/1.0:android.hidl.memory@1.0 clang++ android/hidl/memory/1.0/MapperAll.cpp [arm]
-[ 58% 72670/123797] //system/libhidl/transport/memory/1.0/default:android.hidl.memory@1.0-impl clang++ AshmemMapper.cpp
-[ 58% 72671/123797] //system/libhidl/transport/memory/1.0:android.hidl.memory@1.0 clang++ android/hidl/memory/1.0/MapperAll.cpp [arm apex30]
-[ 58% 72672/123797] //system/libhidl/transport/memory/1.0/default:android.hidl.memory@1.0-impl clang++ AshmemMemory.cpp
-[ 58% 72673/123797] //system/libhidl/transport/memory/1.0:android.hidl.memory@1.0 clang++ android/hidl/memory/1.0/MemoryAll.cpp [arm]
-[ 58% 72674/123797] //system/libhidl/transport/memory/1.0/default:android.hidl.memory@1.0-impl clang++ HidlFetch.cpp
-[ 58% 72675/123797] //system/libhidl/transport/memory/1.0/default:android.hidl.memory@1.0-impl clang++ AshmemMapper.cpp [arm]
-[ 58% 72676/123797] //system/libhidl/transport/memory/1.0:android.hidl.memory@1.0 clang++ android/hidl/memory/1.0/MemoryAll.cpp [arm apex30]
-[ 58% 72677/123797] //system/libhidl/transport/memory/1.0:android.hidl.memory@1.0 header-abi-dumper android/hidl/memory/1.0/MapperAll.cpp [arm apex30]
-[ 58% 72678/123797] //system/libhidl/transport/memory/1.0:android.hidl.memory@1.0 static link android.hidl.memory@1.0.a [arm apex30]
-[ 58% 72679/123797] HIDL c++-sources: system/libhidl/transport/safe_union/1.0/types.hal system/libhidl/transport/current.txt => 'out/soong/.intermediates/system/libhidl/transport/safe_union/1.0/android.hidl.safe_union@1.0_genc++/gen/android/hidl/safe_union/1.0/types.cpp'
-[ 58% 72680/123797] //system/libhidl/transport/memory/1.0/default:android.hidl.memory@1.0-impl clang++ AshmemMemory.cpp [arm]
-[ 58% 72681/123797] HIDL c++-headers: system/libhidl/transport/safe_union/1.0/types.hal system/libhidl/transport/current.txt => 'out/soong/.intermediates/system/libhidl/transport/safe_union/1.0/android.hidl.safe_union@1.0_genc++_headers/gen/android/hidl/safe_union/1.0/types.h'
-[ 58% 72682/123797] //system/libhidl/transport/memory/1.0/default:android.hidl.memory@1.0-impl clang++ HidlFetch.cpp [arm]
-[ 58% 72683/123797] HIDL inheritance hierarchy: android.hidl.token@1.0::ITokenManager => 'out/soong/.intermediates/system/libhidl/transport/token/1.0/android.hidl.token@1.0-inheritance-hierarchy/gen/ITokenManager_inheritance_hierarchy.json'
-[ 58% 72684/123797] //hardware/interfaces/audio/common/5.0:android.hardware.audio.common@5.0 clang++ android/hardware/audio/common/5.0/types.cpp [arm]
-[ 58% 72685/123797] //hardware/interfaces/audio/common/5.0:android.hardware.audio.common@5.0 clang++ android/hardware/audio/common/5.0/types.cpp
-[ 58% 72686/123797] //system/libhidl/transport/memory/1.0:android.hidl.memory@1.0 header-abi-dumper android/hidl/memory/1.0/MemoryAll.cpp [arm apex30]
-[ 58% 72687/123797] //hardware/interfaces/audio/common/all-versions/default:android.hardware.audio.common@5.0-util clang++ HidlUtils.cpp
-[ 58% 72688/123797] //hardware/interfaces/audio/common/all-versions/default:android.hardware.audio.common@5.0-util clang++ HidlUtilsCommon.cpp
-[ 58% 72689/123797] //hardware/interfaces/audio/common/all-versions/default:android.hardware.audio.common@5.0-util clang++ UuidUtils.cpp
-[ 58% 72690/123797] //hardware/interfaces/audio/common/6.0:android.hardware.audio.common@6.0 clang++ android/hardware/audio/common/6.0/types.cpp
-[ 58% 72691/123797] //hardware/interfaces/audio/common/all-versions/default:android.hardware.audio.common@6.0-util clang++ HidlUtils.cpp
-[ 58% 72692/123797] //hardware/interfaces/audio/common/all-versions/default:android.hardware.audio.common@6.0-util clang++ HidlUtilsCommon.cpp
-[ 58% 72693/123797] //hardware/interfaces/audio/common/all-versions/default:android.hardware.audio.common@6.0-util clang++ UuidUtils.cpp
-[ 58% 72694/123797] //hardware/interfaces/audio/common/7.0:android.hardware.audio.common@7.0 clang++ android/hardware/audio/common/7.0/types.cpp
-[ 58% 72695/123797] //hardware/interfaces/audio/common/7.0:android.hardware.audio.common@7.0 clang++ android/hardware/audio/common/7.0/types.cpp [arm]
-[ 58% 72696/123797] //hardware/interfaces/audio/effect/5.0:android.hardware.audio.effect@5.0 clang++ android/hardware/audio/effect/5.0/AcousticEchoCancelerEffectAll.cpp
-[ 58% 72697/123797] //hardware/interfaces/audio/effect/5.0:android.hardware.audio.effect@5.0 clang++ android/hardware/audio/effect/5.0/BassBoostEffectAll.cpp
-[ 58% 72698/123797] //hardware/interfaces/audio/effect/5.0:android.hardware.audio.effect@5.0 clang++ android/hardware/audio/effect/5.0/DownmixEffectAll.cpp
-[ 58% 72699/123797] //hardware/interfaces/audio/effect/5.0:android.hardware.audio.effect@5.0 clang++ android/hardware/audio/effect/5.0/AutomaticGainControlEffectAll.cpp
-[ 58% 72700/123797] //hardware/interfaces/audio/effect/5.0:android.hardware.audio.effect@5.0 clang++ android/hardware/audio/effect/5.0/EffectBufferProviderCallbackAll.cpp
-[ 58% 72701/123797] //hardware/interfaces/audio/effect/5.0:android.hardware.audio.effect@5.0 clang++ android/hardware/audio/effect/5.0/EffectsFactoryAll.cpp
-[ 58% 72702/123797] //hardware/interfaces/audio/effect/5.0:android.hardware.audio.effect@5.0 clang++ android/hardware/audio/effect/5.0/EffectAll.cpp
-[ 58% 72703/123797] //hardware/interfaces/audio/effect/5.0:android.hardware.audio.effect@5.0 clang++ android/hardware/audio/effect/5.0/LoudnessEnhancerEffectAll.cpp
-[ 58% 72704/123797] //hardware/interfaces/audio/effect/5.0:android.hardware.audio.effect@5.0 clang++ android/hardware/audio/effect/5.0/EnvironmentalReverbEffectAll.cpp
-[ 58% 72705/123797] //hardware/interfaces/audio/effect/5.0:android.hardware.audio.effect@5.0 clang++ android/hardware/audio/effect/5.0/EqualizerEffectAll.cpp
-[ 58% 72706/123797] //hardware/interfaces/audio/effect/5.0:android.hardware.audio.effect@5.0 clang++ android/hardware/audio/effect/5.0/PresetReverbEffectAll.cpp
-[ 58% 72707/123797] //hardware/interfaces/audio/effect/5.0:android.hardware.audio.effect@5.0 clang++ android/hardware/audio/effect/5.0/NoiseSuppressionEffectAll.cpp
-[ 58% 72708/123797] //hardware/interfaces/audio/effect/5.0:android.hardware.audio.effect@5.0 clang++ android/hardware/audio/effect/5.0/types.cpp
-[ 58% 72709/123797] //hardware/interfaces/audio/effect/all-versions/default/util:android.hardware.audio.effect@5.0-util clang++ EffectUtils.cpp
-[ 58% 72710/123797] //hardware/interfaces/audio/effect/5.0:android.hardware.audio.effect@5.0 clang++ android/hardware/audio/effect/5.0/VirtualizerEffectAll.cpp
-[ 58% 72711/123797] //hardware/interfaces/audio/effect/5.0:android.hardware.audio.effect@5.0 clang++ android/hardware/audio/effect/5.0/VisualizerEffectAll.cpp
-[ 58% 72712/123797] //hardware/interfaces/audio/effect/6.0:android.hardware.audio.effect@6.0 clang++ android/hardware/audio/effect/6.0/AcousticEchoCancelerEffectAll.cpp
-[ 58% 72713/123797] //hardware/interfaces/audio/effect/6.0:android.hardware.audio.effect@6.0 clang++ android/hardware/audio/effect/6.0/AutomaticGainControlEffectAll.cpp
-[ 58% 72714/123797] //hardware/interfaces/audio/effect/6.0:android.hardware.audio.effect@6.0 clang++ android/hardware/audio/effect/6.0/BassBoostEffectAll.cpp
-[ 58% 72715/123797] //hardware/interfaces/audio/effect/6.0:android.hardware.audio.effect@6.0 clang++ android/hardware/audio/effect/6.0/DownmixEffectAll.cpp
-[ 58% 72716/123797] //hardware/interfaces/audio/effect/6.0:android.hardware.audio.effect@6.0 clang++ android/hardware/audio/effect/6.0/EffectBufferProviderCallbackAll.cpp
-[ 58% 72717/123797] //hardware/interfaces/audio/effect/6.0:android.hardware.audio.effect@6.0 clang++ android/hardware/audio/effect/6.0/EffectsFactoryAll.cpp
-[ 58% 72718/123797] //hardware/interfaces/audio/effect/6.0:android.hardware.audio.effect@6.0 clang++ android/hardware/audio/effect/6.0/EffectAll.cpp
-[ 58% 72719/123797] //hardware/interfaces/audio/effect/6.0:android.hardware.audio.effect@6.0 clang++ android/hardware/audio/effect/6.0/LoudnessEnhancerEffectAll.cpp
-[ 58% 72720/123797] //hardware/interfaces/audio/effect/6.0:android.hardware.audio.effect@6.0 clang++ android/hardware/audio/effect/6.0/EqualizerEffectAll.cpp
-[ 58% 72721/123797] //hardware/interfaces/audio/effect/6.0:android.hardware.audio.effect@6.0 clang++ android/hardware/audio/effect/6.0/NoiseSuppressionEffectAll.cpp
-[ 58% 72722/123797] //hardware/interfaces/audio/effect/6.0:android.hardware.audio.effect@6.0 clang++ android/hardware/audio/effect/6.0/EnvironmentalReverbEffectAll.cpp
-[ 58% 72723/123797] //hardware/interfaces/audio/effect/6.0:android.hardware.audio.effect@6.0 clang++ android/hardware/audio/effect/6.0/types.cpp
-[ 58% 72724/123797] //hardware/interfaces/audio/effect/all-versions/default/util:android.hardware.audio.effect@6.0-util clang++ EffectUtils.cpp
-[ 58% 72725/123797] //hardware/interfaces/audio/effect/6.0:android.hardware.audio.effect@6.0 clang++ android/hardware/audio/effect/6.0/PresetReverbEffectAll.cpp
-[ 58% 72726/123797] //hardware/interfaces/audio/effect/6.0:android.hardware.audio.effect@6.0 clang++ android/hardware/audio/effect/6.0/VirtualizerEffectAll.cpp
-[ 58% 72727/123797] //hardware/interfaces/audio/effect/7.0:android.hardware.audio.effect@7.0 clang++ android/hardware/audio/effect/7.0/AcousticEchoCancelerEffectAll.cpp
-[ 58% 72728/123797] //hardware/interfaces/audio/effect/6.0:android.hardware.audio.effect@6.0 clang++ android/hardware/audio/effect/6.0/VisualizerEffectAll.cpp
-[ 58% 72729/123797] //hardware/interfaces/audio/effect/7.0:android.hardware.audio.effect@7.0 clang++ android/hardware/audio/effect/7.0/AutomaticGainControlEffectAll.cpp
-[ 58% 72730/123797] //hardware/interfaces/audio/effect/7.0:android.hardware.audio.effect@7.0 clang++ android/hardware/audio/effect/7.0/BassBoostEffectAll.cpp
-[ 58% 72731/123797] //hardware/interfaces/audio/effect/7.0:android.hardware.audio.effect@7.0 clang++ android/hardware/audio/effect/7.0/DownmixEffectAll.cpp
-[ 58% 72732/123797] //hardware/interfaces/audio/effect/7.0:android.hardware.audio.effect@7.0 clang++ android/hardware/audio/effect/7.0/EffectBufferProviderCallbackAll.cpp
-[ 58% 72733/123797] //hardware/interfaces/audio/effect/7.0:android.hardware.audio.effect@7.0 clang++ android/hardware/audio/effect/7.0/EffectsFactoryAll.cpp
-[ 58% 72734/123797] //hardware/interfaces/audio/effect/7.0:android.hardware.audio.effect@7.0 clang++ android/hardware/audio/effect/7.0/EffectAll.cpp
-[ 58% 72735/123797] //hardware/interfaces/audio/effect/7.0:android.hardware.audio.effect@7.0 clang++ android/hardware/audio/effect/7.0/LoudnessEnhancerEffectAll.cpp
-[ 58% 72736/123797] //hardware/interfaces/audio/effect/7.0:android.hardware.audio.effect@7.0 clang++ android/hardware/audio/effect/7.0/EqualizerEffectAll.cpp
-[ 58% 72737/123797] //hardware/interfaces/audio/effect/7.0:android.hardware.audio.effect@7.0 clang++ android/hardware/audio/effect/7.0/NoiseSuppressionEffectAll.cpp
-[ 58% 72738/123797] //hardware/interfaces/audio/effect/7.0:android.hardware.audio.effect@7.0 clang++ android/hardware/audio/effect/7.0/EnvironmentalReverbEffectAll.cpp
-[ 58% 72739/123797] //hardware/interfaces/audio/effect/7.0:android.hardware.audio.effect@7.0 clang++ android/hardware/audio/effect/7.0/types.cpp
-[ 58% 72740/123797] //hardware/interfaces/audio/effect/7.0:android.hardware.audio.effect@7.0 clang++ android/hardware/audio/effect/7.0/PresetReverbEffectAll.cpp
-[ 58% 72741/123797] //hardware/interfaces/audio/effect/7.0:android.hardware.audio.effect@7.0 clang++ android/hardware/audio/effect/7.0/VirtualizerEffectAll.cpp
-[ 58% 72742/123797] //hardware/interfaces/audio/effect/7.0:android.hardware.audio.effect@7.0 clang++ android/hardware/audio/effect/7.0/AcousticEchoCancelerEffectAll.cpp [arm]
-[ 58% 72743/123797] //hardware/interfaces/audio/effect/7.0:android.hardware.audio.effect@7.0 clang++ android/hardware/audio/effect/7.0/VisualizerEffectAll.cpp
-[ 58% 72744/123797] //hardware/interfaces/audio/effect/7.0:android.hardware.audio.effect@7.0 clang++ android/hardware/audio/effect/7.0/AutomaticGainControlEffectAll.cpp [arm]
-[ 58% 72745/123797] //hardware/interfaces/audio/effect/7.0:android.hardware.audio.effect@7.0 clang++ android/hardware/audio/effect/7.0/BassBoostEffectAll.cpp [arm]
-[ 58% 72746/123797] //hardware/interfaces/audio/effect/7.0:android.hardware.audio.effect@7.0 clang++ android/hardware/audio/effect/7.0/DownmixEffectAll.cpp [arm]
-[ 58% 72747/123797] //hardware/interfaces/audio/effect/7.0:android.hardware.audio.effect@7.0 clang++ android/hardware/audio/effect/7.0/EffectBufferProviderCallbackAll.cpp [arm]
-[ 58% 72748/123797] //hardware/interfaces/audio/effect/7.0:android.hardware.audio.effect@7.0 clang++ android/hardware/audio/effect/7.0/EffectsFactoryAll.cpp [arm]
-[ 58% 72749/123797] //hardware/interfaces/audio/effect/7.0:android.hardware.audio.effect@7.0 clang++ android/hardware/audio/effect/7.0/EffectAll.cpp [arm]
-[ 58% 72750/123797] //hardware/interfaces/audio/effect/7.0:android.hardware.audio.effect@7.0 clang++ android/hardware/audio/effect/7.0/LoudnessEnhancerEffectAll.cpp [arm]
-[ 58% 72751/123797] //hardware/interfaces/audio/effect/7.0:android.hardware.audio.effect@7.0 clang++ android/hardware/audio/effect/7.0/EqualizerEffectAll.cpp [arm]
-[ 58% 72752/123797] //hardware/interfaces/audio/effect/7.0:android.hardware.audio.effect@7.0 clang++ android/hardware/audio/effect/7.0/EnvironmentalReverbEffectAll.cpp [arm]
-[ 58% 72753/123797] //hardware/interfaces/audio/effect/7.0:android.hardware.audio.effect@7.0 clang++ android/hardware/audio/effect/7.0/NoiseSuppressionEffectAll.cpp [arm]
-[ 58% 72754/123797] //hardware/interfaces/audio/effect/7.0:android.hardware.audio.effect@7.0 clang++ android/hardware/audio/effect/7.0/types.cpp [arm]
-[ 58% 72755/123797] //hardware/interfaces/audio/effect/all-versions/default/util:android.hardware.audio.effect@7.0-util clang++ EffectUtils.cpp
-[ 58% 72756/123797] //hardware/interfaces/audio/effect/7.0:android.hardware.audio.effect@7.0 clang++ android/hardware/audio/effect/7.0/PresetReverbEffectAll.cpp [arm]
-[ 58% 72757/123797] //hardware/interfaces/audio/effect/all-versions/default/util:android.hardware.audio.effect@7.0-util clang++ EffectUtils.cpp [arm]
-[ 58% 72758/123797] //hardware/interfaces/audio/effect/7.0:android.hardware.audio.effect@7.0 clang++ android/hardware/audio/effect/7.0/VirtualizerEffectAll.cpp [arm]
-[ 58% 72759/123797] //hardware/interfaces/audio/5.0:android.hardware.audio@5.0 clang++ android/hardware/audio/5.0/DevicesFactoryAll.cpp
-[ 58% 72760/123797] //hardware/interfaces/audio/effect/7.0:android.hardware.audio.effect@7.0 clang++ android/hardware/audio/effect/7.0/VisualizerEffectAll.cpp [arm]
-[ 58% 72761/123797] //hardware/interfaces/audio/5.0:android.hardware.audio@5.0 clang++ android/hardware/audio/5.0/DeviceAll.cpp
-[ 58% 72762/123797] //hardware/interfaces/audio/5.0:android.hardware.audio@5.0 clang++ android/hardware/audio/5.0/PrimaryDeviceAll.cpp
-[ 58% 72763/123797] //hardware/interfaces/audio/5.0:android.hardware.audio@5.0 clang++ android/hardware/audio/5.0/StreamInAll.cpp
-[ 58% 72764/123797] //hardware/interfaces/audio/5.0:android.hardware.audio@5.0 clang++ android/hardware/audio/5.0/StreamAll.cpp
-[ 58% 72765/123797] //hardware/interfaces/audio/5.0:android.hardware.audio@5.0 clang++ android/hardware/audio/5.0/types.cpp
-[ 58% 72766/123797] //hardware/interfaces/audio/5.0:android.hardware.audio@5.0 clang++ android/hardware/audio/5.0/StreamOutCallbackAll.cpp
-[ 58% 72767/123797] //hardware/interfaces/audio/core/all-versions/default/util:android.hardware.audio@5.0-util clang++ CoreUtils.cpp
-[ 58% 72768/123797] //hardware/interfaces/audio/5.0:android.hardware.audio@5.0 clang++ android/hardware/audio/5.0/StreamOutAll.cpp
-[ 58% 72769/123797] //hardware/interfaces/audio/6.0:android.hardware.audio@6.0 clang++ android/hardware/audio/6.0/DevicesFactoryAll.cpp
-[ 58% 72770/123797] //hardware/interfaces/audio/6.0:android.hardware.audio@6.0 clang++ android/hardware/audio/6.0/PrimaryDeviceAll.cpp
-[ 58% 72771/123797] //hardware/interfaces/audio/6.0:android.hardware.audio@6.0 clang++ android/hardware/audio/6.0/DeviceAll.cpp
-[ 58% 72772/123797] //hardware/interfaces/audio/6.0:android.hardware.audio@6.0 clang++ android/hardware/audio/6.0/StreamInAll.cpp
-[ 58% 72773/123797] //hardware/interfaces/audio/6.0:android.hardware.audio@6.0 clang++ android/hardware/audio/6.0/StreamAll.cpp
-[ 58% 72774/123797] //hardware/interfaces/audio/6.0:android.hardware.audio@6.0 clang++ android/hardware/audio/6.0/types.cpp
-[ 58% 72775/123797] //hardware/interfaces/audio/6.0:android.hardware.audio@6.0 clang++ android/hardware/audio/6.0/StreamOutCallbackAll.cpp
-[ 58% 72776/123797] //hardware/interfaces/audio/6.0:android.hardware.audio@6.0 clang++ android/hardware/audio/6.0/StreamOutEventCallbackAll.cpp
-[ 58% 72777/123797] //hardware/interfaces/audio/core/all-versions/default/util:android.hardware.audio@6.0-util clang++ CoreUtils.cpp
-[ 58% 72778/123797] //hardware/interfaces/audio/7.0:android.hardware.audio@7.0 clang++ android/hardware/audio/7.0/DevicesFactoryAll.cpp
-[ 58% 72779/123797] //hardware/interfaces/audio/6.0:android.hardware.audio@6.0 clang++ android/hardware/audio/6.0/StreamOutAll.cpp
-[ 58% 72780/123797] //hardware/interfaces/audio/7.0:android.hardware.audio@7.0 clang++ android/hardware/audio/7.0/PrimaryDeviceAll.cpp
-[ 58% 72781/123797] //hardware/interfaces/audio/7.0:android.hardware.audio@7.0 clang++ android/hardware/audio/7.0/DeviceAll.cpp
-[ 58% 72782/123797] //hardware/interfaces/audio/7.0:android.hardware.audio@7.0 clang++ android/hardware/audio/7.0/StreamAll.cpp
-[ 58% 72783/123797] //hardware/interfaces/audio/7.0:android.hardware.audio@7.0 clang++ android/hardware/audio/7.0/StreamInAll.cpp
-[ 58% 72784/123797] //hardware/interfaces/audio/7.0:android.hardware.audio@7.0 clang++ android/hardware/audio/7.0/types.cpp
-[ 58% 72785/123797] //hardware/interfaces/audio/7.0:android.hardware.audio@7.0 clang++ android/hardware/audio/7.0/StreamOutCallbackAll.cpp
-[ 58% 72786/123797] //hardware/interfaces/audio/7.0:android.hardware.audio@7.0 clang++ android/hardware/audio/7.0/StreamOutEventCallbackAll.cpp
-[ 58% 72787/123797] //hardware/interfaces/audio/7.0:android.hardware.audio@7.0 clang++ android/hardware/audio/7.0/DevicesFactoryAll.cpp [arm]
-[ 58% 72788/123797] //hardware/interfaces/audio/7.0:android.hardware.audio@7.0 clang++ android/hardware/audio/7.0/StreamOutAll.cpp
-[ 58% 72789/123797] //hardware/interfaces/audio/7.0:android.hardware.audio@7.0 clang++ android/hardware/audio/7.0/DeviceAll.cpp [arm]
-[ 58% 72790/123797] //hardware/interfaces/audio/7.0:android.hardware.audio@7.0 clang++ android/hardware/audio/7.0/PrimaryDeviceAll.cpp [arm]
-[ 58% 72791/123797] //hardware/interfaces/audio/7.0:android.hardware.audio@7.0 clang++ android/hardware/audio/7.0/StreamAll.cpp [arm]
-[ 58% 72792/123797] //hardware/interfaces/audio/7.0:android.hardware.audio@7.0 clang++ android/hardware/audio/7.0/StreamInAll.cpp [arm]
-[ 58% 72793/123797] //hardware/interfaces/audio/7.0:android.hardware.audio@7.0 clang++ android/hardware/audio/7.0/types.cpp [arm]
-[ 58% 72794/123797] //hardware/interfaces/audio/7.0:android.hardware.audio@7.0 clang++ android/hardware/audio/7.0/StreamOutCallbackAll.cpp [arm]
-[ 58% 72795/123797] //hardware/interfaces/audio/7.0:android.hardware.audio@7.0 clang++ android/hardware/audio/7.0/StreamOutEventCallbackAll.cpp [arm]
-[ 58% 72796/123797] //hardware/interfaces/bluetooth/audio/2.0:android.hardware.bluetooth.audio@2.0 clang++ android/hardware/bluetooth/audio/2.0/BluetoothAudioPortAll.cpp
-[ 58% 72797/123797] //hardware/interfaces/bluetooth/audio/2.0:android.hardware.bluetooth.audio@2.0 clang++ android/hardware/bluetooth/audio/2.0/BluetoothAudioProviderAll.cpp
-[ 58% 72798/123797] //hardware/interfaces/bluetooth/audio/2.0:android.hardware.bluetooth.audio@2.0 clang++ android/hardware/bluetooth/audio/2.0/types.cpp
-[ 58% 72799/123797] //hardware/interfaces/bluetooth/audio/2.0:android.hardware.bluetooth.audio@2.0 clang++ android/hardware/bluetooth/audio/2.0/BluetoothAudioProvidersFactoryAll.cpp
-[ 58% 72800/123797] //hardware/interfaces/audio/7.0:android.hardware.audio@7.0 clang++ android/hardware/audio/7.0/StreamOutAll.cpp [arm]
-[ 58% 72801/123797] //hardware/interfaces/bluetooth/audio/2.0:android.hardware.bluetooth.audio@2.0 clang++ android/hardware/bluetooth/audio/2.0/types.cpp [arm]
-[ 58% 72802/123797] //hardware/interfaces/bluetooth/audio/2.0:android.hardware.bluetooth.audio@2.0 clang++ android/hardware/bluetooth/audio/2.0/BluetoothAudioPortAll.cpp [arm]
-[ 58% 72803/123797] //hardware/interfaces/bluetooth/audio/2.0:android.hardware.bluetooth.audio@2.0 clang++ android/hardware/bluetooth/audio/2.0/BluetoothAudioProviderAll.cpp [arm]
-[ 58% 72804/123797] //hardware/interfaces/bluetooth/audio/2.1:android.hardware.bluetooth.audio@2.1 clang++ android/hardware/bluetooth/audio/2.1/types.cpp
-[ 58% 72805/123797] //hardware/interfaces/bluetooth/audio/2.0:android.hardware.bluetooth.audio@2.0 clang++ android/hardware/bluetooth/audio/2.0/BluetoothAudioProvidersFactoryAll.cpp [arm]
-[ 58% 72806/123797] //hardware/interfaces/bluetooth/audio/2.1:android.hardware.bluetooth.audio@2.1 clang++ android/hardware/bluetooth/audio/2.1/BluetoothAudioProviderAll.cpp
-[ 58% 72807/123797] //hardware/interfaces/bluetooth/audio/2.1:android.hardware.bluetooth.audio@2.1 clang++ android/hardware/bluetooth/audio/2.1/types.cpp [arm]
-[ 58% 72808/123797] //hardware/interfaces/bluetooth/audio/2.1:android.hardware.bluetooth.audio@2.1 clang++ android/hardware/bluetooth/audio/2.1/BluetoothAudioProvidersFactoryAll.cpp
-[ 58% 72809/123797] //hardware/interfaces/bluetooth/audio/2.1:android.hardware.bluetooth.audio@2.1 clang++ android/hardware/bluetooth/audio/2.1/BluetoothAudioProviderAll.cpp [arm]
-[ 58% 72810/123797] //hardware/interfaces/bluetooth/audio/2.1:android.hardware.bluetooth.audio@2.1 clang++ android/hardware/bluetooth/audio/2.1/BluetoothAudioProvidersFactoryAll.cpp [arm]
-[ 58% 72811/123797] //hardware/interfaces/media/c2/1.0:android.hardware.media.c2@1.0 clang++ android/hardware/media/c2/1.0/ComponentInterfaceAll.cpp
-[ 58% 72812/123797] //hardware/interfaces/media/c2/1.0:android.hardware.media.c2@1.0 clang++ android/hardware/media/c2/1.0/ComponentListenerAll.cpp
-[ 58% 72813/123797] //hardware/interfaces/media/c2/1.0:android.hardware.media.c2@1.0 clang++ android/hardware/media/c2/1.0/ComponentAll.cpp
-[ 58% 72814/123797] //hardware/interfaces/media/c2/1.0:android.hardware.media.c2@1.0 clang++ android/hardware/media/c2/1.0/InputSinkAll.cpp
-[ 58% 72815/123797] //hardware/interfaces/media/c2/1.0:android.hardware.media.c2@1.0 clang++ android/hardware/media/c2/1.0/ComponentStoreAll.cpp
-[ 58% 72816/123797] //hardware/interfaces/media/c2/1.0:android.hardware.media.c2@1.0 clang++ android/hardware/media/c2/1.0/ConfigurableAll.cpp
-[ 58% 72817/123797] //hardware/interfaces/media/c2/1.0:android.hardware.media.c2@1.0 clang++ android/hardware/media/c2/1.0/types.cpp
-[ 58% 72818/123797] //hardware/interfaces/media/c2/1.0:android.hardware.media.c2@1.0 clang++ android/hardware/media/c2/1.0/InputSurfaceAll.cpp
-[ 58% 72819/123797] //hardware/interfaces/media/c2/1.0:android.hardware.media.c2@1.0 clang++ android/hardware/media/c2/1.0/InputSurfaceConnectionAll.cpp
-[ 58% 72820/123797] //hardware/interfaces/media/c2/1.0:android.hardware.media.c2@1.0 clang++ android/hardware/media/c2/1.0/ComponentInterfaceAll.cpp [apex29]
-[ 58% 72821/123797] //hardware/interfaces/media/c2/1.0:android.hardware.media.c2@1.0 clang++ android/hardware/media/c2/1.0/ComponentListenerAll.cpp [apex29]
-[ 58% 72822/123797] //hardware/interfaces/media/c2/1.0:android.hardware.media.c2@1.0 clang++ android/hardware/media/c2/1.0/ComponentAll.cpp [apex29]
-[ 58% 72823/123797] //hardware/interfaces/media/c2/1.0:android.hardware.media.c2@1.0 clang++ android/hardware/media/c2/1.0/ComponentStoreAll.cpp [apex29]
-[ 58% 72824/123797] //hardware/interfaces/media/c2/1.0:android.hardware.media.c2@1.0 clang++ android/hardware/media/c2/1.0/InputSinkAll.cpp [apex29]
-[ 58% 72825/123797] //hardware/interfaces/media/c2/1.0:android.hardware.media.c2@1.0 clang++ android/hardware/media/c2/1.0/ConfigurableAll.cpp [apex29]
-[ 58% 72826/123797] //hardware/interfaces/media/c2/1.0:android.hardware.media.c2@1.0 clang++ android/hardware/media/c2/1.0/types.cpp [apex29]
-[ 58% 72827/123797] //hardware/interfaces/media/c2/1.0:android.hardware.media.c2@1.0 clang++ android/hardware/media/c2/1.0/InputSurfaceAll.cpp [apex29]
-[ 58% 72828/123797] //hardware/interfaces/media/c2/1.0:android.hardware.media.c2@1.0 clang++ android/hardware/media/c2/1.0/InputSurfaceConnectionAll.cpp [apex29]
-[ 58% 72829/123797] //hardware/interfaces/media/c2/1.0:android.hardware.media.c2@1.0 clang++ android/hardware/media/c2/1.0/ComponentInterfaceAll.cpp [arm]
-[ 58% 72830/123797] //hardware/interfaces/media/c2/1.0:android.hardware.media.c2@1.0 clang++ android/hardware/media/c2/1.0/ComponentListenerAll.cpp [arm]
-[ 58% 72831/123797] //hardware/interfaces/media/c2/1.0:android.hardware.media.c2@1.0 clang++ android/hardware/media/c2/1.0/ComponentAll.cpp [arm]
-[ 58% 72832/123797] //hardware/interfaces/media/c2/1.0:android.hardware.media.c2@1.0 clang++ android/hardware/media/c2/1.0/InputSinkAll.cpp [arm]
-[ 58% 72833/123797] //hardware/interfaces/media/c2/1.0:android.hardware.media.c2@1.0 clang++ android/hardware/media/c2/1.0/ComponentStoreAll.cpp [arm]
-[ 58% 72834/123797] //hardware/interfaces/media/c2/1.0:android.hardware.media.c2@1.0 clang++ android/hardware/media/c2/1.0/ConfigurableAll.cpp [arm]
-[ 58% 72835/123797] //hardware/interfaces/media/c2/1.0:android.hardware.media.c2@1.0 clang++ android/hardware/media/c2/1.0/types.cpp [arm]
-[ 58% 72836/123797] //hardware/interfaces/media/c2/1.0:android.hardware.media.c2@1.0 clang++ android/hardware/media/c2/1.0/InputSurfaceAll.cpp [arm]
-[ 58% 72837/123797] //hardware/interfaces/media/c2/1.0:android.hardware.media.c2@1.0 clang++ android/hardware/media/c2/1.0/InputSurfaceConnectionAll.cpp [arm]
-[ 58% 72838/123797] //hardware/interfaces/media/c2/1.1:android.hardware.media.c2@1.1 clang++ android/hardware/media/c2/1.1/ComponentAll.cpp
-[ 58% 72839/123797] //hardware/interfaces/media/c2/1.1:android.hardware.media.c2@1.1 clang++ android/hardware/media/c2/1.1/ComponentStoreAll.cpp
-[ 58% 72840/123797] //hardware/interfaces/media/c2/1.1:android.hardware.media.c2@1.1 clang++ android/hardware/media/c2/1.1/ComponentAll.cpp [apex29]
-[ 58% 72841/123797] //hardware/interfaces/media/c2/1.1:android.hardware.media.c2@1.1 clang++ android/hardware/media/c2/1.1/ComponentStoreAll.cpp [apex29]
-[ 58% 72842/123797] //hardware/interfaces/media/c2/1.1:android.hardware.media.c2@1.1 clang++ android/hardware/media/c2/1.1/ComponentAll.cpp [arm]
-[ 58% 72843/123797] //hardware/interfaces/media/c2/1.2:android.hardware.media.c2@1.2 clang++ android/hardware/media/c2/1.2/ComponentAll.cpp
-[ 58% 72844/123797] //hardware/interfaces/media/c2/1.2:android.hardware.media.c2@1.2 clang++ android/hardware/media/c2/1.2/types.cpp
-[ 58% 72845/123797] //hardware/interfaces/media/c2/1.1:android.hardware.media.c2@1.1 clang++ android/hardware/media/c2/1.1/ComponentStoreAll.cpp [arm]
-[ 58% 72846/123797] //hardware/interfaces/media/c2/1.2:android.hardware.media.c2@1.2 clang++ android/hardware/media/c2/1.2/types.cpp [apex29]
-[ 58% 72847/123797] //hardware/interfaces/media/c2/1.2:android.hardware.media.c2@1.2 clang++ android/hardware/media/c2/1.2/ComponentStoreAll.cpp
-[ 58% 72848/123797] //hardware/interfaces/media/c2/1.2:android.hardware.media.c2@1.2 clang++ android/hardware/media/c2/1.2/ComponentAll.cpp [apex29]
-[ 58% 72849/123797] //hardware/interfaces/media/c2/1.2:android.hardware.media.c2@1.2 clang++ android/hardware/media/c2/1.2/ComponentStoreAll.cpp [apex29]
-[ 58% 72850/123797] //hardware/interfaces/media/c2/1.2:android.hardware.media.c2@1.2 clang++ android/hardware/media/c2/1.2/types.cpp [arm]
-[ 58% 72851/123797] //hardware/interfaces/media/c2/1.2:android.hardware.media.c2@1.2 clang++ android/hardware/media/c2/1.2/ComponentAll.cpp [arm]
-[ 58% 72852/123797] //hardware/interfaces/media/c2/1.2:android.hardware.media.c2@1.2 clang++ android/hardware/media/c2/1.2/ComponentStoreAll.cpp [arm]
-[ 58% 72853/123797] //hardware/interfaces/neuralnetworks/1.2:android.hardware.neuralnetworks@1.2 clang++ android/hardware/neuralnetworks/1.2/BurstContextAll.cpp [apex30]
-[ 58% 72854/123797] //hardware/interfaces/neuralnetworks/1.2:android.hardware.neuralnetworks@1.2 clang++ android/hardware/neuralnetworks/1.2/BurstCallbackAll.cpp [apex30]
-[ 58% 72855/123797] //hardware/interfaces/neuralnetworks/1.2:android.hardware.neuralnetworks@1.2 header-abi-dumper android/hardware/neuralnetworks/1.2/BurstContextAll.cpp [apex30]
-[ 58% 72856/123797] //hardware/interfaces/neuralnetworks/1.2:android.hardware.neuralnetworks@1.2 header-abi-dumper android/hardware/neuralnetworks/1.2/BurstCallbackAll.cpp [apex30]
-[ 58% 72857/123797] //hardware/interfaces/neuralnetworks/1.2:android.hardware.neuralnetworks@1.2 clang++ android/hardware/neuralnetworks/1.2/ExecutionCallbackAll.cpp [apex30]
-[ 58% 72858/123797] //hardware/interfaces/neuralnetworks/1.2:android.hardware.neuralnetworks@1.2 clang++ android/hardware/neuralnetworks/1.2/DeviceAll.cpp [apex30]
-[ 58% 72859/123797] //hardware/interfaces/neuralnetworks/1.2:android.hardware.neuralnetworks@1.2 header-abi-dumper android/hardware/neuralnetworks/1.2/ExecutionCallbackAll.cpp [apex30]
-[ 58% 72860/123797] //hardware/interfaces/neuralnetworks/1.2:android.hardware.neuralnetworks@1.2 clang++ android/hardware/neuralnetworks/1.2/PreparedModelCallbackAll.cpp [apex30]
-[ 58% 72861/123797] //hardware/interfaces/neuralnetworks/1.2:android.hardware.neuralnetworks@1.2 clang++ android/hardware/neuralnetworks/1.2/PreparedModelAll.cpp [apex30]
-[ 58% 72862/123797] //hardware/interfaces/neuralnetworks/1.2:android.hardware.neuralnetworks@1.2 clang++ android/hardware/neuralnetworks/1.2/types.cpp [apex30]
-[ 58% 72863/123797] //hardware/interfaces/neuralnetworks/1.2:android.hardware.neuralnetworks@1.2 header-abi-dumper android/hardware/neuralnetworks/1.2/PreparedModelCallbackAll.cpp [apex30]
-[ 58% 72864/123797] //hardware/interfaces/neuralnetworks/1.2:android.hardware.neuralnetworks@1.2 static link android.hardware.neuralnetworks@1.2.a [apex30]
-[ 58% 72865/123797] //hardware/interfaces/neuralnetworks/1.2:android.hardware.neuralnetworks@1.2 header-abi-dumper android/hardware/neuralnetworks/1.2/types.cpp [apex30]
-[ 58% 72866/123797] //hardware/interfaces/neuralnetworks/1.2:android.hardware.neuralnetworks@1.2 header-abi-dumper android/hardware/neuralnetworks/1.2/DeviceAll.cpp [apex30]
-[ 58% 72867/123797] //hardware/interfaces/neuralnetworks/1.2:android.hardware.neuralnetworks@1.2 header-abi-dumper android/hardware/neuralnetworks/1.2/PreparedModelAll.cpp [apex30]
-[ 58% 72868/123797] //hardware/interfaces/neuralnetworks/1.2:android.hardware.neuralnetworks@1.2 clang++ android/hardware/neuralnetworks/1.2/BurstContextAll.cpp [arm apex30]
-[ 58% 72869/123797] //hardware/interfaces/neuralnetworks/1.2:android.hardware.neuralnetworks@1.2 clang++ android/hardware/neuralnetworks/1.2/BurstCallbackAll.cpp [arm apex30]
-[ 58% 72870/123797] //hardware/interfaces/neuralnetworks/1.2:android.hardware.neuralnetworks@1.2 clang++ android/hardware/neuralnetworks/1.2/ExecutionCallbackAll.cpp [arm apex30]
-[ 58% 72871/123797] //hardware/interfaces/neuralnetworks/1.2:android.hardware.neuralnetworks@1.2 header-abi-dumper android/hardware/neuralnetworks/1.2/BurstContextAll.cpp [arm apex30]
-[ 58% 72872/123797] //hardware/interfaces/neuralnetworks/1.2:android.hardware.neuralnetworks@1.2 header-abi-dumper android/hardware/neuralnetworks/1.2/BurstCallbackAll.cpp [arm apex30]
-[ 58% 72873/123797] //hardware/interfaces/neuralnetworks/1.2:android.hardware.neuralnetworks@1.2 header-abi-dumper android/hardware/neuralnetworks/1.2/ExecutionCallbackAll.cpp [arm apex30]
-[ 58% 72874/123797] //hardware/interfaces/neuralnetworks/1.2:android.hardware.neuralnetworks@1.2 clang++ android/hardware/neuralnetworks/1.2/types.cpp [arm apex30]
-[ 58% 72875/123797] //hardware/interfaces/neuralnetworks/1.2:android.hardware.neuralnetworks@1.2 header-abi-dumper android/hardware/neuralnetworks/1.2/types.cpp [arm apex30]
-[ 58% 72876/123797] //hardware/interfaces/neuralnetworks/1.2:android.hardware.neuralnetworks@1.2 clang++ android/hardware/neuralnetworks/1.2/DeviceAll.cpp [arm apex30]
-[ 58% 72877/123797] //hardware/interfaces/neuralnetworks/1.2:android.hardware.neuralnetworks@1.2 clang++ android/hardware/neuralnetworks/1.2/PreparedModelCallbackAll.cpp [arm apex30]
-[ 58% 72878/123797] //hardware/interfaces/neuralnetworks/1.2:android.hardware.neuralnetworks@1.2 clang++ android/hardware/neuralnetworks/1.2/PreparedModelAll.cpp [arm apex30]
-[ 58% 72879/123797] //hardware/interfaces/neuralnetworks/1.2:android.hardware.neuralnetworks@1.2 header-abi-dumper android/hardware/neuralnetworks/1.2/PreparedModelCallbackAll.cpp [arm apex30]
-[ 58% 72880/123797] //hardware/interfaces/neuralnetworks/1.2:android.hardware.neuralnetworks@1.2 static link android.hardware.neuralnetworks@1.2.a [arm apex30]
-[ 58% 72881/123797] //hardware/interfaces/neuralnetworks/1.2:android.hardware.neuralnetworks@1.2 header-abi-dumper android/hardware/neuralnetworks/1.2/PreparedModelAll.cpp [arm apex30]
-[ 58% 72882/123797] //hardware/interfaces/neuralnetworks/1.2:android.hardware.neuralnetworks@1.2 header-abi-dumper android/hardware/neuralnetworks/1.2/DeviceAll.cpp [arm apex30]
-[ 58% 72883/123797] //hardware/interfaces/neuralnetworks/1.3:android.hardware.neuralnetworks@1.3 clang++ android/hardware/neuralnetworks/1.3/BufferAll.cpp [apex30]
-[ 58% 72884/123797] //hardware/interfaces/neuralnetworks/1.3:android.hardware.neuralnetworks@1.3 header-abi-dumper android/hardware/neuralnetworks/1.3/BufferAll.cpp [apex30]
-[ 58% 72885/123797] //hardware/interfaces/neuralnetworks/1.3:android.hardware.neuralnetworks@1.3 clang++ android/hardware/neuralnetworks/1.3/ExecutionCallbackAll.cpp [apex30]
-[ 58% 72886/123797] //hardware/interfaces/neuralnetworks/1.3:android.hardware.neuralnetworks@1.3 clang++ android/hardware/neuralnetworks/1.3/FencedExecutionCallbackAll.cpp [apex30]
-[ 58% 72887/123797] //hardware/interfaces/neuralnetworks/1.3:android.hardware.neuralnetworks@1.3 header-abi-dumper android/hardware/neuralnetworks/1.3/ExecutionCallbackAll.cpp [apex30]
-[ 58% 72888/123797] //hardware/interfaces/neuralnetworks/1.3:android.hardware.neuralnetworks@1.3 header-abi-dumper android/hardware/neuralnetworks/1.3/FencedExecutionCallbackAll.cpp [apex30]
-[ 58% 72889/123797] //hardware/interfaces/neuralnetworks/1.3:android.hardware.neuralnetworks@1.3 clang++ android/hardware/neuralnetworks/1.3/DeviceAll.cpp [apex30]
-[ 58% 72890/123797] //hardware/interfaces/neuralnetworks/1.3:android.hardware.neuralnetworks@1.3 clang++ android/hardware/neuralnetworks/1.3/types.cpp [apex30]
-[ 58% 72891/123797] //hardware/interfaces/neuralnetworks/1.3:android.hardware.neuralnetworks@1.3 clang++ android/hardware/neuralnetworks/1.3/PreparedModelAll.cpp [apex30]
-[ 58% 72892/123797] //hardware/interfaces/neuralnetworks/1.3:android.hardware.neuralnetworks@1.3 header-abi-dumper android/hardware/neuralnetworks/1.3/types.cpp [apex30]
-[ 58% 72893/123797] //hardware/interfaces/neuralnetworks/1.3:android.hardware.neuralnetworks@1.3 header-abi-dumper android/hardware/neuralnetworks/1.3/DeviceAll.cpp [apex30]
-[ 58% 72894/123797] //hardware/interfaces/neuralnetworks/1.3:android.hardware.neuralnetworks@1.3 clang++ android/hardware/neuralnetworks/1.3/PreparedModelCallbackAll.cpp [apex30]
-[ 58% 72895/123797] //hardware/interfaces/neuralnetworks/1.3:android.hardware.neuralnetworks@1.3 header-abi-dumper android/hardware/neuralnetworks/1.3/PreparedModelAll.cpp [apex30]
-[ 58% 72896/123797] //hardware/interfaces/neuralnetworks/1.3:android.hardware.neuralnetworks@1.3 static link android.hardware.neuralnetworks@1.3.a [apex30]
-[ 58% 72897/123797] //hardware/interfaces/neuralnetworks/1.3:android.hardware.neuralnetworks@1.3 clang++ android/hardware/neuralnetworks/1.3/BufferAll.cpp [arm apex30]
-[ 58% 72898/123797] //hardware/interfaces/neuralnetworks/1.3:android.hardware.neuralnetworks@1.3 header-abi-dumper android/hardware/neuralnetworks/1.3/PreparedModelCallbackAll.cpp [apex30]
-[ 58% 72899/123797] //hardware/interfaces/neuralnetworks/1.3:android.hardware.neuralnetworks@1.3 header-abi-dumper android/hardware/neuralnetworks/1.3/BufferAll.cpp [arm apex30]
-[ 58% 72900/123797] //hardware/interfaces/neuralnetworks/1.3:android.hardware.neuralnetworks@1.3 clang++ android/hardware/neuralnetworks/1.3/ExecutionCallbackAll.cpp [arm apex30]
-[ 58% 72901/123797] //hardware/interfaces/neuralnetworks/1.3:android.hardware.neuralnetworks@1.3 clang++ android/hardware/neuralnetworks/1.3/FencedExecutionCallbackAll.cpp [arm apex30]
-[ 58% 72902/123797] //hardware/interfaces/neuralnetworks/1.3:android.hardware.neuralnetworks@1.3 header-abi-dumper android/hardware/neuralnetworks/1.3/ExecutionCallbackAll.cpp [arm apex30]
-[ 58% 72903/123797] //hardware/interfaces/neuralnetworks/1.3:android.hardware.neuralnetworks@1.3 clang++ android/hardware/neuralnetworks/1.3/DeviceAll.cpp [arm apex30]
-[ 58% 72904/123797] //hardware/interfaces/neuralnetworks/1.3:android.hardware.neuralnetworks@1.3 header-abi-dumper android/hardware/neuralnetworks/1.3/FencedExecutionCallbackAll.cpp [arm apex30]
-[ 58% 72905/123797] //hardware/interfaces/neuralnetworks/1.3:android.hardware.neuralnetworks@1.3 clang++ android/hardware/neuralnetworks/1.3/types.cpp [arm apex30]
-[ 58% 72906/123797] //hardware/interfaces/neuralnetworks/1.3:android.hardware.neuralnetworks@1.3 clang++ android/hardware/neuralnetworks/1.3/PreparedModelAll.cpp [arm apex30]
-[ 58% 72907/123797] //hardware/interfaces/neuralnetworks/1.3:android.hardware.neuralnetworks@1.3 header-abi-dumper android/hardware/neuralnetworks/1.3/types.cpp [arm apex30]
-[ 58% 72908/123797] //hardware/interfaces/neuralnetworks/1.3:android.hardware.neuralnetworks@1.3 clang++ android/hardware/neuralnetworks/1.3/PreparedModelCallbackAll.cpp [arm apex30]
-[ 58% 72909/123797] //hardware/interfaces/neuralnetworks/1.3:android.hardware.neuralnetworks@1.3 header-abi-dumper android/hardware/neuralnetworks/1.3/DeviceAll.cpp [arm apex30]
-[ 58% 72910/123797] //hardware/interfaces/neuralnetworks/1.3:android.hardware.neuralnetworks@1.3 static link android.hardware.neuralnetworks@1.3.a [arm apex30]
-[ 58% 72911/123797] //system/libhidl/transport/safe_union/1.0:android.hidl.safe_union@1.0 clang++ android/hidl/safe_union/1.0/types.cpp
-[ 58% 72912/123797] //system/libhidl/transport/safe_union/1.0:android.hidl.safe_union@1.0 clang++ android/hidl/safe_union/1.0/types.cpp [apex29]
-[ 58% 72913/123797] HIDL c++-sources: system/libhidl/transport/token/1.0/ITokenManager.hal system/libhidl/transport/current.txt => 'out/soong/.intermediates/system/libhidl/transport/token/1.0/android.hidl.token@1.0_genc++/gen/android/hidl/token/1.0/TokenManagerAll.cpp'
-[ 58% 72914/123797] HIDL c++-headers: system/libhidl/transport/token/1.0/ITokenManager.hal system/libhidl/transport/current.txt => 'out/soong/.intermediates/system/libhidl/transport/token/1.0/android.hidl.token@1.0_genc++_headers/gen/android/hidl/token/1.0/ITokenManager.h'
-[ 58% 72915/123797] //system/libhidl/transport/safe_union/1.0:android.hidl.safe_union@1.0 clang++ android/hidl/safe_union/1.0/types.cpp [arm]
-[ 58% 72916/123797] //hardware/interfaces/neuralnetworks/1.3:android.hardware.neuralnetworks@1.3 header-abi-dumper android/hardware/neuralnetworks/1.3/PreparedModelAll.cpp [arm apex30]
-[ 58% 72917/123797] //hardware/interfaces/neuralnetworks/1.3:android.hardware.neuralnetworks@1.3 header-abi-dumper android/hardware/neuralnetworks/1.3/PreparedModelCallbackAll.cpp [arm apex30]
-[ 58% 72918/123797] //system/libhidl/transport/token/1.0:android.hidl.token@1.0 clang++ android/hidl/token/1.0/TokenManagerAll.cpp
-[ 58% 72919/123797] //system/libhidl/transport/token/1.0:android.hidl.token@1.0 clang++ android/hidl/token/1.0/TokenManagerAll.cpp [apex29]
-[ 58% 72920/123797] //system/libhidl/transport/token/1.0:android.hidl.token@1.0 static link android.hidl.token@1.0.a [apex29]
-[ 58% 72921/123797] //system/libhidl/transport/token/1.0:android.hidl.token@1.0 clang++ android/hidl/token/1.0/TokenManagerAll.cpp [apex29]
-[ 58% 72922/123797] //system/libhidl/transport/token/1.0/utils:android.hidl.token@1.0-utils clang++ HybridInterface.cpp
-[ 58% 72923/123797] //system/libhidl/transport/token/1.0/utils:android.hidl.token@1.0-utils clang++ HybridInterface.cpp [apex29]
-[ 58% 72924/123797] //system/libhidl/transport/token/1.0/utils:android.hidl.token@1.0-utils clang++ HybridInterface.cpp [apex29]
-[ 58% 72925/123797] //system/libhidl/transport/token/1.0/utils:android.hidl.token@1.0-utils static link android.hidl.token@1.0-utils.a [apex29]
-[ 58% 72926/123797] HIDL inheritance hierarchy: android.system.net.netd@1.0::INetd => 'out/soong/.intermediates/system/hardware/interfaces/net/netd/1.0/android.system.net.netd@1.0-inheritance-hierarchy/gen/INetd_inheritance_hierarchy.json'
-[ 58% 72927/123797] HIDL c++-sources: system/hardware/interfaces/net/netd/1.0/INetd.hal system/hardware/interfaces/current.txt => 'out/soong/.intermediates/system/hardware/interfaces/net/netd/1.0/android.system.net.netd@1.0_genc++/gen/android/system/net/netd/1.0/NetdAll.cpp'
-[ 58% 72928/123797] HIDL c++-headers: system/hardware/interfaces/net/netd/1.0/INetd.hal system/hardware/interfaces/current.txt => 'out/soong/.intermediates/system/hardware/interfaces/net/netd/1.0/android.system.net.netd@1.0_genc++_headers/gen/android/system/net/netd/1.0/INetd.h'
-[ 58% 72929/123797] HIDL inheritance hierarchy: android.system.net.netd@1.1::INetd => 'out/soong/.intermediates/system/hardware/interfaces/net/netd/1.1/android.system.net.netd@1.1-inheritance-hierarchy/gen/INetd_inheritance_hierarchy.json'
-[ 58% 72930/123797] HIDL c++-sources: system/hardware/interfaces/net/netd/1.1/INetd.hal system/hardware/interfaces/current.txt => 'out/soong/.intermediates/system/hardware/interfaces/net/netd/1.1/android.system.net.netd@1.1_genc++/gen/android/system/net/netd/1.1/NetdAll.cpp'
-[ 58% 72931/123797] HIDL c++-headers: system/hardware/interfaces/net/netd/1.1/INetd.hal system/hardware/interfaces/current.txt => 'out/soong/.intermediates/system/hardware/interfaces/net/netd/1.1/android.system.net.netd@1.1_genc++_headers/gen/android/system/net/netd/1.1/INetd.h'
-[ 58% 72932/123797] //system/libhidl/transport/token/1.0:android.hidl.token@1.0 clang++ android/hidl/token/1.0/TokenManagerAll.cpp [arm]
-[ 58% 72933/123797] //system/libhidl/transport/token/1.0/utils:android.hidl.token@1.0-utils clang++ HybridInterface.cpp [arm]
-[ 58% 72934/123797] HIDL inheritance hierarchy: android.system.suspend@1.0::ISystemSuspend => 'out/soong/.intermediates/system/hardware/interfaces/suspend/1.0/android.system.suspend@1.0-inheritance-hierarchy/gen/ISystemSuspend_inheritance_hierarchy.json'
-[ 58% 72935/123797] HIDL inheritance hierarchy: android.system.suspend@1.0::IWakeLock => 'out/soong/.intermediates/system/hardware/interfaces/suspend/1.0/android.system.suspend@1.0-inheritance-hierarchy/gen/IWakeLock_inheritance_hierarchy.json'
-[ 58% 72936/123797] HIDL c++-sources: system/hardware/interfaces/suspend/1.0/types.hal system/hardware/interfaces/suspend/1.0/ISystemSuspend.hal system/hardware/interfaces/suspend/1.0/IWakeLock.hal system/hardware/interfaces/current.txt => 'out/soong/.intermediates/system/hardware/interfaces/suspend/1.0/android.system.suspend@1.0_genc++/gen/android/system/suspend/1.0/SystemSuspendAll.cpp'
-[ 58% 72937/123797] HIDL c++-headers: system/hardware/interfaces/suspend/1.0/types.hal system/hardware/interfaces/suspend/1.0/ISystemSuspend.hal system/hardware/interfaces/suspend/1.0/IWakeLock.hal system/hardware/interfaces/current.txt => 'out/soong/.intermediates/system/hardware/interfaces/suspend/1.0/android.system.suspend@1.0_genc++_headers/gen/android/system/suspend/1.0/ISystemSuspend.h'
-[ 58% 72938/123797] HIDL inheritance hierarchy: android.system.wifi.keystore@1.0::IKeystore => 'out/soong/.intermediates/system/hardware/interfaces/wifi/keystore/1.0/android.system.wifi.keystore@1.0-inheritance-hierarchy/gen/IKeystore_inheritance_hierarchy.json'
-[ 58% 72939/123797] //system/hardware/interfaces/net/netd/1.0:android.system.net.netd@1.0 clang++ android/system/net/netd/1.0/NetdAll.cpp
-[ 58% 72940/123797] //system/hardware/interfaces/suspend/1.0:android.system.suspend@1.0 clang++ android/system/suspend/1.0/SystemSuspendAll.cpp
-[ 58% 72941/123797] //system/hardware/interfaces/net/netd/1.1:android.system.net.netd@1.1 clang++ android/system/net/netd/1.1/NetdAll.cpp
-[ 58% 72942/123797] //system/hardware/interfaces/suspend/1.0:android.system.suspend@1.0 clang++ android/system/suspend/1.0/WakeLockAll.cpp
-[ 58% 72943/123797] //system/hardware/interfaces/suspend/1.0:android.system.suspend@1.0 clang++ android/system/suspend/1.0/types.cpp
-[ 58% 72944/123797] HIDL c++-sources: system/hardware/interfaces/wifi/keystore/1.0/IKeystore.hal system/hardware/interfaces/current.txt => 'out/soong/.intermediates/system/hardware/interfaces/wifi/keystore/1.0/android.system.wifi.keystore@1.0_genc++/gen/android/system/wifi/keystore/1.0/KeystoreAll.cpp'
-[ 58% 72945/123797] HIDL c++-headers: system/hardware/interfaces/wifi/keystore/1.0/IKeystore.hal system/hardware/interfaces/current.txt => 'out/soong/.intermediates/system/hardware/interfaces/wifi/keystore/1.0/android.system.wifi.keystore@1.0_genc++_headers/gen/android/system/wifi/keystore/1.0/IKeystore.h'
-[ 58% 72946/123797] //system/hardware/interfaces/suspend/1.0:android.system.suspend@1.0 clang++ android/system/suspend/1.0/types.cpp [arm]
-[ 58% 72947/123797] //system/hardware/interfaces/suspend/1.0:android.system.suspend@1.0 clang++ android/system/suspend/1.0/SystemSuspendAll.cpp [arm]
-[ 58% 72948/123797] HIDL inheritance hierarchy: binderthreadstateutilstest@1.0::IHidlStuff => 'out/soong/.intermediates/frameworks/native/libs/binderthreadstate/1.0/binderthreadstateutilstest@1.0-inheritance-hierarchy/gen/IHidlStuff_inheritance_hierarchy.json'
-[ 58% 72949/123797] //frameworks/native/cmds/atrace:atrace clang++ atrace.cpp
-[ 58% 72950/123797] //system/hardware/interfaces/suspend/1.0:android.system.suspend@1.0 clang++ android/system/suspend/1.0/WakeLockAll.cpp [arm]
-[ 58% 72951/123797] HIDL inheritance hierarchy: com.dsi.ant@1.0::IAnt => 'out/soong/.intermediates/external/ant-wireless/hidl/interfaces/ant/1.0/com.dsi.ant@1.0-inheritance-hierarchy/gen/IAnt_inheritance_hierarchy.json'
-[ 58% 72952/123797] HIDL inheritance hierarchy: com.dsi.ant@1.0::IAntCallbacks => 'out/soong/.intermediates/external/ant-wireless/hidl/interfaces/ant/1.0/com.dsi.ant@1.0-inheritance-hierarchy/gen/IAntCallbacks_inheritance_hierarchy.json'
-[ 58% 72953/123797] HIDL inheritance hierarchy: com.qualcomm.qti.bluetooth_audio@1.0::IBluetoothAudio => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/bluetooth_audio/1.0/com.qualcomm.qti.bluetooth_audio@1.0-inheritance-hierarchy/gen/IBluetoothAudio_inheritance_hierarchy.json'
-[ 58% 72954/123797] HIDL inheritance hierarchy: com.qualcomm.qti.bluetooth_audio@1.0::IBluetoothAudioCallbacks => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/bluetooth_audio/1.0/com.qualcomm.qti.bluetooth_audio@1.0-inheritance-hierarchy/gen/IBluetoothAudioCallbacks_inheritance_hierarchy.json'
-[ 58% 72955/123797] //hardware/interfaces/light/utils:blank_screen clang++ main.cpp
-[ 58% 72956/123797] //system/hardware/interfaces/wifi/keystore/1.0:android.system.wifi.keystore@1.0 clang++ android/system/wifi/keystore/1.0/KeystoreAll.cpp
-[ 58% 72957/123797] //system/security/identity:credstore clang++ main.cpp
-[ 58% 72958/123797] //system/security/identity:credstore clang++ CredentialStore.cpp
-[ 58% 72959/123797] //system/security/identity:credstore clang++ CredentialStoreFactory.cpp
-[ 58% 72960/123797] //system/security/identity:credstore clang++ WritableCredential.cpp
-[ 58% 72961/123797] //system/security/identity:credstore clang++ Credential.cpp
-[ 58% 72962/123797] //system/security/identity:credstore clang++ CredentialData.cpp
-[ 58% 72963/123797] //system/security/identity:credstore clang++ Util.cpp
-[ 58% 72964/123797] HIDL inheritance hierarchy: device.google.atv.audio_proxy@5.0::IAudioProxyDevicesManager => 'out/soong/.intermediates/device/google/atv/audio_proxy/interfaces/5.0/device.google.atv.audio_proxy@5.0-inheritance-hierarchy/gen/IAudioProxyDevicesManager_inheritance_hierarchy.json'
-[ 58% 72965/123797] HIDL inheritance hierarchy: device.google.atv.audio_proxy@5.0::IBusDevice => 'out/soong/.intermediates/device/google/atv/audio_proxy/interfaces/5.0/device.google.atv.audio_proxy@5.0-inheritance-hierarchy/gen/IBusDevice_inheritance_hierarchy.json'
-[ 58% 72966/123797] HIDL inheritance hierarchy: device.google.atv.audio_proxy@5.1::IAudioProxyDevicesManager => 'out/soong/.intermediates/device/google/atv/audio_proxy/interfaces/5.1/device.google.atv.audio_proxy@5.1-inheritance-hierarchy/gen/IAudioProxyDevicesManager_inheritance_hierarchy.json'
-[ 58% 72967/123797] HIDL inheritance hierarchy: device.google.atv.audio_proxy@5.1::IAudioProxyStreamOut => 'out/soong/.intermediates/device/google/atv/audio_proxy/interfaces/5.1/device.google.atv.audio_proxy@5.1-inheritance-hierarchy/gen/IAudioProxyStreamOut_inheritance_hierarchy.json'
-[ 58% 72968/123797] HIDL inheritance hierarchy: device.google.atv.audio_proxy@5.1::IBusDevice => 'out/soong/.intermediates/device/google/atv/audio_proxy/interfaces/5.1/device.google.atv.audio_proxy@5.1-inheritance-hierarchy/gen/IBusDevice_inheritance_hierarchy.json'
-[ 58% 72969/123797] HIDL inheritance hierarchy: hidl.tests.vendor.android@1.0::IVendor => 'out/soong/.intermediates/system/tools/hidl/test/vendor/android/1.0/hidl.tests.vendor.android@1.0-inheritance-hierarchy/gen/IVendor_inheritance_hierarchy.json'
-[ 58% 72970/123797] HIDL inheritance hierarchy: hidl.tests.vendor@1.0::IVendor => 'out/soong/.intermediates/system/tools/hidl/test/vendor/1.0/hidl.tests.vendor@1.0-inheritance-hierarchy/gen/IVendor_inheritance_hierarchy.json'
-[ 58% 72971/123797] HIDL inheritance hierarchy: hidl.tests.vendor@1.1::IVendor => 'out/soong/.intermediates/system/tools/hidl/test/vendor/1.1/hidl.tests.vendor@1.1-inheritance-hierarchy/gen/IVendor_inheritance_hierarchy.json'
-[ 58% 72972/123797] HIDL inheritance hierarchy: device.google.atv.audio_proxy@5.1::IStreamEventListener => 'out/soong/.intermediates/device/google/atv/audio_proxy/interfaces/5.1/device.google.atv.audio_proxy@5.1-inheritance-hierarchy/gen/IStreamEventListener_inheritance_hierarchy.json'
-[ 58% 72973/123797] HIDL inheritance hierarchy: hidl2aidl.test.extension@1.2::IFoo => 'out/soong/.intermediates/system/tools/hidl/hidl2aidl/test/extension/1.2/hidl2aidl.test.extension@1.2-inheritance-hierarchy/gen/IFoo_inheritance_hierarchy.json'
-[ 58% 72974/123797] HIDL inheritance hierarchy: hidl2aidl.test@1.0::IFoo => 'out/soong/.intermediates/system/tools/hidl/hidl2aidl/test/1.0/hidl2aidl.test@1.0-inheritance-hierarchy/gen/IFoo_inheritance_hierarchy.json'
-[ 58% 72975/123797] HIDL inheritance hierarchy: hidl2aidl.test@1.0::IBar => 'out/soong/.intermediates/system/tools/hidl/hidl2aidl/test/1.0/hidl2aidl.test@1.0-inheritance-hierarchy/gen/IBar_inheritance_hierarchy.json'
-[ 58% 72976/123797] HIDL inheritance hierarchy: hidl2aidl.test@1.1::IFoo => 'out/soong/.intermediates/system/tools/hidl/hidl2aidl/test/1.1/hidl2aidl.test@1.1-inheritance-hierarchy/gen/IFoo_inheritance_hierarchy.json'
-[ 58% 72977/123797] HIDL inheritance hierarchy: hidl2aidl.test@3.0::IFoo => 'out/soong/.intermediates/system/tools/hidl/hidl2aidl/test/3.0/hidl2aidl.test@3.0-inheritance-hierarchy/gen/IFoo_inheritance_hierarchy.json'
-[ 58% 72978/123797] HIDL inheritance hierarchy: hidl2aidl.test@1.2::IFoo => 'out/soong/.intermediates/system/tools/hidl/hidl2aidl/test/1.2/hidl2aidl.test@1.2-inheritance-hierarchy/gen/IFoo_inheritance_hierarchy.json'
-[ 58% 72979/123797] HIDL inheritance hierarchy: hidl_format_test_pkg@1.0::IBar => 'out/soong/.intermediates/system/tools/hidl/test/format_test/1.0/hidl_format_test_pkg@1.0-inheritance-hierarchy/gen/IBar_inheritance_hierarchy.json'
-[ 58% 72980/123797] HIDL inheritance hierarchy: hidl_format_test_pkg@1.0::IFoo => 'out/soong/.intermediates/system/tools/hidl/test/format_test/1.0/hidl_format_test_pkg@1.0-inheritance-hierarchy/gen/IFoo_inheritance_hierarchy.json'
-[ 58% 72981/123797] HIDL inheritance hierarchy: hidl_test_product@2.0::IFoo => 'out/soong/.intermediates/system/tools/hidl/test/build_variants/2.0/hidl_test_product@2.0-inheritance-hierarchy/gen/IFoo_inheritance_hierarchy.json'
-[ 58% 72982/123797] HIDL inheritance hierarchy: hidl_test_system_ext@1.0::IFoo => 'out/soong/.intermediates/system/tools/hidl/test/build_variants/1.0/hidl_test_system_ext@1.0-inheritance-hierarchy/gen/IFoo_inheritance_hierarchy.json'
-[ 58% 72983/123797] //system/hwservicemanager:hwservicemanager clang++ service.cpp
-[ 58% 72984/123797] //frameworks/native/cmds/idlcli:idlcli clang++ main.cpp
-[ 58% 72985/123797] //system/core/gatekeeperd:gatekeeperd clang++ gatekeeperd.cpp
-[ 58% 72986/123797] //frameworks/rs:libRS clang++ rsFallbackAdaptation.cpp
-[ 58% 72987/123797] //frameworks/rs:libRS clang++ rsApiStubs.cpp
-[ 58% 72988/123797] //frameworks/rs:libRS clang++ rsApiStubs.cpp [arm]
-[ 58% 72989/123797] //frameworks/rs:libRS clang++ rsFallbackAdaptation.cpp [arm]
-[ 58% 72990/123797] //frameworks/av/media/libaudiohal:libaudiohal clang++ DevicesFactoryHalInterface.cpp
-[ 58% 72991/123797] //frameworks/rs:libRS clang++ rsHidlAdaptation.cpp
-[ 58% 72992/123797] //frameworks/av/media/libaudiohal:libaudiohal clang++ FactoryHalHidl.cpp
-[ 58% 72993/123797] //frameworks/rs:libRS clang++ rsHidlAdaptation.cpp [arm]
-[ 58% 72994/123797] //frameworks/av/media/libaudiohal:libaudiohal clang++ EffectsFactoryHalInterface.cpp
-[ 58% 72995/123797] //frameworks/av/media/libaudiohal:libaudiohal_deathhandler clang++ HalDeathHandlerHidl.cpp
-[ 58% 72996/123797] //system/core/healthd:libbatterymonitor clang++ BatteryMonitor.cpp
-[ 58% 72997/123797] //system/core/healthd:libbatterymonitor static link libbatterymonitor.a
-[ 58% 72998/123797] //external/rust/crates/bindgen/android/bindgen_cmd:libbindgen_cmd rustc src/lib.rs [linux_glibc]
-[ 58% 72999/123797] //system/core/healthd:libbatterymonitor clang++ BatteryMonitor.cpp
-[ 58% 73000/123797] //system/core/healthd:libbatterymonitor static link libbatterymonitor.a
-[ 58% 73001/123797] //system/bt/gd/rust/hal:libbt_hidl_hal_cxx clang++ hidl_hal_generated.cc
-[ 58% 73002/123797] //system/bt/gd/rust/hal:libbt_hidl_hal_cxx clang++ hidl_hal_generated.cc [arm]
-[ 58% 73003/123797] //system/bt/gd/rust/hal:libbt_hidl_hal_cxx clang++ src/ffi/hidl.cc
-[ 58% 73004/123797] //system/bt/gd/rust/hal:libbt_hidl_hal_cxx static link libbt_hidl_hal_cxx.a
-[ 58% 73005/123797] //system/bt/gd/rust/hal:libbt_hidl_hal_cxx clang++ src/ffi/hidl.cc [arm]
-[ 58% 73006/123797] //system/bt/gd/rust/hal:libbt_hidl_hal_cxx static link libbt_hidl_hal_cxx.a [arm]
-[ 58% 73007/123797] //frameworks/native/libs/vr/libbufferhub:libbufferhub clang++ buffer_hub_rpc.cpp
-[ 58% 73008/123797] //frameworks/native/libs/vr/libbufferhub:libbufferhub clang++ buffer_hub_base.cpp
-[ 58% 73009/123797] //frameworks/native/libs/vr/libbufferhub:libbufferhub clang++ consumer_buffer.cpp
-[ 58% 73010/123797] //frameworks/native/libs/vr/libbufferhub:libbufferhub clang++ ion_buffer.cpp
-[ 58% 73011/123797] //frameworks/native/libs/vr/libbufferhub:libbufferhub clang++ producer_buffer.cpp
-[ 58% 73012/123797] //frameworks/native/libs/vr/libbufferhub:libbufferhub static link libbufferhub.a
-[ 58% 73013/123797] //frameworks/native/libs/vr/libbufferhub:libbufferhub clang++ buffer_hub_rpc.cpp [arm]
-[ 58% 73014/123797] //frameworks/native/libs/vr/libbufferhub:libbufferhub clang++ buffer_hub_base.cpp [arm]
-[ 58% 73015/123797] //frameworks/native/libs/vr/libbufferhub:libbufferhub clang++ ion_buffer.cpp [arm]
-[ 58% 73016/123797] //frameworks/native/libs/vr/libbufferhub:libbufferhub clang++ consumer_buffer.cpp [arm]
-[ 58% 73017/123797] //frameworks/native/libs/vr/libbufferhubqueue:libbufferhubqueue clang++ buffer_hub_queue_parcelable.cpp
-[ 58% 73018/123797] //frameworks/native/libs/vr/libbufferhub:libbufferhub clang++ producer_buffer.cpp [arm]
-[ 58% 73019/123797] //frameworks/native/libs/vr/libbufferhub:libbufferhub static link libbufferhub.a [arm]
-[ 58% 73020/123797] //frameworks/native/libs/vr/libbufferhubqueue:libbufferhubqueue clang++ buffer_hub_queue_parcelable.cpp [arm]
-[ 58% 73021/123797] //frameworks/native/libs/vr/libbufferhubqueue:libbufferhubqueue clang++ buffer_hub_queue_client.cpp
-[ 58% 73022/123797] //frameworks/native/libs/vr/libbufferhubqueue:libbufferhubqueue clang++ buffer_hub_queue_client.cpp [arm]
-[ 58% 73023/123797] //frameworks/av/media/codec2/hidl/1.0/utils:libcodec2_hidl@1.0 clang++ Component.cpp
-[ 58% 73024/123797] //frameworks/av/media/codec2/hidl/1.0/utils:libcodec2_hidl@1.0 clang++ ComponentInterface.cpp
-[ 58% 73025/123797] //frameworks/av/media/codec2/hidl/1.0/utils:libcodec2_hidl@1.0 clang++ Configurable.cpp
-[ 58% 73026/123797] //frameworks/av/media/codec2/hidl/1.0/utils:libcodec2_hidl@1.0 clang++ InputBufferManager.cpp
-[ 58% 73027/123797] //frameworks/av/media/codec2/hidl/1.0/utils:libcodec2_hidl@1.0 clang++ ComponentStore.cpp
-[ 58% 73028/123797] //frameworks/av/media/codec2/hidl/1.0/utils:libcodec2_hidl@1.0 clang++ InputSurface.cpp
-[ 58% 73029/123797] //frameworks/av/media/codec2/hidl/1.0/utils:libcodec2_hidl@1.0 clang++ InputSurfaceConnection.cpp
-[ 58% 73030/123797] //frameworks/av/media/codec2/hidl/1.0/utils:libcodec2_hidl@1.0 clang++ Component.cpp [com.android.media.swcodec]
-[ 58% 73031/123797] //frameworks/av/media/codec2/hidl/1.0/utils:libcodec2_hidl@1.0 clang++ ComponentInterface.cpp [com.android.media.swcodec]
-[ 58% 73032/123797] //frameworks/av/media/codec2/hidl/1.0/utils:libcodec2_hidl@1.0 clang++ types.cpp
-[ 58% 73033/123797] //frameworks/av/media/codec2/hidl/1.0/utils:libcodec2_hidl@1.0 clang++ Configurable.cpp [com.android.media.swcodec]
-[ 58% 73034/123797] //frameworks/av/media/codec2/hidl/1.0/utils:libcodec2_hidl@1.0 clang++ InputBufferManager.cpp [com.android.media.swcodec]
-[ 58% 73035/123797] //frameworks/av/media/codec2/hidl/1.0/utils:libcodec2_hidl@1.0 clang++ ComponentStore.cpp [com.android.media.swcodec]
-[ 58% 73036/123797] //frameworks/av/media/codec2/hidl/1.0/utils:libcodec2_hidl@1.0 clang++ InputSurface.cpp [com.android.media.swcodec]
-[ 58% 73037/123797] //frameworks/av/media/codec2/hidl/1.0/utils:libcodec2_hidl@1.0 clang++ InputSurfaceConnection.cpp [com.android.media.swcodec]
-[ 58% 73038/123797] //frameworks/av/media/codec2/hidl/1.1/utils:libcodec2_hidl@1.1 clang++ ComponentInterface.cpp
-[ 58% 73039/123797] //frameworks/av/media/codec2/hidl/1.0/utils:libcodec2_hidl@1.0 clang++ types.cpp [com.android.media.swcodec]
-[ 58% 73040/123797] //frameworks/av/media/codec2/hidl/1.1/utils:libcodec2_hidl@1.1 clang++ Component.cpp
-[ 59% 73041/123797] //frameworks/av/media/codec2/hidl/1.1/utils:libcodec2_hidl@1.1 clang++ Configurable.cpp
-[ 59% 73042/123797] //frameworks/av/media/codec2/hidl/1.1/utils:libcodec2_hidl@1.1 clang++ InputBufferManager.cpp
-[ 59% 73043/123797] //frameworks/av/media/codec2/hidl/1.1/utils:libcodec2_hidl@1.1 clang++ ComponentStore.cpp
-[ 59% 73044/123797] //frameworks/av/media/codec2/hidl/1.1/utils:libcodec2_hidl@1.1 clang++ InputSurface.cpp
-[ 59% 73045/123797] //frameworks/av/media/codec2/hidl/1.1/utils:libcodec2_hidl@1.1 clang++ InputSurfaceConnection.cpp
-[ 59% 73046/123797] //frameworks/av/media/codec2/hidl/1.1/utils:libcodec2_hidl@1.1 clang++ types.cpp
-[ 59% 73047/123797] //frameworks/av/media/codec2/hidl/1.1/utils:libcodec2_hidl@1.1 clang++ ComponentInterface.cpp [com.android.media.swcodec]
-[ 59% 73048/123797] //frameworks/av/media/codec2/hidl/1.1/utils:libcodec2_hidl@1.1 clang++ Configurable.cpp [com.android.media.swcodec]
-[ 59% 73049/123797] //frameworks/av/media/codec2/hidl/1.1/utils:libcodec2_hidl@1.1 clang++ Component.cpp [com.android.media.swcodec]
-[ 59% 73050/123797] //frameworks/av/media/codec2/hidl/1.1/utils:libcodec2_hidl@1.1 clang++ ComponentStore.cpp [com.android.media.swcodec]
-[ 59% 73051/123797] //frameworks/av/media/codec2/hidl/1.1/utils:libcodec2_hidl@1.1 clang++ InputBufferManager.cpp [com.android.media.swcodec]
-[ 59% 73052/123797] //frameworks/av/media/codec2/hidl/1.1/utils:libcodec2_hidl@1.1 clang++ InputSurface.cpp [com.android.media.swcodec]
-[ 59% 73053/123797] //frameworks/av/media/codec2/hidl/1.1/utils:libcodec2_hidl@1.1 clang++ types.cpp [com.android.media.swcodec]
-[ 59% 73054/123797] //frameworks/av/media/codec2/hidl/1.1/utils:libcodec2_hidl@1.1 clang++ InputSurfaceConnection.cpp [com.android.media.swcodec]
-[ 59% 73055/123797] //frameworks/av/media/codec2/hidl/1.2/utils:libcodec2_hidl@1.2 clang++ ComponentInterface.cpp
-[ 59% 73056/123797] //frameworks/av/media/codec2/hidl/1.2/utils:libcodec2_hidl@1.2 clang++ Configurable.cpp
-[ 59% 73057/123797] //frameworks/av/media/codec2/hidl/1.2/utils:libcodec2_hidl@1.2 clang++ Component.cpp
-[ 59% 73058/123797] //frameworks/av/media/codec2/hidl/1.2/utils:libcodec2_hidl@1.2 clang++ InputBufferManager.cpp
-[ 59% 73059/123797] //frameworks/av/media/codec2/hidl/1.2/utils:libcodec2_hidl@1.2 clang++ ComponentStore.cpp
-[ 59% 73060/123797] //frameworks/av/media/codec2/hidl/1.2/utils:libcodec2_hidl@1.2 clang++ InputSurface.cpp
-[ 59% 73061/123797] //frameworks/av/media/codec2/hidl/1.2/utils:libcodec2_hidl@1.2 clang++ types.cpp
-[ 59% 73062/123797] //frameworks/av/media/codec2/hidl/1.2/utils:libcodec2_hidl@1.2 clang++ InputSurfaceConnection.cpp
-[ 59% 73063/123797] //frameworks/av/media/codec2/hidl/1.2/utils:libcodec2_hidl@1.2 clang++ ComponentInterface.cpp [com.android.media.swcodec]
-[ 59% 73064/123797] //frameworks/av/media/codec2/hidl/1.2/utils:libcodec2_hidl@1.2 clang++ Component.cpp [com.android.media.swcodec]
-[ 59% 73065/123797] //frameworks/av/media/codec2/hidl/1.2/utils:libcodec2_hidl@1.2 clang++ Configurable.cpp [com.android.media.swcodec]
-[ 59% 73066/123797] //frameworks/av/media/codec2/hidl/1.2/utils:libcodec2_hidl@1.2 clang++ InputBufferManager.cpp [com.android.media.swcodec]
-[ 59% 73067/123797] //frameworks/av/media/codec2/hidl/1.2/utils:libcodec2_hidl@1.2 clang++ ComponentStore.cpp [com.android.media.swcodec]
-[ 59% 73068/123797] //frameworks/av/media/codec2/hidl/1.2/utils:libcodec2_hidl@1.2 clang++ InputSurface.cpp [com.android.media.swcodec]
-[ 59% 73069/123797] //frameworks/av/media/codec2/hidl/1.2/utils:libcodec2_hidl@1.2 clang++ types.cpp [com.android.media.swcodec]
-[ 59% 73070/123797] //frameworks/av/media/codec2/hidl/plugin:libcodec2_hidl_plugin_stub clang++ DefaultFilterPlugin.cpp
-[ 59% 73071/123797] //frameworks/av/media/codec2/hidl/1.2/utils:libcodec2_hidl@1.2 clang++ InputSurfaceConnection.cpp [com.android.media.swcodec]
-[ 59% 73072/123797] //frameworks/av/media/codec2/components/aac:libcodec2_soft_aacdec clang++ DrcPresModeWrap.cpp
-[ 59% 73073/123797] //frameworks/av/media/codec2/hidl/plugin:libcodec2_hidl_plugin_stub clang++ FilterWrapperStub.cpp
-[ 59% 73074/123797] //frameworks/av/media/codec2/components/amr_nb_wb:libcodec2_soft_amrnbdec clang++ C2SoftAmrDec.cpp
-[ 59% 73075/123797] //frameworks/av/media/codec2/components/aac:libcodec2_soft_aacenc clang++ C2SoftAacEnc.cpp
-[ 59% 73076/123797] //frameworks/av/media/codec2/components/amr_nb_wb:libcodec2_soft_amrnbenc clang++ C2SoftAmrNbEnc.cpp
-[ 59% 73077/123797] //frameworks/av/media/codec2/components/amr_nb_wb:libcodec2_soft_amrwbdec clang++ C2SoftAmrDec.cpp
-[ 59% 73078/123797] //frameworks/av/media/codec2/components/aac:libcodec2_soft_aacdec clang++ C2SoftAacDec.cpp
-[ 59% 73079/123797] //frameworks/av/media/codec2/components/amr_nb_wb:libcodec2_soft_amrwbenc clang++ C2SoftAmrWbEnc.cpp
-[ 59% 73080/123797] //frameworks/av/media/codec2/components/gav1:libcodec2_soft_av1dec_gav1 clang++ C2SoftGav1Dec.cpp
-[ 59% 73081/123797] //frameworks/av/media/codec2/components/avc:libcodec2_soft_avcdec clang++ C2SoftAvcDec.cpp
-[ 59% 73082/123797] //frameworks/av/media/codec2/components/base:libcodec2_soft_common clang++ SimpleC2Component.cpp
-[ 59% 73083/123797] //frameworks/av/media/codec2/components/avc:libcodec2_soft_avcenc clang++ C2SoftAvcEnc.cpp
-[ 59% 73084/123797] //frameworks/av/media/codec2/components/flac:libcodec2_soft_flacdec clang++ C2SoftFlacDec.cpp
-[ 59% 73085/123797] //frameworks/av/media/codec2/components/g711:libcodec2_soft_g711alawdec clang++ C2SoftG711Dec.cpp
-[ 59% 73086/123797] //frameworks/av/media/codec2/components/flac:libcodec2_soft_flacenc clang++ C2SoftFlacEnc.cpp
-[ 59% 73087/123797] //frameworks/av/media/codec2/components/base:libcodec2_soft_common clang++ SimpleC2Interface.cpp
-[ 59% 73088/123797] //frameworks/av/media/codec2/components/g711:libcodec2_soft_g711mlawdec clang++ C2SoftG711Dec.cpp
-[ 59% 73089/123797] //frameworks/av/media/codec2/components/gsm:libcodec2_soft_gsmdec clang++ C2SoftGsmDec.cpp
-[ 59% 73090/123797] //frameworks/av/media/codec2/components/mpeg4_h263:libcodec2_soft_h263dec clang++ C2SoftMpeg4Dec.cpp
-[ 59% 73091/123797] //frameworks/av/media/codec2/components/mpeg4_h263:libcodec2_soft_h263enc clang++ C2SoftMpeg4Enc.cpp
-[ 59% 73092/123797] //frameworks/av/media/codec2/components/hevc:libcodec2_soft_hevcdec clang++ C2SoftHevcDec.cpp
-[ 59% 73093/123797] //frameworks/av/media/codec2/components/mp3:libcodec2_soft_mp3dec clang++ C2SoftMp3Dec.cpp
-[ 59% 73094/123797] //frameworks/av/media/codec2/components/hevc:libcodec2_soft_hevcenc clang++ C2SoftHevcEnc.cpp
-[ 59% 73095/123797] //frameworks/av/media/codec2/components/mpeg2:libcodec2_soft_mpeg2dec clang++ C2SoftMpeg2Dec.cpp
-[ 59% 73096/123797] //frameworks/av/media/codec2/components/mpeg4_h263:libcodec2_soft_mpeg4dec clang++ C2SoftMpeg4Dec.cpp
-[ 59% 73097/123797] //frameworks/av/media/codec2/components/mpeg4_h263:libcodec2_soft_mpeg4enc clang++ C2SoftMpeg4Enc.cpp
-[ 59% 73098/123797] //frameworks/av/media/codec2/components/opus:libcodec2_soft_opusdec clang++ C2SoftOpusDec.cpp
-[ 59% 73099/123797] //frameworks/av/media/codec2/components/opus:libcodec2_soft_opusenc clang++ C2SoftOpusEnc.cpp
-[ 59% 73100/123797] //frameworks/av/media/codec2/components/vorbis:libcodec2_soft_vorbisdec clang++ C2SoftVorbisDec.cpp
-[ 59% 73101/123797] //frameworks/av/media/codec2/components/raw:libcodec2_soft_rawdec clang++ C2SoftRawDec.cpp
-[ 59% 73102/123797] //frameworks/av/media/codec2/components/vpx:libcodec2_soft_vp8dec clang++ C2SoftVpxDec.cpp
-[ 59% 73103/123797] //frameworks/av/media/codec2/components/vpx:libcodec2_soft_vp8enc clang++ C2SoftVpxEnc.cpp
-[ 59% 73104/123797] //frameworks/av/media/codec2/components/vpx:libcodec2_soft_vp8enc clang++ C2SoftVp8Enc.cpp
-[ 59% 73105/123797] //frameworks/av/media/codec2/components/vpx:libcodec2_soft_vp9dec clang++ C2SoftVpxDec.cpp
-[ 59% 73106/123797] //frameworks/av/media/codec2/components/vpx:libcodec2_soft_vp9enc clang++ C2SoftVp9Enc.cpp
-[ 59% 73107/123797] //frameworks/av/media/codec2/components/vpx:libcodec2_soft_vp9enc clang++ C2SoftVpxEnc.cpp
-[ 59% 73108/123797] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2AllocatorBlob.cpp
-[ 59% 73109/123797] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2AllocatorIon.cpp
-[ 59% 73110/123797] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2AllocatorGralloc.cpp
-[ 59% 73111/123797] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2DmaBufAllocator.cpp
-[ 59% 73112/123797] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2Config.cpp
-[ 59% 73113/123797] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2Fence.cpp
-[ 59% 73114/123797] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2PlatformStorePluginLoader.cpp
-[ 59% 73115/123797] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2Buffer.cpp
-[ 59% 73116/123797] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ platform/C2SurfaceSyncObj.cpp
-[ 59% 73117/123797] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ types.cpp
-[ 59% 73118/123797] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ platform/C2BqBuffer.cpp
-[ 59% 73119/123797] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ util/C2Debug.cpp
-[ 59% 73120/123797] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ util/C2InterfaceHelper.cpp
-[ 59% 73121/123797] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2Store.cpp
-[ 59% 73122/123797] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ util/C2ParamUtils.cpp
-[ 59% 73123/123797] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2AllocatorBlob.cpp [com.android.media.swcodec]
-[ 59% 73124/123797] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2AllocatorIon.cpp [com.android.media.swcodec]
-[ 59% 73125/123797] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2AllocatorGralloc.cpp [com.android.media.swcodec]
-[ 59% 73126/123797] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ util/C2InterfaceUtils.cpp
-[ 59% 73127/123797] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2Buffer.cpp [com.android.media.swcodec]
-[ 59% 73128/123797] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2Config.cpp [com.android.media.swcodec]
-[ 59% 73129/123797] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2Fence.cpp [com.android.media.swcodec]
-[ 59% 73130/123797] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2DmaBufAllocator.cpp [com.android.media.swcodec]
-[ 59% 73131/123797] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2PlatformStorePluginLoader.cpp [com.android.media.swcodec]
-[ 59% 73132/123797] //external/rust/crates/bindgen:bindgen rustc src/main.rs [linux_glibc]
-[ 59% 73133/123797] //external/rust/crates/bindgen:bindgen install bindgen [linux_glibc]
-[ 59% 73134/123797] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ platform/C2SurfaceSyncObj.cpp [com.android.media.swcodec]
-[ 59% 73135/123797] //frameworks/native/libs/binder/rust:libbinder_ndk_bindgen bindgen sys/BinderBindings.hpp
-[ 59% 73136/123797] //frameworks/native/libs/binder/rust:libbinder_ndk_sys cp out
-[ 59% 73137/123797] //frameworks/native/libs/binder/rust:libbinder_ndk_sys cp out
-[ 59% 73138/123797] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ types.cpp [com.android.media.swcodec]
-[ 59% 73139/123797] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ util/C2Debug.cpp [com.android.media.swcodec]
-[ 59% 73140/123797] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ platform/C2BqBuffer.cpp [com.android.media.swcodec]
-[ 59% 73141/123797] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ util/C2ParamUtils.cpp [com.android.media.swcodec]
-[ 59% 73142/123797] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2AllocatorBlob.cpp [arm]
-[ 59% 73143/123797] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ util/C2InterfaceHelper.cpp [com.android.media.swcodec]
-[ 59% 73144/123797] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2Store.cpp [com.android.media.swcodec]
-[ 59% 73145/123797] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2AllocatorIon.cpp [arm]
-[ 59% 73146/123797] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2AllocatorGralloc.cpp [arm]
-[ 59% 73147/123797] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2DmaBufAllocator.cpp [arm]
-[ 59% 73148/123797] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2Config.cpp [arm]
-[ 59% 73149/123797] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ util/C2InterfaceUtils.cpp [com.android.media.swcodec]
-[ 59% 73150/123797] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2Fence.cpp [arm]
-[ 59% 73151/123797] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2PlatformStorePluginLoader.cpp [arm]
-[ 59% 73152/123797] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2Buffer.cpp [arm]
-[ 59% 73153/123797] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ platform/C2SurfaceSyncObj.cpp [arm]
-[ 59% 73154/123797] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ types.cpp [arm]
-[ 59% 73155/123797] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ util/C2Debug.cpp [arm]
-[ 59% 73156/123797] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ platform/C2BqBuffer.cpp [arm]
-[ 59% 73157/123797] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ util/C2ParamUtils.cpp [arm]
-[ 59% 73158/123797] //system/core/libcutils:libcutils_bindgen bindgen rust/cutils.h
-system/core/libcutils/rust/cutils.h:1:9: warning: #pragma once in main file [-Wpragma-once-outside-header], err: false
-[ 59% 73159/123797] //frameworks/av/media/libdatasource:libdatasource clang++ DataSourceFactory.cpp
-[ 59% 73160/123797] //frameworks/av/media/libdatasource:libdatasource clang++ DataURISource.cpp
-[ 59% 73161/123797] //frameworks/av/media/libdatasource:libdatasource clang++ FileSource.cpp
-[ 59% 73162/123797] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ util/C2InterfaceHelper.cpp [arm]
-[ 59% 73163/123797] //frameworks/av/media/libdatasource:libdatasource clang++ HTTPBase.cpp
-[ 59% 73164/123797] //frameworks/av/media/libdatasource:libdatasource clang++ MediaHTTP.cpp
-[ 59% 73165/123797] //frameworks/av/media/libdatasource:libdatasource clang++ NuCachedSource2.cpp
-[ 59% 73166/123797] //frameworks/av/media/libdatasource:libdatasource clang++ DataSourceFactory.cpp [arm]
-[ 59% 73167/123797] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2Store.cpp [arm]
-[ 59% 73168/123797] //frameworks/av/media/libdatasource:libdatasource clang++ DataURISource.cpp [arm]
-[ 59% 73169/123797] //frameworks/av/media/libdatasource:libdatasource clang++ FileSource.cpp [arm]
-[ 59% 73170/123797] //frameworks/av/media/libdatasource:libdatasource clang++ HTTPBase.cpp [arm]
-[ 59% 73171/123797] //frameworks/av/media/libdatasource:libdatasource clang++ MediaHTTP.cpp [arm]
-[ 59% 73172/123797] //frameworks/av/media/libdatasource:libdatasource clang++ NuCachedSource2.cpp [arm]
-[ 59% 73173/123797] //frameworks/native/libs/dumputils:libdumputils clang++ dump_utils.cpp
-[ 59% 73174/123797] //frameworks/native/libs/gralloc/types:libgralloctypes clang++ Gralloc4.cpp
-[ 59% 73175/123797] //system/core/libgrallocusage:libgrallocusage clang++ GrallocUsageConversion.cpp
-[ 59% 73176/123797] //system/core/libgrallocusage:libgrallocusage header-abi-dumper GrallocUsageConversion.cpp
-[ 59% 73177/123797] //system/core/libgrallocusage:libgrallocusage static link libgrallocusage.a
-[ 59% 73178/123797] //system/core/libgrallocusage:libgrallocusage clang++ GrallocUsageConversion.cpp [apex29]
-[ 59% 73179/123797] //system/core/libgrallocusage:libgrallocusage static link libgrallocusage.a [apex29]
-[ 59% 73180/123797] //system/core/libgrallocusage:libgrallocusage clang++ GrallocUsageConversion.cpp
-[ 59% 73181/123797] //system/core/libgrallocusage:libgrallocusage header-abi-dumper GrallocUsageConversion.cpp
-[ 59% 73182/123797] //system/core/libgrallocusage:libgrallocusage static link libgrallocusage.a
-[ 59% 73183/123797] //system/core/libgrallocusage:libgrallocusage clang++ GrallocUsageConversion.cpp [arm]
-[ 59% 73184/123797] //system/core/libgrallocusage:libgrallocusage header-abi-dumper GrallocUsageConversion.cpp [arm]
-[ 59% 73185/123797] //system/core/libgrallocusage:libgrallocusage static link libgrallocusage.a [arm]
-[ 59% 73186/123797] //frameworks/native/libs/gralloc/types:libgralloctypes clang++ Gralloc4.cpp [com.android.media.swcodec]
-[ 59% 73187/123797] //external/rust/crates/grpcio-sys:libgrpc_bindgen bindgen android/bindgen_wrapper.hpp
-[ 59% 73188/123797] //external/rust/crates/grpcio-sys:libgrpcio_sys cp out
-[ 59% 73189/123797] //frameworks/native/libs/gralloc/types:libgralloctypes clang++ Gralloc4.cpp [arm]
-[ 59% 73190/123797] //external/rust/crates/grpcio-sys:libgrpc_bindgen bindgen android/bindgen_wrapper.hpp [arm]
-[ 59% 73191/123797] //external/rust/crates/grpcio-sys:libgrpcio_sys cp out [arm]
-[ 59% 73192/123797] //frameworks/native/libs/gui:libgui_aidl_static clang++ android/gui/IFpsListener.cpp
-[ 59% 73193/123797] //frameworks/native/libs/gui:libgui_aidl_static clang++ android/gui/IHdrLayerInfoListener.cpp
-[ 59% 73194/123797] //frameworks/native/libs/gui:libgui_aidl_static clang++ android/gui/DisplayBrightness.cpp
-[ 59% 73195/123797] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ util/C2InterfaceUtils.cpp [arm]
-[ 59% 73196/123797] //frameworks/native/libs/gui:libgui_aidl_static clang++ android/gui/ScreenCaptureResults.cpp
+static clang++ android/gui/ScreenCaptureResults.cpp
 [ 59% 73197/123797] //frameworks/native/libs/gui:libgui_aidl_static clang++ android/gui/ITransactionTraceListener.cpp
 [ 59% 73198/123797] //frameworks/native/libs/gui:libgui_aidl_static clang++ android/gui/ITunnelModeEnabledListener.cpp
 [ 59% 73199/123797] //frameworks/native/libs/gui:libgui_aidl_static clang++ android/gui/IFpsListener.cpp [arm]
@@ -2497,3 +1870,748 @@ system/logging/liblog/rust/liblog_wrapper.h:1:9: warning: #pragma once in main f
 [ 60% 74509/123797] //frameworks/av/media/libstagefright/renderfright:librenderfright clang++ gl/Program.cpp
 [ 60% 74510/123797] //frameworks/av/media/libstagefright/renderfright:librenderfright clang++ gl/ProgramCache.cpp
 [ 60% 74511/123797] //frameworks/av/media/libstagefright/renderfright:librenderfright clang++ gl/filters/BlurFilter.cpp
+[ 60% 74512/123797] //frameworks/av/media/libstagefright/renderfright:librenderfright clang++ gl/filters/GenericProgram.cpp
+[ 60% 74513/123797] //frameworks/av/media/libstagefright/renderfright:librenderfright clang++ threaded/RenderEngineThreaded.cpp
+[ 60% 74514/123797] //frameworks/av/media/libstagefright/renderfright:librenderfright static link librenderfright.a
+[ 60% 74515/123797] //frameworks/av/media/libstagefright/renderfright:librenderfright clang++ Description.cpp [arm]
+[ 60% 74516/123797] //frameworks/av/media/libstagefright/renderfright:librenderfright clang++ Mesh.cpp [arm]
+[ 60% 74517/123797] //frameworks/av/media/libstagefright/renderfright:librenderfright clang++ RenderEngine.cpp [arm]
+[ 60% 74518/123797] //frameworks/av/media/libstagefright/renderfright:librenderfright clang++ Texture.cpp [arm]
+[ 60% 74519/123797] //frameworks/av/media/libstagefright/renderfright:librenderfright clang++ gl/GLESRenderEngine.cpp [arm]
+[ 60% 74520/123797] //frameworks/av/media/libstagefright/renderfright:librenderfright clang++ gl/GLExtensions.cpp [arm]
+[ 60% 74521/123797] //frameworks/av/media/libstagefright/renderfright:librenderfright clang++ gl/GLFramebuffer.cpp [arm]
+[ 60% 74522/123797] //frameworks/av/media/libstagefright/renderfright:librenderfright clang++ gl/GLImage.cpp [arm]
+[ 60% 74523/123797] //frameworks/av/media/libstagefright/renderfright:librenderfright clang++ gl/GLShadowTexture.cpp [arm]
+[ 60% 74524/123797] //frameworks/av/media/libstagefright/renderfright:librenderfright clang++ gl/GLShadowVertexGenerator.cpp [arm]
+[ 60% 74525/123797] //frameworks/av/media/libstagefright/renderfright:librenderfright clang++ gl/GLSkiaShadowPort.cpp [arm]
+[ 60% 74526/123797] //frameworks/av/media/libstagefright/renderfright:librenderfright clang++ gl/GLVertexBuffer.cpp [arm]
+[ 60% 74527/123797] //frameworks/av/media/libstagefright/renderfright:librenderfright clang++ gl/ImageManager.cpp [arm]
+[ 60% 74528/123797] //frameworks/av/media/libstagefright/renderfright:librenderfright clang++ gl/Program.cpp [arm]
+[ 60% 74529/123797] //frameworks/av/media/libstagefright/renderfright:librenderfright clang++ gl/ProgramCache.cpp [arm]
+[ 60% 74530/123797] //frameworks/av/media/libstagefright/renderfright:librenderfright clang++ gl/filters/BlurFilter.cpp [arm]
+[ 60% 74531/123797] //frameworks/av/media/libstagefright/renderfright:librenderfright clang++ gl/filters/GenericProgram.cpp [arm]
+[ 60% 74532/123797] //frameworks/av/media/libstagefright/renderfright:librenderfright clang++ threaded/RenderEngineThreaded.cpp [arm]
+[ 60% 74533/123797] //frameworks/av/media/libstagefright/renderfright:librenderfright static link librenderfright.a [arm]
+[ 60% 74534/123797] //external/rust/crates/protobuf:libprotobuf rustc src/lib.rs
+[ 60% 74535/123797] //frameworks/native/services/schedulerservice:libschedulerservicehidl clang++ SchedulingPolicyService.cpp
+[ 60% 74536/123797] //external/selinux/libselinux:libselinux_bindgen bindgen rust/selinux.h
+external/selinux/libselinux/rust/selinux.h:1:9: warning: #pragma once in main file [-Wpragma-once-outside-header], err: false
+[ 60% 74537/123797] //external/rust/crates/protobuf:libprotobuf rustc src/lib.rs [arm]
+[ 60% 74538/123797] //frameworks/native/services/schedulerservice:libschedulerservicehidl clang++ SchedulingPolicyService.cpp [arm]
+[ 60% 74539/123797] //frameworks/native/libs/sensor:libsensor clang++ BitTube.cpp
+[ 60% 74540/123797] //frameworks/native/libs/sensor:libsensor clang++ ISensorEventConnection.cpp
+[ 60% 74541/123797] //frameworks/native/libs/sensor:libsensor clang++ Sensor.cpp
+[ 60% 74542/123797] //frameworks/native/libs/sensor:libsensor clang++ ISensorServer.cpp
+[ 60% 74543/123797] //frameworks/native/libs/sensor:libsensor clang++ SensorEventQueue.cpp
+[ 60% 74544/123797] //frameworks/native/libs/sensor:libsensor clang++ BitTube.cpp [arm]
+[ 60% 74545/123797] //frameworks/native/libs/sensor:libsensor clang++ ISensorEventConnection.cpp [arm]
+[ 60% 74546/123797] //frameworks/native/libs/sensor:libsensor clang++ SensorManager.cpp
+[ 60% 74547/123797] //frameworks/native/libs/sensor:libsensor clang++ ISensorServer.cpp [arm]
+[ 60% 74548/123797] //frameworks/native/libs/sensor:libsensor clang++ Sensor.cpp [arm]
+[ 60% 74549/123797] //frameworks/native/libs/sensor:libsensor clang++ SensorEventQueue.cpp [arm]
+[ 60% 74550/123797] //frameworks/hardware/interfaces/sensorservice/libsensorndkbridge:libsensorndkbridge clang++ ALooper.cpp
+[ 60% 74551/123797] //frameworks/native/libs/sensor:libsensor clang++ SensorManager.cpp [arm]
+[ 60% 74552/123797] //frameworks/hardware/interfaces/sensorservice/libsensorndkbridge:libsensorndkbridge clang++ ASensorEventQueue.cpp
+[ 60% 74553/123797] //frameworks/hardware/interfaces/sensorservice/libsensorndkbridge:libsensorndkbridge clang++ ASensorEventQueue.cpp [arm]
+[ 60% 74554/123797] //frameworks/hardware/interfaces/sensorservice/libsensorndkbridge:libsensorndkbridge clang++ ALooper.cpp [arm]
+[ 60% 74555/123797] //frameworks/native/libs/sensorprivacy:libsensorprivacy gen aidl
+[ 60% 74556/123797] //frameworks/hardware/interfaces/sensorservice/libsensorndkbridge:libsensorndkbridge clang++ ASensorManager.cpp
+[ 60% 74557/123797] //frameworks/native/libs/sensorprivacy:libsensorprivacy clang++ android/hardware/ISensorPrivacyListener.cpp
+[ 60% 74558/123797] //frameworks/native/libs/sensorprivacy:libsensorprivacy clang++ android/hardware/ISensorPrivacyManager.cpp
+[ 60% 74559/123797] //frameworks/native/libs/sensorprivacy:libsensorprivacy gen aidl [arm]
+[ 60% 74560/123797] //frameworks/hardware/interfaces/sensorservice/libsensorndkbridge:libsensorndkbridge clang++ ASensorManager.cpp [arm]
+[ 60% 74561/123797] //frameworks/native/libs/sensorprivacy:libsensorprivacy clang++ SensorPrivacyManager.cpp
+[ 60% 74562/123797] //frameworks/native/libs/sensorprivacy:libsensorprivacy clang++ android/hardware/ISensorPrivacyListener.cpp [arm]
+[ 60% 74563/123797] //frameworks/native/libs/sensorprivacy:libsensorprivacy clang++ android/hardware/ISensorPrivacyManager.cpp [arm]
+[ 60% 74564/123797] //frameworks/native/libs/sensorprivacy:libsensorprivacy clang++ SensorPrivacyManager.cpp [arm]
+[ 60% 74565/123797] //frameworks/native/services/sensorservice/hidl:libsensorservicehidl clang++ EventQueue.cpp
+[ 60% 74566/123797] //frameworks/native/services/sensorservice/hidl:libsensorservicehidl clang++ DirectReportChannel.cpp
+[ 60% 74567/123797] //frameworks/native/services/sensorservice/hidl:libsensorservicehidl clang++ utils.cpp
+[ 60% 74568/123797] //frameworks/native/services/sensorservice/hidl:libsensorservicehidl clang++ SensorManager.cpp
+[ 60% 74569/123797] //frameworks/native/services/sensorservice/hidl:libsensorservicehidl clang++ EventQueue.cpp [arm]
+[ 60% 74570/123797] //frameworks/native/services/sensorservice/hidl:libsensorservicehidl clang++ DirectReportChannel.cpp [arm]
+[ 60% 74571/123797] //frameworks/base/libs/services:libservices gen aidl
+[ 60% 74572/123797] //frameworks/native/services/sensorservice/hidl:libsensorservicehidl clang++ utils.cpp [arm]
+[ 60% 74573/123797] //frameworks/native/services/sensorservice/hidl:libsensorservicehidl clang++ SensorManager.cpp [arm]
+[ 60% 74574/123797] //frameworks/base/libs/services:libservices clang++ com/android/internal/os/IDropBoxManagerService.cpp
+[ 60% 74575/123797] //frameworks/base/libs/services:libservices clang++ src/content/ComponentName.cpp
+[ 60% 74576/123797] //frameworks/base/libs/services:libservices clang++ src/os/DropBoxManager.cpp
+[ 60% 74577/123797] //frameworks/av/media/codec2/sfplugin/utils:libsfplugin_ccodec_utils clang++ Codec2BufferUtils.cpp
+[ 60% 74578/123797] //frameworks/av/media/codec2/sfplugin/utils:libsfplugin_ccodec_utils clang++ Codec2BufferUtils.cpp [arm]
+[ 60% 74579/123797] //system/extras/simpleperf:libsimpleperf_profcollect_bindgen bindgen include/simpleperf_profcollect.hpp
+[ 60% 74580/123797] //frameworks/av/media/codec2/sfplugin/utils:libsfplugin_ccodec_utils clang++ Codec2Mapper.cpp
+[ 60% 74581/123797] //frameworks/compile/slang:libslang clang++ slang_bitcode_gen.cpp [linux_glibc]
+[ 60% 74582/123797] //frameworks/av/media/codec2/sfplugin/utils:libsfplugin_ccodec_utils clang++ Codec2Mapper.cpp [arm]
+[ 60% 74583/123797] //frameworks/compile/slang:libslang clang++ slang_diagnostic_buffer.cpp [linux_glibc]
+[ 60% 74584/123797] //external/rust/crates/protobuf:libprotobuf rustc src/lib.rs [linux_glibc]
+[ 60% 74585/123797] //frameworks/av/media/bufferpool/2.0:libstagefright_bufferpool@2.0.1 clang++ Accessor.cpp
+[ 60% 74586/123797] //frameworks/compile/slang:libslang clang++ slang_backend.cpp [linux_glibc]
+[ 60% 74587/123797] //frameworks/compile/slang:libslang clang++ slang.cpp [linux_glibc]
+[ 60% 74588/123797] //frameworks/compile/slang:libslang static link libslang.a [linux_glibc]
+[ 60% 74589/123797] //external/rust/crates/grpcio-compiler:libgrpcio_compiler rustc src/lib.rs [linux_glibc]
+[ 60% 74590/123797] //frameworks/av/media/bufferpool/2.0:libstagefright_bufferpool@2.0.1 clang++ BufferPoolClient.cpp
+[ 60% 74591/123797] //frameworks/av/media/bufferpool/2.0:libstagefright_bufferpool@2.0.1 clang++ BufferStatus.cpp
+[ 60% 74592/123797] //frameworks/av/media/bufferpool/2.0:libstagefright_bufferpool@2.0.1 clang++ AccessorImpl.cpp
+[ 60% 74593/123797] //frameworks/av/media/bufferpool/2.0:libstagefright_bufferpool@2.0.1 clang++ Connection.cpp
+[ 60% 74594/123797] //frameworks/av/media/bufferpool/2.0:libstagefright_bufferpool@2.0.1 clang++ ClientManager.cpp
+[ 60% 74595/123797] //frameworks/av/media/bufferpool/2.0:libstagefright_bufferpool@2.0.1 clang++ Observer.cpp
+[ 60% 74596/123797] //frameworks/av/media/bufferpool/2.0:libstagefright_bufferpool@2.0.1 clang++ Accessor.cpp [apex29]
+[ 60% 74597/123797] //frameworks/av/media/bufferpool/2.0:libstagefright_bufferpool@2.0.1 clang++ BufferPoolClient.cpp [apex29]
+[ 60% 74598/123797] //frameworks/av/media/bufferpool/2.0:libstagefright_bufferpool@2.0.1 clang++ AccessorImpl.cpp [apex29]
+[ 60% 74599/123797] //frameworks/av/media/bufferpool/2.0:libstagefright_bufferpool@2.0.1 clang++ BufferStatus.cpp [apex29]
+[ 60% 74600/123797] //frameworks/av/media/bufferpool/2.0:libstagefright_bufferpool@2.0.1 clang++ ClientManager.cpp [apex29]
+[ 60% 74601/123797] //frameworks/av/media/bufferpool/2.0:libstagefright_bufferpool@2.0.1 clang++ Connection.cpp [apex29]
+[ 60% 74602/123797] //frameworks/av/media/bufferpool/2.0:libstagefright_bufferpool@2.0.1 clang++ Observer.cpp [apex29]
+[ 60% 74603/123797] //frameworks/av/media/bufferpool/2.0:libstagefright_bufferpool@2.0.1 clang++ Accessor.cpp [arm]
+[ 60% 74604/123797] //frameworks/av/media/bufferpool/2.0:libstagefright_bufferpool@2.0.1 clang++ BufferPoolClient.cpp [arm]
+[ 60% 74605/123797] //frameworks/av/media/bufferpool/2.0:libstagefright_bufferpool@2.0.1 clang++ AccessorImpl.cpp [arm]
+[ 60% 74606/123797] //frameworks/av/media/bufferpool/2.0:libstagefright_bufferpool@2.0.1 clang++ BufferStatus.cpp [arm]
+[ 60% 74607/123797] //frameworks/av/media/bufferpool/2.0:libstagefright_bufferpool@2.0.1 clang++ Connection.cpp [arm]
+[ 60% 74608/123797] //frameworks/av/media/bufferpool/2.0:libstagefright_bufferpool@2.0.1 clang++ ClientManager.cpp [arm]
+[ 60% 74609/123797] //frameworks/av/media/bufferpool/2.0:libstagefright_bufferpool@2.0.1 clang++ Observer.cpp [arm]
+[ 60% 74610/123797] //frameworks/av/media/libstagefright/colorconversion:libstagefright_color_conversion clang++ ColorConverter.cpp
+[ 60% 74611/123797] //frameworks/av/media/libstagefright/colorconversion:libstagefright_color_conversion clang++ SoftwareRenderer.cpp
+[ 60% 74612/123797] //frameworks/av/media/libstagefright/colorconversion:libstagefright_color_conversion static link libstagefright_color_conversion.a
+[ 60% 74613/123797] //frameworks/av/media/libstagefright/colorconversion:libstagefright_color_conversion clang++ ColorConverter.cpp [arm]
+[ 60% 74614/123797] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ AAtomizer.cpp
+[ 60% 74615/123797] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ ABitReader.cpp
+[ 60% 74616/123797] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ ABuffer.cpp
+[ 60% 74617/123797] //frameworks/av/media/libstagefright/colorconversion:libstagefright_color_conversion clang++ SoftwareRenderer.cpp [arm]
+[ 60% 74618/123797] //frameworks/av/media/libstagefright/colorconversion:libstagefright_color_conversion static link libstagefright_color_conversion.a [arm]
+[ 60% 74619/123797] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ ADebug.cpp
+[ 60% 74620/123797] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ AHandler.cpp
+[ 60% 74621/123797] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ ALooper.cpp
+[ 60% 74622/123797] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ ALooperRoster.cpp
+[ 60% 74623/123797] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ AString.cpp
+[ 60% 74624/123797] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ AStringUtils.cpp
+[ 60% 74625/123797] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ AMessage.cpp
+[ 60% 74626/123797] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ ByteUtils.cpp
+[ 60% 74627/123797] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ AudioPresentationInfo.cpp
+[ 60% 74628/123797] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ ColorUtils_fill.cpp
+[ 60% 74629/123797] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ FoundationUtils.cpp
+[ 60% 74630/123797] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ ColorUtils.cpp
+[ 60% 74631/123797] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ MediaBuffer.cpp
+[ 60% 74632/123797] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ MediaBufferBase.cpp
+[ 60% 74633/123797] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ MediaDefs.cpp
+[ 60% 74634/123797] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ MediaKeys.cpp
+[ 60% 74635/123797] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ MediaBufferGroup.cpp
+[ 60% 74636/123797] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ MetaData.cpp
+[ 60% 74637/123797] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ OpusHeader.cpp
+[ 60% 74638/123797] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ avc_utils.cpp
+[ 60% 74639/123797] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ MetaDataBase.cpp
+[ 60% 74640/123797] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ base64.cpp
+[ 60% 74641/123797] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ hexdump.cpp
+[ 60% 74642/123797] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ ABitReader.cpp [arm]
+[ 60% 74643/123797] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ AAtomizer.cpp [arm]
+[ 60% 74644/123797] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ ADebug.cpp [arm]
+[ 60% 74645/123797] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ ABuffer.cpp [arm]
+[ 60% 74646/123797] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ AHandler.cpp [arm]
+[ 60% 74647/123797] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ ALooper.cpp [arm]
+[ 60% 74648/123797] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ ALooperRoster.cpp [arm]
+[ 60% 74649/123797] //external/rust/crates/protobuf-codegen:libprotobuf_codegen rustc src/lib.rs [linux_glibc]
+[ 60% 74650/123797] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ AString.cpp [arm]
+[ 60% 74651/123797] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ AMessage.cpp [arm]
+[ 60% 74652/123797] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ AStringUtils.cpp [arm]
+[ 60% 74653/123797] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ ByteUtils.cpp [arm]
+[ 60% 74654/123797] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ ColorUtils_fill.cpp [arm]
+[ 60% 74655/123797] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ FoundationUtils.cpp [arm]
+[ 60% 74656/123797] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ AudioPresentationInfo.cpp [arm]
+[ 60% 74657/123797] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ MediaBufferBase.cpp [arm]
+[ 60% 74658/123797] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ MediaBuffer.cpp [arm]
+[ 60% 74659/123797] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ MediaDefs.cpp [arm]
+[ 60% 74660/123797] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ MediaKeys.cpp [arm]
+[ 60% 74661/123797] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ ColorUtils.cpp [arm]
+[ 60% 74662/123797] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ MediaBufferGroup.cpp [arm]
+[ 60% 74663/123797] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ MetaData.cpp [arm]
+[ 60% 74664/123797] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ OpusHeader.cpp [arm]
+[ 60% 74665/123797] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ MetaDataBase.cpp [arm]
+[ 60% 74666/123797] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ base64.cpp [arm]
+[ 60% 74667/123797] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ hexdump.cpp [arm]
+[ 60% 74668/123797] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ avc_utils.cpp [arm]
+[ 60% 74669/123797] //frameworks/av/media/libstagefright/omx:libstagefright_omx clang++ OMXStore.cpp
+[ 60% 74670/123797] //external/rust/crates/grpcio-compiler:grpc_rust_plugin rustc src/bin/grpc_rust_plugin.rs [linux_glibc]
+[ 60% 74671/123797] //external/rust/crates/grpcio-compiler:grpc_rust_plugin install grpc_rust_plugin [linux_glibc]
+[ 60% 74672/123797] //frameworks/av/media/libstagefright/omx:libstagefright_omx clang++ OMXUtils.cpp
+[ 60% 74673/123797] //frameworks/av/media/libstagefright/omx:libstagefright_omx clang++ OmxGraphicBufferSource.cpp
+[ 60% 74674/123797] //frameworks/av/media/libstagefright/omx:libstagefright_omx clang++ OMXNodeInstance.cpp
+[ 60% 74675/123797] //frameworks/av/media/libstagefright/omx:libstagefright_omx clang++ 1.0/Omx.cpp
+[ 60% 74676/123797] //frameworks/av/media/libstagefright/omx:libstagefright_omx clang++ 1.0/OmxStore.cpp
+[ 60% 74677/123797] //frameworks/av/media/libstagefright/omx:libstagefright_omx clang++ 1.0/WGraphicBufferSource.cpp
+[ 60% 74678/123797] //frameworks/av/media/libstagefright/omx:libstagefright_omx clang++ OMXStore.cpp [arm]
+[ 60% 74679/123797] //frameworks/av/media/libstagefright/omx:libstagefright_omx clang++ 1.0/WOmxObserver.cpp
+[ 60% 74680/123797] //frameworks/av/media/libstagefright/omx:libstagefright_omx clang++ 1.0/WOmxBufferSource.cpp
+[ 60% 74681/123797] //frameworks/av/media/libstagefright/omx:libstagefright_omx clang++ 1.0/WOmxNode.cpp
+[ 60% 74682/123797] //frameworks/av/media/libstagefright/omx:libstagefright_omx clang++ OMXUtils.cpp [arm]
+[ 60% 74683/123797] //frameworks/av/media/libstagefright/omx:libstagefright_omx clang++ OmxGraphicBufferSource.cpp [arm]
+[ 60% 74684/123797] //frameworks/av/media/libstagefright/omx:libstagefright_omx clang++ OMXNodeInstance.cpp [arm]
+[ 60% 74685/123797] //frameworks/av/media/libstagefright/omx:libstagefright_omx clang++ 1.0/Omx.cpp [arm]
+[ 60% 74686/123797] //frameworks/av/media/libstagefright/omx:libstagefright_omx clang++ 1.0/OmxStore.cpp [arm]
+[ 60% 74687/123797] //frameworks/av/media/libstagefright/omx:libstagefright_omx clang++ 1.0/WGraphicBufferSource.cpp [arm]
+[ 60% 74688/123797] //frameworks/av/media/libstagefright/omx:libstagefright_omx_utils clang++ OMXUtils.cpp
+[ 60% 74689/123797] //frameworks/av/media/libstagefright/omx:libstagefright_omx clang++ 1.0/WOmxObserver.cpp [arm]
+[ 60% 74690/123797] //frameworks/av/media/libstagefright/omx:libstagefright_omx clang++ 1.0/WOmxBufferSource.cpp [arm]
+[ 60% 74691/123797] //frameworks/av/media/libstagefright/omx:libstagefright_omx clang++ 1.0/WOmxNode.cpp [arm]
+[ 60% 74692/123797] //frameworks/av/media/libstagefright/omx:libstagefright_omx_utils clang++ OMXUtils.cpp [arm]
+[ 60% 74693/123797] //frameworks/av/media/libstagefright/omx:libstagefright_softomx clang++ SoftOMXComponent.cpp [arm]
+[ 60% 74694/123797] //frameworks/av/media/libstagefright/webm:libstagefright_webm clang++ EbmlUtil.cpp
+[ 60% 74695/123797] //frameworks/av/media/libstagefright/omx:libstagefright_softomx clang++ SimpleSoftOMXComponent.cpp [arm]
+[ 60% 74696/123797] //frameworks/av/media/libstagefright/omx:libstagefright_softomx clang++ SoftVideoDecoderOMXComponent.cpp [arm]
+[ 60% 74697/123797] //frameworks/av/media/libstagefright/webm:libstagefright_webm clang++ WebmFrame.cpp
+[ 60% 74698/123797] //frameworks/av/media/libstagefright/webm:libstagefright_webm clang++ WebmElement.cpp
+[ 60% 74699/123797] //frameworks/av/media/libstagefright/webm:libstagefright_webm clang++ EbmlUtil.cpp [arm]
+[ 60% 74700/123797] //frameworks/av/media/libstagefright/webm:libstagefright_webm clang++ WebmFrameThread.cpp
+[ 60% 74701/123797] //frameworks/av/media/libstagefright/omx:libstagefright_softomx clang++ SoftVideoEncoderOMXComponent.cpp [arm]
+[ 60% 74702/123797] //frameworks/av/media/libstagefright/webm:libstagefright_webm clang++ WebmFrame.cpp [arm]
+[ 60% 74703/123797] //frameworks/av/media/libstagefright/webm:libstagefright_webm clang++ WebmElement.cpp [arm]
+[ 60% 74704/123797] //frameworks/av/media/libstagefright/webm:libstagefright_webm clang++ WebmFrameThread.cpp [arm]
+[ 60% 74705/123797] //frameworks/av/media/libstagefright/webm:libstagefright_webm clang++ WebmWriter.cpp
+[ 60% 74706/123797] //frameworks/av/media/libstagefright/webm:libstagefright_webm static link libstagefright_webm.a
+[ 60% 74707/123797] //frameworks/proto_logging/stats:libstats_proto_host link libstats_proto_host.so [linux_glibc]
+[ 60% 74708/123797] //frameworks/proto_logging/stats:libstats_proto_host generate toc libstats_proto_host.so [linux_glibc]
+[ 60% 74709/123797] //bionic/libc:libstdc++.arm.map generate libstdc++.arm.map
+[ 60% 74710/123797] //frameworks/av/media/libstagefright/webm:libstagefright_webm clang++ WebmWriter.cpp [arm]
+[ 60% 74711/123797] //frameworks/av/media/libstagefright/webm:libstagefright_webm static link libstagefright_webm.a [arm]
+[ 60% 74712/123797] //bionic/libc:libstdc++.arm64.map generate libstdc++.arm64.map
+[ 60% 74713/123797] //frameworks/base/libs/storage:libstorage clang++ IMountServiceListener.cpp
+[ 60% 74714/123797] //frameworks/base/libs/storage:libstorage clang++ IMountShutdownObserver.cpp
+[ 60% 74715/123797] //frameworks/base/libs/storage:libstorage header-abi-dumper IMountServiceListener.cpp
+[ 60% 74716/123797] //frameworks/base/libs/storage:libstorage header-abi-dumper IMountShutdownObserver.cpp
+[ 60% 74717/123797] //frameworks/base/libs/storage:libstorage clang++ IObbActionListener.cpp
+[ 60% 74718/123797] //frameworks/base/libs/storage:libstorage clang++ IMountService.cpp
+[ 60% 74719/123797] //frameworks/av/media/libstagefright/xmlparser:libstagefright_xmlparser clang++ MediaCodecsXmlParser.cpp
+[ 60% 74720/123797] //frameworks/av/media/libstagefright/xmlparser:libstagefright_xmlparser clang++ MediaCodecsXmlParser.cpp [arm]
+[ 60% 74721/123797] //frameworks/base/libs/storage:libstorage header-abi-dumper IObbActionListener.cpp
+[ 60% 74722/123797] //frameworks/base/libs/storage:libstorage header-abi-dumper IMountService.cpp
+[ 60% 74723/123797] //frameworks/base/libs/storage:libstorage clang++ ObbInfo.cpp
+[ 60% 74724/123797] //frameworks/base/libs/storage:libstorage clang++ IMountServiceListener.cpp [arm]
+[ 60% 74725/123797] //frameworks/base/libs/storage:libstorage static link libstorage.a
+[ 60% 74726/123797] //frameworks/base/libs/storage:libstorage clang++ IMountShutdownObserver.cpp [arm]
+[ 60% 74727/123797] //frameworks/base/libs/storage:libstorage clang++ IObbActionListener.cpp [arm]
+[ 60% 74728/123797] //frameworks/base/libs/storage:libstorage header-abi-dumper ObbInfo.cpp
+[ 60% 74729/123797] //frameworks/base/libs/storage:libstorage header-abi-dumper IMountServiceListener.cpp [arm]
+[ 60% 74730/123797] //frameworks/base/libs/storage:libstorage header-abi-dumper IMountShutdownObserver.cpp [arm]
+[ 60% 74731/123797] //system/core/storaged:libstoraged gen aidl
+[ 60% 74732/123797] //frameworks/base/libs/storage:libstorage header-abi-dumper IObbActionListener.cpp [arm]
+[ 60% 74733/123797] //frameworks/base/libs/storage:libstorage clang++ ObbInfo.cpp [arm]
+[ 60% 74734/123797] //frameworks/base/libs/storage:libstorage clang++ IMountService.cpp [arm]
+[ 60% 74735/123797] //frameworks/base/libs/storage:libstorage header-abi-dumper ObbInfo.cpp [arm]
+[ 60% 74736/123797] //frameworks/base/libs/storage:libstorage static link libstorage.a [arm]
+[ 60% 74737/123797] //frameworks/base/libs/storage:libstorage header-abi-dumper IMountService.cpp [arm]
+[ 60% 74738/123797] //system/core/storaged:libstoraged clang++ storaged_diskstats.cpp
+[ 60% 74739/123797] //system/core/storaged:libstoraged clang++ storaged_info.cpp
+[ 60% 74740/123797] //system/core/storaged:libstoraged clang++ storaged.cpp
+[ 60% 74741/123797] //system/core/storaged:libstoraged clang++ storaged_service.cpp
+[ 60% 74742/123797] //system/core/storaged:libstoraged clang++ uid_info.cpp
+[ 60% 74743/123797] //system/core/storaged:libstoraged clang++ storaged_utils.cpp
+[ 60% 74744/123797] //system/core/storaged:libstoraged clang++ android/os/IStoraged.cpp
+[ 60% 74745/123797] //external/libtextclassifier/native:libtextclassifier_fbgen_actions_actions-entity-data generate actions-entity-data_generated.h
+[ 60% 74746/123797] //external/libtextclassifier/native:libtextclassifier_fbgen_actions_actions_model generate actions_model_generated.h
+[ 60% 74747/123797] //external/libtextclassifier/native:libtextclassifier_fbgen_annotator_datetime_datetime generate datetime_generated.h
+[ 60% 74748/123797] //external/libtextclassifier/native:libtextclassifier_fbgen_annotator_entity-data generate entity-data_generated.h
+[ 60% 74749/123797] //system/core/storaged:libstoraged clang++ android/os/storaged/IStoragedPrivate.cpp
+[ 60% 74750/123797] //external/libtextclassifier/native:libtextclassifier_fbgen_annotator_experimental_experimental generate experimental_generated.h
+[ 60% 74751/123797] //external/libtextclassifier/native:libtextclassifier_fbgen_annotator_model generate model_generated.h
+[ 60% 74752/123797] //external/libtextclassifier/native:libtextclassifier_fbgen_annotator_person_name_person_name_model generate person_name_model_generated.h
+[ 60% 74753/123797] //external/libtextclassifier/native:libtextclassifier_fbgen_lang_id_common_flatbuffers_embedding-network generate embedding-network_generated.h
+[ 60% 74754/123797] //external/libtextclassifier/native:libtextclassifier_fbgen_lang_id_common_flatbuffers_model generate model_generated.h
+[ 60% 74755/123797] //external/libtextclassifier/native:libtextclassifier_fbgen_utils_codepoint-range generate codepoint-range_generated.h
+[ 60% 74756/123797] //external/libtextclassifier/native:libtextclassifier_fbgen_utils_container_bit-vector generate bit-vector_generated.h
+[ 60% 74757/123797] //external/libtextclassifier/native:libtextclassifier_fbgen_utils_flatbuffers_flatbuffers generate flatbuffers_generated.h
+[ 60% 74758/123797] //external/libtextclassifier/native:libtextclassifier_fbgen_utils_grammar_rules generate rules_generated.h
+[ 60% 74759/123797] //external/libtextclassifier/native:libtextclassifier_fbgen_utils_grammar_semantics_expression generate expression_generated.h
+[ 60% 74760/123797] //external/libtextclassifier/native:libtextclassifier_fbgen_utils_i18n_language-tag generate language-tag_generated.h
+[ 60% 74761/123797] //external/libtextclassifier/native:libtextclassifier_fbgen_utils_intents_intent-config generate intent-config_generated.h
+[ 60% 74762/123797] //system/core/storaged:libstoraged clang++ proto/system/core/storaged/storaged.pb.cc
+[ 60% 74763/123797] //external/libtextclassifier/native:libtextclassifier_fbgen_utils_normalization generate normalization_generated.h
+[ 60% 74764/123797] //external/libtextclassifier/native:libtextclassifier_fbgen_utils_resources generate resources_generated.h
+[ 60% 74765/123797] //external/libtextclassifier/native:libtextclassifier_fbgen_utils_tflite_text_encoder_config generate text_encoder_config_generated.h
+[ 60% 74766/123797] //external/libtextclassifier/native:libtextclassifier_fbgen_utils_zlib_buffer generate buffer_generated.h
+[ 60% 74767/123797] //external/libtextclassifier/native:libtextclassifier_fbgen_utils_tokenizer generate tokenizer_generated.h
+[ 60% 74768/123797] //external/tensorflow:libtflite_mutable_schema generate schema_generated.h
+[ 60% 74769/123797] //external/tinycompress:libtinycompress clang utils.c [arm]
+[ 60% 74770/123797] //external/tinycompress:libtinycompress clang compress.c [arm]
+[ 60% 74771/123797] //external/tinycompress:libtinycompress clang compress_hw.c [arm]
+[ 60% 74772/123797] //external/tinycompress:libtinycompress clang snd_utils.c [arm]
+[ 60% 74773/123797] //external/tinycompress:libtinycompress clang compress_plugin.c [arm]
+[ 60% 74774/123797] //frameworks/base/libs/tracingproxy:libtracingproxy gen aidl
+[ 60% 74775/123797] //frameworks/base/libs/tracingproxy:libtracingproxy clang++ android/tracing/ITracingServiceProxy.cpp
+[ 60% 74776/123797] //system/hwservicemanager:libtokenmanager clang++ TokenManager.cpp
+[ 60% 74777/123797] //system/hwservicemanager:libtokenmanager static link libtokenmanager.a
+[ 60% 74778/123797] //frameworks/native/libs/ui:libui clang++ DeviceProductInfo.cpp
+[ 60% 74779/123797] //system/core/storaged:libstoraged clang++ storaged_uid_monitor.cpp
+[ 60% 74780/123797] //system/core/storaged:libstoraged static link libstoraged.a
+[ 60% 74781/123797] //frameworks/native/libs/ui:libui clang++ DebugUtils.cpp
+[ 60% 74782/123797] //frameworks/native/libs/ui:libui clang++ DisplayMode.cpp
+[ 60% 74783/123797] //frameworks/native/libs/ui:libui clang++ Fence.cpp
+[ 60% 74784/123797] //frameworks/native/libs/ui:libui clang++ FrameStats.cpp
+[ 60% 74785/123797] //frameworks/native/libs/ui:libui clang++ DynamicDisplayInfo.cpp
+[ 60% 74786/123797] //frameworks/native/libs/ui:libui clang++ FenceTime.cpp
+[ 60% 74787/123797] //frameworks/native/libs/ui:libui clang++ Gralloc.cpp
+[ 60% 74788/123797] //frameworks/native/services/surfaceflinger/TimeStats:libtimestats clang++ TimeStats.cpp
+[ 60% 74789/123797] //frameworks/native/libs/ui:libui clang++ Gralloc2.cpp
+[ 60% 74790/123797] //frameworks/native/libs/ui:libui clang++ Gralloc3.cpp
+[ 60% 74791/123797] //frameworks/native/libs/ui:libui clang++ GraphicBuffer.cpp
+[ 60% 74792/123797] //frameworks/native/libs/ui:libui clang++ GraphicBufferAllocator.cpp
+[ 60% 74793/123797] //frameworks/native/libs/ui:libui clang++ PixelFormat.cpp
+[ 60% 74794/123797] //frameworks/native/libs/ui:libui clang++ HdrCapabilities.cpp
+[ 60% 74795/123797] //frameworks/native/libs/ui:libui clang++ GraphicBufferMapper.cpp
+[ 60% 74796/123797] //frameworks/native/libs/ui:libui clang++ Size.cpp
+[ 60% 74797/123797] //frameworks/native/libs/ui:libui clang++ StaticDisplayInfo.cpp
+[ 60% 74798/123797] //frameworks/native/libs/ui:libui clang++ PublicFormat.cpp
+[ 60% 74799/123797] //frameworks/native/libs/ui:libui clang++ DeviceProductInfo.cpp [com.android.media.swcodec]
+[ 60% 74800/123797] //frameworks/native/libs/ui:libui clang++ DisplayMode.cpp [com.android.media.swcodec]
+[ 60% 74801/123797] //frameworks/native/libs/ui:libui clang++ DebugUtils.cpp [com.android.media.swcodec]
+[ 60% 74802/123797] //frameworks/native/libs/ui:libui clang++ Fence.cpp [com.android.media.swcodec]
+[ 60% 74803/123797] //frameworks/native/libs/ui:libui clang++ FrameStats.cpp [com.android.media.swcodec]
+[ 60% 74804/123797] //frameworks/native/libs/ui:libui clang++ DynamicDisplayInfo.cpp [com.android.media.swcodec]
+[ 60% 74805/123797] //frameworks/native/libs/ui:libui clang++ FenceTime.cpp [com.android.media.swcodec]
+[ 60% 74806/123797] //frameworks/native/libs/ui:libui clang++ Gralloc.cpp [com.android.media.swcodec]
+[ 60% 74807/123797] //frameworks/native/libs/ui:libui clang++ Gralloc4.cpp
+[ 60% 74808/123797] //frameworks/native/libs/ui:libui clang++ GraphicBuffer.cpp [com.android.media.swcodec]
+[ 60% 74809/123797] //frameworks/native/libs/ui:libui clang++ Gralloc2.cpp [com.android.media.swcodec]
+[ 60% 74810/123797] //frameworks/native/libs/ui:libui clang++ Gralloc3.cpp [com.android.media.swcodec]
+[ 60% 74811/123797] //frameworks/native/libs/ui:libui clang++ GraphicBufferAllocator.cpp [com.android.media.swcodec]
+[ 60% 74812/123797] //frameworks/native/libs/ui:libui clang++ PixelFormat.cpp [com.android.media.swcodec]
+[ 60% 74813/123797] //frameworks/native/libs/ui:libui clang++ GraphicBufferMapper.cpp [com.android.media.swcodec]
+[ 60% 74814/123797] //frameworks/native/libs/ui:libui clang++ HdrCapabilities.cpp [com.android.media.swcodec]
+[ 60% 74815/123797] //frameworks/native/libs/ui:libui clang++ Size.cpp [com.android.media.swcodec]
+[ 60% 74816/123797] //frameworks/native/libs/ui:libui clang++ StaticDisplayInfo.cpp [com.android.media.swcodec]
+[ 60% 74817/123797] //frameworks/native/libs/ui:libui clang++ PublicFormat.cpp [com.android.media.swcodec]
+[ 60% 74818/123797] //frameworks/native/libs/ui:libui clang++ DeviceProductInfo.cpp [arm]
+[ 60% 74819/123797] //frameworks/native/libs/ui:libui clang++ DisplayMode.cpp [arm]
+[ 60% 74820/123797] //frameworks/native/libs/ui:libui clang++ DebugUtils.cpp [arm]
+[ 60% 74821/123797] //frameworks/native/libs/ui:libui clang++ Fence.cpp [arm]
+[ 60% 74822/123797] //frameworks/native/libs/ui:libui clang++ FrameStats.cpp [arm]
+[ 60% 74823/123797] //frameworks/native/libs/ui:libui clang++ DynamicDisplayInfo.cpp [arm]
+[ 60% 74824/123797] //frameworks/native/libs/ui:libui clang++ FenceTime.cpp [arm]
+[ 60% 74825/123797] //frameworks/native/libs/ui:libui clang++ Gralloc4.cpp [com.android.media.swcodec]
+[ 60% 74826/123797] //frameworks/native/libs/ui:libui clang++ Gralloc.cpp [arm]
+[ 60% 74827/123797] //frameworks/native/libs/ui:libui clang++ GraphicBuffer.cpp [arm]
+[ 60% 74828/123797] //frameworks/native/libs/ui:libui clang++ Gralloc2.cpp [arm]
+[ 60% 74829/123797] //frameworks/native/libs/ui:libui clang++ Gralloc3.cpp [arm]
+[ 60% 74830/123797] //frameworks/native/libs/ui:libui clang++ GraphicBufferAllocator.cpp [arm]
+[ 60% 74831/123797] //frameworks/native/libs/ui:libui clang++ PixelFormat.cpp [arm]
+[ 60% 74832/123797] //frameworks/native/libs/ui:libui clang++ GraphicBufferMapper.cpp [arm]
+[ 60% 74833/123797] //frameworks/native/libs/ui:libui clang++ HdrCapabilities.cpp [arm]
+[ 60% 74834/123797] //frameworks/native/libs/ui:libui clang++ Size.cpp [arm]
+[ 60% 74835/123797] //frameworks/base/cmds/uinput/jni:libuinputcommand_jni gen aidl
+[ 60% 74836/123797] //frameworks/native/libs/ui:libui clang++ StaticDisplayInfo.cpp [arm]
+[ 60% 74837/123797] //frameworks/native/libs/ui:libui clang++ PublicFormat.cpp [arm]
+[ 60% 74838/123797] //frameworks/native/libs/vibrator:libvibrator gen aidl
+[ 60% 74839/123797] //frameworks/base/cmds/uinput/jni:libuinputcommand_jni clang++ src/com/android/commands/uinput/InputAbsInfo.cpp
+[ 60% 74840/123797] //frameworks/base/cmds/uinput/jni:libuinputcommand_jni clang++ com_android_commands_uinput_Device.cpp
+[ 60% 74841/123797] //frameworks/native/libs/vibrator:libvibrator clang++ android/os/IExternalVibrationController.cpp
+[ 60% 74842/123797] //frameworks/native/libs/vibrator:libvibrator clang++ android/os/IExternalVibratorService.cpp
+[ 60% 74843/123797] //frameworks/native/libs/ui:libui clang++ Gralloc4.cpp [arm]
+[ 60% 74844/123797] //frameworks/native/libs/vibrator:libvibrator clang++ ExternalVibration.cpp
+[ 60% 74845/123797] //frameworks/native/libs/vibrator:libvibrator gen aidl [arm]
+[ 60% 74846/123797] //frameworks/native/libs/vibrator:libvibrator clang++ ExternalVibrationUtils.cpp
+[ 60% 74847/123797] //frameworks/av/media/libeffects/hapticgenerator:libhapticgenerator clang++ Processors.cpp
+[ 60% 74848/123797] //frameworks/native/libs/vibrator:libvibrator clang++ android/os/IExternalVibrationController.cpp [arm]
+[ 60% 74849/123797] //frameworks/native/libs/vibrator:libvibrator clang++ android/os/IExternalVibratorService.cpp [arm]
+[ 60% 74850/123797] //frameworks/av/media/libeffects/hapticgenerator:libhapticgenerator clang++ EffectHapticGenerator.cpp
+[ 60% 74851/123797] //frameworks/native/libs/vibrator:libvibrator clang++ ExternalVibration.cpp [arm]
+[ 60% 74852/123797] //frameworks/native/libs/vibrator:libvibrator clang++ ExternalVibrationUtils.cpp [arm]
+[ 60% 74853/123797] //frameworks/native/services/vibratorservice:libvibratorservice clang++ VibratorCallbackScheduler.cpp
+[ 60% 74854/123797] //frameworks/native/services/vibratorservice:libvibratorservice clang++ VibratorHalController.cpp
+[ 60% 74855/123797] //frameworks/av/media/libeffects/hapticgenerator:libhapticgenerator clang++ Processors.cpp [arm]
+[ 60% 74856/123797] //frameworks/av/media/libeffects/hapticgenerator:libhapticgenerator clang++ EffectHapticGenerator.cpp [arm]
+[ 60% 74857/123797] //frameworks/native/services/vibratorservice:libvibratorservice clang++ VibratorManagerHalController.cpp
+[ 60% 74858/123797] //frameworks/native/services/vibratorservice:libvibratorservice clang++ VibratorHalWrapper.cpp
+[ 60% 74859/123797] //frameworks/native/services/vibratorservice:libvibratorservice clang++ VibratorManagerHalWrapper.cpp
+[ 60% 74860/123797] //frameworks/native/services/vibratorservice:libvibratorservice clang++ VibratorCallbackScheduler.cpp [arm]
+[ 60% 74861/123797] //frameworks/native/services/vibratorservice:libvibratorservice clang++ VibratorHalController.cpp [arm]
+[ 60% 74862/123797] //system/vold:libvold_binder gen aidl
+[ 60% 74863/123797] //frameworks/native/services/vibratorservice:libvibratorservice clang++ VibratorManagerHalWrapper.cpp [arm]
+[ 60% 74864/123797] //frameworks/native/services/vibratorservice:libvibratorservice clang++ VibratorManagerHalController.cpp [arm]
+[ 60% 74865/123797] //system/gsid:gsid clang++ daemon.cpp
+[ 60% 74866/123797] //frameworks/native/services/vibratorservice:libvibratorservice clang++ VibratorHalWrapper.cpp [arm]
+[ 60% 74867/123797] //system/gsid:gsid clang++ partition_installer.cpp
+[ 60% 74868/123797] //system/apex/apexd:libapexd_checkpoint_vold clang++ apexd_checkpoint_vold.cpp
+[ 60% 74869/123797] //system/vold:libvold_binder clang++ android/os/IVoldListener.cpp
+[ 60% 74870/123797] //system/gsid:gsid clang++ gsi_service.cpp
+[ 60% 74871/123797] //system/vold:libvold_binder clang++ android/os/IVoldMountCallback.cpp
+[ 60% 74872/123797] //system/vold:libvold_binder clang++ android/os/IVold.cpp
+[ 60% 74873/123797] //system/vold:libvold_binder clang-tidy android/os/IVoldListener.cpp
+[ 60% 74874/123797] //system/vold:libvold_binder clang-tidy android/os/IVoldMountCallback.cpp
+[ 60% 74875/123797] //system/vold:libvold_binder clang++ android/os/IVoldTaskListener.cpp
+[ 60% 74876/123797] //system/vold:libvold_binder gen aidl [arm]
+[ 60% 74877/123797] //system/apex/apexd:libapexd_checkpoint_vold clang-tidy apexd_checkpoint_vold.cpp
+/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/system/apex/apexd/apexd_checkpoint_vold.h:54:3: warning: single-argument constructors must be marked explicit to avoid unintentional implicit conversions [google-explicit-constructor]
+  VoldCheckpointInterface(sp<os::IVold>&& vold_service);
+  ^
+  explicit 
+[ 60% 74878/123797] //system/apex/apexd:libapexd_checkpoint_vold static link libapexd_checkpoint_vold.a
+[ 60% 74879/123797] //system/vold:libvold_binder clang-tidy android/os/IVoldTaskListener.cpp
+[ 60% 74880/123797] //system/vold:libvold_binder clang-tidy android/os/IVold.cpp
+[ 60% 74881/123797] //system/vold:libvold_binder static link libvold_binder.a
+[ 60% 74882/123797] //system/vold:libvold_binder clang++ android/os/IVold.cpp [arm]
+[ 60% 74883/123797] //system/vold:libvold_binder clang++ android/os/IVoldListener.cpp [arm]
+[ 60% 74884/123797] //system/vold:libvold_binder clang++ android/os/IVoldMountCallback.cpp [arm]
+[ 60% 74885/123797] //system/vold:libvold_binder clang++ android/os/IVoldTaskListener.cpp [arm]
+[ 60% 74886/123797] //system/vold:libvold_binder clang-tidy android/os/IVoldMountCallback.cpp [arm]
+[ 60% 74887/123797] //system/vold:libvold_binder clang-tidy android/os/IVoldListener.cpp [arm]
+[ 60% 74888/123797] //system/connectivity/wificond:libwificond_ipc gen aidl
+[ 60% 74889/123797] //system/connectivity/wificond:libwificond clang++ ap_interface_binder.cpp
+[ 60% 74890/123797] //system/vold:libvold_binder clang-tidy android/os/IVoldTaskListener.cpp [arm]
+[ 60% 74891/123797] //system/vold:libvold_binder clang-tidy android/os/IVold.cpp [arm]
+[ 60% 74892/123797] //system/vold:libvold_binder static link libvold_binder.a [arm]
+[ 60% 74893/123797] //system/connectivity/wificond:libwificond clang++ ap_interface_impl.cpp
+[ 60% 74894/123797] //system/connectivity/wificond:libwificond clang++ client_interface_binder.cpp
+[ 60% 74895/123797] //system/connectivity/wificond:libwificond clang++ device_wiphy_capabilities.cpp
+[ 60% 74896/123797] //system/connectivity/wificond:libwificond clang++ logging_utils.cpp
+[ 60% 74897/123797] //system/connectivity/wificond:libwificond clang++ client/native_wifi_client.cpp
+[ 60% 74898/123797] //system/hardware/interfaces/wifi/keystore/1.0/default:libwifikeystorehal clang++ keystore.cpp
+[ 60% 74899/123797] //system/connectivity/wificond:libwificond clang++ scanning/channel_settings.cpp
+[ 60% 74900/123797] //system/connectivity/wificond:libwificond clang++ client_interface_impl.cpp
+[ 60% 74901/123797] //system/connectivity/wificond:libwificond clang++ scanning/hidden_network.cpp
+[ 60% 74902/123797] //system/connectivity/wificond:libwificond clang++ scanning/pno_network.cpp
+[ 60% 74903/123797] //system/connectivity/wificond:libwificond clang++ scanning/radio_chain_info.cpp
+[ 60% 74904/123797] //system/connectivity/wificond:libwificond clang++ scanning/pno_settings.cpp
+[ 60% 74905/123797] //system/connectivity/wificond:libwificond clang++ scanning/scan_result.cpp
+[ 60% 74906/123797] //system/connectivity/wificond:libwificond clang++ scanning/single_scan_settings.cpp
+[ 60% 74907/123797] //system/connectivity/wificond:libwificond_ipc clang++ ipc_constants.cpp
+[ 60% 74908/123797] //system/connectivity/wificond:libwificond_ipc clang++ android/net/wifi/nl80211/IApInterface.cpp
+[ 60% 74909/123797] //system/connectivity/wificond:libwificond clang++ scanning/scan_utils.cpp
+[ 60% 74910/123797] //system/connectivity/wificond:libwificond_ipc clang++ android/net/wifi/nl80211/IApInterfaceEventCallback.cpp
+[ 60% 74911/123797] //system/connectivity/wificond:libwificond clang++ scanning/scanner_impl.cpp
+[ 60% 74912/123797] //system/connectivity/wificond:libwificond_ipc clang++ android/net/wifi/nl80211/IClientInterface.cpp
+[ 60% 74913/123797] //system/connectivity/wificond:libwificond_ipc clang++ android/net/wifi/nl80211/IInterfaceEventCallback.cpp
+[ 60% 74914/123797] //system/connectivity/wificond:libwificond_ipc clang++ android/net/wifi/nl80211/IPnoScanEvent.cpp
+[ 60% 74915/123797] //system/connectivity/wificond:libwificond_ipc clang++ android/net/wifi/nl80211/IScanEvent.cpp
+[ 60% 74916/123797] //system/connectivity/wificond:libwificond_ipc clang++ android/net/wifi/nl80211/ISendMgmtFrameEvent.cpp
+[ 60% 74917/123797] //system/connectivity/wificond:libwificond clang++ server.cpp
+[ 60% 74918/123797] //system/connectivity/wificond:libwificond_ipc clang++ android/net/wifi/nl80211/IWificond.cpp
+[ 60% 74919/123797] //system/connectivity/wificond:libwificond_ipc clang++ android/net/wifi/nl80211/IWificondEventCallback.cpp
+[ 60% 74920/123797] //system/connectivity/wificond:libwificond_ipc clang++ client/native_wifi_client.cpp
+[ 60% 74921/123797] //system/connectivity/wificond:libwificond_ipc clang++ android/net/wifi/nl80211/IWifiScannerImpl.cpp
+[ 60% 74922/123797] //system/connectivity/wificond:libwificond_ipc clang++ device_wiphy_capabilities.cpp
+[ 60% 74923/123797] //system/connectivity/wificond:libwificond_ipc clang++ scanning/channel_settings.cpp
+[ 60% 74924/123797] //system/connectivity/wificond:libwificond_ipc clang++ scanning/hidden_network.cpp
+[ 60% 74925/123797] //system/connectivity/wificond:libwificond_ipc clang++ scanning/radio_chain_info.cpp
+[ 60% 74926/123797] //system/connectivity/wificond:libwificond_ipc clang++ scanning/pno_network.cpp
+[ 60% 74927/123797] //system/hardware/interfaces/wifi/keystore/1.0/default:libwifikeystorehal static link libwifikeystorehal.a
+[ 60% 74928/123797] //system/connectivity/wificond:libwificond_ipc clang++ scanning/pno_settings.cpp
+[ 60% 74929/123797] //system/connectivity/wificond:libwificond_ipc clang++ scanning/scan_result.cpp
+[ 60% 74930/123797] //system/connectivity/wificond:libwificond_ipc clang++ scanning/single_scan_settings.cpp
+[ 60% 74931/123797] //system/connectivity/wificond:libwificond static link libwificond.a
+[ 60% 74932/123797] //frameworks/compile/slang:llvm-rs-cc clang++ llvm-rs-cc.cpp [linux_glibc]
+[ 60% 74933/123797] //frameworks/compile/slang:llvm-rs-cc clang++ rs_cc_options.cpp [linux_glibc]
+[ 60% 74934/123797] //frameworks/compile/slang:llvm-rs-cc clang++ slang_rs_ast_replace.cpp [linux_glibc]
+[ 60% 74935/123797] //frameworks/compile/slang:llvm-rs-cc clang++ slang_rs_foreach_lowering.cpp [linux_glibc]
+[ 60% 74936/123797] //frameworks/compile/slang:llvm-rs-cc clang++ slang_rs_exportable.cpp [linux_glibc]
+[ 60% 74937/123797] //frameworks/compile/slang:llvm-rs-cc clang++ slang_rs_check_ast.cpp [linux_glibc]
+[ 60% 74938/123797] //frameworks/compile/slang:llvm-rs-cc clang++ slang_rs_context.cpp [linux_glibc]
+[ 60% 74939/123797] //frameworks/compile/slang:llvm-rs-cc clang++ slang_rs_pragma_handler.cpp [linux_glibc]
+[ 60% 74940/123797] //frameworks/compile/slang:llvm-rs-cc clang++ slang_rs_export_element.cpp [linux_glibc]
+[ 60% 74941/123797] //frameworks/compile/slang:llvm-rs-cc clang++ slang_rs_export_var.cpp [linux_glibc]
+[ 60% 74942/123797] //frameworks/compile/slang:llvm-rs-cc clang++ slang_rs_export_func.cpp [linux_glibc]
+[ 60% 74943/123797] //frameworks/compile/slang:llvm-rs-cc clang++ slang_rs_export_type.cpp [linux_glibc]
+[ 60% 74944/123797] //frameworks/compile/slang:llvm-rs-cc clang++ slang_rs_export_foreach.cpp [linux_glibc]
+[ 60% 74945/123797] //frameworks/compile/slang:llvm-rs-cc clang++ slang_rs_export_reduce.cpp [linux_glibc]
+[ 60% 74946/123797] //frameworks/compile/slang:llvm-rs-cc clang++ slang_rs_reflection_cpp.cpp [linux_glibc]
+[ 60% 74947/123797] //frameworks/compile/slang:llvm-rs-cc clang++ slang_rs_reflect_utils.cpp [linux_glibc]
+[ 60% 74948/123797] //frameworks/compile/slang:llvm-rs-cc clang++ slang_rs_reflection.cpp [linux_glibc]
+[ 60% 74949/123797] //frameworks/compile/slang:llvm-rs-cc clang++ slang_rs_special_func.cpp [linux_glibc]
+[ 60% 74950/123797] //frameworks/compile/slang:llvm-rs-cc clang++ slang_rs_special_kernel_param.cpp [linux_glibc]
+[ 60% 74951/123797] //frameworks/compile/slang:llvm-rs-cc clang++ slang_rs_reflection_state.cpp [linux_glibc]
+[ 60% 74952/123797] //frameworks/native/cmds/lshal:lshal clang++ main.cpp
+[ 60% 74953/123797] AIDL cpp frameworks/base/media/aidl/android/media/permission/Identity.aidl
+[ 60% 74954/123797] //system/extras/partition_tools:lpdump clang++ lpdump_target.cc
+[ 60% 74955/123797] //system/extras/partition_tools:lpdumpd clang++ lpdumpd.cc
+[ 60% 74956/123797] AIDL Java frameworks/base/media/aidl/android/media/permission/Identity.aidl
+[ 60% 74957/123797] AIDL cpp frameworks/av/media/libmediametrics/aidl/android/media/IMediaMetricsService.aidl
+[ 60% 74958/123797] //frameworks/base/media:media_permission-aidl-cpp clang++ android/media/permission/Identity.cpp
+[ 60% 74959/123797] //frameworks/base/media:media_permission-aidl-cpp clang++ android/media/permission/Identity.cpp
+[ 60% 74960/123797] //frameworks/av/media/libmediametrics:libmediametrics clang++ MediaMetrics.cpp
+[ 60% 74961/123797] //frameworks/av/media/libmediametrics:libmediametrics clang++ MediaMetricsItem.cpp
+[ 60% 74962/123797] //frameworks/av/media/libmediametrics:libmediametrics header-abi-dumper MediaMetrics.cpp
+[ 60% 74963/123797] //frameworks/av/media/libmediametrics:libmediametrics clang++ MediaMetricsItem.cpp [arm]
+[ 60% 74964/123797] //frameworks/av/media/libmediametrics:libmediametrics header-abi-dumper MediaMetricsItem.cpp
+[ 60% 74965/123797] //frameworks/av/media/libmediametrics:libmediametrics header-abi-dumper MediaMetricsItem.cpp [arm]
+[ 60% 74966/123797] //frameworks/av/media/libmediametrics:libmediametrics clang++ MediaMetrics.cpp [arm]
+[ 60% 74967/123797] //frameworks/av/media/libmediametrics:libmediametrics header-abi-dumper MediaMetrics.cpp [arm]
+[ 60% 74968/123797] //frameworks/base/media:media_permission-aidl-cpp clang-tidy android/media/permission/Identity.cpp
+[ 60% 74969/123797] //frameworks/av/media/libmediametrics:mediametricsservice-aidl-cpp clang++ android/media/IMediaMetricsService.cpp
+[ 60% 74970/123797] //frameworks/base/media:media_permission-aidl-cpp clang-tidy android/media/permission/Identity.cpp
+[ 60% 74971/123797] //frameworks/base/media:media_permission-aidl-cpp static link media_permission-aidl-cpp.a
+[ 60% 74972/123797] //frameworks/av/services/mediametrics:mediametrics clang++ main_mediametrics.cpp
+[ 60% 74973/123797] //frameworks/av/media/libmediametrics:mediametricsservice-aidl-cpp clang++ android/media/IMediaMetricsService.cpp [arm]
+[ 60% 74974/123797] //frameworks/av/media/libmediametrics:mediametricsservice-aidl-cpp clang-tidy android/media/IMediaMetricsService.cpp
+[ 60% 74975/123797] //frameworks/av/services/mediacodec:mediaswcodec clang++ main_swcodecservice.cpp [com.android.media.swcodec]
+[ 60% 74976/123797] AIDL Java frameworks/av/media/libmediatranscoding/aidl/android/media/IMediaTranscodingService.aidl
+[ 60% 74977/123797] AIDL Java frameworks/av/media/libmediatranscoding/aidl/android/media/ITranscodingClient.aidl
+[ 60% 74978/123797] AIDL Java frameworks/av/media/libmediatranscoding/aidl/android/media/ITranscodingClientCallback.aidl
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/ITranscodingClientCallback.aidl:31.1-10: The interface 'ITranscodingClientCallback' has both one-way and two-way methods. This makes it hard to reason about threading of client code. [-Wmixed-oneway]
+[ 60% 74979/123797] AIDL Java frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingErrorCode.aidl
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingErrorCode.aidl:27.1-13: Enum values should be named in upper case: kNoError [-Wconst-name]
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingErrorCode.aidl:28.1-22: Enum values should be named in upper case: kDroppedByService [-Wconst-name]
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingErrorCode.aidl:29.1-24: Enum values should be named in upper case: kServiceUnavailable [-Wconst-name]
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingErrorCode.aidl:32.1-23: Enum values should be named in upper case: kPrivateErrorFirst [-Wconst-name]
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingErrorCode.aidl:33.1-13: Enum values should be named in upper case: kUnknown [-Wconst-name]
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingErrorCode.aidl:34.1-15: Enum values should be named in upper case: kMalformed [-Wconst-name]
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingErrorCode.aidl:35.1-17: Enum values should be named in upper case: kUnsupported [-Wconst-name]
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingErrorCode.aidl:36.1-22: Enum values should be named in upper case: kInvalidParameter [-Wconst-name]
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingErrorCode.aidl:37.1-22: Enum values should be named in upper case: kInvalidOperation [-Wconst-name]
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingErrorCode.aidl:38.1-13: Enum values should be named in upper case: kErrorIO [-Wconst-name]
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingErrorCode.aidl:39.1-27: Enum values should be named in upper case: kInsufficientResources [-Wconst-name]
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingErrorCode.aidl:40.1-21: Enum values should be named in upper case: kWatchdogTimeout [-Wconst-name]
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingErrorCode.aidl:41.1-22: Enum values should be named in upper case: kUidGoneCancelled [-Wconst-name]
+[ 60% 74980/123797] AIDL Java frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingSessionPriority.aidl
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingSessionPriority.aidl:27.1-17: Enum values should be named in upper case: kUnspecified [-Wconst-name]
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingSessionPriority.aidl:28.1-9: Enum values should be named in upper case: kLow [-Wconst-name]
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingSessionPriority.aidl:32.1-12: Enum values should be named in upper case: kNormal [-Wconst-name]
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingSessionPriority.aidl:36.1-10: Enum values should be named in upper case: kHigh [-Wconst-name]
+[ 60% 74981/123797] AIDL Java frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingSessionStats.aidl
+[ 60% 74982/123797] AIDL Java frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingType.aidl
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingType.aidl:26.1-13: Enum values should be named in upper case: kUnknown [-Wconst-name]
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingType.aidl:27.1-22: Enum values should be named in upper case: kVideoTranscoding [-Wconst-name]
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingType.aidl:28.1-22: Enum values should be named in upper case: kImageTranscoding [-Wconst-name]
+[ 60% 74983/123797] AIDL Java frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingVideoCodecType.aidl
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingVideoCodecType.aidl:26.1-17: Enum values should be named in upper case: kUnspecified [-Wconst-name]
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingVideoCodecType.aidl:27.1-9: Enum values should be named in upper case: kAvc [-Wconst-name]
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingVideoCodecType.aidl:28.1-10: Enum values should be named in upper case: kHevc [-Wconst-name]
+[ 60% 74984/123797] AIDL Java frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingVideoTrackFormat.aidl
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingVideoTrackFormat.aidl:42.30-40: The enum field 'codecType' has no explicit value. [-Wenum-explicit-default]
+[ 60% 74985/123797] //frameworks/av/media/libmediametrics:mediametricsservice-aidl-cpp clang-tidy android/media/IMediaMetricsService.cpp [arm]
+[ 60% 74986/123797] AIDL Java frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingSessionParcel.aidl
+[ 60% 74987/123797] AIDL Java frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingResultParcel.aidl
+[ 60% 74988/123797] AIDL Java frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingRequestParcel.aidl
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingRequestParcel.aidl:79.20-36: The enum field 'transcodingType' has no explicit value. [-Wenum-explicit-default]
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingRequestParcel.aidl:92.31-40: The enum field 'priority' has no explicit value. [-Wenum-explicit-default]
+[ 60% 74989/123797] AIDL Java frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingTestConfig.aidl
+[ 60% 74990/123797] AIDL ndk frameworks/av/media/libmediatranscoding/aidl/android/media/ITranscodingClient.aidl
+[ 60% 74991/123797] AIDL ndk frameworks/av/media/libmediatranscoding/aidl/android/media/IMediaTranscodingService.aidl
+[ 60% 74992/123797] AIDL ndk frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingErrorCode.aidl
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingErrorCode.aidl:27.1-13: Enum values should be named in upper case: kNoError [-Wconst-name]
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingErrorCode.aidl:28.1-22: Enum values should be named in upper case: kDroppedByService [-Wconst-name]
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingErrorCode.aidl:29.1-24: Enum values should be named in upper case: kServiceUnavailable [-Wconst-name]
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingErrorCode.aidl:32.1-23: Enum values should be named in upper case: kPrivateErrorFirst [-Wconst-name]
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingErrorCode.aidl:33.1-13: Enum values should be named in upper case: kUnknown [-Wconst-name]
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingErrorCode.aidl:34.1-15: Enum values should be named in upper case: kMalformed [-Wconst-name]
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingErrorCode.aidl:35.1-17: Enum values should be named in upper case: kUnsupported [-Wconst-name]
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingErrorCode.aidl:36.1-22: Enum values should be named in upper case: kInvalidParameter [-Wconst-name]
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingErrorCode.aidl:37.1-22: Enum values should be named in upper case: kInvalidOperation [-Wconst-name]
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingErrorCode.aidl:38.1-13: Enum values should be named in upper case: kErrorIO [-Wconst-name]
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingErrorCode.aidl:39.1-27: Enum values should be named in upper case: kInsufficientResources [-Wconst-name]
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingErrorCode.aidl:40.1-21: Enum values should be named in upper case: kWatchdogTimeout [-Wconst-name]
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingErrorCode.aidl:41.1-22: Enum values should be named in upper case: kUidGoneCancelled [-Wconst-name]
+[ 60% 74993/123797] AIDL ndk frameworks/av/media/libmediatranscoding/aidl/android/media/ITranscodingClientCallback.aidl
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/ITranscodingClientCallback.aidl:31.1-10: The interface 'ITranscodingClientCallback' has both one-way and two-way methods. This makes it hard to reason about threading of client code. [-Wmixed-oneway]
+[ 60% 74994/123797] AIDL ndk frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingSessionPriority.aidl
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingSessionPriority.aidl:27.1-17: Enum values should be named in upper case: kUnspecified [-Wconst-name]
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingSessionPriority.aidl:28.1-9: Enum values should be named in upper case: kLow [-Wconst-name]
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingSessionPriority.aidl:32.1-12: Enum values should be named in upper case: kNormal [-Wconst-name]
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingSessionPriority.aidl:36.1-10: Enum values should be named in upper case: kHigh [-Wconst-name]
+[ 60% 74995/123797] AIDL ndk frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingSessionStats.aidl
+[ 60% 74996/123797] AIDL ndk frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingType.aidl
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingType.aidl:26.1-13: Enum values should be named in upper case: kUnknown [-Wconst-name]
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingType.aidl:27.1-22: Enum values should be named in upper case: kVideoTranscoding [-Wconst-name]
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingType.aidl:28.1-22: Enum values should be named in upper case: kImageTranscoding [-Wconst-name]
+[ 60% 74997/123797] AIDL ndk frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingVideoCodecType.aidl
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingVideoCodecType.aidl:26.1-17: Enum values should be named in upper case: kUnspecified [-Wconst-name]
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingVideoCodecType.aidl:27.1-9: Enum values should be named in upper case: kAvc [-Wconst-name]
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingVideoCodecType.aidl:28.1-10: Enum values should be named in upper case: kHevc [-Wconst-name]
+[ 60% 74998/123797] AIDL ndk frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingVideoTrackFormat.aidl
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingVideoTrackFormat.aidl:42.30-40: The enum field 'codecType' has no explicit value. [-Wenum-explicit-default]
+[ 60% 74999/123797] AIDL ndk frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingSessionParcel.aidl
+[ 60% 75000/123797] AIDL ndk frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingRequestParcel.aidl
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingRequestParcel.aidl:79.20-36: The enum field 'transcodingType' has no explicit value. [-Wenum-explicit-default]
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingRequestParcel.aidl:92.31-40: The enum field 'priority' has no explicit value. [-Wenum-explicit-default]
+[ 60% 75001/123797] AIDL ndk frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingResultParcel.aidl
+[ 60% 75002/123797] AIDL ndk frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingTestConfig.aidl
+[ 60% 75003/123797] //bootable/recovery/minadbd:minadbd clang++ minadbd.cpp
+[ 60% 75004/123797] //frameworks/av/media/libmediatranscoding:mediatranscoding_aidl_interface-ndk_platform clang++ android/media/IMediaTranscodingService.cpp [com.android.media]
+[ 60% 75005/123797] //frameworks/compile/slang:llvm-rs-cc clang++ slang_rs_object_ref_count.cpp [linux_glibc]
+[ 60% 75006/123797] //frameworks/compile/slang:llvm-rs-cc link llvm-rs-cc [linux_glibc]
+[ 60% 75007/123797] //frameworks/compile/slang:llvm-rs-cc install llvm-rs-cc [linux_glibc]
+[ 60% 75008/123797] //frameworks/av/media/libmediatranscoding:mediatranscoding_aidl_interface-ndk_platform clang++ android/media/ITranscodingClient.cpp [com.android.media]
+[ 60% 75009/123797] //frameworks/av/media/libstagefright/filters:libstagefright_mediafilter llvm-rs-cc
+warning: Renderscript is deprecated: Please refer to the migration guide (https://developer.android.com/guide/topics/renderscript/migration-guide) for the proposed alternatives.
+[ 60% 75010/123797] //frameworks/av/media/libstagefright/filters:libstagefright_mediafilter llvm-rs-cc [arm]
+warning: Renderscript is deprecated: Please refer to the migration guide (https://developer.android.com/guide/topics/renderscript/migration-guide) for the proposed alternatives.
+[ 60% 75011/123797] //frameworks/av/media/libmediatranscoding:mediatranscoding_aidl_interface-ndk_platform clang++ android/media/ITranscodingClientCallback.cpp [com.android.media]
+[ 60% 75012/123797] //frameworks/av/media/libmediatranscoding:mediatranscoding_aidl_interface-ndk_platform clang-tidy android/media/IMediaTranscodingService.cpp [com.android.media]
+[ 60% 75013/123797] //frameworks/av/media/libmediatranscoding:mediatranscoding_aidl_interface-ndk_platform clang++ android/media/TranscodingErrorCode.cpp [com.android.media]
+[ 60% 75014/123797] //frameworks/av/media/libmediatranscoding:mediatranscoding_aidl_interface-ndk_platform clang-tidy android/media/TranscodingErrorCode.cpp [com.android.media]
+[ 60% 75015/123797] //frameworks/av/media/libmediatranscoding:mediatranscoding_aidl_interface-ndk_platform clang++ android/media/TranscodingSessionPriority.cpp [com.android.media]
+[ 60% 75016/123797] //frameworks/av/media/libmediatranscoding:mediatranscoding_aidl_interface-ndk_platform clang-tidy android/media/TranscodingSessionPriority.cpp [com.android.media]
+[ 60% 75017/123797] //frameworks/av/media/libmediatranscoding:mediatranscoding_aidl_interface-ndk_platform clang++ android/media/TranscodingSessionStats.cpp [com.android.media]
+[ 60% 75018/123797] //frameworks/av/media/libmediatranscoding:mediatranscoding_aidl_interface-ndk_platform clang-tidy android/media/ITranscodingClient.cpp [com.android.media]
+[ 60% 75019/123797] //frameworks/av/media/libmediatranscoding:mediatranscoding_aidl_interface-ndk_platform clang++ android/media/TranscodingType.cpp [com.android.media]
+[ 60% 75020/123797] //frameworks/av/media/libmediatranscoding:mediatranscoding_aidl_interface-ndk_platform clang-tidy android/media/TranscodingType.cpp [com.android.media]
+[ 60% 75021/123797] //frameworks/av/media/libmediatranscoding:mediatranscoding_aidl_interface-ndk_platform clang++ android/media/TranscodingVideoCodecType.cpp [com.android.media]
+[ 60% 75022/123797] //frameworks/av/media/libmediatranscoding:mediatranscoding_aidl_interface-ndk_platform clang-tidy android/media/TranscodingVideoCodecType.cpp [com.android.media]
+[ 60% 75023/123797] //frameworks/av/services/mediametrics:mediametrics clang-tidy main_mediametrics.cpp
+[ 60% 75024/123797] //frameworks/av/media/libmediatranscoding:mediatranscoding_aidl_interface-ndk_platform clang-tidy android/media/ITranscodingClientCallback.cpp [com.android.media]
+[ 60% 75025/123797] //frameworks/av/media/libmediatranscoding:mediatranscoding_aidl_interface-ndk_platform clang++ android/media/TranscodingVideoTrackFormat.cpp [com.android.media]
+[ 60% 75026/123797] //frameworks/av/media/libmediatranscoding:mediatranscoding_aidl_interface-ndk_platform clang++ android/media/TranscodingSessionParcel.cpp [com.android.media]
+[ 60% 75027/123797] //frameworks/av/media/libmediatranscoding:mediatranscoding_aidl_interface-ndk_platform clang++ android/media/TranscodingRequestParcel.cpp [com.android.media]
+[ 60% 75028/123797] //frameworks/av/media/libmediatranscoding:mediatranscoding_aidl_interface-ndk_platform clang-tidy android/media/TranscodingSessionStats.cpp [com.android.media]
+[ 60% 75029/123797] //frameworks/av/media/libmediatranscoding:mediatranscoding_aidl_interface-ndk_platform clang++ android/media/TranscodingResultParcel.cpp [com.android.media]
+[ 60% 75030/123797] //frameworks/av/media/libmediatranscoding:mediatranscoding_aidl_interface-ndk_platform clang-tidy android/media/TranscodingVideoTrackFormat.cpp [com.android.media]
+[ 60% 75031/123797] //frameworks/av/media/libmediatranscoding:mediatranscoding_aidl_interface-ndk_platform clang++ android/media/TranscodingTestConfig.cpp [com.android.media]
+[ 60% 75032/123797] //frameworks/av/media/libmediatranscoding:mediatranscoding_aidl_interface-ndk_platform clang-tidy android/media/TranscodingSessionParcel.cpp [com.android.media]
+[ 60% 75033/123797] //external/erofs-utils:mkfs.erofs clang lib/cache.c [linux_glibc]
+[ 60% 75034/123797] //frameworks/av/media/libmediatranscoding:mediatranscoding_aidl_interface-ndk_platform clang-tidy android/media/TranscodingRequestParcel.cpp [com.android.media]
+[ 60% 75035/123797] //external/erofs-utils:mkfs.erofs clang lib/compress.c [linux_glibc]
+[ 60% 75036/123797] //external/erofs-utils:mkfs.erofs clang lib/compressor.c [linux_glibc]
+[ 60% 75037/123797] //external/erofs-utils:mkfs.erofs clang lib/compressor_lz4.c [linux_glibc]
+[ 60% 75038/123797] //external/erofs-utils:mkfs.erofs clang lib/compressor_lz4hc.c [linux_glibc]
+[ 60% 75039/123797] //external/erofs-utils:mkfs.erofs clang lib/config.c [linux_glibc]
+[ 60% 75040/123797] //external/erofs-utils:mkfs.erofs clang lib/data.c [linux_glibc]
+[ 60% 75041/123797] //external/erofs-utils:mkfs.erofs clang lib/decompress.c [linux_glibc]
+[ 60% 75042/123797] //external/erofs-utils:mkfs.erofs clang lib/exclude.c [linux_glibc]
+[ 60% 75043/123797] //external/erofs-utils:mkfs.erofs clang lib/io.c [linux_glibc]
+[ 60% 75044/123797] //external/erofs-utils:mkfs.erofs clang lib/namei.c [linux_glibc]
+[ 60% 75045/123797] //external/erofs-utils:mkfs.erofs clang lib/super.c [linux_glibc]
+[ 60% 75046/123797] //external/erofs-utils:mkfs.erofs clang lib/inode.c [linux_glibc]
+[ 60% 75047/123797] //external/erofs-utils:mkfs.erofs clang lib/zmap.c [linux_glibc]
+[ 60% 75048/123797] //external/erofs-utils:mkfs.erofs clang lib/xattr.c [linux_glibc]
+[ 60% 75049/123797] HIDL inheritance hierarchy: motorola.hardware.health@1.0::IMotHealth => 'out/soong/.intermediates/hardware/lineage/interfaces/motorola_health/1.0/motorola.hardware.health@1.0-inheritance-hierarchy/gen/IMotHealth_inheritance_hierarchy.json'
+[ 60% 75050/123797] //external/erofs-utils:mkfs.erofs clang mkfs/main.c [linux_glibc]
+[ 60% 75051/123797] //external/erofs-utils:mkfs.erofs link mkfs.erofs [linux_glibc]
+[ 60% 75052/123797] //external/erofs-utils:mkfs.erofs install mkfs.erofs [linux_glibc]
+[ 60% 75053/123797] host Prebuilt: mkfs.erofs (out/host/linux-x86/obj/EXECUTABLES/mkfs.erofs_intermediates/mkfs.erofs)
+[ 60% 75054/123797] Install: out/host/linux-x86/bin/mkfs.erofs
+[ 60% 75055/123797] rm -rf "out/soong/.intermediates/system/netd/server/netd_aidl_interface-api/dump" && mkdir -p "out/soong/.intermediates/system/netd/server/netd_aidl_interface-api/dump" && out/soong/host/linux-x86/bin/aidl --dumpapi --structured -Isystem/netd/server/binder -Isystem/netd/server/binder  --out out/soong/.intermediates/system/netd/server/netd_aidl_interface-api/dump system/netd/server/binder/android/net/INetd.aidl system/netd/server/binder/android/net/INetdUnsolicitedEventListener.aidl system/netd/server/binder/android/net/InterfaceConfigurationParcel.aidl system/netd/server/binder/android/net/MarkMaskParcel.aidl system/netd/server/binder/android/net/NativeNetworkConfig.aidl system/netd/server/binder/android/net/NativeNetworkType.aidl system/netd/server/binder/android/net/NativeVpnType.aidl system/netd/server/binder/android/net/RouteInfoParcel.aidl system/netd/server/binder/android/net/TetherConfigParcel.aidl system/netd/server/binder/android/net/TetherOffloadRuleParcel.aidl system/netd/server/binder/android/net/TetherStatsParcel.aidl system/netd/server/binder/android/net/UidRangeParcel.aidl system/netd/server/binder/android/net/netd/aidl/NativeUidRangeConfig.aidl && (cd out/soong/.intermediates/system/netd/server/netd_aidl_interface-api/dump && find ./ -name "*.aidl" -print0 | LC_ALL=C sort -z | xargs -0 sha1sum && echo 7) | sha1sum | cut -d " " -f 1 > out/soong/.intermediates/system/netd/server/netd_aidl_interface-api/dump/.hash 
+[ 60% 75056/123797] Install: out/host/linux-x86/bin/mkerofsimage.sh
+[ 60% 75057/123797] AIDL CHECK API: system/netd/server/aidl_api/netd_aidl_interface/2 against system/netd/server/aidl_api/netd_aidl_interface/1
+[ 60% 75058/123797] AIDL CHECK API: out/soong/.intermediates/system/netd/server/netd_aidl_interface-api/dump against system/netd/server/aidl_api/netd_aidl_interface/current
+[ 60% 75059/123797] AIDL CHECK API: system/netd/server/aidl_api/netd_aidl_interface/3 against system/netd/server/aidl_api/netd_aidl_interface/2
+[ 60% 75060/123797] AIDL CHECK API: system/netd/server/aidl_api/netd_aidl_interface/4 against system/netd/server/aidl_api/netd_aidl_interface/3
+[ 60% 75061/123797] AIDL CHECK API: system/netd/server/aidl_api/netd_aidl_interface/5 against system/netd/server/aidl_api/netd_aidl_interface/4
+[ 60% 75062/123797] AIDL CHECK API: system/netd/server/aidl_api/netd_aidl_interface/6 against system/netd/server/aidl_api/netd_aidl_interface/5
+[ 60% 75063/123797] AIDL CHECK API: system/netd/server/aidl_api/netd_aidl_interface/7 against system/netd/server/aidl_api/netd_aidl_interface/6
+[ 60% 75064/123797] AIDL CHECK API: system/netd/server/aidl_api/netd_aidl_interface/current against system/netd/server/aidl_api/netd_aidl_interface/7
+[ 60% 75065/123797] create out/soong/.intermediates/system/netd/server/netd_aidl_interface-V3-java-source/gen/timestamp
+[ 60% 75066/123797] rm -rf "out/soong/.intermediates/system/netd/server/netd_event_listener_interface-api/dump" && mkdir -p "out/soong/.intermediates/system/netd/server/netd_event_listener_interface-api/dump" && out/soong/host/linux-x86/bin/aidl --dumpapi --structured -Isystem/netd/server/binder -Isystem/netd/server/binder  --out out/soong/.intermediates/system/netd/server/netd_event_listener_interface-api/dump system/netd/server/binder/android/net/metrics/INetdEventListener.aidl && (cd out/soong/.intermediates/system/netd/server/netd_event_listener_interface-api/dump && find ./ -name "*.aidl" -print0 | LC_ALL=C sort -z | xargs -0 sha1sum && echo 1) | sha1sum | cut -d " " -f 1 > out/soong/.intermediates/system/netd/server/netd_event_listener_interface-api/dump/.hash 
+[ 60% 75067/123797] AIDL Java system/netd/server/aidl_api/netd_aidl_interface/3/android/net/INetdUnsolicitedEventListener.aidl
+[ 60% 75068/123797] AIDL Java system/netd/server/aidl_api/netd_aidl_interface/3/android/net/InterfaceConfigurationParcel.aidl
+[ 60% 75069/123797] AIDL Java system/netd/server/aidl_api/netd_aidl_interface/3/android/net/MarkMaskParcel.aidl
+[ 60% 75070/123797] AIDL Java system/netd/server/aidl_api/netd_aidl_interface/3/android/net/RouteInfoParcel.aidl
+[ 60% 75071/123797] AIDL Java system/netd/server/aidl_api/netd_aidl_interface/3/android/net/TetherConfigParcel.aidl
+[ 60% 75072/123797] AIDL Java system/netd/server/aidl_api/netd_aidl_interface/3/android/net/TetherOffloadRuleParcel.aidl
+[ 60% 75073/123797] AIDL Java system/netd/server/aidl_api/netd_aidl_interface/3/android/net/TetherStatsParcel.aidl
+[ 60% 75074/123797] AIDL Java system/netd/server/aidl_api/netd_aidl_interface/3/android/net/UidRangeParcel.aidl
+[ 60% 75075/123797] AIDL Java system/netd/server/aidl_api/netd_aidl_interface/3/android/net/INetd.aidl
+[ 60% 75076/123797] create out/soong/.intermediates/system/netd/server/netd_aidl_interface-V6-cpp-source/gen/timestamp
+[ 60% 75077/123797] create out/soong/.intermediates/system/netd/server/netd_aidl_interface-V7-cpp-source/gen/timestamp
+[ 60% 75078/123797] AIDL cpp system/netd/server/aidl_api/netd_aidl_interface/6/android/net/INetdUnsolicitedEventListener.aidl
+[ 60% 75079/123797] AIDL cpp system/netd/server/aidl_api/netd_aidl_interface/6/android/net/InterfaceConfigurationParcel.aidl
+[ 60% 75080/123797] AIDL cpp system/netd/server/aidl_api/netd_aidl_interface/6/android/net/MarkMaskParcel.aidl
+[ 60% 75081/123797] AIDL cpp system/netd/server/aidl_api/netd_aidl_interface/6/android/net/NativeNetworkConfig.aidl
+[ 60% 75082/123797] AIDL cpp system/netd/server/aidl_api/netd_aidl_interface/6/android/net/NativeNetworkType.aidl
+[ 60% 75083/123797] AIDL cpp system/netd/server/aidl_api/netd_aidl_interface/6/android/net/NativeVpnType.aidl
+[ 60% 75084/123797] AIDL cpp system/netd/server/aidl_api/netd_aidl_interface/6/android/net/RouteInfoParcel.aidl
+[ 60% 75085/123797] AIDL cpp system/netd/server/aidl_api/netd_aidl_interface/6/android/net/TetherConfigParcel.aidl
+[ 60% 75086/123797] AIDL cpp system/netd/server/aidl_api/netd_aidl_interface/6/android/net/TetherOffloadRuleParcel.aidl
+[ 60% 75087/123797] AIDL cpp system/netd/server/aidl_api/netd_aidl_interface/6/android/net/TetherStatsParcel.aidl
+[ 60% 75088/123797] AIDL cpp system/netd/server/aidl_api/netd_aidl_interface/6/android/net/INetd.aidl
+[ 60% 75089/123797] AIDL cpp system/netd/server/aidl_api/netd_aidl_interface/6/android/net/UidRangeParcel.aidl
+[ 60% 75090/123797] AIDL cpp system/netd/server/aidl_api/netd_aidl_interface/7/android/net/INetd.aidl
+[ 60% 75091/123797] //frameworks/av/media/libmediatranscoding:mediatranscoding_aidl_interface-ndk_platform clang-tidy android/media/TranscodingResultParcel.cpp [com.android.media]
+[ 60% 75092/123797] //system/netd/server:netd_aidl_interface-V6-cpp clang++ android/net/InterfaceConfigurationParcel.cpp
+[ 60% 75093/123797] //system/netd/server:netd_aidl_interface-V6-cpp clang++ android/net/INetdUnsolicitedEventListener.cpp
+[ 60% 75094/123797] //frameworks/av/media/libmediatranscoding:mediatranscoding_aidl_interface-ndk_platform clang-tidy android/media/TranscodingTestConfig.cpp [com.android.media]
+[ 60% 75095/123797] //frameworks/av/media/libmediatranscoding:mediatranscoding_aidl_interface-ndk_platform static link mediatranscoding_aidl_interface-ndk_platform.a [com.android.media]
+[ 60% 75096/123797] //system/netd/server:netd_aidl_interface-V6-cpp clang++ android/net/MarkMaskParcel.cpp
+[ 60% 75097/123797] //system/netd/server:netd_aidl_interface-V6-cpp clang-tidy android/net/InterfaceConfigurationParcel.cpp
+[ 60% 75098/123797] //system/netd/server:netd_aidl_interface-V6-cpp clang++ android/net/NativeNetworkConfig.cpp
+[ 60% 75099/123797] //system/netd/server:netd_aidl_interface-V6-cpp clang-tidy android/net/INetdUnsolicitedEventListener.cpp
+[ 60% 75100/123797] //system/netd/server:netd_aidl_interface-V6-cpp clang++ android/net/NativeNetworkType.cpp
+[ 60% 75101/123797] //system/netd/server:netd_aidl_interface-V6-cpp clang-tidy android/net/NativeNetworkType.cpp
+[ 60% 75102/123797] //system/netd/server:netd_aidl_interface-V6-cpp clang++ android/net/NativeVpnType.cpp
+[ 60% 75103/123797] //system/netd/server:netd_aidl_interface-V6-cpp clang-tidy android/net/NativeVpnType.cpp
+[ 60% 75104/123797] //system/netd/server:netd_aidl_interface-V6-cpp clang-tidy android/net/MarkMaskParcel.cpp
+[ 60% 75105/123797] //system/netd/server:netd_aidl_interface-V6-cpp clang++ android/net/RouteInfoParcel.cpp
+[ 60% 75106/123797] //system/netd/server:netd_aidl_interface-V6-cpp clang++ android/net/TetherConfigParcel.cpp
+[ 60% 75107/123797] //system/netd/server:netd_aidl_interface-V6-cpp clang++ android/net/INetd.cpp
+[ 60% 75108/123797] //system/netd/server:netd_aidl_interface-V6-cpp clang-tidy android/net/NativeNetworkConfig.cpp
+[ 60% 75109/123797] //system/netd/server:netd_aidl_interface-V6-cpp clang++ android/net/TetherOffloadRuleParcel.cpp
+[ 60% 75110/123797] //system/netd/server:netd_aidl_interface-V6-cpp clang-tidy android/net/RouteInfoParcel.cpp
+[ 60% 75111/123797] //system/netd/server:netd_aidl_interface-V6-cpp clang-tidy android/net/TetherConfigParcel.cpp
+[ 60% 75112/123797] //system/netd/server:netd_aidl_interface-V6-cpp clang++ android/net/TetherStatsParcel.cpp
+[ 60% 75113/123797] //system/netd/server:netd_aidl_interface-V6-cpp clang++ android/net/UidRangeParcel.cpp
+[ 60% 75114/123797] //system/netd/server:netd_aidl_interface-V6-cpp clang-tidy android/net/TetherOffloadRuleParcel.cpp
+[ 60% 75115/123797] AIDL cpp system/netd/server/aidl_api/netd_aidl_interface/7/android/net/INetdUnsolicitedEventListener.aidl
+[ 60% 75116/123797] AIDL cpp system/netd/server/aidl_api/netd_aidl_interface/7/android/net/InterfaceConfigurationParcel.aidl
+[ 60% 75117/123797] AIDL cpp system/netd/server/aidl_api/netd_aidl_interface/7/android/net/MarkMaskParcel.aidl
+[ 60% 75118/123797] AIDL cpp system/netd/server/aidl_api/netd_aidl_interface/7/android/net/NativeNetworkConfig.aidl
+[ 60% 75119/123797] AIDL cpp system/netd/server/aidl_api/netd_aidl_interface/7/android/net/NativeNetworkType.aidl
+[ 60% 75120/123797] AIDL cpp system/netd/server/aidl_api/netd_aidl_interface/7/android/net/NativeVpnType.aidl
+[ 60% 75121/123797] AIDL cpp system/netd/server/aidl_api/netd_aidl_interface/7/android/net/RouteInfoParcel.aidl
+[ 60% 75122/123797] AIDL cpp system/netd/server/aidl_api/netd_aidl_interface/7/android/net/TetherConfigParcel.aidl
+[ 60% 75123/123797] AIDL cpp system/netd/server/aidl_api/netd_aidl_interface/7/android/net/TetherOffloadRuleParcel.aidl
+[ 60% 75124/123797] AIDL cpp system/netd/server/aidl_api/netd_aidl_interface/7/android/net/TetherStatsParcel.aidl
+[ 60% 75125/123797] AIDL cpp system/netd/server/aidl_api/netd_aidl_interface/7/android/net/UidRangeParcel.aidl
+[ 60% 75126/123797] AIDL cpp system/netd/server/aidl_api/netd_aidl_interface/7/android/net/netd/aidl/NativeUidRangeConfig.aidl
+[ 60% 75127/123797] //system/netd/server:netd_aidl_interface-V6-cpp clang-tidy android/net/UidRangeParcel.cpp
+[ 60% 75128/123797] //system/netd/server:netd_aidl_interface-V6-cpp clang-tidy android/net/TetherStatsParcel.cpp
+[ 60% 75129/123797] //system/netd/server:netd_aidl_interface-V7-cpp clang++ android/net/InterfaceConfigurationParcel.cpp
+[ 60% 75130/123797] //system/netd/server:netd_aidl_interface-V6-cpp clang-tidy android/net/INetd.cpp
+[ 60% 75131/123797] //system/netd/server:netd_aidl_interface-V7-cpp clang++ android/net/MarkMaskParcel.cpp
+[ 60% 75132/123797] //system/netd/server:netd_aidl_interface-V7-cpp clang++ android/net/INetdUnsolicitedEventListener.cpp
+[ 60% 75133/123797] //system/netd/server:netd_aidl_interface-V7-cpp clang-tidy android/net/InterfaceConfigurationParcel.cpp
+[ 60% 75134/123797] //system/netd/server:netd_aidl_interface-V7-cpp clang++ android/net/NativeNetworkConfig.cpp
+[ 60% 75135/123797] //system/netd/server:netd_aidl_interface-V7-cpp clang-tidy android/net/MarkMaskParcel.cpp
+[ 60% 75136/123797] //system/netd/server:netd_aidl_interface-V7-cpp clang++ android/net/NativeNetworkType.cpp
+[ 60% 75137/123797] //system/netd/server:netd_aidl_interface-V7-cpp clang-tidy android/net/NativeNetworkType.cpp
+[ 60% 75138/123797] //system/netd/server:netd_aidl_interface-V7-cpp clang++ android/net/NativeVpnType.cpp
+[ 60% 75139/123797] //system/netd/server:netd_aidl_interface-V7-cpp clang-tidy android/net/NativeVpnType.cpp
+[ 60% 75140/123797] //system/netd/server:netd_aidl_interface-V7-cpp clang-tidy android/net/INetdUnsolicitedEventListener.cpp
+[ 60% 75141/123797] //system/netd/server:netd_aidl_interface-V7-cpp clang++ android/net/RouteInfoParcel.cpp
+[ 60% 75142/123797] //system/netd/server:netd_aidl_interface-V7-cpp clang++ android/net/TetherConfigParcel.cpp
+[ 60% 75143/123797] //system/netd/server:netd_aidl_interface-V7-cpp clang++ android/net/INetd.cpp
+[ 60% 75144/123797] //system/netd/server:netd_aidl_interface-V7-cpp clang-tidy android/net/NativeNetworkConfig.cpp
+[ 60% 75145/123797] //system/netd/server:netd_aidl_interface-V7-cpp clang++ android/net/TetherOffloadRuleParcel.cpp
+[ 60% 75146/123797] //system/netd/server:netd_aidl_interface-V7-cpp clang-tidy android/net/RouteInfoParcel.cpp
+[ 60% 75147/123797] //system/netd/server:netd_aidl_interface-V7-cpp clang++ android/net/TetherStatsParcel.cpp
+[ 60% 75148/123797] //system/netd/server:netd_aidl_interface-V7-cpp clang-tidy android/net/TetherConfigParcel.cpp
+[ 60% 75149/123797] //system/netd/server:netd_aidl_interface-V7-cpp clang++ android/net/UidRangeParcel.cpp
+[ 60% 75150/123797] //system/netd/server:netd_aidl_interface-V7-cpp clang-tidy android/net/TetherOffloadRuleParcel.cpp
+[ 60% 75151/123797] //system/netd/server:netd_aidl_interface-V7-cpp clang++ android/net/netd/aidl/NativeUidRangeConfig.cpp
+[ 60% 75152/123797] //system/netd/server:netd_aidl_interface-V7-cpp clang-tidy android/net/TetherStatsParcel.cpp
+[ 60% 75153/123797] create out/soong/.intermediates/system/netd/server/netd_aidl_interface-V7-java-source/gen/timestamp
+[ 60% 75154/123797] AIDL Java system/netd/server/aidl_api/netd_aidl_interface/7/android/net/INetd.aidl
+[ 60% 75155/123797] AIDL Java system/netd/server/aidl_api/netd_aidl_interface/7/android/net/INetdUnsolicitedEventListener.aidl
+[ 60% 75156/123797] AIDL Java system/netd/server/aidl_api/netd_aidl_interface/7/android/net/InterfaceConfigurationParcel.aidl
+[ 60% 75157/123797] AIDL Java system/netd/server/aidl_api/netd_aidl_interface/7/android/net/MarkMaskParcel.aidl
+[ 60% 75158/123797] AIDL Java system/netd/server/aidl_api/netd_aidl_interface/7/android/net/NativeNetworkConfig.aidl
+[ 60% 75159/123797] AIDL Java system/netd/server/aidl_api/netd_aidl_interface/7/android/net/NativeNetworkType.aidl
+[ 60% 75160/123797] AIDL Java system/netd/server/aidl_api/netd_aidl_interface/7/android/net/NativeVpnType.aidl
+[ 60% 75161/123797] AIDL Java system/netd/server/aidl_api/netd_aidl_interface/7/android/net/RouteInfoParcel.aidl
+[ 60% 75162/123797] AIDL Java system/netd/server/aidl_api/netd_aidl_interface/7/android/net/TetherConfigParcel.aidl
+[ 60% 75163/123797] AIDL Java system/netd/server/aidl_api/netd_aidl_interface/7/android/net/TetherOffloadRuleParcel.aidl
+[ 60% 75164/123797] AIDL Java system/netd/server/aidl_api/netd_aidl_interface/7/android/net/TetherStatsParcel.aidl
+[ 60% 75165/123797] AIDL Java system/netd/server/aidl_api/netd_aidl_interface/7/android/net/UidRangeParcel.aidl
+[ 60% 75166/123797] AIDL Java system/netd/server/aidl_api/netd_aidl_interface/7/android/net/netd/aidl/NativeUidRangeConfig.aidl
+[ 60% 75167/123797] AIDL CHECK API: out/soong/.intermediates/system/netd/server/netd_event_listener_interface-api/dump against system/netd/server/aidl_api/netd_event_listener_interface/current
+[ 60% 75168/123797] AIDL CHECK API: system/netd/server/aidl_api/netd_event_listener_interface/current against system/netd/server/aidl_api/netd_event_listener_interface/1
+[ 60% 75169/123797] create out/soong/.intermediates/system/netd/server/netd_event_listener_interface-V1-cpp-source/gen/timestamp
+[ 60% 75170/123797] AIDL cpp system/netd/server/aidl_api/netd_event_listener_interface/1/android/net/metrics/INetdEventListener.aidl
+[ 60% 75171/123797] //system/netd/server:netd_aidl_interface-V7-cpp clang-tidy android/net/UidRangeParcel.cpp
+[ 60% 75172/123797] //system/netd/server:netd_aidl_interface-V7-cpp clang-tidy android/net/INetd.cpp
+[ 60% 75173/123797] //packages/modules/DnsResolver:dnsresolver_aidl_interface-V7-cpp clang++ android/net/ResolverHostsParcel.cpp
+[ 60% 75174/123797] //packages/modules/DnsResolver:dnsresolver_aidl_interface-V7-cpp clang++ android/net/IDnsResolver.cpp
+[ 60% 75175/123797] //packages/modules/DnsResolver:dnsresolver_aidl_interface-V7-cpp clang++ android/net/ResolverOptionsParcel.cpp
+[ 60% 75176/123797] //system/netd/server:netd_aidl_interface-V7-cpp clang-tidy android/net/netd/aidl/NativeUidRangeConfig.cpp
+[ 60% 75177/123797] //packages/modules/DnsResolver:dnsresolver_aidl_interface-V7-cpp clang++ android/net/ResolverParamsParcel.cpp
+[ 60% 75178/123797] //packages/modules/DnsResolver:dnsresolver_aidl_interface-V7-cpp clang-tidy android/net/ResolverHostsParcel.cpp
+[ 60% 75179/123797] //packages/modules/DnsResolver:dnsresolver_aidl_interface-V7-cpp clang-tidy android/net/ResolverOptionsParcel.cpp
+[ 60% 75180/123797] //packages/modules/DnsResolver:dnsresolver_aidl_interface-V7-cpp clang++ android/net/resolv/aidl/DnsHealthEventParcel.cpp
+[ 60% 75181/123797] //packages/modules/DnsResolver:dnsresolver_aidl_interface-V7-cpp clang-tidy android/net/IDnsResolver.cpp
+[ 60% 75182/123797] //packages/modules/DnsResolver:dnsresolver_aidl_interface-V7-cpp clang++ android/net/resolv/aidl/IDnsResolverUnsolicitedEventListener.cpp
+[ 60% 75183/123797] //packages/modules/DnsResolver:dnsresolver_aidl_interface-V7-cpp clang++ android/net/resolv/aidl/Nat64PrefixEventParcel.cpp
+[ 60% 75184/123797] //packages/modules/DnsResolver:dnsresolver_aidl_interface-V7-cpp clang-tidy android/net/ResolverParamsParcel.cpp
+[ 60% 75185/123797] //packages/modules/DnsResolver:dnsresolver_aidl_interface-V7-cpp clang++ android/net/resolv/aidl/PrivateDnsValidationEventParcel.cpp
+[ 60% 75186/123797] //packages/modules/DnsResolver:dnsresolver_aidl_interface-V7-cpp clang-tidy android/net/resolv/aidl/DnsHealthEventParcel.cpp
+[ 60% 75187/123797] //packages/modules/DnsResolver:dnsresolver_aidl_interface-V7-cpp clang-tidy android/net/resolv/aidl/IDnsResolverUnsolicitedEventListener.cpp
+[ 60% 75188/123797] //packages/modules/DnsResolver:dnsresolver_aidl_interface-V7-cpp clang-tidy android/net/resolv/aidl/Nat64PrefixEventParcel.cpp
+[ 60% 75189/123797] //system/netd/server:libnetd_server clang++ BandwidthController.cpp
+[ 60% 75190/123797] //packages/modules/DnsResolver:dnsresolver_aidl_interface-V7-cpp clang-tidy android/net/resolv/aidl/PrivateDnsValidationEventParcel.cpp
+[ 60% 75191/123797] //system/netd/server:libnetd_server clang++ ClatdController.cpp
+[ 60% 75192/123797] //system/netd/server:libnetd_server clang++ NetdConstants.cpp
+[ 60% 75193/123797] //system/netd/server:libnetd_server clang++ Controllers.cpp
+[ 60% 75194/123797] //system/netd/server:libnetd_server clang-tidy NetdConstants.cpp
+[ 60% 75195/123797] //system/netd/server:libnetd_server clang++ FirewallController.cpp
