@@ -1,434 +1,4 @@
-compress/zstd_decompress.c
-[ 48% 60078/123809] //external/zstd:libzstd clang lib/decompress/huf_decompress.c
-[ 48% 60079/123809] //external/zstd:libzstd clang lib/deprecated/zbuff_common.c
-[ 48% 60080/123809] //external/zstd:libzstd clang lib/compress/zstd_lazy.c
-[ 48% 60081/123809] //external/zstd:libzstd clang lib/deprecated/zbuff_decompress.c
-[ 48% 60082/123809] //external/zstd:libzstd clang lib/deprecated/zbuff_compress.c
-[ 48% 60083/123809] //external/zstd:libzstd clang lib/dictBuilder/cover.c
-[ 48% 60084/123809] //external/zstd:libzstd clang lib/dictBuilder/fastcover.c
-[ 48% 60085/123809] //external/zstd:libzstd clang lib/decompress/zstd_decompress_block.c
-[ 48% 60086/123809] //external/zstd:libzstd clang lib/dictBuilder/divsufsort.c
-[ 48% 60087/123809] //external/zstd:libzstd clang lib/dictBuilder/zdict.c
-[ 48% 60088/123809] //external/zstd:libzstd clang lib/legacy/zstd_v03.c
-[ 48% 60089/123809] //external/zstd:libzstd clang lib/legacy/zstd_v01.c
-[ 48% 60090/123809] //external/zstd:libzstd clang lib/legacy/zstd_v02.c
-[ 48% 60091/123809] //external/zstd:libzstd clang lib/legacy/zstd_v06.c
-[ 48% 60092/123809] //external/zstd:libzstd clang lib/legacy/zstd_v04.c
-[ 48% 60093/123809] //external/zstd:libzstd clang lib/common/debug.c
-[ 48% 60094/123809] //external/zstd:libzstd clang lib/legacy/zstd_v05.c
-[ 48% 60095/123809] //external/zstd:libzstd clang lib/common/entropy_common.c
-[ 48% 60096/123809] //external/zstd:libzstd clang lib/common/error_private.c
-[ 48% 60097/123809] //external/zstd:libzstd clang lib/common/pool.c
-[ 48% 60098/123809] //external/zstd:libzstd clang lib/common/threading.c
-[ 48% 60099/123809] //external/zstd:libzstd clang lib/legacy/zstd_v07.c
-[ 48% 60100/123809] //external/zstd:libzstd static link libzstd.a
-[ 48% 60101/123809] //external/zstd:libzstd clang lib/common/xxhash.c
-[ 48% 60102/123809] //external/zstd:libzstd clang lib/common/zstd_common.c
-[ 48% 60103/123809] //external/zstd:libzstd clang lib/common/fse_decompress.c
-[ 48% 60104/123809] //external/zstd:libzstd clang lib/compress/hist.c
-[ 48% 60105/123809] //external/zstd:libzstd clang lib/compress/fse_compress.c
-[ 48% 60106/123809] //external/zstd:libzstd clang lib/compress/zstd_compress_literals.c
-[ 48% 60107/123809] //external/zstd:libzstd clang lib/compress/huf_compress.c
-[ 48% 60108/123809] //external/zstd:libzstd clang lib/compress/zstd_compress_sequences.c
-[ 48% 60109/123809] //external/zstd:libzstd clang lib/compress/zstd_compress_superblock.c
-[ 48% 60110/123809] //external/zstd:libzstd clang lib/compress/zstd_compress.c
-[ 48% 60111/123809] //external/zstd:libzstd clang lib/compress/zstd_fast.c
-[ 48% 60112/123809] //external/zstd:libzstd clang lib/compress/zstd_ldm.c
-[ 48% 60113/123809] //external/zstd:libzstd clang lib/compress/zstd_double_fast.c
-[ 48% 60114/123809] //external/zstd:libzstd clang lib/compress/zstdmt_compress.c
-[ 48% 60115/123809] //external/zstd:libzstd clang lib/compress/zstd_opt.c
-[ 48% 60116/123809] //external/zstd:libzstd clang lib/decompress/zstd_ddict.c
-[ 48% 60117/123809] //external/zstd:libzstd clang lib/decompress/huf_decompress.c
-[ 48% 60118/123809] //external/zstd:libzstd clang lib/decompress/zstd_decompress.c
-[ 48% 60119/123809] //external/zstd:libzstd clang lib/deprecated/zbuff_common.c
-[ 48% 60120/123809] //external/zstd:libzstd clang lib/deprecated/zbuff_compress.c
-[ 48% 60121/123809] //external/zstd:libzstd clang lib/deprecated/zbuff_decompress.c
-[ 48% 60122/123809] //external/zstd:libzstd clang lib/dictBuilder/cover.c
-[ 48% 60123/123809] //external/zstd:libzstd clang lib/decompress/zstd_decompress_block.c
-[ 48% 60124/123809] //external/zstd:libzstd clang lib/dictBuilder/fastcover.c
-[ 48% 60125/123809] //external/zstd:libzstd clang lib/dictBuilder/divsufsort.c
-[ 48% 60126/123809] //external/zstd:libzstd clang lib/dictBuilder/zdict.c
-[ 48% 60127/123809] //external/zstd:libzstd clang lib/legacy/zstd_v01.c
-[ 48% 60128/123809] //external/zstd:libzstd clang lib/legacy/zstd_v03.c
-[ 48% 60129/123809] //external/zstd:libzstd clang lib/legacy/zstd_v02.c
-[ 48% 60130/123809] //external/zstd:libzstd clang lib/legacy/zstd_v04.c
-[ 48% 60131/123809] //external/zstd:libzstd clang lib/compress/zstd_lazy.c
-[ 48% 60132/123809] //external/zstd:libzstd clang lib/legacy/zstd_v05.c
-[ 48% 60133/123809] //external/zstd:libzstd clang lib/legacy/zstd_v06.c
-[ 48% 60134/123809] //external/zstd:libzstd clang lib/common/debug.c [linux_glibc]
-[ 48% 60135/123809] //external/zstd:libzstd clang lib/common/error_private.c [linux_glibc]
-[ 48% 60136/123809] //external/zstd:libzstd clang lib/common/entropy_common.c [linux_glibc]
-[ 48% 60137/123809] //external/zstd:libzstd clang lib/common/pool.c [linux_glibc]
-[ 48% 60138/123809] //external/zstd:libzstd clang lib/common/threading.c [linux_glibc]
-[ 48% 60139/123809] //external/zstd:libzstd clang lib/common/xxhash.c [linux_glibc]
-[ 48% 60140/123809] //external/zstd:libzstd clang lib/common/fse_decompress.c [linux_glibc]
-[ 48% 60141/123809] //external/zstd:libzstd clang lib/legacy/zstd_v07.c
-[ 48% 60142/123809] //external/zstd:libzstd static link libzstd.a
-[ 48% 60143/123809] //external/zstd:libzstd clang lib/common/zstd_common.c [linux_glibc]
-[ 48% 60144/123809] //external/zstd:libzstd clang lib/compress/hist.c [linux_glibc]
-[ 48% 60145/123809] //external/zstd:libzstd clang lib/compress/fse_compress.c [linux_glibc]
-[ 48% 60146/123809] //external/zstd:libzstd clang lib/compress/zstd_compress_literals.c [linux_glibc]
-[ 48% 60147/123809] //external/zstd:libzstd clang lib/compress/zstd_compress_sequences.c [linux_glibc]
-[ 48% 60148/123809] //external/zstd:libzstd clang lib/compress/huf_compress.c [linux_glibc]
-[ 48% 60149/123809] //external/zstd:libzstd clang lib/compress/zstd_compress_superblock.c [linux_glibc]
-[ 48% 60150/123809] //external/zstd:libzstd clang lib/compress/zstd_compress.c [linux_glibc]
-[ 48% 60151/123809] //external/zstd:libzstd clang lib/compress/zstd_double_fast.c [linux_glibc]
-[ 48% 60152/123809] //external/zstd:libzstd clang lib/compress/zstd_ldm.c [linux_glibc]
-[ 48% 60153/123809] //external/zstd:libzstd clang lib/compress/zstd_fast.c [linux_glibc]
-[ 48% 60154/123809] //external/zstd:libzstd clang lib/compress/zstdmt_compress.c [linux_glibc]
-[ 48% 60155/123809] //external/zstd:libzstd clang lib/compress/zstd_opt.c [linux_glibc]
-[ 48% 60156/123809] //external/zstd:libzstd clang lib/decompress/zstd_ddict.c [linux_glibc]
-[ 48% 60157/123809] //external/zstd:libzstd clang lib/decompress/zstd_decompress.c [linux_glibc]
-[ 48% 60158/123809] //external/zstd:libzstd clang lib/decompress/huf_decompress.c [linux_glibc]
-[ 48% 60159/123809] //external/zstd:libzstd clang lib/deprecated/zbuff_common.c [linux_glibc]
-[ 48% 60160/123809] //external/zstd:libzstd clang lib/deprecated/zbuff_compress.c [linux_glibc]
-[ 48% 60161/123809] //external/zstd:libzstd clang lib/deprecated/zbuff_decompress.c [linux_glibc]
-[ 48% 60162/123809] //external/zstd:libzstd clang lib/dictBuilder/cover.c [linux_glibc]
-[ 48% 60163/123809] //external/zstd:libzstd clang lib/decompress/zstd_decompress_block.c [linux_glibc]
-[ 48% 60164/123809] //external/zstd:libzstd clang lib/dictBuilder/fastcover.c [linux_glibc]
-[ 48% 60165/123809] //external/zstd:libzstd clang lib/dictBuilder/divsufsort.c [linux_glibc]
-[ 48% 60166/123809] //external/zstd:libzstd clang lib/dictBuilder/zdict.c [linux_glibc]
-[ 48% 60167/123809] //external/zstd:libzstd clang lib/legacy/zstd_v01.c [linux_glibc]
-[ 48% 60168/123809] //external/zstd:libzstd clang lib/legacy/zstd_v02.c [linux_glibc]
-[ 48% 60169/123809] //external/zstd:libzstd clang lib/legacy/zstd_v03.c [linux_glibc]
-[ 48% 60170/123809] //external/zstd:libzstd clang lib/legacy/zstd_v04.c [linux_glibc]
-[ 48% 60171/123809] //external/zstd:libzstd clang lib/legacy/zstd_v05.c [linux_glibc]
-[ 48% 60172/123809] //external/zstd:libzstd clang lib/compress/zstd_lazy.c [linux_glibc]
-[ 48% 60173/123809] //external/zstd:libzstd clang lib/decompress/huf_decompress_amd64.S [linux_glibc]
-[ 48% 60174/123809] //external/zstd:libzstd clang lib/legacy/zstd_v06.c [linux_glibc]
-[ 48% 60175/123809] //system/core/llkd:llkd clang++ llkd.cpp
-[ 48% 60176/123809] //external/zstd:libzstd clang lib/legacy/zstd_v07.c [linux_glibc]
-[ 48% 60177/123809] //external/zstd:libzstd static link libzstd.a [linux_glibc]
-[ 48% 60178/123809] //external/llvm/utils/TableGen:llvm-tblgen clang++ AsmWriterInst.cpp [linux_glibc]
-[ 48% 60179/123809] //external/llvm/utils/TableGen:llvm-tblgen clang++ Attributes.cpp [linux_glibc]
-[ 48% 60180/123809] //external/llvm/utils/TableGen:llvm-tblgen clang++ CTagsEmitter.cpp [linux_glibc]
-[ 48% 60181/123809] //external/llvm/utils/TableGen:llvm-tblgen clang++ CallingConvEmitter.cpp [linux_glibc]
-[ 48% 60182/123809] //external/llvm/utils/TableGen:llvm-tblgen clang++ AsmWriterEmitter.cpp [linux_glibc]
-[ 48% 60183/123809] //external/llvm/utils/TableGen:llvm-tblgen clang++ CodeEmitterGen.cpp [linux_glibc]
-[ 48% 60184/123809] //external/llvm/utils/TableGen:llvm-tblgen clang++ CodeGenInstruction.cpp [linux_glibc]
-[ 48% 60185/123809] //external/llvm/utils/TableGen:llvm-tblgen clang++ AsmMatcherEmitter.cpp [linux_glibc]
-[ 48% 60186/123809] //external/llvm/utils/TableGen:llvm-tblgen clang++ CodeGenMapTable.cpp [linux_glibc]
-[ 48% 60187/123809] //external/llvm/utils/TableGen:llvm-tblgen clang++ CodeGenDAGPatterns.cpp [linux_glibc]
-[ 48% 60188/123809] //external/llvm/utils/TableGen:llvm-tblgen clang++ CodeGenSchedule.cpp [linux_glibc]
-[ 48% 60189/123809] //external/llvm/utils/TableGen:llvm-tblgen clang++ CodeGenTarget.cpp [linux_glibc]
-[ 48% 60190/123809] //external/llvm/utils/TableGen:llvm-tblgen clang++ DAGISelEmitter.cpp [linux_glibc]
-[ 48% 60191/123809] //external/llvm/utils/TableGen:llvm-tblgen clang++ DAGISelMatcher.cpp [linux_glibc]
-[ 48% 60192/123809] //external/llvm/utils/TableGen:llvm-tblgen clang++ CodeGenRegisters.cpp [linux_glibc]
-[ 48% 60193/123809] //external/llvm/utils/TableGen:llvm-tblgen clang++ DAGISelMatcherOpt.cpp [linux_glibc]
-[ 48% 60194/123809] //external/llvm/utils/TableGen:llvm-tblgen clang++ DAGISelMatcherEmitter.cpp [linux_glibc]
-[ 48% 60195/123809] //external/llvm/utils/TableGen:llvm-tblgen clang++ DAGISelMatcherGen.cpp [linux_glibc]
-[ 48% 60196/123809] //external/llvm/utils/TableGen:llvm-tblgen clang++ DisassemblerEmitter.cpp [linux_glibc]
-[ 48% 60197/123809] //external/llvm/utils/TableGen:llvm-tblgen clang++ DFAPacketizerEmitter.cpp [linux_glibc]
-[ 48% 60198/123809] //external/llvm/utils/TableGen:llvm-tblgen clang++ FixedLenDecoderEmitter.cpp [linux_glibc]
-[ 48% 60199/123809] //external/llvm/utils/TableGen:llvm-tblgen clang++ FastISelEmitter.cpp [linux_glibc]
-[ 48% 60200/123809] //external/llvm/utils/TableGen:llvm-tblgen clang++ OptParserEmitter.cpp [linux_glibc]
-[ 48% 60201/123809] //external/llvm/utils/TableGen:llvm-tblgen clang++ InstrInfoEmitter.cpp [linux_glibc]
-[ 48% 60202/123809] //external/llvm/utils/TableGen:llvm-tblgen clang++ IntrinsicEmitter.cpp [linux_glibc]
-[ 48% 60203/123809] //external/llvm/utils/TableGen:llvm-tblgen clang++ PseudoLoweringEmitter.cpp [linux_glibc]
-[ 48% 60204/123809] //external/llvm/utils/TableGen:llvm-tblgen clang++ SearchableTableEmitter.cpp [linux_glibc]
-[ 48% 60205/123809] //external/llvm/utils/TableGen:llvm-tblgen clang++ TableGen.cpp [linux_glibc]
-[ 48% 60206/123809] //external/llvm/utils/TableGen:llvm-tblgen clang++ SubtargetEmitter.cpp [linux_glibc]
-[ 48% 60207/123809] //external/llvm/utils/TableGen:llvm-tblgen clang++ X86ModRMFilters.cpp [linux_glibc]
-[ 48% 60208/123809] //external/llvm/utils/TableGen:llvm-tblgen clang++ X86DisassemblerTables.cpp [linux_glibc]
-[ 48% 60209/123809] //external/llvm/utils/TableGen:llvm-tblgen clang++ X86RecognizableInstr.cpp [linux_glibc]
-[ 48% 60210/123809] //hardware/libhardware/modules/local_time:local_time.default clang local_time_hw.c
-[ 48% 60211/123809] //hardware/libhardware/modules/local_time:local_time.default clang local_time_hw.c [arm]
-[ 48% 60212/123809] //frameworks/base/tools/lock_agent:lockagent write dexpreopt.config [common]
-[ 48% 60213/123809] Copy: out/target/product/c7ltechn/dexpreopt_config/lockagent_dexpreopt.config
-[ 48% 60214/123809] //frameworks/base/tools/lock_agent:lockagent_crasher clang++ crasher.cpp
-[ 48% 60215/123809] //system/memory/lmkd:lmkd clang++ lmkd.cpp
-[ 48% 60216/123809] cp out/soong/.intermediates/system/logging/logcat/logcatd/android_arm64_armv8-a_cortex-a53/logcatd
-[ 48% 60217/123809] target Prebuilt: logcatd (out/target/product/c7ltechn/obj/EXECUTABLES/logcatd_intermediates/logcatd)
-[ 48% 60218/123809] Install: out/target/product/c7ltechn/system/bin/logcatd
-[ 48% 60219/123809] //external/llvm/utils/TableGen:llvm-tblgen clang++ RegisterInfoEmitter.cpp [linux_glibc]
-[ 48% 60220/123809] //external/llvm/utils/TableGen:llvm-tblgen link llvm-tblgen [linux_glibc]
-[ 48% 60221/123809] //external/llvm/utils/TableGen:llvm-tblgen install llvm-tblgen [linux_glibc]
-[ 48% 60222/123809] LLVM TableGen external/clang/include/clang/Driver/Options.td => out/soong/.intermediates/external/clang/clang-gen-options/gen/clang/Driver/Options.inc
-[ 48% 60223/123809] //system/logging/logd:logd clang++ main.cpp
-[ 48% 60224/123809] LLVM TableGen external/llvm/lib/Target/AArch64/AArch64.td => out/soong/.intermediates/external/llvm/lib/Target/AArch64/llvm-gen-aarch64/gen/AArch64GenRegisterInfo.inc
-[ 48% 60225/123809] LLVM TableGen external/llvm/lib/Target/AArch64/AArch64.td => out/soong/.intermediates/external/llvm/lib/Target/AArch64/llvm-gen-aarch64/gen/AArch64GenAsmWriter.inc
-[ 48% 60226/123809] LLVM TableGen external/llvm/lib/Target/AArch64/AArch64.td => out/soong/.intermediates/external/llvm/lib/Target/AArch64/llvm-gen-aarch64/gen/AArch64GenAsmWriter1.inc
-[ 48% 60227/123809] LLVM TableGen external/llvm/lib/Target/AArch64/AArch64.td => out/soong/.intermediates/external/llvm/lib/Target/AArch64/llvm-gen-aarch64/gen/AArch64GenInstrInfo.inc
-[ 48% 60228/123809] //system/logging/logcat:logcat clang++ logcat.cpp
-[ 48% 60229/123809] LLVM TableGen external/llvm/lib/Target/AArch64/AArch64.td => out/soong/.intermediates/external/llvm/lib/Target/AArch64/llvm-gen-aarch64/gen/AArch64GenCallingConv.inc
-[ 48% 60230/123809] LLVM TableGen external/llvm/lib/Target/AArch64/AArch64.td => out/soong/.intermediates/external/llvm/lib/Target/AArch64/llvm-gen-aarch64/gen/AArch64GenAsmMatcher.inc
-[ 48% 60231/123809] LLVM TableGen external/llvm/lib/Target/AArch64/AArch64.td => out/soong/.intermediates/external/llvm/lib/Target/AArch64/llvm-gen-aarch64/gen/AArch64GenDAGISel.inc
-[ 48% 60232/123809] LLVM TableGen external/llvm/lib/Target/AArch64/AArch64.td => out/soong/.intermediates/external/llvm/lib/Target/AArch64/llvm-gen-aarch64/gen/AArch64GenMCCodeEmitter.inc
-[ 48% 60233/123809] LLVM TableGen external/llvm/lib/Target/AArch64/AArch64.td => out/soong/.intermediates/external/llvm/lib/Target/AArch64/llvm-gen-aarch64/gen/AArch64GenFastISel.inc
-[ 48% 60234/123809] LLVM TableGen external/llvm/lib/Target/AArch64/AArch64.td => out/soong/.intermediates/external/llvm/lib/Target/AArch64/llvm-gen-aarch64/gen/AArch64GenDisassemblerTables.inc
-[ 48% 60235/123809] LLVM TableGen external/llvm/lib/Target/AArch64/AArch64.td => out/soong/.intermediates/external/llvm/lib/Target/AArch64/llvm-gen-aarch64/gen/AArch64GenSystemOperands.inc
-[ 48% 60236/123809] LLVM TableGen external/llvm/lib/Target/AArch64/AArch64.td => out/soong/.intermediates/external/llvm/lib/Target/AArch64/llvm-gen-aarch64/gen/AArch64GenSubtargetInfo.inc
-[ 48% 60237/123809] LLVM TableGen external/llvm/lib/Target/AArch64/AArch64.td => out/soong/.intermediates/external/llvm/lib/Target/AArch64/llvm-gen-aarch64/gen/AArch64GenMCPseudoLowering.inc
-[ 48% 60238/123809] LLVM TableGen external/llvm/lib/Target/ARM/ARM.td => out/soong/.intermediates/external/llvm/lib/Target/ARM/llvm-gen-arm/gen/ARMGenRegisterInfo.inc
-[ 48% 60239/123809] LLVM TableGen external/llvm/lib/Target/ARM/ARM.td => out/soong/.intermediates/external/llvm/lib/Target/ARM/llvm-gen-arm/gen/ARMGenCodeEmitter.inc
-[ 48% 60240/123809] LLVM TableGen external/llvm/lib/Target/ARM/ARM.td => out/soong/.intermediates/external/llvm/lib/Target/ARM/llvm-gen-arm/gen/ARMGenMCCodeEmitter.inc
-[ 48% 60241/123809] LLVM TableGen external/llvm/lib/Target/ARM/ARM.td => out/soong/.intermediates/external/llvm/lib/Target/ARM/llvm-gen-arm/gen/ARMGenInstrInfo.inc
-[ 48% 60242/123809] LLVM TableGen external/llvm/lib/Target/ARM/ARM.td => out/soong/.intermediates/external/llvm/lib/Target/ARM/llvm-gen-arm/gen/ARMGenAsmWriter.inc
-[ 48% 60243/123809] LLVM TableGen external/llvm/lib/Target/ARM/ARM.td => out/soong/.intermediates/external/llvm/lib/Target/ARM/llvm-gen-arm/gen/ARMGenMCPseudoLowering.inc
-[ 48% 60244/123809] LLVM TableGen external/llvm/lib/Target/ARM/ARM.td => out/soong/.intermediates/external/llvm/lib/Target/ARM/llvm-gen-arm/gen/ARMGenAsmMatcher.inc
-[ 48% 60245/123809] LLVM TableGen external/llvm/lib/Target/ARM/ARM.td => out/soong/.intermediates/external/llvm/lib/Target/ARM/llvm-gen-arm/gen/ARMGenDAGISel.inc
-[ 48% 60246/123809] LLVM TableGen external/llvm/lib/Target/ARM/ARM.td => out/soong/.intermediates/external/llvm/lib/Target/ARM/llvm-gen-arm/gen/ARMGenFastISel.inc
-[ 48% 60247/123809] LLVM TableGen external/llvm/lib/Target/ARM/ARM.td => out/soong/.intermediates/external/llvm/lib/Target/ARM/llvm-gen-arm/gen/ARMGenCallingConv.inc
-[ 48% 60248/123809] LLVM TableGen external/llvm/include/llvm/IR/Attributes.td => out/soong/.intermediates/external/llvm/llvm-gen-attributes/gen/llvm/IR/Attributes.inc
-[ 48% 60249/123809] LLVM TableGen external/llvm/lib/IR/AttributesCompatFunc.td => out/soong/.intermediates/external/llvm/lib/IR/llvm-gen-core/gen/AttributesCompatFunc.inc
-[ 48% 60250/123809] LLVM TableGen external/llvm/include/llvm/IR/Intrinsics.td => out/soong/.intermediates/external/llvm/llvm-gen-intrinsics/gen/llvm/IR/Intrinsics.gen
-[ 48% 60251/123809] LLVM TableGen external/llvm/lib/Target/ARM/ARM.td => out/soong/.intermediates/external/llvm/lib/Target/ARM/llvm-gen-arm/gen/ARMGenDisassemblerTables.inc
-[ 48% 60252/123809] LLVM TableGen external/llvm/lib/Target/ARM/ARM.td => out/soong/.intermediates/external/llvm/lib/Target/ARM/llvm-gen-arm/gen/ARMGenSubtargetInfo.inc
-[ 48% 60253/123809] //external/clang/utils/TableGen:clang-tblgen clang++ ClangASTNodesEmitter.cpp [linux_glibc]
-[ 48% 60254/123809] //external/clang/utils/TableGen:clang-tblgen clang++ ClangCommentCommandInfoEmitter.cpp [linux_glibc]
-[ 48% 60255/123809] //frameworks/compile/libbcc/tools/bcc_strip_attr:bcc_strip_attr clang++ bcc_strip_attr.cpp [linux_glibc]
-[ 48% 60256/123809] //external/clang/utils/TableGen:clang-tblgen clang++ ClangCommentHTMLNamedCharacterReferenceEmitter.cpp [linux_glibc]
-[ 48% 60257/123809] //external/clang/utils/TableGen:clang-tblgen clang++ ClangCommentHTMLTagsEmitter.cpp [linux_glibc]
-[ 48% 60258/123809] //external/clang/utils/TableGen:clang-tblgen clang++ ClangDiagnosticsEmitter.cpp [linux_glibc]
-[ 48% 60259/123809] //external/clang/utils/TableGen:clang-tblgen clang++ ClangSACheckersEmitter.cpp [linux_glibc]
-[ 48% 60260/123809] //external/clang/utils/TableGen:clang-tblgen clang++ TableGen.cpp [linux_glibc]
-[ 48% 60261/123809] //external/clang/utils/TableGen:clang-tblgen clang++ ClangAttrEmitter.cpp [linux_glibc]
-[ 48% 60262/123809] //external/clang/utils/TableGen:clang-tblgen clang++ NeonEmitter.cpp [linux_glibc]
-[ 48% 60263/123809] //external/clang/utils/TableGen:clang-tblgen link clang-tblgen [linux_glibc]
-[ 48% 60264/123809] //external/clang/utils/TableGen:clang-tblgen install clang-tblgen [linux_glibc]
-[ 48% 60265/123809] Clang TableGen external/clang/include/clang/Basic/arm_neon.td => out/soong/.intermediates/external/clang/clang-gen-arm-neon/gen/clang/Basic/arm_neon.inc
-[ 48% 60266/123809] Clang TableGen external/clang/include/clang/Basic/arm_neon.td => out/soong/.intermediates/external/clang/clang-gen-arm-neon/gen/clang/Basic/arm_neon.h
-[ 48% 60267/123809] Clang TableGen external/clang/include/clang/Basic/Attr.td => out/soong/.intermediates/external/clang/clang-gen-attributes/gen/clang/AST/AttrDump.inc
-[ 48% 60268/123809] Clang TableGen external/clang/include/clang/Basic/Attr.td => out/soong/.intermediates/external/clang/clang-gen-attributes/gen/clang/AST/AttrImpl.inc
-[ 48% 60269/123809] Clang TableGen external/clang/include/clang/Basic/Attr.td => out/soong/.intermediates/external/clang/clang-gen-attributes/gen/clang/AST/Attrs.inc
-[ 48% 60270/123809] Clang TableGen external/clang/include/clang/Basic/Attr.td => out/soong/.intermediates/external/clang/clang-gen-attributes/gen/clang/AST/AttrVisitor.inc
-[ 48% 60271/123809] Clang TableGen external/clang/include/clang/Basic/Attr.td => out/soong/.intermediates/external/clang/clang-gen-attributes/gen/clang/Basic/AttrHasAttributeImpl.inc
-[ 48% 60272/123809] Clang TableGen external/clang/include/clang/Basic/Attr.td => out/soong/.intermediates/external/clang/clang-gen-attributes/gen/clang/Basic/AttrList.inc
-[ 48% 60273/123809] Clang TableGen external/clang/include/clang/Basic/Attr.td => out/soong/.intermediates/external/clang/clang-gen-attributes/gen/clang/Parse/AttrParserStringSwitches.inc
-[ 48% 60274/123809] Clang TableGen external/clang/include/clang/Basic/Attr.td => out/soong/.intermediates/external/clang/clang-gen-attributes/gen/clang/Sema/AttrParsedAttrImpl.inc
-[ 48% 60275/123809] Clang TableGen external/clang/include/clang/Basic/Attr.td => out/soong/.intermediates/external/clang/clang-gen-attributes/gen/clang/Sema/AttrParsedAttrKinds.inc
-[ 48% 60276/123809] Clang TableGen external/clang/include/clang/Basic/Attr.td => out/soong/.intermediates/external/clang/clang-gen-attributes/gen/clang/Sema/AttrParsedAttrList.inc
-[ 48% 60277/123809] Clang TableGen external/clang/include/clang/Basic/Attr.td => out/soong/.intermediates/external/clang/clang-gen-attributes/gen/clang/Sema/AttrSpellingListIndex.inc
-[ 48% 60278/123809] Clang TableGen external/clang/include/clang/Basic/Attr.td => out/soong/.intermediates/external/clang/clang-gen-attributes/gen/clang/Sema/AttrTemplateInstantiate.inc
-[ 48% 60279/123809] Clang TableGen external/clang/include/clang/Basic/Attr.td => out/soong/.intermediates/external/clang/clang-gen-attributes/gen/clang/Serialization/AttrPCHRead.inc
-[ 48% 60280/123809] Clang TableGen external/clang/include/clang/Basic/Attr.td => out/soong/.intermediates/external/clang/clang-gen-attributes/gen/clang/Serialization/AttrPCHWrite.inc
-[ 48% 60281/123809] Clang TableGen external/clang/include/clang/StaticAnalyzer/Checkers/Checkers.td => out/soong/.intermediates/external/clang/clang-gen-checkers/gen/clang/StaticAnalyzer/Checkers/Checkers.inc
-[ 48% 60282/123809] Clang TableGen external/clang/include/clang/AST/CommentCommands.td => out/soong/.intermediates/external/clang/clang-gen-comment-commands/gen/clang/AST/CommentCommandInfo.inc
-[ 48% 60283/123809] Clang TableGen external/clang/include/clang/AST/CommentCommands.td => out/soong/.intermediates/external/clang/clang-gen-comment-commands/gen/clang/AST/CommentCommandList.inc
-[ 48% 60284/123809] Clang TableGen external/clang/include/clang/AST/CommentHTMLNamedCharacterReferences.td => out/soong/.intermediates/external/clang/clang-gen-comment-html-named-character-references/gen/clang/AST/CommentHTMLNamedCharacterReferences.inc
-[ 48% 60285/123809] Clang TableGen external/clang/include/clang/Basic/CommentNodes.td => out/soong/.intermediates/external/clang/clang-gen-comment-nodes/gen/clang/AST/CommentNodes.inc
-[ 48% 60286/123809] Clang TableGen external/clang/include/clang/Basic/DeclNodes.td => out/soong/.intermediates/external/clang/clang-gen-declnodes/gen/clang/AST/DeclNodes.inc
-[ 48% 60287/123809] Clang TableGen external/clang/include/clang/Basic/Diagnostic.td => out/soong/.intermediates/external/clang/clang-gen-diagnostics/gen/clang/Basic/DiagnosticAnalysisKinds.inc
-[ 48% 60288/123809] Clang TableGen external/clang/include/clang/Basic/Diagnostic.td => out/soong/.intermediates/external/clang/clang-gen-diagnostics/gen/clang/Basic/DiagnosticASTKinds.inc
-[ 48% 60289/123809] Clang TableGen external/clang/include/clang/Basic/Diagnostic.td => out/soong/.intermediates/external/clang/clang-gen-diagnostics/gen/clang/Basic/DiagnosticCommentKinds.inc
-[ 48% 60290/123809] Clang TableGen external/clang/include/clang/Basic/Diagnostic.td => out/soong/.intermediates/external/clang/clang-gen-diagnostics/gen/clang/Basic/DiagnosticCommonKinds.inc
-[ 48% 60291/123809] Clang TableGen external/clang/include/clang/Basic/Diagnostic.td => out/soong/.intermediates/external/clang/clang-gen-diagnostics/gen/clang/Basic/DiagnosticDriverKinds.inc
-[ 48% 60292/123809] Clang TableGen external/clang/include/clang/Basic/Diagnostic.td => out/soong/.intermediates/external/clang/clang-gen-diagnostics/gen/clang/Basic/DiagnosticFrontendKinds.inc
-[ 48% 60293/123809] Clang TableGen external/clang/include/clang/Basic/Diagnostic.td => out/soong/.intermediates/external/clang/clang-gen-diagnostics/gen/clang/Basic/DiagnosticLexKinds.inc
-[ 48% 60294/123809] Clang TableGen external/clang/include/clang/Basic/Diagnostic.td => out/soong/.intermediates/external/clang/clang-gen-diagnostics/gen/clang/Basic/DiagnosticParseKinds.inc
-[ 48% 60295/123809] Clang TableGen external/clang/include/clang/Basic/Diagnostic.td => out/soong/.intermediates/external/clang/clang-gen-diagnostics/gen/clang/Basic/DiagnosticSemaKinds.inc
-[ 48% 60296/123809] Clang TableGen external/clang/include/clang/Basic/Diagnostic.td => out/soong/.intermediates/external/clang/clang-gen-diagnostics/gen/clang/Basic/DiagnosticSerializationKinds.inc
-[ 48% 60297/123809] Clang TableGen external/clang/include/clang/Basic/Diagnostic.td => out/soong/.intermediates/external/clang/clang-gen-diagnostics/gen/clang/Basic/DiagnosticGroups.inc
-[ 48% 60298/123809] Clang TableGen external/clang/include/clang/Basic/Diagnostic.td => out/soong/.intermediates/external/clang/clang-gen-diagnostics/gen/clang/Basic/DiagnosticIndexName.inc
-[ 48% 60299/123809] Clang TableGen external/clang/include/clang/AST/CommentHTMLTags.td => out/soong/.intermediates/external/clang/clang-gen-html-tags/gen/clang/AST/CommentHTMLTagsProperties.inc
-[ 48% 60300/123809] Clang TableGen external/clang/include/clang/AST/CommentHTMLTags.td => out/soong/.intermediates/external/clang/clang-gen-html-tags/gen/clang/AST/CommentHTMLTags.inc
-[ 48% 60301/123809] Clang TableGen external/clang/include/clang/Basic/StmtNodes.td => out/soong/.intermediates/external/clang/clang-gen-statnodes/gen/clang/AST/StmtNodes.inc
-[ 48% 60302/123809] //external/llvm/lib/Target/AArch64:libLLVMAArch64CodeGen clang++ AArch64A53Fix835769.cpp
-[ 48% 60303/123809] //external/llvm/lib/Target/AArch64/AsmParser:libLLVMAArch64AsmParser clang++ AArch64AsmParser.cpp
-[ 48% 60304/123809] //external/llvm/lib/Target/AArch64/AsmParser:libLLVMAArch64AsmParser static link libLLVMAArch64AsmParser.a
-[ 48% 60305/123809] //external/llvm/lib/Target/AArch64:libLLVMAArch64CodeGen clang++ AArch64AddressTypePromotion.cpp
-[ 48% 60306/123809] //external/llvm/lib/Target/AArch64:libLLVMAArch64CodeGen clang++ AArch64AdvSIMDScalarPass.cpp
-[ 48% 60307/123809] //external/llvm/lib/Target/AArch64:libLLVMAArch64CodeGen clang++ AArch64A57FPLoadBalancing.cpp
-[ 48% 60308/123809] //external/llvm/lib/Target/AArch64:libLLVMAArch64CodeGen clang++ AArch64BranchRelaxation.cpp
-[ 48% 60309/123809] //external/llvm/lib/Target/AArch64:libLLVMAArch64CodeGen clang++ AArch64AsmPrinter.cpp
-[ 48% 60310/123809] //external/llvm/lib/Target/AArch64/InstPrinter:libLLVMAArch64AsmPrinter clang++ AArch64InstPrinter.cpp
-[ 48% 60311/123809] //external/llvm/lib/Target/AArch64/InstPrinter:libLLVMAArch64AsmPrinter static link libLLVMAArch64AsmPrinter.a
-[ 48% 60312/123809] //external/llvm/lib/Target/AArch64:libLLVMAArch64CodeGen clang++ AArch64CleanupLocalDynamicTLSPass.cpp
-[ 48% 60313/123809] //external/llvm/lib/Target/AArch64:libLLVMAArch64CodeGen clang++ AArch64ConditionOptimizer.cpp
-[ 48% 60314/123809] //external/llvm/lib/Target/AArch64:libLLVMAArch64CodeGen clang++ AArch64CollectLOH.cpp
-[ 48% 60315/123809] //external/llvm/lib/Target/AArch64:libLLVMAArch64CodeGen clang++ AArch64DeadRegisterDefinitionsPass.cpp
-[ 48% 60316/123809] //external/llvm/lib/Target/AArch64:libLLVMAArch64CodeGen clang++ AArch64ConditionalCompares.cpp
-[ 48% 60317/123809] //external/llvm/lib/Target/AArch64:libLLVMAArch64CodeGen clang++ AArch64FrameLowering.cpp
-[ 48% 60318/123809] //external/llvm/lib/Target/AArch64:libLLVMAArch64CodeGen clang++ AArch64ExpandPseudoInsts.cpp
-[ 48% 60319/123809] //external/llvm/lib/Target/AArch64:libLLVMAArch64CodeGen clang++ AArch64FastISel.cpp
-[ 48% 60320/123809] //external/llvm/lib/Target/AArch64:libLLVMAArch64CodeGen clang++ AArch64ISelDAGToDAG.cpp
-[ 48% 60321/123809] //external/llvm/lib/Target/AArch64:libLLVMAArch64CodeGen clang++ AArch64ISelLowering.cpp
-[ 48% 60322/123809] //external/llvm/lib/Target/AArch64:libLLVMAArch64CodeGen clang++ AArch64MCInstLower.cpp
-[ 48% 60323/123809] //external/llvm/lib/Target/AArch64:libLLVMAArch64CodeGen clang++ AArch64InstrInfo.cpp
-[ 48% 60324/123809] //external/llvm/lib/Target/AArch64:libLLVMAArch64CodeGen clang++ AArch64LoadStoreOptimizer.cpp
-[ 48% 60325/123809] //external/llvm/lib/Target/AArch64:libLLVMAArch64CodeGen clang++ AArch64RedundantCopyElimination.cpp
-[ 48% 60326/123809] //external/llvm/lib/Target/AArch64:libLLVMAArch64CodeGen clang++ AArch64PromoteConstant.cpp
-[ 48% 60327/123809] //external/llvm/lib/Target/AArch64:libLLVMAArch64CodeGen clang++ AArch64PBQPRegAlloc.cpp
-[ 48% 60328/123809] //external/llvm/lib/Target/AArch64:libLLVMAArch64CodeGen clang++ AArch64RegisterInfo.cpp
-[ 48% 60329/123809] //external/llvm/lib/Target/AArch64:libLLVMAArch64CodeGen clang++ AArch64StorePairSuppress.cpp
-[ 48% 60330/123809] //external/llvm/lib/Target/AArch64:libLLVMAArch64CodeGen clang++ AArch64SelectionDAGInfo.cpp
-[ 48% 60331/123809] //external/llvm/lib/Target/AArch64:libLLVMAArch64CodeGen clang++ AArch64Subtarget.cpp
-[ 48% 60332/123809] //external/llvm/lib/Target/AArch64:libLLVMAArch64CodeGen clang++ AArch64TargetTransformInfo.cpp
-[ 48% 60333/123809] //external/llvm/lib/Target/AArch64:libLLVMAArch64CodeGen clang++ AArch64TargetObjectFile.cpp
-[ 48% 60334/123809] //external/llvm/lib/Target/AArch64:libLLVMAArch64CodeGen clang++ AArch64TargetMachine.cpp
-[ 48% 60335/123809] //external/llvm/lib/Target/AArch64:libLLVMAArch64CodeGen static link libLLVMAArch64CodeGen.a
-[ 48% 60336/123809] //external/llvm/lib/Target/AArch64/MCTargetDesc:libLLVMAArch64Desc clang++ AArch64ELFObjectWriter.cpp
-[ 48% 60337/123809] //external/llvm/lib/Target/AArch64/MCTargetDesc:libLLVMAArch64Desc clang++ AArch64AsmBackend.cpp
-[ 48% 60338/123809] //external/llvm/lib/Target/AArch64/MCTargetDesc:libLLVMAArch64Desc clang++ AArch64ELFStreamer.cpp
-[ 48% 60339/123809] //external/llvm/lib/Target/AArch64/MCTargetDesc:libLLVMAArch64Desc clang++ AArch64MCAsmInfo.cpp
-[ 48% 60340/123809] //external/llvm/lib/Target/AArch64/MCTargetDesc:libLLVMAArch64Desc clang++ AArch64MCExpr.cpp
-[ 48% 60341/123809] //external/llvm/lib/Target/AArch64/MCTargetDesc:libLLVMAArch64Desc clang++ AArch64MCCodeEmitter.cpp
-[ 48% 60342/123809] //external/llvm/lib/Target/AArch64/MCTargetDesc:libLLVMAArch64Desc clang++ AArch64MachObjectWriter.cpp
-[ 48% 60343/123809] //external/llvm/lib/Target/AArch64/MCTargetDesc:libLLVMAArch64Desc clang++ AArch64MCTargetDesc.cpp
-[ 48% 60344/123809] //external/llvm/lib/Target/AArch64/MCTargetDesc:libLLVMAArch64Desc clang++ AArch64TargetStreamer.cpp
-[ 48% 60345/123809] //external/llvm/lib/Target/AArch64/MCTargetDesc:libLLVMAArch64Desc static link libLLVMAArch64Desc.a
-[ 48% 60346/123809] //external/llvm/lib/Target/AArch64/TargetInfo:libLLVMAArch64Info clang++ AArch64TargetInfo.cpp
-[ 48% 60347/123809] //external/llvm/lib/Target/AArch64/TargetInfo:libLLVMAArch64Info static link libLLVMAArch64Info.a
-[ 48% 60348/123809] //external/llvm/lib/Target/AArch64/Utils:libLLVMAArch64Utils clang++ AArch64BaseInfo.cpp
-[ 48% 60349/123809] //external/llvm/lib/Target/AArch64/Utils:libLLVMAArch64Utils static link libLLVMAArch64Utils.a
-[ 48% 60350/123809] //external/llvm/lib/Target/AArch64/Disassembler:libLLVMAArch64Disassembler clang++ AArch64ExternalSymbolizer.cpp
-[ 48% 60351/123809] //external/llvm/lib/Target/AArch64/Disassembler:libLLVMAArch64Disassembler clang++ AArch64Disassembler.cpp
-[ 48% 60352/123809] //external/llvm/lib/Target/AArch64/Disassembler:libLLVMAArch64Disassembler static link libLLVMAArch64Disassembler.a
-[ 48% 60353/123809] //external/llvm/lib/Target/ARM/InstPrinter:libLLVMARMAsmPrinter clang++ ARMInstPrinter.cpp
-[ 48% 60354/123809] //external/llvm/lib/Target/ARM/InstPrinter:libLLVMARMAsmPrinter static link libLLVMARMAsmPrinter.a
-[ 48% 60355/123809] //external/llvm/lib/Target/ARM:libLLVMARMCodeGen clang++ A15SDOptimizer.cpp
-[ 48% 60356/123809] //external/llvm/lib/Target/ARM:libLLVMARMCodeGen clang++ ARMAsmPrinter.cpp
-[ 48% 60357/123809] //external/llvm/lib/Target/ARM:libLLVMARMCodeGen clang++ ARMBaseInstrInfo.cpp
-[ 48% 60358/123809] //external/llvm/lib/Target/ARM/AsmParser:libLLVMARMAsmParser clang++ ARMAsmParser.cpp
-[ 48% 60359/123809] //external/llvm/lib/Target/ARM/AsmParser:libLLVMARMAsmParser static link libLLVMARMAsmParser.a
-[ 48% 60360/123809] //external/llvm/lib/Target/ARM:libLLVMARMCodeGen clang++ ARMBaseRegisterInfo.cpp
-[ 48% 60361/123809] //external/llvm/lib/Target/ARM:libLLVMARMCodeGen clang++ ARMConstantPoolValue.cpp
-[ 48% 60362/123809] //external/llvm/lib/Target/ARM:libLLVMARMCodeGen clang++ ARMConstantIslandPass.cpp
-[ 48% 60363/123809] //external/llvm/lib/Target/ARM:libLLVMARMCodeGen clang++ ARMExpandPseudoInsts.cpp
-[ 48% 60364/123809] //external/llvm/lib/Target/ARM:libLLVMARMCodeGen clang++ ARMHazardRecognizer.cpp
-[ 48% 60365/123809] //external/llvm/lib/Target/ARM:libLLVMARMCodeGen clang++ ARMFrameLowering.cpp
-[ 48% 60366/123809] //external/llvm/lib/Target/ARM:libLLVMARMCodeGen clang++ ARMFastISel.cpp
-[ 48% 60367/123809] //external/llvm/lib/Target/ARM:libLLVMARMCodeGen clang++ ARMInstrInfo.cpp
-[ 48% 60368/123809] //external/llvm/lib/Target/ARM:libLLVMARMCodeGen clang++ ARMISelDAGToDAG.cpp
-[ 48% 60369/123809] //external/llvm/lib/Target/ARM:libLLVMARMCodeGen clang++ ARMMCInstLower.cpp
-[ 48% 60370/123809] //external/llvm/lib/Target/ARM:libLLVMARMCodeGen clang++ ARMMachineFunctionInfo.cpp
-[ 48% 60371/123809] //external/llvm/lib/Target/ARM:libLLVMARMCodeGen clang++ ARMLoadStoreOptimizer.cpp
-[ 48% 60372/123809] //external/llvm/lib/Target/ARM:libLLVMARMCodeGen clang++ ARMOptimizeBarriersPass.cpp
-[ 48% 60373/123809] //external/llvm/lib/Target/ARM:libLLVMARMCodeGen clang++ ARMISelLowering.cpp
-[ 48% 60374/123809] //external/llvm/lib/Target/ARM:libLLVMARMCodeGen clang++ ARMRegisterInfo.cpp
-[ 48% 60375/123809] //external/llvm/lib/Target/ARM:libLLVMARMCodeGen clang++ ARMSelectionDAGInfo.cpp
-[ 48% 60376/123809] //external/llvm/lib/Target/ARM:libLLVMARMCodeGen clang++ ARMSubtarget.cpp
-[ 48% 60377/123809] //external/llvm/lib/Target/ARM:libLLVMARMCodeGen clang++ ARMTargetObjectFile.cpp
-[ 48% 60378/123809] //external/llvm/lib/Target/ARM:libLLVMARMCodeGen clang++ ARMTargetMachine.cpp
-[ 48% 60379/123809] //external/llvm/lib/Target/ARM:libLLVMARMCodeGen clang++ MLxExpansionPass.cpp
-[ 48% 60380/123809] //external/llvm/lib/Target/ARM:libLLVMARMCodeGen clang++ ARMTargetTransformInfo.cpp
-[ 48% 60381/123809] //external/llvm/lib/Target/ARM:libLLVMARMCodeGen clang++ Thumb1InstrInfo.cpp
-[ 48% 60382/123809] //external/llvm/lib/Target/ARM:libLLVMARMCodeGen clang++ Thumb2ITBlockPass.cpp
-[ 48% 60383/123809] //external/llvm/lib/Target/ARM:libLLVMARMCodeGen clang++ Thumb1FrameLowering.cpp
-[ 48% 60384/123809] //external/llvm/lib/Target/ARM:libLLVMARMCodeGen clang++ Thumb2InstrInfo.cpp
-[ 48% 60385/123809] //external/llvm/lib/Target/ARM/MCTargetDesc:libLLVMARMDesc clang++ ARMAsmBackend.cpp
-[ 48% 60386/123809] //external/llvm/lib/Target/ARM/MCTargetDesc:libLLVMARMDesc clang++ ARMELFObjectWriter.cpp
-[ 48% 60387/123809] //external/llvm/lib/Target/ARM:libLLVMARMCodeGen clang++ ThumbRegisterInfo.cpp
-[ 48% 60388/123809] //external/llvm/lib/Target/ARM:libLLVMARMCodeGen clang++ Thumb2SizeReduction.cpp
-[ 48% 60389/123809] //external/llvm/lib/Target/ARM:libLLVMARMCodeGen static link libLLVMARMCodeGen.a
-[ 48% 60390/123809] //external/llvm/lib/Target/ARM/MCTargetDesc:libLLVMARMDesc clang++ ARMMCAsmInfo.cpp
-[ 48% 60391/123809] //external/llvm/lib/Target/ARM/MCTargetDesc:libLLVMARMDesc clang++ ARMELFStreamer.cpp
-[ 48% 60392/123809] //external/llvm/lib/Target/ARM/MCTargetDesc:libLLVMARMDesc clang++ ARMMCExpr.cpp
-[ 48% 60393/123809] //external/llvm/lib/Target/ARM/MCTargetDesc:libLLVMARMDesc clang++ ARMMachORelocationInfo.cpp
-[ 48% 60394/123809] //external/llvm/lib/Target/ARM/MCTargetDesc:libLLVMARMDesc clang++ ARMMachObjectWriter.cpp
-[ 48% 60395/123809] //external/llvm/lib/Target/ARM/MCTargetDesc:libLLVMARMDesc clang++ ARMMCCodeEmitter.cpp
-[ 48% 60396/123809] //external/llvm/lib/Target/ARM/MCTargetDesc:libLLVMARMDesc clang++ ARMUnwindOpAsm.cpp
-[ 48% 60397/123809] //external/llvm/lib/Target/ARM/MCTargetDesc:libLLVMARMDesc clang++ ARMTargetStreamer.cpp
-[ 48% 60398/123809] //external/llvm/lib/Target/ARM/MCTargetDesc:libLLVMARMDesc clang++ ARMMCTargetDesc.cpp
-[ 48% 60399/123809] //external/llvm/lib/Target/ARM/MCTargetDesc:libLLVMARMDesc clang++ ARMWinCOFFObjectWriter.cpp
-[ 48% 60400/123809] //external/llvm/lib/Target/ARM/MCTargetDesc:libLLVMARMDesc clang++ ARMWinCOFFStreamer.cpp
-[ 48% 60401/123809] //external/llvm/lib/Target/ARM/MCTargetDesc:libLLVMARMDesc static link libLLVMARMDesc.a
-[ 48% 60402/123809] //external/llvm/lib/Target/ARM/TargetInfo:libLLVMARMInfo clang++ ARMTargetInfo.cpp
-[ 48% 60403/123809] //external/llvm/lib/Target/ARM/TargetInfo:libLLVMARMInfo static link libLLVMARMInfo.a
-[ 48% 60404/123809] //external/llvm/lib/Analysis:libLLVMAnalysis clang++ AliasAnalysis.cpp
-[ 48% 60405/123809] //external/llvm/lib/Analysis:libLLVMAnalysis clang++ AliasAnalysisEvaluator.cpp
-[ 48% 60406/123809] //external/llvm/lib/Analysis:libLLVMAnalysis clang++ AliasAnalysisSummary.cpp
-[ 48% 60407/123809] //external/llvm/lib/Analysis:libLLVMAnalysis clang++ Analysis.cpp
-[ 48% 60408/123809] //external/llvm/lib/Target/ARM/Disassembler:libLLVMARMDisassembler clang++ ARMDisassembler.cpp
-[ 48% 60409/123809] //external/llvm/lib/Analysis:libLLVMAnalysis clang++ AliasSetTracker.cpp
-[ 48% 60410/123809] //external/llvm/lib/Target/ARM/Disassembler:libLLVMARMDisassembler static link libLLVMARMDisassembler.a
-[ 48% 60411/123809] //external/llvm/lib/Analysis:libLLVMAnalysis clang++ AssumptionCache.cpp
-[ 48% 60412/123809] //external/llvm/lib/Analysis:libLLVMAnalysis clang++ BasicAliasAnalysis.cpp
-[ 48% 60413/123809] //external/llvm/lib/Analysis:libLLVMAnalysis clang++ BlockFrequencyInfo.cpp
-[ 48% 60414/123809] //external/llvm/lib/Analysis:libLLVMAnalysis clang++ BranchProbabilityInfo.cpp
-[ 48% 60415/123809] //external/llvm/lib/Analysis:libLLVMAnalysis clang++ BlockFrequencyInfoImpl.cpp
-[ 48% 60416/123809] //external/llvm/lib/Analysis:libLLVMAnalysis clang++ CFG.cpp
-[ 48% 60417/123809] //external/llvm/lib/Analysis:libLLVMAnalysis clang++ CFGPrinter.cpp
-[ 48% 60418/123809] //external/llvm/lib/Analysis:libLLVMAnalysis clang++ CFLAndersAliasAnalysis.cpp
-[ 48% 60419/123809] //external/llvm/lib/Analysis:libLLVMAnalysis clang++ CGSCCPassManager.cpp
-[ 48% 60420/123809] //external/llvm/lib/Analysis:libLLVMAnalysis clang++ CallGraph.cpp
-[ 48% 60421/123809] //external/llvm/lib/Analysis:libLLVMAnalysis clang++ CallPrinter.cpp
-[ 48% 60422/123809] //external/llvm/lib/Analysis:libLLVMAnalysis clang++ CFLSteensAliasAnalysis.cpp
-[ 48% 60423/123809] //external/llvm/lib/Analysis:libLLVMAnalysis clang++ CallGraphSCCPass.cpp
-[ 48% 60424/123809] //external/llvm/lib/Analysis:libLLVMAnalysis clang++ CaptureTracking.cpp
-[ 48% 60425/123809] //external/llvm/lib/Analysis:libLLVMAnalysis clang++ CodeMetrics.cpp
-[ 48% 60426/123809] //external/llvm/lib/Analysis:libLLVMAnalysis clang++ CostModel.cpp
-[ 48% 60427/123809] //external/llvm/lib/Analysis:libLLVMAnalysis clang++ ConstantFolding.cpp
-[ 48% 60428/123809] //external/llvm/lib/Analysis:libLLVMAnalysis clang++ Delinearization.cpp
-[ 48% 60429/123809] //external/llvm/lib/Analysis:libLLVMAnalysis clang++ DemandedBits.cpp
-[ 48% 60430/123809] //external/llvm/lib/Analysis:libLLVMAnalysis clang++ DivergenceAnalysis.cpp
-[ 48% 60431/123809] //external/llvm/lib/Analysis:libLLVMAnalysis clang++ DomPrinter.cpp
-[ 48% 60432/123809] //external/llvm/lib/Analysis:libLLVMAnalysis clang++ EHPersonalities.cpp
-[ 48% 60433/123809] //external/llvm/lib/Analysis:libLLVMAnalysis clang++ DependenceAnalysis.cpp
-[ 48% 60434/123809] //external/llvm/lib/Analysis:libLLVMAnalysis clang++ DominanceFrontier.cpp
-[ 48% 60435/123809] //external/llvm/lib/Analysis:libLLVMAnalysis clang++ IndirectCallPromotionAnalysis.cpp
-[ 48% 60436/123809] //external/llvm/lib/Analysis:libLLVMAnalysis clang++ GlobalsModRef.cpp
-[ 48% 60437/123809] //external/llvm/lib/Analysis:libLLVMAnalysis clang++ IVUsers.cpp
-[ 48% 60438/123809] //external/llvm/lib/Analysis:libLLVMAnalysis clang++ InstCount.cpp
-[ 48% 60439/123809] //external/llvm/lib/Analysis:libLLVMAnalysis clang++ Interval.cpp
-[ 48% 60440/123809] //external/llvm/lib/Analysis:libLLVMAnalysis clang++ InlineCost.cpp
-[ 48% 60441/123809] //external/llvm/lib/Analysis:libLLVMAnalysis clang++ IntervalPartition.cpp
-[ 48% 60442/123809] //external/llvm/lib/Analysis:libLLVMAnalysis clang++ IteratedDominanceFrontier.cpp
-[ 48% 60443/123809] //external/llvm/lib/Analysis:libLLVMAnalysis clang++ LazyBlockFrequencyInfo.cpp
-[ 48% 60444/123809] //external/llvm/lib/Analysis:libLLVMAnalysis clang++ InstructionSimplify.cpp
-[ 48% 60445/123809] //external/llvm/lib/Analysis:libLLVMAnalysis clang++ Lint.cpp
-[ 48% 60446/123809] //external/llvm/lib/Analysis:libLLVMAnalysis clang++ Loads.cpp
-[ 48% 60447/123809] //external/llvm/lib/Analysis:libLLVMAnalysis clang++ LazyCallGraph.cpp
-[ 48% 60448/123809] //external/llvm/lib/Analysis:libLLVMAnalysis clang++ LazyValueInfo.cpp
-[ 48% 60449/123809] //external/llvm/lib/Analysis:libLLVMAnalysis clang++ LoopPass.cpp
-[ 48% 60450/123809] //external/llvm/lib/Analysis:libLLVMAnalysis clang++ LoopInfo.cpp
-[ 48% 60451/123809] //external/llvm/lib/Analysis:libLLVMAnalysis clang++ LoopPassManager.cpp
-[ 48% 60452/123809] //external/llvm/lib/Analysis:libLLVMAnalysis clang++ LoopAccessAnalysis.cpp
-[ 48% 60453/123809] //external/llvm/lib/Analysis:libLLVMAnalysis clang++ LoopUnrollAnalyzer.cpp
-[ 48% 60454/123809] //external/llvm/lib/Analysis:libLLVMAnalysis clang++ MemDepPrinter.cpp
-[ 48% 60455/123809] //external/llvm/lib/Analysis:libLLVMAnalysis clang++ MemDerefPrinter.cpp
-[ 48% 60456/123809] //external/llvm/lib/Analysis:libLLVMAnalysis clang++ MemoryLocation.cpp
-[ 48% 60457/123809] //external/llvm/lib/Analysis:libLLVMAnalysis clang++ MemoryBuiltins.cpp
-[ 48% 60458/123809] //external/llvm/lib/Analysis:libLLVMAnalysis clang++ ModuleDebugInfoPrinter.cpp
-[ 48% 60459/123809] //external/llvm/lib/Analysis:libLLVMAnalysis clang++ MemoryDependenceAnalysis.cpp
-[ 48% 60460/123809] //external/llvm/lib/Analysis:libLLVMAnalysis clang++ ObjCARCAliasAnalysis.cpp
-[ 48% 60461/123809] //external/llvm/lib/Analysis:libLLVMAnalysis clang++ ObjCARCAnalysisUtils.cpp
-[ 48% 60462/123809] //external/llvm/lib/Analysis:libLLVMAnalysis clang++ OrderedBasicBlock.cpp
-[ 48% 60463/123809] //external/llvm/lib/Analysis:libLLVMAnalysis clang++ ObjCARCInstKind.cpp
-[ 48% 60464/123809] //external/llvm/lib/Analysis:libLLVMAnalysis clang++ ModuleSummaryAnalysis.cpp
-[ 48% 60465/123809] //external/llvm/lib/Analysis:libLLVMAnalysis clang++ PostDominators.cpp
-[ 48% 60466/123809] //external/llvm/lib/Analysis:libLLVMAnalysis clang++ PHITransAddr.cpp
-[ 48% 60467/123809] //external/llvm/lib/Analysis:libLLVMAnalysis clang++ ProfileSummaryInfo.cpp
-[ 48% 60468/123809] //external/llvm/lib/Analysis:libLLVMAnalysis clang++ PtrUseVisitor.cpp
-[ 48% 60469/123809] //external/llvm/lib/Analysis:libLLVMAnalysis clang++ RegionPass.cpp
-[ 48% 60470/123809] //external/llvm/lib/Analysis:libLLVMAnalysis clang++ RegionPrinter.cpp
-[ 48% 60471/123809] //external/llvm/lib/Analysis:libLLVMAnalysis clang++ RegionInfo.cpp
-[ 48% 60472/123809] //external/llvm/lib/Analysis:libLLVMAnalysis clang++ ScalarEvolutionAliasAnalysis.cpp
-[ 48% 60473/123809] //external/llvm/lib/Analysis:libLLVMAnalysis clang++ ScalarEvolutionNormalization.cpp
-[ 48% 60474/123809] //external/llvm/lib/Analysis:libLLVMAnalysis clang++ ScopedNoAliasAA.cpp
-[ 48% 60475/123809] //external/llvm/lib/Analysis:libLLVMAnalysis clang++ ScalarEvolutionExpander.cpp
-[ 48% 60476/123809] //external/llvm/lib/Analysis:libLLVMAnalysis clang++ SparsePropagation.cpp
-[ 48% 60477/123809] //external/llvm/lib/Analysis:libLLVMAnalysis clang++ TargetLibraryInfo.cpp
-[ 48% 60478/123809] //external/llvm/lib/Analysis:libLLVMAnalysis clang++ TargetTransformInfo.cpp
-[ 48% 60479/123809] //external/llvm/lib/Analysis:libLLVMAnalysis clang++ Trace.cpp
-[ 48% 60480/123809] //external/llvm/lib/Analysis:libLLVMAnalysis clang++ TypeBasedAliasAnalysis.cpp
-[ 48% 60481/123809] //external/llvm/lib/Analysis:libLLVMAnalysis clang++ TypeMetadataUtils.cpp
-[ 48% 60482/123809] //external/llvm/lib/Analysis:libLLVMAnalysis clang++ VectorUtils.cpp
-[ 48% 60483/123809] //external/llvm/lib/AsmParser:libLLVMAsmParser clang++ LLLexer.cpp
-[ 48% 60484/123809] //external/llvm/lib/Analysis:libLLVMAnalysis clang++ ScalarEvolution.cpp
-[ 48% 60485/123809] //external/llvm/lib/Analysis:libLLVMAnalysis clang++ ValueTracking.cpp
-[ 48% 60486/123809] //external/llvm/lib/Analysis:libLLVMAnalysis static link libLLVMAnalysis.a
-[ 48% 60487/123809] //external/llvm/lib/AsmParser:libLLVMAsmParser clang++ Parser.cpp
-[ 48% 60488/123809] //external/llvm/lib/CodeGen/AsmPrinter:libLLVMAsmPrinter clang++ ARMException.cpp
-[ 48% 60489/123809] //external/llvm/lib/CodeGen/AsmPrinter:libLLVMAsmPrinter clang++ AddressPool.cpp
-[ 48% 60490/123809] //external/llvm/lib/AsmParser:libLLVMAsmParser clang++ LLParser.cpp
-[ 48% 60491/123809] //external/llvm/lib/AsmParser:libLLVMAsmParser static link libLLVMAsmParser.a
-[ 48% 60492/123809] //external/llvm/lib/CodeGen/AsmPrinter:libLLVMAsmPrinter clang++ AsmPrinterDwarf.cpp
-[ 48% 60493/123809] //external/llvm/lib/CodeGen/AsmPrinter:libLLVMAsmPrinter clang++ AsmPrinterInlineAsm.cpp
-[ 48% 60494/123809] //external/llvm/lib/CodeGen/AsmPrinter:libLLVMAsmPrinter clang++ AsmPrinter.cpp
-[ 48% 60495/123809] //external/llvm/lib/CodeGen/AsmPrinter:libLLVMAsmPrinter clang++ DIE.cpp
-[ 48% 60496/123809] //external/llvm/lib/CodeGen/AsmPrinter:libLLVMAsmPrinter clang++ DIEHash.cpp
-[ 48% 60497/123809] //external/llvm/lib/CodeGen/AsmPrinter:libLLVMAsmPrinter clang++ DbgValueHistoryCalculator.cpp
-[ 48% 60498/123809] //external/llvm/lib/CodeGen/AsmPrinter:libLLVMAsmPrinter clang++ CodeViewDebug.cpp
-[ 48% 60499/123809] //external/llvm/lib/CodeGen/AsmPrinter:libLLVMAsmPrinter clang++ DebugHandlerBase.cpp
-[ 48% 60500/123809] //external/llvm/lib/CodeGen/AsmPrinter:libLLVMAsmPrinter clang++ DebugLocStream.cpp
-[ 48% 60501/123809] //external/llvm/lib/CodeGen/AsmPrinter:libLLVMAsmPrinter clang++ DwarfCFIException.cpp
-[ 48% 60502/123809] //external/llvm/lib/CodeGen/AsmPrinter:libLLVMAsmPrinter clang++ DwarfAccelTable.cpp
-[ 48% 60503/123809] //external/llvm/lib/CodeGen/AsmPrinter:libLLVMAsmPrinter clang++ DwarfCompileUnit.cpp
-[ 48% 60504/123809] //external/llvm/lib/CodeGen/AsmPrinter:libLLVMAsmPrinter clang++ DwarfExpression.cpp
-[ 48% 60505/123809] //external/llvm/lib/CodeGen/AsmPrinter:libLLVMAsmPrinter clang++ DwarfFile.cpp
-[ 48% 60506/123809] //external/llvm/lib/CodeGen/AsmPrinter:libLLVMAsmPrinter clang++ DwarfStringPool.cpp
-[ 48% 60507/123809] //external/llvm/lib/CodeGen/AsmPrinter:libLLVMAsmPrinter clang++ DwarfUnit.cpp
+9] //external/llvm/lib/CodeGen/AsmPrinter:libLLVMAsmPrinter clang++ DwarfUnit.cpp
 [ 48% 60508/123809] //external/llvm/lib/CodeGen/AsmPrinter:libLLVMAsmPrinter clang++ EHStreamer.cpp
 [ 48% 60509/123809] //external/llvm/lib/CodeGen/AsmPrinter:libLLVMAsmPrinter clang++ DwarfDebug.cpp
 [ 48% 60510/123809] //external/llvm/lib/CodeGen/AsmPrinter:libLLVMAsmPrinter clang++ ErlangGCPrinter.cpp
@@ -2862,3 +2432,423 @@ compress/zstd_decompress.c
 [ 50% 62938/123809] //external/icing/proto:icing-c-proto clang++ proto/icing/proto/optimize.pb.cc [apex10000]
 [ 50% 62939/123809] //external/icing/proto:icing-c-proto clang++ proto/icing/proto/persist.pb.cc [apex10000]
 [ 50% 62940/123809] //external/icing/proto:icing-c-proto clang++ proto/icing/proto/reset.pb.cc [apex10000]
+[ 50% 62941/123809] //external/icing/proto:icing-c-proto clang++ proto/icing/proto/scoring.pb.cc [apex10000]
+[ 50% 62942/123809] //external/icing/proto:icing-c-proto clang++ proto/icing/proto/schema.pb.cc [apex10000]
+[ 50% 62943/123809] //external/icing/proto:icing-c-proto clang++ proto/icing/proto/status.pb.cc [apex10000]
+[ 50% 62944/123809] //external/icing/proto:icing-c-proto clang++ proto/icing/proto/storage.pb.cc [apex10000]
+[ 50% 62945/123809] //external/icing/proto:icing-c-proto clang++ proto/icing/proto/search.pb.cc [apex10000]
+[ 50% 62946/123809] //external/icing/proto:icing-c-proto clang++ proto/icing/proto/term.pb.cc [apex10000]
+[ 50% 62947/123809] //system/iorap:iorap.cmd.compiler protoc src/serialize/TraceFile.proto
+[ 50% 62948/123809] //system/iorap:iorap.cmd.maintenance protoc src/serialize/TraceFile.proto
+[ 50% 62949/123809] //system/iorap:iorap.prefetcherd protoc src/serialize/TraceFile.proto
+[ 50% 62950/123809] //system/security/keystore:keystore_cli_v2 protoc keystore_client.proto
+[ 50% 62951/123809] //system/apex/proto:lib_apex_manifest_proto protoc apex_manifest.proto
+[ 50% 62952/123809] //external/icing/proto:icing-c-proto clang++ proto/icing/proto/internal/optimize.pb.cc [apex10000]
+[ 50% 62953/123809] //system/apex/proto:lib_apex_manifest_proto_lite protoc apex_manifest.proto
+[ 50% 62954/123809] //external/icing/proto:icing-c-proto clang++ proto/icing/proto/usage.pb.cc [apex10000]
+[ 50% 62955/123809] //external/icing/proto:icing-c-proto static link icing-c-proto.a [apex10000]
+[ 50% 62956/123809] //system/apex/proto:lib_apex_manifest_proto_lite protoc apex_manifest.proto [apex10000]
+[ 50% 62957/123809] //system/apex/proto:lib_apex_manifest_proto clang++ proto/system/apex/proto/apex_manifest.pb.cc
+[ 50% 62958/123809] //system/apex/proto:lib_apex_manifest_proto static link lib_apex_manifest_proto.a
+[ 50% 62959/123809] //system/apex/proto:lib_apex_manifest_proto_lite protoc apex_manifest.proto
+[ 50% 62960/123809] //system/apex/proto:lib_apex_manifest_proto_lite clang++ proto/system/apex/proto/apex_manifest.pb.cc
+[ 50% 62961/123809] //system/apex/proto:lib_apex_manifest_proto_lite static link lib_apex_manifest_proto_lite.a
+[ 50% 62962/123809] //system/apex/proto:lib_apex_manifest_proto_lite protoc apex_manifest.proto [linux_glibc]
+[ 50% 62963/123809] //system/apex/proto:lib_apex_manifest_proto_lite clang++ proto/system/apex/proto/apex_manifest.pb.cc
+[ 50% 62964/123809] //system/apex/proto:lib_apex_manifest_proto_lite static link lib_apex_manifest_proto_lite.a
+[ 50% 62965/123809] //system/apex/proto:lib_apex_session_state_proto protoc session_state.proto
+[ 50% 62966/123809] //system/apex/proto:lib_apex_manifest_proto_lite clang++ proto/system/apex/proto/apex_manifest.pb.cc [apex10000]
+[ 50% 62967/123809] //system/apex/proto:lib_apex_manifest_proto_lite static link lib_apex_manifest_proto_lite.a [apex10000]
+[ 50% 62968/123809] //build/soong/linkerconfig/proto:lib_linker_config_proto_lite protoc linker_config.proto
+[ 50% 62969/123809] //system/apex/proto:lib_apex_session_state_proto clang++ proto/system/apex/proto/session_state.pb.cc
+[ 50% 62970/123809] //system/apex/proto:lib_apex_session_state_proto static link lib_apex_session_state_proto.a
+[ 50% 62971/123809] //build/soong/linkerconfig/proto:lib_linker_config_proto_lite protoc linker_config.proto [apex10000]
+[ 50% 62972/123809] //system/apex/proto:lib_apex_manifest_proto_lite clang++ proto/system/apex/proto/apex_manifest.pb.cc [linux_glibc]
+[ 50% 62973/123809] //build/soong/linkerconfig/proto:lib_linker_config_proto_lite clang++ proto/build/soong/linkerconfig/proto/linker_config.pb.cc
+[ 50% 62974/123809] //system/apex/proto:lib_apex_manifest_proto_lite static link lib_apex_manifest_proto_lite.a [linux_glibc]
+[ 50% 62975/123809] //build/soong/linkerconfig/proto:lib_linker_config_proto_lite static link lib_linker_config_proto_lite.a
+[ 50% 62976/123809] //build/soong/linkerconfig/proto:lib_linker_config_proto_lite protoc linker_config.proto [linux_glibc]
+[ 50% 62977/123809] //system/security/ondevice-signing/proto:lib_odsign_proto protoc odsign_info.proto
+[ 50% 62978/123809] //build/soong/linkerconfig/proto:lib_linker_config_proto_lite clang++ proto/build/soong/linkerconfig/proto/linker_config.pb.cc [apex10000]
+[ 50% 62979/123809] //build/soong/linkerconfig/proto:lib_linker_config_proto_lite static link lib_linker_config_proto_lite.a [apex10000]
+[ 50% 62980/123809] //build/soong/linkerconfig/proto:lib_linker_config_proto_lite clang++ proto/build/soong/linkerconfig/proto/linker_config.pb.cc [linux_glibc]
+[ 50% 62981/123809] //frameworks/base/tools/aapt2:libaapt2 protoc Configuration.proto [linux_glibc]
+[ 50% 62982/123809] //build/soong/linkerconfig/proto:lib_linker_config_proto_lite static link lib_linker_config_proto_lite.a [linux_glibc]
+[ 50% 62983/123809] //frameworks/base/tools/aapt2:libaapt2 protoc ResourcesInternal.proto [linux_glibc]
+[ 50% 62984/123809] //packages/modules/adb/proto:libadb_protos protoc adb_known_hosts.proto
+[ 50% 62985/123809] //packages/modules/adb/proto:libadb_protos protoc key_type.proto
+[ 50% 62986/123809] //packages/modules/adb/proto:libadb_protos protoc pairing.proto
+[ 50% 62987/123809] //packages/modules/adb/proto:libadb_protos protoc adb_known_hosts.proto [apex10000]
+[ 50% 62988/123809] //frameworks/base/tools/aapt2:libaapt2 protoc Resources.proto [linux_glibc]
+[ 50% 62989/123809] //packages/modules/adb/proto:libadb_protos protoc key_type.proto [apex10000]
+[ 50% 62990/123809] //system/security/ondevice-signing/proto:lib_odsign_proto clang++ proto/system/security/ondevice-signing/proto/odsign_info.pb.cc
+[ 50% 62991/123809] //frameworks/base/tools/aapt2:aapt2 clang++ cmd/Command.cpp [linux_glibc]
+[ 50% 62992/123809] //frameworks/base/tools/aapt2:aapt2 clang++ Main.cpp [linux_glibc]
+[ 50% 62993/123809] //frameworks/base/tools/aapt2:aapt2 clang++ cmd/Compile.cpp [linux_glibc]
+[ 50% 62994/123809] //frameworks/base/tools/aapt2:aapt2 clang++ cmd/Diff.cpp [linux_glibc]
+[ 50% 62995/123809] //frameworks/base/tools/aapt2:aapt2 clang++ cmd/Dump.cpp [linux_glibc]
+[ 50% 62996/123809] //frameworks/base/tools/aapt2:aapt2 clang++ cmd/Convert.cpp [linux_glibc]
+[ 50% 62997/123809] //frameworks/base/tools/aapt2:aapt2 clang++ cmd/Optimize.cpp [linux_glibc]
+[ 50% 62998/123809] //system/security/ondevice-signing/proto:lib_odsign_proto static link lib_odsign_proto.a
+[ 50% 62999/123809] //frameworks/base/tools/aapt2:aapt2 clang++ cmd/Util.cpp [linux_glibc]
+[ 50% 63000/123809] //frameworks/base/tools/aapt2:libaapt2 clang++ compile/IdAssigner.cpp [linux_glibc]
+[ 50% 63001/123809] //frameworks/base/tools/aapt2:libaapt2 clang++ compile/InlineXmlFormatParser.cpp [linux_glibc]
+[ 50% 63002/123809] //frameworks/base/tools/aapt2:libaapt2 clang++ compile/NinePatch.cpp [linux_glibc]
+[ 50% 63003/123809] //frameworks/base/tools/aapt2:libaapt2 clang++ compile/PngChunkFilter.cpp [linux_glibc]
+[ 50% 63004/123809] //frameworks/base/tools/aapt2:libaapt2 clang++ compile/Png.cpp [linux_glibc]
+[ 50% 63005/123809] //frameworks/base/tools/aapt2:aapt2 clang++ cmd/Link.cpp [linux_glibc]
+[ 50% 63006/123809] //frameworks/base/tools/aapt2:libaapt2 clang++ compile/PngCrunch.cpp [linux_glibc]
+[ 50% 63007/123809] //frameworks/base/tools/aapt2:libaapt2 clang++ compile/Pseudolocalizer.cpp [linux_glibc]
+[ 50% 63008/123809] //frameworks/base/tools/aapt2:libaapt2 clang++ compile/PseudolocaleGenerator.cpp [linux_glibc]
+[ 50% 63009/123809] //frameworks/base/tools/aapt2:libaapt2 clang++ compile/XmlIdCollector.cpp [linux_glibc]
+[ 50% 63010/123809] //frameworks/base/tools/aapt2:libaapt2 clang++ filter/AbiFilter.cpp [linux_glibc]
+[ 50% 63011/123809] //frameworks/base/tools/aapt2:libaapt2 clang++ filter/ConfigFilter.cpp [linux_glibc]
+[ 50% 63012/123809] //frameworks/base/tools/aapt2:libaapt2 clang++ configuration/ConfigurationParser.cpp [linux_glibc]
+[ 50% 63013/123809] //frameworks/base/tools/aapt2:libaapt2 clang++ format/Archive.cpp [linux_glibc]
+[ 50% 63014/123809] //frameworks/base/tools/aapt2:libaapt2 clang++ format/Container.cpp [linux_glibc]
+[ 50% 63015/123809] //frameworks/base/tools/aapt2:libaapt2 clang++ format/binary/ResChunkPullParser.cpp [linux_glibc]
+[ 50% 63016/123809] //frameworks/base/tools/aapt2:libaapt2 clang++ format/binary/BinaryResourceParser.cpp [linux_glibc]
+[ 50% 63017/123809] //frameworks/base/tools/aapt2:libaapt2 clang++ format/binary/TableFlattener.cpp [linux_glibc]
+[ 50% 63018/123809] //frameworks/base/tools/aapt2:libaapt2 clang++ format/binary/XmlFlattener.cpp [linux_glibc]
+[ 50% 63019/123809] //frameworks/base/tools/aapt2:libaapt2 clang++ dump/DumpManifest.cpp [linux_glibc]
+[ 50% 63020/123809] //frameworks/base/tools/aapt2:libaapt2 clang++ io/BigBufferStream.cpp [linux_glibc]
+[ 50% 63021/123809] //frameworks/base/tools/aapt2:libaapt2 clang++ format/proto/ProtoSerialize.cpp [linux_glibc]
+[ 50% 63022/123809] //frameworks/base/tools/aapt2:libaapt2 clang++ io/File.cpp [linux_glibc]
+[ 50% 63023/123809] //frameworks/base/tools/aapt2:libaapt2 clang++ io/FileStream.cpp [linux_glibc]
+[ 50% 63024/123809] //frameworks/base/tools/aapt2:libaapt2 clang++ io/StringStream.cpp [linux_glibc]
+[ 50% 63025/123809] //frameworks/base/tools/aapt2:libaapt2 clang++ format/proto/ProtoDeserialize.cpp [linux_glibc]
+[ 50% 63026/123809] //frameworks/base/tools/aapt2:libaapt2 clang++ io/FileSystem.cpp [linux_glibc]
+[ 50% 63027/123809] //frameworks/base/tools/aapt2:libaapt2 clang++ io/Util.cpp [linux_glibc]
+[ 50% 63028/123809] //frameworks/base/tools/aapt2:libaapt2 clang++ io/ZipArchive.cpp [linux_glibc]
+[ 50% 63029/123809] //frameworks/base/tools/aapt2:libaapt2 clang++ link/AutoVersioner.cpp [linux_glibc]
+[ 50% 63030/123809] //frameworks/base/tools/aapt2:libaapt2 clang++ link/ProductFilter.cpp [linux_glibc]
+[ 50% 63031/123809] //frameworks/base/tools/aapt2:libaapt2 clang++ link/NoDefaultResourceRemover.cpp [linux_glibc]
+[ 50% 63032/123809] //frameworks/base/tools/aapt2:libaapt2 clang++ link/PrivateAttributeMover.cpp [linux_glibc]
+[ 50% 63033/123809] //frameworks/base/tools/aapt2:libaapt2 clang++ link/ManifestFixer.cpp [linux_glibc]
+[ 50% 63034/123809] //frameworks/base/tools/aapt2:libaapt2 clang++ link/ReferenceLinker.cpp [linux_glibc]
+[ 50% 63035/123809] //frameworks/base/tools/aapt2:libaapt2 clang++ link/ResourceExcluder.cpp [linux_glibc]
+[ 50% 63036/123809] //frameworks/base/tools/aapt2:libaapt2 clang++ link/XmlNamespaceRemover.cpp [linux_glibc]
+[ 50% 63037/123809] //frameworks/base/tools/aapt2:libaapt2 clang++ link/XmlCompatVersioner.cpp [linux_glibc]
+[ 50% 63038/123809] //frameworks/base/tools/aapt2:libaapt2 clang++ link/TableMerger.cpp [linux_glibc]
+[ 50% 63039/123809] //frameworks/base/tools/aapt2:libaapt2 clang++ link/XmlReferenceLinker.cpp [linux_glibc]
+[ 50% 63040/123809] //frameworks/base/tools/aapt2:libaapt2 clang++ optimize/ResourceFilter.cpp [linux_glibc]
+[ 50% 63041/123809] //frameworks/base/tools/aapt2:libaapt2 clang++ optimize/ResourceDeduper.cpp [linux_glibc]
+[ 50% 63042/123809] //frameworks/base/tools/aapt2:libaapt2 clang++ optimize/ResourcePathShortener.cpp [linux_glibc]
+[ 50% 63043/123809] //frameworks/base/tools/aapt2:libaapt2 clang++ optimize/VersionCollapser.cpp [linux_glibc]
+[ 50% 63044/123809] //frameworks/base/tools/aapt2:libaapt2 clang++ split/TableSplitter.cpp [linux_glibc]
+[ 50% 63045/123809] //frameworks/base/tools/aapt2:libaapt2 clang++ optimize/MultiApkGenerator.cpp [linux_glibc]
+[ 50% 63046/123809] //frameworks/base/tools/aapt2:libaapt2 clang++ process/SymbolTable.cpp [linux_glibc]
+[ 50% 63047/123809] //frameworks/base/tools/aapt2:libaapt2 clang++ text/Utf8Iterator.cpp [linux_glibc]
+[ 50% 63048/123809] //frameworks/base/tools/aapt2:libaapt2 clang++ text/Unicode.cpp [linux_glibc]
+[ 50% 63049/123809] //frameworks/base/tools/aapt2:libaapt2 clang++ util/BigBuffer.cpp [linux_glibc]
+[ 50% 63050/123809] //frameworks/base/tools/aapt2:libaapt2 clang++ text/Printer.cpp [linux_glibc]
+[ 50% 63051/123809] //frameworks/base/tools/aapt2:libaapt2 clang++ util/Files.cpp [linux_glibc]
+[ 50% 63052/123809] //frameworks/base/tools/aapt2:libaapt2 clang++ util/Util.cpp [linux_glibc]
+[ 50% 63053/123809] //frameworks/base/tools/aapt2:libaapt2 clang++ DominatorTree.cpp [linux_glibc]
+[ 50% 63054/123809] //frameworks/base/tools/aapt2:libaapt2 clang++ Debug.cpp [linux_glibc]
+[ 50% 63055/123809] //frameworks/base/tools/aapt2:libaapt2 clang++ java/ClassDefinition.cpp [linux_glibc]
+[ 50% 63056/123809] //frameworks/base/tools/aapt2:libaapt2 clang++ java/AnnotationProcessor.cpp [linux_glibc]
+[ 50% 63057/123809] //frameworks/base/tools/aapt2:libaapt2 clang++ java/ManifestClassGenerator.cpp [linux_glibc]
+[ 50% 63058/123809] //frameworks/base/tools/aapt2:libaapt2 clang++ java/JavaClassGenerator.cpp [linux_glibc]
+[ 50% 63059/123809] //frameworks/base/tools/aapt2:libaapt2 clang++ Resource.cpp [linux_glibc]
+[ 50% 63060/123809] //frameworks/base/tools/aapt2:libaapt2 clang++ java/ProguardRules.cpp [linux_glibc]
+[ 50% 63061/123809] //frameworks/base/tools/aapt2:libaapt2 clang++ LoadedApk.cpp [linux_glibc]
+[ 50% 63062/123809] //frameworks/base/tools/aapt2:libaapt2 clang++ ResourceUtils.cpp [linux_glibc]
+[ 50% 63063/123809] //frameworks/base/tools/aapt2:libaapt2 clang++ ResourceTable.cpp [linux_glibc]
+[ 50% 63064/123809] //frameworks/base/tools/aapt2:libaapt2 clang++ SdkConstants.cpp [linux_glibc]
+[ 50% 63065/123809] //frameworks/base/tools/aapt2:libaapt2 clang++ ResourceParser.cpp [linux_glibc]
+[ 50% 63066/123809] //frameworks/base/tools/aapt2:libaapt2 clang++ ResourceValues.cpp [linux_glibc]
+[ 50% 63067/123809] //frameworks/base/tools/aapt2:libaapt2 clang++ trace/TraceBuffer.cpp [linux_glibc]
+[ 50% 63068/123809] //frameworks/base/tools/aapt2:libaapt2 clang++ StringPool.cpp [linux_glibc]
+[ 50% 63069/123809] //frameworks/base/tools/aapt2:libaapt2 clang++ xml/XmlActionExecutor.cpp [linux_glibc]
+[ 50% 63070/123809] //frameworks/base/tools/aapt2:libaapt2 clang++ xml/XmlUtil.cpp [linux_glibc]
+[ 50% 63071/123809] //frameworks/base/tools/aapt2:libaapt2 clang++ xml/XmlDom.cpp [linux_glibc]
+[ 50% 63072/123809] //frameworks/base/tools/aapt2:libaapt2 clang++ xml/XmlPullParser.cpp [linux_glibc]
+[ 50% 63073/123809] //frameworks/base/tools/aapt2:libaapt2 clang++ proto/frameworks/base/tools/aapt2/Configuration.pb.cc [linux_glibc]
+[ 50% 63074/123809] //frameworks/base/tools/aapt2:libaapt2 clang++ proto/frameworks/base/tools/aapt2/ResourcesInternal.pb.cc [linux_glibc]
+[ 50% 63075/123809] //packages/modules/adb/proto:libadb_protos protoc pairing.proto [apex10000]
+[ 50% 63076/123809] //frameworks/base/tools/aapt2:libaapt2 clang++ ValueTransformer.cpp [linux_glibc]
+[ 50% 63077/123809] //packages/modules/adb/crypto:libadb_crypto clang++ key.cpp [apex10000]
+[ 50% 63078/123809] //packages/modules/adb/crypto:libadb_crypto clang++ rsa_2048_key.cpp [apex10000]
+[ 50% 63079/123809] //packages/modules/adb/crypto:libadb_crypto header-abi-dumper key.cpp [apex10000]
+[ 50% 63080/123809] //packages/modules/adb/crypto:libadb_crypto clang++ x509_generator.cpp [apex10000]
+[ 50% 63081/123809] //packages/modules/adb/crypto:libadb_crypto header-abi-dumper rsa_2048_key.cpp [apex10000]
+[ 50% 63082/123809] //packages/modules/adb/crypto:libadb_crypto static link libadb_crypto.a [apex10000]
+[ 50% 63083/123809] //packages/modules/adb/crypto:libadb_crypto header-abi-dumper x509_generator.cpp [apex10000]
+[ 50% 63084/123809] //packages/modules/adb/pairing_connection:libadb_pairing_connection clang++ pairing_connection.cpp [apex10000]
+[ 50% 63085/123809] //packages/modules/adb/pairing_connection:libadb_pairing_connection header-abi-dumper pairing_connection.cpp [apex10000]
+[ 50% 63086/123809] //packages/modules/adb/pairing_connection:libadb_pairing_connection static link libadb_pairing_connection.a [apex10000]
+[ 50% 63087/123809] //packages/modules/adb/proto:libadb_protos clang++ proto/packages/modules/adb/proto/adb_known_hosts.pb.cc [apex10000]
+[ 50% 63088/123809] //packages/modules/adb/pairing_connection:libadb_pairing_server clang++ pairing_server.cpp [apex10000]
+[ 50% 63089/123809] //packages/modules/adb/proto:libadb_protos header-abi-dumper proto/packages/modules/adb/proto/adb_known_hosts.pb.cc [apex10000]
+[ 50% 63090/123809] //frameworks/base/tools/aapt2:libaapt2 clang++ proto/frameworks/base/tools/aapt2/Resources.pb.cc [linux_glibc]
+[ 50% 63091/123809] //frameworks/base/tools/aapt2:libaapt2 static link libaapt2.a [linux_glibc]
+[ 50% 63092/123809] //packages/modules/adb/proto:libadb_protos clang++ proto/packages/modules/adb/proto/key_type.pb.cc [apex10000]
+[ 50% 63093/123809] //packages/modules/adb/pairing_connection:libadb_pairing_server header-abi-dumper pairing_server.cpp [apex10000]
+[ 50% 63094/123809] //frameworks/base/tools/aapt2:aapt2 link aapt2 [linux_glibc]
+[ 50% 63095/123809] //packages/modules/adb/proto:libadb_protos protoc adb_known_hosts.proto [arm]
+[ 50% 63096/123809] //packages/modules/adb/proto:libadb_protos protoc key_type.proto [arm]
+[ 50% 63097/123809] //packages/modules/adb/proto:libadb_protos protoc pairing.proto [arm]
+[ 50% 63098/123809] //packages/modules/adb/proto:libadb_protos clang++ proto/packages/modules/adb/proto/pairing.pb.cc [apex10000]
+[ 50% 63099/123809] //packages/modules/adb/crypto:libadb_crypto clang++ key.cpp [arm apex10000]
+[ 50% 63100/123809] //packages/modules/adb/proto:libadb_protos header-abi-dumper proto/packages/modules/adb/proto/key_type.pb.cc [apex10000]
+[ 50% 63101/123809] //packages/modules/adb/crypto:libadb_crypto clang++ rsa_2048_key.cpp [arm apex10000]
+[ 50% 63102/123809] //packages/modules/adb/crypto:libadb_crypto header-abi-dumper key.cpp [arm apex10000]
+[ 50% 63103/123809] //packages/modules/adb/crypto:libadb_crypto clang++ x509_generator.cpp [arm apex10000]
+[ 50% 63104/123809] //packages/modules/adb/crypto:libadb_crypto header-abi-dumper rsa_2048_key.cpp [arm apex10000]
+[ 50% 63105/123809] //packages/modules/adb/crypto:libadb_crypto static link libadb_crypto.a [arm apex10000]
+[ 50% 63106/123809] //packages/modules/adb/proto:libadb_protos static link libadb_protos.a [apex10000]
+[ 50% 63107/123809] //packages/modules/adb/proto:libadb_protos protoc adb_known_hosts.proto [arm apex10000]
+[ 50% 63108/123809] //packages/modules/adb/proto:libadb_protos protoc key_type.proto [arm apex10000]
+[ 50% 63109/123809] //packages/modules/adb/proto:libadb_protos protoc pairing.proto [arm apex10000]
+[ 50% 63110/123809] //packages/modules/adb/crypto:libadb_crypto header-abi-dumper x509_generator.cpp [arm apex10000]
+[ 50% 63111/123809] //packages/modules/adb/proto:libadb_protos header-abi-dumper proto/packages/modules/adb/proto/pairing.pb.cc [apex10000]
+[ 50% 63112/123809] //packages/modules/adb/pairing_connection:libadb_pairing_connection clang++ pairing_connection.cpp [arm apex10000]
+[ 50% 63113/123809] //packages/modules/adb/proto:libadb_protos clang++ proto/packages/modules/adb/proto/adb_known_hosts.pb.cc [arm apex10000]
+[ 50% 63114/123809] //packages/modules/adb/pairing_connection:libadb_pairing_server clang++ pairing_server.cpp [arm apex10000]
+[ 50% 63115/123809] //packages/modules/adb/pairing_connection:libadb_pairing_connection header-abi-dumper pairing_connection.cpp [arm apex10000]
+[ 50% 63116/123809] //packages/modules/adb/proto:libadb_protos header-abi-dumper proto/packages/modules/adb/proto/adb_known_hosts.pb.cc [arm apex10000]
+[ 50% 63117/123809] //packages/modules/adb/proto:libadb_protos clang++ proto/packages/modules/adb/proto/key_type.pb.cc [arm apex10000]
+[ 50% 63118/123809] //packages/modules/adb/pairing_connection:libadb_pairing_server header-abi-dumper pairing_server.cpp [arm apex10000]
+[ 50% 63119/123809] //packages/modules/adb/proto:libadb_protos protoc adb_known_hosts.proto
+[ 50% 63120/123809] //packages/modules/adb/proto:libadb_protos protoc key_type.proto
+[ 50% 63121/123809] //packages/modules/adb/proto:libadb_protos protoc pairing.proto
+[ 50% 63122/123809] //packages/modules/adb/proto:libadb_protos header-abi-dumper proto/packages/modules/adb/proto/key_type.pb.cc [arm apex10000]
+[ 50% 63123/123809] //packages/modules/adb/proto:libadb_protos clang++ proto/packages/modules/adb/proto/pairing.pb.cc [arm apex10000]
+[ 50% 63124/123809] //packages/modules/adb/crypto:libadb_crypto clang++ key.cpp
+[ 50% 63125/123809] //packages/modules/adb/crypto:libadb_crypto clang++ rsa_2048_key.cpp
+[ 50% 63126/123809] //packages/modules/adb/proto:libadb_protos static link libadb_protos.a [arm apex10000]
+[ 50% 63127/123809] //packages/modules/adb/crypto:libadb_crypto clang++ x509_generator.cpp
+[ 50% 63128/123809] //packages/modules/adb/crypto:libadb_crypto static link libadb_crypto.a
+[ 50% 63129/123809] //packages/modules/adb/proto:libadb_protos clang++ proto/packages/modules/adb/proto/key_type.pb.cc
+[ 50% 63130/123809] //packages/modules/adb/proto:libadb_protos header-abi-dumper proto/packages/modules/adb/proto/pairing.pb.cc [arm apex10000]
+[ 50% 63131/123809] //packages/modules/adb/proto:libadb_protos protoc adb_known_hosts.proto [linux_glibc]
+[ 50% 63132/123809] //packages/modules/adb/proto:libadb_protos protoc key_type.proto [linux_glibc]
+[ 50% 63133/123809] //packages/modules/adb/proto:libadb_protos protoc pairing.proto [linux_glibc]
+[ 50% 63134/123809] //packages/modules/adb/proto:libadb_protos clang++ proto/packages/modules/adb/proto/adb_known_hosts.pb.cc
+[ 50% 63135/123809] //packages/modules/adb/proto:libadb_protos clang++ proto/packages/modules/adb/proto/pairing.pb.cc
+[ 50% 63136/123809] //packages/modules/adb/crypto:libadb_crypto clang++ rsa_2048_key.cpp [linux_glibc]
+[ 50% 63137/123809] //packages/modules/adb/crypto:libadb_crypto clang++ key.cpp [linux_glibc]
+[ 50% 63138/123809] //packages/modules/adb/proto:libadb_protos static link libadb_protos.a
+[ 50% 63139/123809] //packages/modules/adb/crypto:libadb_crypto clang++ x509_generator.cpp [linux_glibc]
+[ 50% 63140/123809] //packages/modules/adb/crypto:libadb_crypto static link libadb_crypto.a [linux_glibc]
+[ 50% 63141/123809] //packages/modules/adb/pairing_connection:libadb_pairing_connection clang++ pairing_connection.cpp [linux_glibc]
+[ 50% 63142/123809] //packages/modules/adb/pairing_connection:libadb_pairing_connection static link libadb_pairing_connection.a [linux_glibc]
+[ 51% 63143/123809] //packages/modules/adb/proto:libadb_protos clang++ proto/packages/modules/adb/proto/adb_known_hosts.pb.cc [linux_glibc]
+[ 51% 63144/123809] //packages/modules/adb/proto:libadb_protos clang++ proto/packages/modules/adb/proto/key_type.pb.cc [linux_glibc]
+[ 51% 63145/123809] //packages/modules/adb/proto:libadb_protos clang++ proto/packages/modules/adb/proto/pairing.pb.cc [linux_glibc]
+[ 51% 63146/123809] //packages/modules/adb/proto:libadb_protos static link libadb_protos.a [linux_glibc]
+[ 51% 63147/123809] //system/apex/apexd:libapex clang++ apex_manifest.cpp
+[ 51% 63148/123809] //system/apex/apexd:libapex clang++ apex_file.cpp
+[ 51% 63149/123809] //system/apex/apexd:libapex clang++ apex_file_repository.cpp
+[ 51% 63150/123809] //system/apex/apexd:libapex clang-tidy apex_manifest.cpp
+out/soong/.intermediates/system/apex/proto/lib_apex_manifest_proto/android_arm64_armv8-a_cortex-a53_static/gen/proto/system/apex/proto/apex_manifest.pb.h:88:47: warning: operator=() does not handle self-assignment properly [cert-oop54-cpp]
+  inline ApexManifest_CompressedApexMetadata& operator=(const ApexManifest_CompressedApexMetadata& from) {
+                                              ^
+out/soong/.intermediates/system/apex/proto/lib_apex_manifest_proto/android_arm64_armv8-a_cortex-a53_static/gen/proto/system/apex/proto/apex_manifest.pb.h:225:24: warning: operator=() does not handle self-assignment properly [bugprone-unhandled-self-assignment,cert-oop54-cpp]
+  inline ApexManifest& operator=(const ApexManifest& from) {
+                       ^
+[ 51% 63151/123809] //system/apex/apexd:libapex clang++ apex_shim.cpp
+[ 51% 63152/123809] //system/apex/apexd:libapex clang-tidy apex_file_repository.cpp
+out/soong/.intermediates/system/apex/proto/lib_apex_manifest_proto/android_arm64_armv8-a_cortex-a53_static/gen/proto/system/apex/proto/apex_manifest.pb.h:88:47: warning: operator=() does not handle self-assignment properly [cert-oop54-cpp]
+  inline ApexManifest_CompressedApexMetadata& operator=(const ApexManifest_CompressedApexMetadata& from) {
+                                              ^
+out/soong/.intermediates/system/apex/proto/lib_apex_manifest_proto/android_arm64_armv8-a_cortex-a53_static/gen/proto/system/apex/proto/apex_manifest.pb.h:225:24: warning: operator=() does not handle self-assignment properly [bugprone-unhandled-self-assignment,cert-oop54-cpp]
+  inline ApexManifest& operator=(const ApexManifest& from) {
+                       ^
+[ 51% 63153/123809] //system/apex/apexd:libapex clang-tidy apex_file.cpp
+out/soong/.intermediates/system/apex/proto/lib_apex_manifest_proto/android_arm64_armv8-a_cortex-a53_static/gen/proto/system/apex/proto/apex_manifest.pb.h:88:47: warning: operator=() does not handle self-assignment properly [cert-oop54-cpp]
+  inline ApexManifest_CompressedApexMetadata& operator=(const ApexManifest_CompressedApexMetadata& from) {
+                                              ^
+out/soong/.intermediates/system/apex/proto/lib_apex_manifest_proto/android_arm64_armv8-a_cortex-a53_static/gen/proto/system/apex/proto/apex_manifest.pb.h:225:24: warning: operator=() does not handle self-assignment properly [bugprone-unhandled-self-assignment,cert-oop54-cpp]
+  inline ApexManifest& operator=(const ApexManifest& from) {
+                       ^
+[ 51% 63154/123809] //system/apex/libs/libapexutil:libapexutil clang++ apexutil.cpp
+[ 51% 63155/123809] //system/apex/libs/libapexutil:libapexutil static link libapexutil.a
+[ 51% 63156/123809] //system/apex/libs/libapexutil:libapexutil clang++ apexutil.cpp [apex10000]
+[ 51% 63157/123809] //system/apex/libs/libapexutil:libapexutil static link libapexutil.a [apex10000]
+[ 51% 63158/123809] //packages/modules/adb/proto:libapp_processes_protos_full protoc app_processes.proto [linux_glibc]
+[ 51% 63159/123809] //packages/modules/adb/proto:libapp_processes_protos_full clang++ proto/packages/modules/adb/proto/app_processes.pb.cc [linux_glibc]
+[ 51% 63160/123809] //packages/modules/adb/proto:libapp_processes_protos_full static link libapp_processes_protos_full.a [linux_glibc]
+[ 51% 63161/123809] //packages/modules/adb/proto:libapp_processes_protos_lite protoc app_processes.proto
+[ 51% 63162/123809] //packages/modules/adb/proto:libapp_processes_protos_lite protoc app_processes.proto [apex10000]
+[ 51% 63163/123809] //system/apex/libs/libapexutil:libapexutil clang++ apexutil.cpp [linux_glibc]
+[ 51% 63164/123809] //system/apex/libs/libapexutil:libapexutil static link libapexutil.a [linux_glibc]
+[ 51% 63165/123809] //packages/modules/adb/proto:libapp_processes_protos_lite protoc app_processes.proto
+[ 51% 63166/123809] //packages/modules/adb/proto:libapp_processes_protos_lite clang++ proto/packages/modules/adb/proto/app_processes.pb.cc [apex10000]
+[ 51% 63167/123809] //packages/modules/adb:adbd clang++ daemon/main.cpp
+[ 51% 63168/123809] //system/apex/apexd:libapex clang-tidy apex_shim.cpp
+out/soong/.intermediates/system/apex/proto/lib_apex_manifest_proto/android_arm64_armv8-a_cortex-a53_static/gen/proto/system/apex/proto/apex_manifest.pb.h:88:47: warning: operator=() does not handle self-assignment properly [cert-oop54-cpp]
+  inline ApexManifest_CompressedApexMetadata& operator=(const ApexManifest_CompressedApexMetadata& from) {
+                                              ^
+out/soong/.intermediates/system/apex/proto/lib_apex_manifest_proto/android_arm64_armv8-a_cortex-a53_static/gen/proto/system/apex/proto/apex_manifest.pb.h:225:24: warning: operator=() does not handle self-assignment properly [bugprone-unhandled-self-assignment,cert-oop54-cpp]
+  inline ApexManifest& operator=(const ApexManifest& from) {
+                       ^
+[ 51% 63169/123809] //packages/modules/adb:libadbd_services clang++ daemon/file_sync_service.cpp
+[ 51% 63170/123809] //packages/modules/adb:libadbd_services clang-tidy daemon/file_sync_service.cpp
+[ 51% 63171/123809] //packages/modules/adb:adbd clang-tidy daemon/main.cpp
+[ 51% 63172/123809] //packages/modules/adb:libadbd_services clang++ daemon/services.cpp
+[ 51% 63173/123809] //packages/modules/adb:libadbd_services clang++ shell_service_protocol.cpp
+[ 51% 63174/123809] //packages/modules/adb:libadbd_services clang++ daemon/shell_service.cpp
+[ 51% 63175/123809] //packages/modules/adb:libadbd_services clang-tidy shell_service_protocol.cpp
+[ 51% 63176/123809] //packages/modules/adb:libadbd_services clang-tidy daemon/services.cpp
+[ 51% 63177/123809] //packages/modules/adb:libadbd_services clang-tidy daemon/shell_service.cpp
+[ 51% 63178/123809] //packages/modules/adb:libadbd_services clang++ daemon/framebuffer_service.cpp
+[ 51% 63179/123809] //packages/modules/adb:libadbd_services clang++ daemon/mdns.cpp
+[ 51% 63180/123809] //packages/modules/adb:libadbd_services clang++ daemon/restart_service.cpp
+[ 51% 63181/123809] //packages/modules/adb:libadbd_services clang-tidy daemon/framebuffer_service.cpp
+[ 51% 63182/123809] //packages/modules/adb:libadbd_services clang-tidy daemon/mdns.cpp
+[ 51% 63183/123809] //packages/modules/adb/proto:libapp_processes_protos_lite static link libapp_processes_protos_lite.a [apex10000]
+[ 51% 63184/123809] //system/apex/apexd:libapex static link libapex.a
+[ 51% 63185/123809] //system/bt/gd/proto:libbluetooth-protos protoc bluetooth/metrics/bluetooth.proto
+[ 51% 63186/123809] //system/bt/gd/proto:libbluetooth-protos protoc bluetooth/bluetoothKeystore/keystore.proto
+[ 51% 63187/123809] //system/bt/gd/proto:libbluetooth-protos protoc bluetooth/metrics/bluetooth.proto
+[ 51% 63188/123809] //system/bt/gd/proto:libbluetooth-protos protoc bluetooth/bluetoothKeystore/keystore.proto
+[ 51% 63189/123809] //system/bt/gd/proto:libbluetooth-protos protoc bluetooth/metrics/bluetooth.proto [arm]
+[ 51% 63190/123809] //packages/modules/adb:libadbd_services clang-tidy daemon/restart_service.cpp
+[ 51% 63191/123809] //system/bt/gd/proto:libbluetooth-protos protoc bluetooth/bluetoothKeystore/keystore.proto [arm]
+[ 51% 63192/123809] //packages/modules/adb:libadbd_services static link libadbd_services.a
+[ 51% 63193/123809] //frameworks/proto_logging/stats/enums/bluetooth:libbt-platform-protos-lite protoc a2dp/enums.proto
+[ 51% 63194/123809] //frameworks/proto_logging/stats/enums/bluetooth:libbt-platform-protos-lite protoc enums.proto
+[ 51% 63195/123809] //frameworks/proto_logging/stats/enums/bluetooth:libbt-platform-protos-lite protoc hci/enums.proto
+[ 51% 63196/123809] //frameworks/proto_logging/stats/enums/bluetooth:libbt-platform-protos-lite protoc hfp/enums.proto
+[ 51% 63197/123809] //frameworks/proto_logging/stats/enums/bluetooth:libbt-platform-protos-lite protoc smp/enums.proto
+[ 51% 63198/123809] //frameworks/proto_logging/stats/enums/bluetooth:libbt-platform-protos-lite protoc a2dp/enums.proto
+[ 51% 63199/123809] //frameworks/proto_logging/stats/enums/bluetooth:libbt-platform-protos-lite clang++ proto/frameworks/proto_logging/stats/enums/bluetooth/enums.pb.cc
+[ 51% 63200/123809] //frameworks/proto_logging/stats/enums/bluetooth:libbt-platform-protos-lite clang++ proto/frameworks/proto_logging/stats/enums/bluetooth/a2dp/enums.pb.cc
+[ 51% 63201/123809] //packages/modules/adb/proto:libapp_processes_protos_lite clang++ proto/packages/modules/adb/proto/app_processes.pb.cc
+[ 51% 63202/123809] //packages/modules/adb/proto:libapp_processes_protos_lite static link libapp_processes_protos_lite.a
+[ 51% 63203/123809] //frameworks/proto_logging/stats/enums/bluetooth:libbt-platform-protos-lite clang++ proto/frameworks/proto_logging/stats/enums/bluetooth/hci/enums.pb.cc
+[ 51% 63204/123809] //frameworks/proto_logging/stats/enums/bluetooth:libbt-platform-protos-lite protoc enums.proto
+[ 51% 63205/123809] //frameworks/proto_logging/stats/enums/bluetooth:libbt-platform-protos-lite protoc hci/enums.proto
+[ 51% 63206/123809] //frameworks/proto_logging/stats/enums/bluetooth:libbt-platform-protos-lite protoc hfp/enums.proto
+[ 51% 63207/123809] //frameworks/proto_logging/stats/enums/bluetooth:libbt-platform-protos-lite protoc smp/enums.proto
+[ 51% 63208/123809] //frameworks/proto_logging/stats/enums/bluetooth:libbt-platform-protos-lite clang++ proto/frameworks/proto_logging/stats/enums/bluetooth/hfp/enums.pb.cc
+[ 51% 63209/123809] //frameworks/proto_logging/stats/enums/bluetooth:libbt-platform-protos-lite clang++ proto/frameworks/proto_logging/stats/enums/bluetooth/smp/enums.pb.cc
+[ 51% 63210/123809] //frameworks/proto_logging/stats/enums/bluetooth:libbt-platform-protos-lite static link libbt-platform-protos-lite.a
+[ 51% 63211/123809] //frameworks/proto_logging/stats/enums/bluetooth:libbt-platform-protos-lite clang++ proto/frameworks/proto_logging/stats/enums/bluetooth/a2dp/enums.pb.cc
+[ 51% 63212/123809] //frameworks/proto_logging/stats/enums/bluetooth:libbt-platform-protos-lite clang++ proto/frameworks/proto_logging/stats/enums/bluetooth/enums.pb.cc
+[ 51% 63213/123809] //frameworks/proto_logging/stats/enums/bluetooth:libbt-platform-protos-lite clang++ proto/frameworks/proto_logging/stats/enums/bluetooth/hci/enums.pb.cc
+[ 51% 63214/123809] //frameworks/proto_logging/stats/enums/bluetooth:libbt-platform-protos-lite protoc a2dp/enums.proto [arm]
+[ 51% 63215/123809] //frameworks/proto_logging/stats/enums/bluetooth:libbt-platform-protos-lite protoc enums.proto [arm]
+[ 51% 63216/123809] //frameworks/proto_logging/stats/enums/bluetooth:libbt-platform-protos-lite protoc hci/enums.proto [arm]
+[ 51% 63217/123809] //frameworks/proto_logging/stats/enums/bluetooth:libbt-platform-protos-lite protoc hfp/enums.proto [arm]
+[ 51% 63218/123809] //frameworks/proto_logging/stats/enums/bluetooth:libbt-platform-protos-lite protoc smp/enums.proto [arm]
+[ 51% 63219/123809] //frameworks/proto_logging/stats/enums/bluetooth:libbt-platform-protos-lite clang++ proto/frameworks/proto_logging/stats/enums/bluetooth/hfp/enums.pb.cc
+[ 51% 63220/123809] //frameworks/proto_logging/stats/enums/bluetooth:libbt-platform-protos-lite clang++ proto/frameworks/proto_logging/stats/enums/bluetooth/smp/enums.pb.cc
+[ 51% 63221/123809] //frameworks/proto_logging/stats/enums/bluetooth:libbt-platform-protos-lite static link libbt-platform-protos-lite.a
+[ 51% 63222/123809] //frameworks/proto_logging/stats/enums/bluetooth:libbt-platform-protos-lite clang++ proto/frameworks/proto_logging/stats/enums/bluetooth/a2dp/enums.pb.cc [arm]
+[ 51% 63223/123809] //frameworks/proto_logging/stats/enums/bluetooth:libbt-platform-protos-lite clang++ proto/frameworks/proto_logging/stats/enums/bluetooth/enums.pb.cc [arm]
+[ 51% 63224/123809] //frameworks/proto_logging/stats/enums/bluetooth:libbt-platform-protos-lite clang++ proto/frameworks/proto_logging/stats/enums/bluetooth/hci/enums.pb.cc [arm]
+[ 51% 63225/123809] //system/bt/gd/proto:libbt-protos-lite protoc bluetooth/metrics/bluetooth.proto
+[ 51% 63226/123809] //system/bt/gd/proto:libbt-protos-lite protoc bluetooth/bluetoothKeystore/keystore.proto
+[ 51% 63227/123809] //frameworks/proto_logging/stats/enums/bluetooth:libbt-platform-protos-lite clang++ proto/frameworks/proto_logging/stats/enums/bluetooth/hfp/enums.pb.cc [arm]
+[ 51% 63228/123809] //frameworks/proto_logging/stats/enums/bluetooth:libbt-platform-protos-lite clang++ proto/frameworks/proto_logging/stats/enums/bluetooth/smp/enums.pb.cc [arm]
+[ 51% 63229/123809] //frameworks/proto_logging/stats/enums/bluetooth:libbt-platform-protos-lite static link libbt-platform-protos-lite.a [arm]
+[ 51% 63230/123809] //system/bt/gd/proto:libbt-protos-lite protoc bluetooth/metrics/bluetooth.proto
+[ 51% 63231/123809] //system/bt/gd/proto:libbt-protos-lite protoc bluetooth/bluetoothKeystore/keystore.proto
+[ 51% 63232/123809] //system/bt/gd/proto:libbt-protos-lite protoc bluetooth/metrics/bluetooth.proto [arm]
+[ 51% 63233/123809] //system/bt/gd/proto:libbt-protos-lite protoc bluetooth/bluetoothKeystore/keystore.proto [arm]
+[ 51% 63234/123809] //system/bt/gd/proto:libbt-protos-lite clang++ proto/system/bt/gd/proto/bluetooth/bluetoothKeystore/keystore.pb.cc
+[ 51% 63235/123809] //system/bt/gd/proto:libbt-protos-lite clang++ proto/system/bt/gd/proto/bluetooth/metrics/bluetooth.pb.cc [arm]
+[ 51% 63236/123809] //packages/modules/common/proto:libclasspaths_proto protoc classpaths.proto [apex30]
+[ 51% 63237/123809] //system/bt/gd/proto:libbt-protos-lite clang++ proto/system/bt/gd/proto/bluetooth/bluetoothKeystore/keystore.pb.cc [arm]
+[ 51% 63238/123809] //system/bt/gd/proto:libbt-protos-lite static link libbt-protos-lite.a [arm]
+[ 51% 63239/123809] //system/bt/gd/proto:libbt-protos-lite clang++ proto/system/bt/gd/proto/bluetooth/metrics/bluetooth.pb.cc
+[ 51% 63240/123809] //system/bt/gd/proto:libbt-protos-lite static link libbt-protos-lite.a
+[ 51% 63241/123809] //frameworks/av/drm/mediacas/plugins/clearkey:libclearkeycasplugin protoc protos/license_protos.proto
+[ 51% 63242/123809] //packages/modules/SdkExtensions/derive_classpath:derive_classpath clang++ main.cpp [apex30]
+[ 51% 63243/123809] //frameworks/av/drm/mediacas/plugins/clearkey:libclearkeycasplugin clang++ ClearKeyCasPlugin.cpp
+[ 51% 63244/123809] //packages/modules/common/proto:libclasspaths_proto clang++ proto/packages/modules/common/proto/classpaths.pb.cc [apex30]
+[ 51% 63245/123809] //packages/modules/common/proto:libclasspaths_proto static link libclasspaths_proto.a [apex30]
+[ 51% 63246/123809] //frameworks/av/drm/mediacas/plugins/clearkey:libclearkeycasplugin clang++ ClearKeyFetcher.cpp
+[ 51% 63247/123809] //frameworks/av/drm/mediacas/plugins/clearkey:libclearkeycasplugin clang++ ClearKeyLicenseFetcher.cpp
+[ 51% 63248/123809] //frameworks/av/drm/mediacas/plugins/clearkey:libclearkeycasplugin clang++ ClearKeySessionLibrary.cpp
+[ 51% 63249/123809] //frameworks/av/drm/mediacas/plugins/clearkey:libclearkeycasplugin clang++ ecm.cpp
+[ 51% 63250/123809] //frameworks/av/drm/mediacas/plugins/clearkey:libclearkeycasplugin clang++ ecm_generator.cpp
+[ 51% 63251/123809] //frameworks/av/drm/mediacas/plugins/clearkey:libclearkeycasplugin protoc protos/license_protos.proto [arm]
+[ 51% 63252/123809] //frameworks/av/drm/mediacas/plugins/clearkey:libclearkeycasplugin clang++ JsonAssetLoader.cpp
+[ 51% 63253/123809] //frameworks/av/drm/mediacas/plugins/clearkey:libclearkeycasplugin clang++ proto/frameworks/av/drm/mediacas/plugins/clearkey/protos/license_protos.pb.cc
+[ 51% 63254/123809] //frameworks/av/drm/mediacas/plugins/clearkey:libclearkeycasplugin clang++ ClearKeyCasPlugin.cpp [arm]
+[ 51% 63255/123809] //frameworks/av/drm/mediacas/plugins/clearkey:libclearkeycasplugin clang++ ClearKeyLicenseFetcher.cpp [arm]
+[ 51% 63256/123809] //frameworks/av/drm/mediacas/plugins/clearkey:libclearkeycasplugin clang++ ClearKeyFetcher.cpp [arm]
+[ 51% 63257/123809] //frameworks/av/drm/mediacas/plugins/clearkey:libclearkeycasplugin clang++ ClearKeySessionLibrary.cpp [arm]
+[ 51% 63258/123809] //frameworks/av/drm/mediacas/plugins/clearkey:libclearkeycasplugin clang++ ecm.cpp [arm]
+[ 51% 63259/123809] //frameworks/av/drm/mediacas/plugins/clearkey:libclearkeycasplugin clang++ ecm_generator.cpp [arm]
+[ 51% 63260/123809] //frameworks/av/drm/mediacas/plugins/clearkey:libclearkeycasplugin clang++ JsonAssetLoader.cpp [arm]
+[ 51% 63261/123809] //packages/modules/adb:libfastdeploy_host protoc fastdeploy/proto/ApkEntry.proto [linux_glibc]
+[ 51% 63262/123809] //frameworks/av/drm/mediacas/plugins/clearkey:libclearkeycasplugin clang++ proto/frameworks/av/drm/mediacas/plugins/clearkey/protos/license_protos.pb.cc [arm]
+[ 51% 63263/123809] //packages/modules/adb:libfastdeploy_host clang++ fastdeploy/deploypatchgenerator/apk_archive.cpp [linux_glibc]
+[ 51% 63264/123809] //packages/modules/adb:libfastdeploy_host clang++ fastdeploy/deploypatchgenerator/deploy_patch_generator.cpp [linux_glibc]
+[ 51% 63265/123809] //packages/modules/SdkExtensions/derive_classpath:libderive_classpath clang++ derive_classpath.cpp [apex30]
+[ 51% 63266/123809] //packages/modules/SdkExtensions/derive_classpath:libderive_classpath static link libderive_classpath.a [apex30]
+[ 51% 63267/123809] //packages/modules/adb:libfastdeploy_host clang-tidy fastdeploy/deploypatchgenerator/apk_archive.cpp [linux_glibc]
+[ 51% 63268/123809] //packages/modules/adb:libfastdeploy_host clang++ fastdeploy/deploypatchgenerator/patch_utils.cpp [linux_glibc]
+[ 51% 63269/123809] //packages/modules/adb:libfastdeploy_host clang++ proto/packages/modules/adb/fastdeploy/proto/ApkEntry.pb.cc [linux_glibc]
+[ 51% 63270/123809] //packages/modules/adb:libfastdeploy_host clang-tidy fastdeploy/deploypatchgenerator/deploy_patch_generator.cpp [linux_glibc]
+[ 51% 63271/123809] //frameworks/base/libs/hwui:libhwui protoc protos/graphicsstats.proto
+[ 51% 63272/123809] //frameworks/base/libs/hwui:libhwui protoc protos/graphicsstats.proto [arm]
+[ 51% 63273/123809] //packages/modules/adb:libfastdeploy_host clang-tidy proto/packages/modules/adb/fastdeploy/proto/ApkEntry.pb.cc [linux_glibc]
+[ 51% 63274/123809] //packages/modules/adb:libfastdeploy_host clang-tidy fastdeploy/deploypatchgenerator/patch_utils.cpp [linux_glibc]
+[ 51% 63275/123809] //packages/modules/adb:libfastdeploy_host static link libfastdeploy_host.a [linux_glibc]
+[ 51% 63276/123809] //external/icing:libicing clang++ icing/absl_ports/annotate.cc [apex10000]
+[ 51% 63277/123809] //external/icing:libicing clang++ icing/absl_ports/canonical_errors.cc [apex10000]
+[ 51% 63278/123809] //external/icing:libicing clang++ icing/absl_ports/str_cat.cc [apex10000]
+[ 51% 63279/123809] //external/icing:libicing clang++ icing/absl_ports/str_join.cc [apex10000]
+[ 51% 63280/123809] //external/icing:libicing clang++ icing/performance-configuration.cc [apex10000]
+[ 51% 63281/123809] //external/icing:libicing clang++ icing/file/file-backed-bitmap.cc [apex10000]
+[ 51% 63282/123809] //external/icing:libicing clang++ icing/file/memory-mapped-file.cc [apex10000]
+[ 51% 63283/123809] //external/icing:libicing clang++ icing/helpers/icu/icu-data-file-helper.cc [apex10000]
+[ 51% 63284/123809] //external/icing:libicing clang++ icing/file/filesystem.cc [apex10000]
+[ 51% 63285/123809] //external/icing:libicing clang++ icing/icing-search-engine.cc [apex10000]
+[ 51% 63286/123809] //external/icing:libicing clang++ icing/index/term-id-codec.cc [apex10000]
+[ 51% 63287/123809] //external/icing:libicing clang++ icing/index/index-processor.cc [apex10000]
+[ 51% 63288/123809] //external/icing:libicing clang++ icing/index/term-property-id.cc [apex10000]
+[ 51% 63289/123809] //external/icing:libicing clang++ icing/index/hit/doc-hit-info.cc [apex10000]
+[ 51% 63290/123809] //external/icing:libicing clang++ icing/index/hit/hit.cc [apex10000]
+[ 51% 63291/123809] //external/icing:libicing clang++ icing/index/index.cc [apex10000]
+[ 51% 63292/123809] //external/icing:libicing clang++ icing/index/iterator/doc-hit-info-iterator-and.cc [apex10000]
+[ 51% 63293/123809] //external/icing:libicing clang++ icing/index/iterator/doc-hit-info-iterator-all-document-id.cc [apex10000]
+[ 51% 63294/123809] //external/icing:libicing clang++ icing/index/iterator/doc-hit-info-iterator-not.cc [apex10000]
+[ 51% 63295/123809] //external/icing:libicing clang++ icing/index/iterator/doc-hit-info-iterator-filter.cc [apex10000]
+[ 51% 63296/123809] //external/icing:libicing clang++ icing/index/iterator/doc-hit-info-iterator-or.cc [apex10000]
+[ 51% 63297/123809] //external/icing:libicing clang++ icing/index/iterator/doc-hit-info-iterator-section-restrict.cc [apex10000]
+[ 51% 63298/123809] //external/icing:libicing clang++ icing/index/lite/lite-index.cc [apex10000]
+[ 51% 63299/123809] //external/icing:libicing clang++ icing/index/lite/doc-hit-info-iterator-term-lite.cc [apex10000]
+[ 51% 63300/123809] //external/icing:libicing clang++ icing/index/main/flash-index-storage.cc [apex10000]
+[ 51% 63301/123809] //external/icing:libicing clang++ icing/index/main/doc-hit-info-iterator-term-main.cc [apex10000]
+[ 51% 63302/123809] //external/icing:libicing clang++ icing/index/main/index-block.cc [apex10000]
+[ 51% 63303/123809] //external/icing:libicing clang++ icing/index/main/main-index-merger.cc [apex10000]
+[ 51% 63304/123809] //external/icing:libicing clang++ icing/index/main/posting-list-accessor.cc [apex10000]
+[ 51% 63305/123809] //external/icing:libicing clang++ icing/index/main/posting-list-identifier.cc [apex10000]
+[ 51% 63306/123809] //external/icing:libicing clang++ icing/index/main/posting-list-used.cc [apex10000]
+[ 51% 63307/123809] //external/icing:libicing clang++ icing/index/main/main-index.cc [apex10000]
+[ 51% 63308/123809] //external/icing:libicing clang++ icing/jni/jni-cache.cc [apex10000]
+[ 51% 63309/123809] //external/icing:libicing clang++ icing/index/main/posting-list-utils.cc [apex10000]
+[ 51% 63310/123809] //external/icing:libicing clang++ icing/legacy/core/icing-timer.cc [apex10000]
+[ 51% 63311/123809] //external/icing:libicing clang++ icing/legacy/core/icing-string-util.cc [apex10000]
+[ 51% 63312/123809] //external/icing:libicing clang++ icing/legacy/index/icing-array-storage.cc [apex10000]
+[ 51% 63313/123809] //external/icing:libicing clang++ icing/jni/icing-search-engine-jni.cc [apex10000]
+[ 51% 63314/123809] //external/icing:libicing clang++ icing/legacy/index/icing-flash-bitmap.cc [apex10000]
+[ 51% 63315/123809] //external/icing:libicing clang++ icing/legacy/index/icing-filesystem.cc [apex10000]
+[ 51% 63316/123809] //external/icing:libicing clang++ icing/legacy/index/icing-lite-index-options.cc [apex10000]
+[ 51% 63317/123809] //external/icing:libicing clang++ icing/legacy/index/icing-mmapper.cc [apex10000]
+[ 51% 63318/123809] //external/icing:libicing clang++ icing/legacy/index/icing-storage-collection.cc [apex10000]
+[ 51% 63319/123809] //external/icing:libicing clang++ icing/legacy/index/icing-storage-file.cc [apex10000]
+[ 51% 63320/123809] //external/icing:libicing clang++ icing/legacy/index/icing-dynamic-trie.cc [apex10000]
+[ 51% 63321/123809] //external/icing:libicing clang++ icing/result/projection-tree.cc [apex10000]
+[ 51% 63322/123809] //external/icing:libicing clang++ icing/result/projector.cc [apex10000]
+[ 51% 63323/123809] //external/icing:libicing clang++ icing/result/result-retriever.cc [apex10000]
+[ 51% 63324/123809] //external/icing:libicing clang++ icing/query/query-processor.cc [apex10000]
+[ 51% 63325/123809] //external/icing:libicing clang++ icing/result/result-state.cc [apex10000]
+[ 51% 63326/123809] //external/icing:libicing clang++ icing/result/snippet-retriever.cc [apex10000]
+[ 51% 63327/123809] //external/icing:libicing clang++ icing/result/result-state-manager.cc [apex10000]
+[ 51% 63328/123809] //external/icing:libicing clang++ icing/schema/section-manager.cc [apex10000]
+[ 51% 63329/123809] //external/icing:libicing clang++ icing/schema/schema-util.cc [apex10000]
+[ 51% 63330/123809] //external/icing:libicing clang++ icing/schema/schema-store.cc [apex10000]
+[ 51% 63331/123809] //external/icing:libicing clang++ icing/scoring/ranker.cc [apex10000]
+[ 51% 63332/123809] //external/icing:libicing clang++ icing/scoring/bm25f-calculator.cc [apex10000]
+[ 51% 63333/123809] //external/icing:libicing clang++ icing/scoring/scoring-processor.cc [apex10000]
+[ 51% 63334/123809] //external/icing:libicing clang++ icing/scoring/scorer.cc [apex10000]
+[ 51% 63335/123809] //external/icing:libicing clang++ icing/store/document-log-creator.cc [apex10000]
+[ 51% 63336/123809] //external/icing:libicing clang++ icing/text_classifier/lib3/utils/base/logging.cc [apex10000]
