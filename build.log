@@ -1,254 +1,4 @@
-stem/bt/gd:libbluetooth_gd clang++ address.cc
-[ 81% 100670/123797] //system/bt/gd:libbluetooth_gd clang++ acl_manager/round_robin_scheduler.cc
-[ 81% 100671/123797] //system/bt/gd:libbluetooth_gd clang++ class_of_device.cc
-[ 81% 100672/123797] //external/guice:guice javac [linux_glibc common]
-[ 81% 100673/123797] //external/guice:guice for javac [linux_glibc common]
-[ 81% 100674/123797] //system/bt/gd:libbluetooth_gd clang++ hci_layer.cc
-[ 81% 100675/123797] //system/bt/gd:libbluetooth_gd clang++ acl_manager.cc
-[ 81% 100676/123797] //system/bt/gd:libbluetooth_gd clang++ controller.cc
-[ 81% 100677/123797] //system/bt/gd:libbluetooth_gd clang++ hci_metrics_logging.cc
-[ 81% 100678/123797] //system/bt/gd:libbluetooth_gd clang++ link_key.cc
-[ 81% 100679/123797] //system/bt/gd:libbluetooth_gd clang++ uuid.cc
-[ 81% 100680/123797] //system/bt/gd:libbluetooth_gd clang++ le_address_manager.cc
-[ 81% 100681/123797] //system/bt/gd:libbluetooth_gd clang++ le_advertising_manager.cc
-[ 81% 100682/123797] //system/bt/gd:libbluetooth_gd clang++ le_scanning_manager.cc
-[ 81% 100683/123797] //system/bt/gd:libbluetooth_gd clang++ vendor_specific_event_manager.cc
-[ 81% 100684/123797] //system/bt/gd:libbluetooth_gd clang++ fcs.cc
-[ 81% 100685/123797] //system/bt/gd:libbluetooth_gd clang++ iso_manager.cc
-[ 81% 100686/123797] //system/bt/gd:libbluetooth_gd clang++ iso_module.cc
-[ 81% 100687/123797] //system/bt/gd:libbluetooth_gd clang++ classic/dynamic_channel_service.cc
-[ 81% 100688/123797] //system/bt/gd:libbluetooth_gd clang++ classic/dynamic_channel_manager.cc
-[ 81% 100689/123797] //system/bt/gd:libbluetooth_gd clang++ internal/iso_manager_impl.cc
-[ 81% 100690/123797] //system/bt/gd:libbluetooth_gd clang++ classic/fixed_channel.cc
-[ 81% 100691/123797] //system/bt/gd:libbluetooth_gd clang++ classic/fixed_channel_service.cc
-[ 81% 100692/123797] //system/bt/gd:libbluetooth_gd clang++ classic/fixed_channel_manager.cc
-[ 81% 100693/123797] //system/bt/gd:libbluetooth_gd clang++ classic/internal/dynamic_channel_service_manager_impl.cc
-[ 81% 100694/123797] //system/bt/gd:libbluetooth_gd clang++ classic/internal/fixed_channel_service_manager_impl.cc
-[ 81% 100695/123797] //system/bt/gd:libbluetooth_gd clang++ classic/internal/fixed_channel_impl.cc
-[ 81% 100696/123797] //system/bt/gd:libbluetooth_gd clang++ classic/internal/link.cc
-[ 81% 100697/123797] //system/bt/gd:libbluetooth_gd clang++ classic/internal/link_manager.cc
-[ 81% 100698/123797] //system/bt/gd:libbluetooth_gd clang++ classic/internal/dumpsys_helper.cc
-[ 81% 100699/123797] //system/bt/gd:libbluetooth_gd clang++ internal/basic_mode_channel_data_controller.cc
-[ 81% 100700/123797] //system/bt/gd:libbluetooth_gd clang++ internal/data_pipeline_manager.cc
-[ 81% 100701/123797] //system/bt/gd:libbluetooth_gd clang++ classic/internal/signalling_manager.cc
-[ 81% 100702/123797] //system/bt/gd:libbluetooth_gd clang++ dynamic_channel.cc
-[ 81% 100703/123797] //system/bt/gd:libbluetooth_gd clang++ classic/l2cap_classic_module.cc
-[ 81% 100704/123797] //system/bt/gd:libbluetooth_gd clang++ internal/dynamic_channel_impl.cc
-[ 81% 100705/123797] //system/bt/gd:libbluetooth_gd clang++ internal/dynamic_channel_allocator.cc
-[ 81% 100706/123797] //system/bt/gd:libbluetooth_gd clang++ internal/le_credit_based_channel_data_controller.cc
-[ 81% 100707/123797] //system/bt/gd:libbluetooth_gd clang++ internal/receiver.cc
-[ 81% 100708/123797] //system/bt/gd:libbluetooth_gd clang++ internal/enhanced_retransmission_mode_channel_data_controller.cc
-[ 81% 100709/123797] //system/bt/gd:libbluetooth_gd clang++ internal/scheduler_fifo.cc
-[ 81% 100710/123797] //system/bt/gd:libbluetooth_gd clang++ internal/sender.cc
-[ 81% 100711/123797] //system/bt/gd:libbluetooth_gd clang++ le/dynamic_channel.cc
-[ 81% 100712/123797] //system/bt/gd:libbluetooth_gd clang++ le/dynamic_channel_manager.cc
-[ 81% 100713/123797] //system/bt/gd:libbluetooth_gd clang++ le/dynamic_channel_service.cc
-[ 81% 100714/123797] //system/bt/gd:libbluetooth_gd clang++ le/fixed_channel.cc
-[ 81% 100715/123797] //system/bt/gd:libbluetooth_gd clang++ le/fixed_channel_manager.cc
-[ 81% 100716/123797] //system/bt/gd:libbluetooth_gd clang++ le/fixed_channel_service.cc
-[ 81% 100717/123797] //system/bt/gd:libbluetooth_gd clang++ le/link_options.cc
-[ 81% 100718/123797] //system/bt/gd:libbluetooth_gd clang++ le/internal/dynamic_channel_service_manager_impl.cc
-[ 81% 100719/123797] //system/bt/gd:libbluetooth_gd clang++ le/internal/fixed_channel_service_manager_impl.cc
-[ 81% 100720/123797] //system/bt/gd:libbluetooth_gd clang++ le/internal/fixed_channel_impl.cc
-[ 81% 100721/123797] //system/bt/gd:libbluetooth_gd clang++ le/internal/link.cc
-[ 81% 100722/123797] //system/bt/gd:libbluetooth_gd clang++ le/internal/link_manager.cc
-[ 81% 100723/123797] //system/bt/gd:libbluetooth_gd clang++ le/l2cap_le_module.cc
-[ 81% 100724/123797] //system/bt/gd:libbluetooth_gd clang++ le/internal/signalling_manager.cc
-[ 81% 100725/123797] //system/bt/gd:libbluetooth_gd clang++ connectability.cc
-[ 81% 100726/123797] //system/bt/gd:libbluetooth_gd clang++ discoverability.cc
-[ 81% 100727/123797] //system/bt/gd:libbluetooth_gd clang++ name.cc
-[ 81% 100728/123797] //system/bt/gd:libbluetooth_gd clang++ inquiry.cc
-[ 81% 100729/123797] //system/bt/gd:libbluetooth_gd clang++ bit_inserter.cc
-[ 81% 100730/123797] //system/bt/gd:libbluetooth_gd clang++ byte_inserter.cc
-[ 81% 100731/123797] //system/bt/gd:libbluetooth_gd clang++ byte_observer.cc
-[ 81% 100732/123797] //system/bt/gd:libbluetooth_gd clang++ iterator.cc
-[ 81% 100733/123797] //system/bt/gd:libbluetooth_gd clang++ fragmenting_inserter.cc
-[ 81% 100734/123797] //system/bt/gd:libbluetooth_gd clang++ packet_view.cc
-[ 81% 100735/123797] //system/bt/gd:libbluetooth_gd clang++ raw_builder.cc
-[ 81% 100736/123797] //system/bt/gd:libbluetooth_gd clang++ view.cc
-[ 81% 100737/123797] //system/bt/gd:libbluetooth_gd clang++ name_db.cc
-[ 81% 100738/123797] //system/bt/gd:libbluetooth_gd clang++ dumpsys_args.cc
-[ 81% 100739/123797] //system/bt/gd:libbluetooth_gd clang++ ecc/multprecision.cc
-[ 81% 100740/123797] //system/bt/gd:libbluetooth_gd clang++ ecc/p_256_ecc_pp.cc
-[ 81% 100741/123797] //system/bt/gd:libbluetooth_gd clang++ ecdh_keys.cc
-[ 81% 100742/123797] //system/bt/gd:libbluetooth_gd clang++ dumpsys.cc
-[ 81% 100743/123797] //system/bt/gd:libbluetooth_gd clang++ page.cc
-[ 81% 100744/123797] //system/bt/gd:libbluetooth_gd clang++ scan.cc
-[ 81% 100745/123797] //system/bt/gd:libbluetooth_gd clang++ facade_configuration_api.cc
-[ 81% 100746/123797] //system/bt/gd:libbluetooth_gd clang++ l2cap_security_module_interface.cc
-[ 81% 100747/123797] //system/bt/gd:libbluetooth_gd clang++ pairing_handler_le_legacy.cc
-[ 81% 100748/123797] //system/bt/gd:libbluetooth_gd clang++ pairing_handler_le.cc
-[ 81% 100749/123797] //system/bt/gd:libbluetooth_gd clang++ security_manager.cc
-[ 81% 100750/123797] //system/bt/gd:libbluetooth_gd clang++ pairing_handler_le_secure_connections.cc
-[ 81% 100751/123797] //system/bt/gd:libbluetooth_gd clang++ security_module.cc
-[ 81% 100752/123797] //system/bt/gd:libbluetooth_gd clang++ internal/security_manager_impl.cc
-[ 81% 100753/123797] //system/bt/gd:libbluetooth_gd clang++ security_manager_channel.cc
-[ 81% 100754/123797] //system/bt/gd:libbluetooth_gd clang++ classic_pairing_handler.cc
-[ 81% 100755/123797] //system/bt/gd:libbluetooth_gd clang++ security_record_storage.cc
-[ 81% 100756/123797] //system/bt/gd:libbluetooth_gd clang++ adapter_config.cc
-[ 81% 100757/123797] //system/bt/gd:libbluetooth_gd clang++ classic_device.cc
-[ 81% 100758/123797] //system/bt/gd:libbluetooth_gd clang++ config_cache_helper.cc
-[ 81% 100759/123797] //system/bt/gd:libbluetooth_gd clang++ config_cache.cc
-[ 81% 100760/123797] //system/bt/gd:libbluetooth_gd clang++ mutation.cc
-[ 81% 100761/123797] //system/bt/gd:libbluetooth_gd clang++ mutation_entry.cc
-[ 81% 100762/123797] //system/bt/gd:libbluetooth_gd clang++ device.cc
-[ 81% 100763/123797] //system/bt/gd:libbluetooth_gd clang++ le_device.cc
-[ 81% 100764/123797] //system/bt/gd:libbluetooth_gd clang++ legacy_config_file.cc
-[ 81% 100765/123797] //system/bt/gd:libbluetooth_gd clang++ storage_module.cc
-[ 81% 100766/123797] //system/bt/gd:libbluetooth_gd clang++ linux_generic/wakelock_processor.cc
-[ 81% 100767/123797] //system/bt/gd:libbluetooth_gd clang++ linux_generic/alarm.cc
-[ 81% 100768/123797] //system/bt/gd:libbluetooth_gd clang++ linux_generic/attribution_processor.cc
-[ 81% 100769/123797] //system/bt/gd:libbluetooth_gd clang++ linux_generic/cmd_evt_classification.cc
-[ 81% 100770/123797] //system/bt/gd:libbluetooth_gd clang++ linux_generic/files.cc
-[ 81% 100771/123797] //system/bt/gd:libbluetooth_gd clang++ linux_generic/handler.cc
-[ 81% 100772/123797] //system/bt/gd:libbluetooth_gd clang++ linux_generic/repeating_alarm.cc
-[ 81% 100773/123797] //system/bt/gd:libbluetooth_gd clang++ linux_generic/reactive_semaphore.cc
-[ 81% 100774/123797] //system/bt/gd:libbluetooth_gd clang++ linux_generic/reactor.cc
-[ 81% 100775/123797] //system/bt/gd:libbluetooth_gd clang++ linux_generic/thread.cc
-[ 81% 100776/123797] //system/bt/gd:libbluetooth_gd clang++ linux_generic/wakelock_manager.cc
-[ 81% 100777/123797] //system/bt/gd:libbluetooth_gd clang++ android/metrics.cc
-[ 81% 100778/123797] //system/bt/gd:libbluetooth_gd clang++ hci_hal_android_hidl.cc
-[ 81% 100779/123797] //system/bt/gd:libbluetooth_gd clang++ android/parameter_provider.cc
-[ 81% 100780/123797] //system/bt/gd:libbluetooth_gd clang++ android/system_properties.cc
-[ 81% 100781/123797] //system/bt/gd:libbluetooth_gd clang++ android/wakelock_native.cc
-[ 81% 100782/123797] //system/bt/gd:libbluetooth_gd clang++ stack_manager.cc
-[ 81% 100783/123797] //system/bt/gd:libbluetooth_gd clang++ module.cc
-[ 81% 100784/123797] //system/bt/gd:libbluetooth_gd clang++ init_flags.cc
-[ 81% 100785/123797] //system/bt/gd:libbluetooth_gd clang++ linux_generic/hci_processor.cc
-[ 81% 100786/123797] //system/bt/gd:libbluetooth_gd clang++ metric_id_manager.cc
-[ 81% 100787/123797] //system/bt/gd:libbluetooth_gd clang++ stop_watch.cc
-[ 81% 100788/123797] //system/bt/gd:libbluetooth_gd clang++ strings.cc
-[ 81% 100789/123797] //system/bt/gd:libbluetooth_gd clang++ aes.cc
-[ 81% 100790/123797] //system/bt/gd:libbluetooth_gd clang++ aes_cmac.cc
-[ 81% 100791/123797] //system/bt/gd:libbluetooth_gd clang++ crypto_toolbox.cc
-[ 81% 100792/123797] //system/bt/gd:libbluetooth_gd clang++ init_flags.cc
-[ 81% 100793/123797] //system/bt/gd:libbluetooth_gd clang++ filter.cc
-[ 81% 100794/123797] //system/bt/gd:libbluetooth_gd clang++ internal/filter_internal.cc
-[ 81% 100795/123797] //system/bt/gd:libbluetooth_gd clang++ android/activity_attribution.cc
-[ 81% 100796/123797] //system/bt/gd:libbluetooth_gd clang++ reflection_schema.cc
-[ 81% 100797/123797] //system/bt/gd:libbluetooth_gd static link libbluetooth_gd.a
-[ 81% 100798/123797] //system/bt/gd:libbluetooth_gd clang++ snoop_logger.cc
-[ 81% 100799/123797] //system/bt/gd:libbluetooth_gd clang++ att_module.cc
-[ 81% 100800/123797] //system/bt/gd:libbluetooth_gd clang++ acl_manager/acl_connection.cc
-[ 81% 100801/123797] //system/bt/gd:libbluetooth_gd clang++ acl_manager/acl_fragmenter.cc
-[ 81% 100802/123797] //system/bt/gd:libbluetooth_gd clang++ acl_manager/le_acl_connection.cc
-[ 81% 100803/123797] //system/bt/gd:libbluetooth_gd clang++ address.cc
-[ 81% 100804/123797] //system/bt/gd:libbluetooth_gd clang++ class_of_device.cc
-[ 81% 100805/123797] //system/bt/gd:libbluetooth_gd clang++ acl_manager/round_robin_scheduler.cc
-[ 81% 100806/123797] //system/bt/gd:libbluetooth_gd clang++ acl_manager/classic_acl_connection.cc
-[ 81% 100807/123797] //system/bt/gd:libbluetooth_gd clang++ controller.cc
-[ 81% 100808/123797] //system/bt/gd:libbluetooth_gd clang++ hci_layer.cc
-[ 81% 100809/123797] //system/bt/gd:libbluetooth_gd clang++ acl_manager.cc
-[ 81% 100810/123797] //system/bt/gd:libbluetooth_gd clang++ hci_metrics_logging.cc
-[ 81% 100811/123797] //system/bt/gd:libbluetooth_gd clang++ link_key.cc
-[ 81% 100812/123797] //system/bt/gd:libbluetooth_gd clang++ uuid.cc
-[ 81% 100813/123797] //system/bt/gd:libbluetooth_gd clang++ le_address_manager.cc
-[ 81% 100814/123797] //system/bt/gd:libbluetooth_gd clang++ vendor_specific_event_manager.cc
-[ 81% 100815/123797] //system/bt/gd:libbluetooth_gd clang++ le_advertising_manager.cc
-[ 81% 100816/123797] //system/bt/gd:libbluetooth_gd clang++ le_scanning_manager.cc
-[ 81% 100817/123797] //system/bt/gd:libbluetooth_gd clang++ fcs.cc
-[ 81% 100818/123797] //system/bt/gd:libbluetooth_gd clang++ iso_manager.cc
-[ 81% 100819/123797] //system/bt/gd:libbluetooth_gd clang++ iso_module.cc
-[ 81% 100820/123797] //system/bt/gd:libbluetooth_gd clang++ internal/iso_manager_impl.cc
-[ 81% 100821/123797] //system/bt/gd:libbluetooth_gd clang++ classic/dynamic_channel_manager.cc
-[ 81% 100822/123797] //system/bt/gd:libbluetooth_gd clang++ classic/dynamic_channel_service.cc
-[ 81% 100823/123797] //system/bt/gd:libbluetooth_gd clang++ classic/fixed_channel.cc
-[ 81% 100824/123797] //system/bt/gd:libbluetooth_gd clang++ classic/fixed_channel_service.cc
-[ 81% 100825/123797] //system/bt/gd:libbluetooth_gd clang++ classic/fixed_channel_manager.cc
-[ 81% 100826/123797] //system/bt/gd:libbluetooth_gd clang++ classic/internal/dynamic_channel_service_manager_impl.cc
-[ 81% 100827/123797] //system/bt/gd:libbluetooth_gd clang++ classic/internal/fixed_channel_impl.cc
-[ 81% 100828/123797] //system/bt/gd:libbluetooth_gd clang++ classic/internal/fixed_channel_service_manager_impl.cc
-[ 81% 100829/123797] //system/bt/gd:libbluetooth_gd clang++ classic/internal/link.cc
-[ 81% 100830/123797] //system/bt/gd:libbluetooth_gd clang++ classic/internal/link_manager.cc
-[ 81% 100831/123797] //system/bt/gd:libbluetooth_gd clang++ classic/internal/dumpsys_helper.cc
-[ 81% 100832/123797] //system/bt/gd:libbluetooth_gd clang++ classic/internal/signalling_manager.cc
-[ 81% 100833/123797] //system/bt/gd:libbluetooth_gd clang++ internal/basic_mode_channel_data_controller.cc
-[ 81% 100834/123797] //system/bt/gd:libbluetooth_gd clang++ internal/data_pipeline_manager.cc
-[ 81% 100835/123797] //system/bt/gd:libbluetooth_gd clang++ classic/l2cap_classic_module.cc
-[ 81% 100836/123797] //system/bt/gd:libbluetooth_gd clang++ dynamic_channel.cc
-[ 81% 100837/123797] //system/bt/gd:libbluetooth_gd clang++ internal/dynamic_channel_allocator.cc
-[ 81% 100838/123797] //system/bt/gd:libbluetooth_gd clang++ internal/dynamic_channel_impl.cc
-[ 81% 100839/123797] //system/bt/gd:libbluetooth_gd clang++ internal/receiver.cc
-[ 81% 100840/123797] //system/bt/gd:libbluetooth_gd clang++ internal/enhanced_retransmission_mode_channel_data_controller.cc
-[ 81% 100841/123797] //system/bt/gd:libbluetooth_gd clang++ internal/le_credit_based_channel_data_controller.cc
-[ 81% 100842/123797] //system/bt/gd:libbluetooth_gd clang++ internal/scheduler_fifo.cc
-[ 81% 100843/123797] //system/bt/gd:libbluetooth_gd clang++ internal/sender.cc
-[ 81% 100844/123797] //system/bt/gd:libbluetooth_gd clang++ le/dynamic_channel.cc
-[ 81% 100845/123797] //system/bt/gd:libbluetooth_gd clang++ le/dynamic_channel_manager.cc
-[ 81% 100846/123797] //system/bt/gd:libbluetooth_gd clang++ le/dynamic_channel_service.cc
-[ 81% 100847/123797] //system/bt/gd:libbluetooth_gd clang++ le/fixed_channel.cc
-[ 81% 100848/123797] //system/bt/gd:libbluetooth_gd clang++ le/fixed_channel_manager.cc
-[ 81% 100849/123797] //system/bt/gd:libbluetooth_gd clang++ le/fixed_channel_service.cc
-[ 81% 100850/123797] //system/bt/gd:libbluetooth_gd clang++ le/link_options.cc
-[ 81% 100851/123797] //system/bt/gd:libbluetooth_gd clang++ le/internal/dynamic_channel_service_manager_impl.cc
-[ 81% 100852/123797] //system/bt/gd:libbluetooth_gd clang++ le/internal/fixed_channel_service_manager_impl.cc
-[ 81% 100853/123797] //system/bt/gd:libbluetooth_gd clang++ le/internal/fixed_channel_impl.cc
-[ 81% 100854/123797] //system/bt/gd:libbluetooth_gd clang++ le/internal/link.cc
-[ 81% 100855/123797] //system/bt/gd:libbluetooth_gd clang++ le/internal/link_manager.cc
-[ 81% 100856/123797] //system/bt/gd:libbluetooth_gd clang++ le/internal/signalling_manager.cc
-[ 81% 100857/123797] //system/bt/gd:libbluetooth_gd clang++ le/l2cap_le_module.cc
-[ 81% 100858/123797] //system/bt/gd:libbluetooth_gd clang++ connectability.cc
-[ 81% 100859/123797] //system/bt/gd:libbluetooth_gd clang++ discoverability.cc
-[ 81% 100860/123797] //system/bt/gd:libbluetooth_gd clang++ inquiry.cc
-[ 81% 100861/123797] //system/bt/gd:libbluetooth_gd clang++ name.cc
-[ 81% 100862/123797] //system/bt/gd:libbluetooth_gd clang++ bit_inserter.cc
-[ 81% 100863/123797] //system/bt/gd:libbluetooth_gd clang++ byte_inserter.cc
-[ 81% 100864/123797] //system/bt/gd:libbluetooth_gd clang++ byte_observer.cc
-[ 81% 100865/123797] //system/bt/gd:libbluetooth_gd clang++ iterator.cc
-[ 81% 100866/123797] //system/bt/gd:libbluetooth_gd clang++ fragmenting_inserter.cc
-[ 81% 100867/123797] //system/bt/gd:libbluetooth_gd clang++ packet_view.cc
-[ 81% 100868/123797] //system/bt/gd:libbluetooth_gd clang++ raw_builder.cc
-[ 81% 100869/123797] //system/bt/gd:libbluetooth_gd clang++ view.cc
-[ 81% 100870/123797] //system/bt/gd:libbluetooth_gd clang++ name_db.cc
-[ 81% 100871/123797] //system/bt/gd:libbluetooth_gd clang++ dumpsys_args.cc
-[ 81% 100872/123797] //system/bt/gd:libbluetooth_gd clang++ ecc/multprecision.cc
-[ 81% 100873/123797] //system/bt/gd:libbluetooth_gd clang++ ecc/p_256_ecc_pp.cc
-[ 81% 100874/123797] //system/bt/gd:libbluetooth_gd clang++ ecdh_keys.cc
-[ 81% 100875/123797] //system/bt/gd:libbluetooth_gd clang++ page.cc
-[ 81% 100876/123797] //system/bt/gd:libbluetooth_gd clang++ dumpsys.cc
-[ 81% 100877/123797] //system/bt/gd:libbluetooth_gd clang++ scan.cc
-[ 81% 100878/123797] //system/bt/gd:libbluetooth_gd clang++ l2cap_security_module_interface.cc
-[ 81% 100879/123797] //system/bt/gd:libbluetooth_gd clang++ facade_configuration_api.cc
-[ 81% 100880/123797] //system/bt/gd:libbluetooth_gd clang++ pairing_handler_le.cc
-[ 81% 100881/123797] //system/bt/gd:libbluetooth_gd clang++ pairing_handler_le_legacy.cc
-[ 81% 100882/123797] //system/bt/gd:libbluetooth_gd clang++ security_manager.cc
-[ 81% 100883/123797] //system/bt/gd:libbluetooth_gd clang++ pairing_handler_le_secure_connections.cc
-[ 81% 100884/123797] //system/bt/gd:libbluetooth_gd clang++ security_module.cc
-[ 81% 100885/123797] //system/bt/gd:libbluetooth_gd clang++ internal/security_manager_impl.cc
-[ 81% 100886/123797] //system/bt/gd:libbluetooth_gd clang++ security_manager_channel.cc
-[ 81% 100887/123797] //system/bt/gd:libbluetooth_gd clang++ classic_pairing_handler.cc
-[ 81% 100888/123797] //system/bt/gd:libbluetooth_gd clang++ security_record_storage.cc
-[ 81% 100889/123797] //system/bt/gd:libbluetooth_gd clang++ adapter_config.cc
-[ 81% 100890/123797] //system/bt/gd:libbluetooth_gd clang++ classic_device.cc
-[ 81% 100891/123797] //system/bt/gd:libbluetooth_gd clang++ config_cache.cc
-[ 81% 100892/123797] //system/bt/gd:libbluetooth_gd clang++ config_cache_helper.cc
-[ 81% 100893/123797] //system/bt/gd:libbluetooth_gd clang++ mutation.cc
-[ 81% 100894/123797] //system/bt/gd:libbluetooth_gd clang++ mutation_entry.cc
-[ 81% 100895/123797] //system/bt/gd:libbluetooth_gd clang++ device.cc
-[ 81% 100896/123797] //system/bt/gd:libbluetooth_gd clang++ le_device.cc
-[ 81% 100897/123797] //system/bt/gd:libbluetooth_gd clang++ legacy_config_file.cc
-[ 81% 100898/123797] //system/bt/gd:libbluetooth_gd clang++ storage_module.cc
-[ 81% 100899/123797] //system/bt/gd:libbluetooth_gd clang++ linux_generic/wakelock_processor.cc
-[ 81% 100900/123797] //system/bt/gd:libbluetooth_gd clang++ linux_generic/alarm.cc
-[ 81% 100901/123797] //system/bt/gd:libbluetooth_gd clang++ linux_generic/attribution_processor.cc
-[ 81% 100902/123797] //system/bt/gd:libbluetooth_gd clang++ linux_generic/files.cc
-[ 81% 100903/123797] //system/bt/gd:libbluetooth_gd clang++ linux_generic/handler.cc
-[ 81% 100904/123797] //system/bt/gd:libbluetooth_gd clang++ linux_generic/reactor.cc
-[ 81% 100905/123797] //system/bt/gd:libbluetooth_gd clang++ linux_generic/repeating_alarm.cc
-[ 81% 100906/123797] //system/bt/gd:libbluetooth_gd clang++ linux_generic/reactive_semaphore.cc
-[ 81% 100907/123797] //system/bt/gd:libbluetooth_gd clang++ linux_generic/thread.cc
-[ 81% 100908/123797] //system/bt/gd:libbluetooth_gd clang++ linux_generic/cmd_evt_classification.cc
-[ 81% 100909/123797] //system/bt/gd:libbluetooth_gd clang++ linux_generic/wakelock_manager.cc
-[ 81% 100910/123797] //system/bt/gd:libbluetooth_gd clang++ android/metrics.cc
-[ 81% 100911/123797] //system/bt/gd:libbluetooth_gd clang++ android/parameter_provider.cc
-[ 81% 100912/123797] //system/bt/gd:libbluetooth_gd clang++ hci_hal_android_hidl.cc
-[ 81% 100913/123797] //system/bt/gd:libbluetooth_gd clang++ android/system_properties.cc
-[ 81% 100914/123797] //system/bt/gd:libbluetooth_gd clang++ android/wakelock_native.cc
-[ 81% 100915/123797] //system/bt/gd:libbluetooth_gd clang++ stack_manager.cc [arm]
-[ 81% 100916/123797] //system/bt/gd:libbluetooth_gd clang++ module.cc [arm]
-[ 81% 100917/123797] //system/bt/gd:libbluetooth_gd clang++ linux_generic/hci_processor.cc
-[ 81% 100918/123797] //system/bt/gd:libbluetooth_gd clang++ init_flags.cc [arm]
-[ 81% 100919/123797] //system/bt/gd:libbluetooth_gd clang++ strings.cc [arm]
+/gd:libbluetooth_gd clang++ strings.cc [arm]
 [ 81% 100920/123797] //system/bt/gd:libbluetooth_gd clang++ metric_id_manager.cc [arm]
 [ 81% 100921/123797] //system/bt/gd:libbluetooth_gd clang++ aes.cc [arm]
 [ 81% 100922/123797] //system/bt/gd:libbluetooth_gd clang++ aes_cmac.cc [arm]
@@ -3094,3 +2844,215 @@ out/soong/.intermediates/frameworks/base/tools/codegen/codegen-version-info/linu
 [ 83% 103749/123797] //prebuilts/sdk/current/androidx:androidx.preference_preference turbine [common]
 [ 83% 103750/123797] //prebuilts/sdk/current/androidx:androidx.preference_preference for turbine [common]
 [ 83% 103751/123797] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-fragment-ktx for turbine [common apex30]
+[ 83% 103752/123797] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-fragment-ktx javac [common apex30]
+[ 83% 103753/123797] //prebuilts/sdk/current/androidx:androidx.preference_preference turbine [common apex30]
+[ 83% 103754/123797] //prebuilts/sdk/current/androidx:androidx.preference_preference for turbine [common apex30]
+[ 83% 103755/123797] //prebuilts/sdk/current/androidx:androidx.preference_preference javac [common]
+[ 83% 103756/123797] //prebuilts/sdk/current/androidx:androidx.preference_preference javac [common apex30]
+[ 83% 103757/123797] //prebuilts/sdk/current/androidx:androidx.slice_slice-core turbine [common]
+[ 83% 103758/123797] //prebuilts/sdk/current/androidx:androidx.slice_slice-core for turbine [common]
+[ 83% 103759/123797] //prebuilts/sdk/current/androidx:androidx.leanback_leanback-preference turbine [common apex30]
+[ 83% 103760/123797] //prebuilts/sdk/current/androidx:androidx.leanback_leanback-preference for turbine [common apex30]
+[ 83% 103761/123797] //prebuilts/sdk/current/androidx:androidx.slice_slice-builders turbine [common]
+[ 83% 103762/123797] //prebuilts/sdk/current/androidx:androidx.slice_slice-builders for turbine [common]
+[ 83% 103763/123797] //prebuilts/sdk/current/androidx:androidx.slice_slice-core javac [common]
+[ 83% 103764/123797] //prebuilts/sdk/current/androidx:androidx.leanback_leanback-preference javac [common apex30]
+[ 83% 103765/123797] //prebuilts/sdk/current/androidx:androidx.slice_slice-builders javac [common]
+[ 83% 103766/123797] //prebuilts/sdk/current/androidx:androidx.slice_slice-view turbine [common]
+[ 83% 103767/123797] //prebuilts/sdk/current/androidx:androidx.slice_slice-view for turbine [common]
+[ 83% 103768/123797] //prebuilts/sdk/current/androidx:androidx.viewpager2_viewpager2 turbine [common]
+[ 83% 103769/123797] //prebuilts/sdk/current/androidx:androidx.viewpager2_viewpager2 for turbine [common]
+[ 83% 103770/123797] //prebuilts/sdk/current/androidx:androidx.viewpager2_viewpager2 turbine [common apex30]
+[ 83% 103771/123797] //prebuilts/sdk/current/androidx:androidx.viewpager2_viewpager2 for turbine [common apex30]
+[ 83% 103772/123797] //prebuilts/sdk/current/androidx:androidx.viewpager_viewpager for javac [common]
+[ 83% 103773/123797] Copy: out/target/common/obj/JAVA_LIBRARIES/androidx.viewpager_viewpager_intermediates/classes.jar
+[ 83% 103774/123797] //prebuilts/sdk/current/androidx:androidx.fragment_fragment for javac [common]
+[ 83% 103775/123797] Copy: out/target/common/obj/JAVA_LIBRARIES/androidx.fragment_fragment_intermediates/classes.jar
+[ 83% 103776/123797] //prebuilts/sdk/current/androidx:androidx.viewpager2_viewpager2 javac [common]
+[ 83% 103777/123797] //prebuilts/sdk/current/androidx:androidx.appcompat_appcompat for javac [common]
+[ 83% 103778/123797] Copy: out/target/common/obj/JAVA_LIBRARIES/androidx.appcompat_appcompat_intermediates/classes.jar
+[ 83% 103779/123797] //prebuilts/sdk/current/androidx:androidx.viewpager2_viewpager2 for javac [common]
+[ 83% 103780/123797] //prebuilts/sdk/current/androidx:androidx.mediarouter_mediarouter for javac [common]
+[ 83% 103781/123797] //prebuilts/sdk/current/androidx:androidx.leanback_leanback for javac [common]
+[ 83% 103782/123797] //prebuilts/sdk/current/androidx:androidx.slice_slice-core for javac [common]
+[ 83% 103783/123797] //prebuilts/sdk/current/androidx:androidx.preference_preference for javac [common]
+[ 83% 103784/123797] //prebuilts/sdk/current/androidx:androidx.slice_slice-builders for javac [common]
+[ 83% 103785/123797] //prebuilts/sdk/current/androidx:androidx.slice_slice-view javac [common]
+[ 83% 103786/123797] //prebuilts/sdk/current/androidx:androidx.slice_slice-view for javac [common]
+[ 83% 103787/123797] //prebuilts/sdk/current/androidx:androidx.viewpager2_viewpager2 javac [common apex30]
+[ 83% 103788/123797] //prebuilts/sdk/current/androidx:androidx.work_work-runtime turbine [common]
+[ 83% 103789/123797] //prebuilts/sdk/current/androidx:androidx.work_work-runtime for turbine [common]
+[ 83% 103790/123797] //prebuilts/sdk/current/androidx:androidx.viewpager_viewpager javac [common apex30]
+[ 83% 103791/123797] //prebuilts/sdk/current/androidx:androidx.viewpager_viewpager for javac [common apex30]
+[ 83% 103792/123797] //system/apex/apexd:apex_aidl_interface-java turbine [common]
+[ 83% 103793/123797] //prebuilts/sdk/current/androidx:androidx.fragment_fragment for javac [common apex30]
+[ 83% 103794/123797] //prebuilts/sdk/current/androidx:androidx.appcompat_appcompat for javac [common apex30]
+[ 83% 103795/123797] //prebuilts/sdk/current/androidx:androidx.fragment_fragment-ktx for javac [common apex30]
+[ 83% 103796/123797] //prebuilts/sdk/current/androidx:androidx.work_work-runtime javac [common]
+[ 83% 103797/123797] //prebuilts/sdk/current/androidx:androidx.leanback_leanback for javac [common apex30]
+[ 83% 103798/123797] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-fragment for javac [common apex30]
+[ 83% 103799/123797] //prebuilts/sdk/current/androidx:androidx.preference_preference for javac [common apex30]
+[ 83% 103800/123797] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-fragment-ktx for javac [common apex30]
+[ 83% 103801/123797] //prebuilts/sdk/current/androidx:androidx.work_work-runtime-ktx turbine [common]
+[ 83% 103802/123797] //prebuilts/sdk/current/androidx:androidx.leanback_leanback-preference for javac [common apex30]
+[ 83% 103803/123797] //prebuilts/sdk/current/androidx:androidx.viewpager2_viewpager2 for javac [common apex30]
+[ 83% 103804/123797] //system/apex/apexd:apex_aidl_interface-java for turbine [common]
+[ 83% 103805/123797] //prebuilts/sdk/current/androidx:androidx.work_work-runtime for javac [common]
+[ 83% 103806/123797] //prebuilts/sdk/current/androidx:androidx.work_work-runtime-ktx for turbine [common]
+[ 83% 103807/123797] //tools/platform-compat/java/com/android/class2nonsdklist:class2nonsdklistlib for javac [linux_glibc common]
+[ 83% 103808/123797] //tools/platform-compat/java/com/android/class2nonsdklist:class2nonsdklist for javac [linux_glibc common]
+[ 83% 103809/123797] //tools/platform-compat/java/com/android/class2nonsdklist:class2nonsdklist install class2nonsdklist.jar [linux_glibc common]
+[ 83% 103810/123797] //tools/platform-compat/java/com/android/class2nonsdklist:class2nonsdklist install class2nonsdklist [linux_glibc]
+[ 83% 103811/123797] //prebuilts/sdk/current/androidx:androidx.work_work-runtime-ktx javac [common]
+[ 83% 103812/123797] //frameworks/opt/calendar:calendar-common turbine [common]
+[ 83% 103813/123797] //frameworks/opt/calendar:calendar-common for turbine [common]
+[ 83% 103814/123797] //prebuilts/sdk/current/androidx:androidx.work_work-runtime-ktx for javac [common]
+[ 83% 103815/123797] //frameworks/opt/vcard:com.android.vcard turbine [common]
+[ 83% 103816/123797] //frameworks/opt/vcard:com.android.vcard for turbine [common]
+[ 83% 103817/123797] Copy: out/target/common/obj/JAVA_LIBRARIES/com.android.vcard_intermediates/classes-header.jar
+[ 83% 103818/123797] //external/crcalc:cr turbine [common]
+[ 83% 103819/123797] //external/crcalc:cr for turbine [common]
+[ 83% 103820/123797] //libcore/mmodules/intracoreapi:art.module.intra.core.api.stubs turbine [common]
+[ 83% 103821/123797] //libcore/mmodules/intracoreapi:art.module.intra.core.api.stubs for turbine [common]
+[ 83% 103822/123797] //external/jacoco:jacocoagent turbine [common]
+[ 83% 103823/123797] //external/jacoco:jacocoagent for turbine [common]
+[ 83% 103824/123797] //external/libphonenumber:libphonenumber turbine [common]
+[ 83% 103825/123797] //external/libphonenumber:libphonenumber for turbine [common]
+[ 83% 103826/123797] Copy: out/target/common/obj/JAVA_LIBRARIES/libphonenumber_intermediates/classes-header.jar
+[ 83% 103827/123797] //external/libphonenumber:libphonenumber-nogeocoder turbine [common]
+[ 83% 103828/123797] //external/libphonenumber:libphonenumber-nogeocoder for turbine [common]
+[ 83% 103829/123797] //external/protobuf:libprotobuf-java-micro turbine [common]
+[ 83% 103830/123797] //external/protobuf:libprotobuf-java-micro for turbine [common]
+[ 83% 103831/123797] //libcore:java.current.stubs turbine [common]
+[ 83% 103832/123797] //libcore:java.current.stubs for turbine [common]
+[ 83% 103833/123797] //external/protobuf:libprotobuf-java-nano turbine [common]
+[ 83% 103834/123797] //external/protobuf:libprotobuf-java-nano for turbine [common]
+[ 83% 103835/123797] //external/protobuf:libprotobuf-java-nano turbine [common apex30]
+[ 83% 103836/123797] //packages/modules/common/java/com/android/modules/annotation:modules-annotation-minsdk turbine [common]
+[ 83% 103837/123797] //external/protobuf:libprotobuf-java-nano for turbine [common apex30]
+[ 83% 103838/123797] //packages/modules/common/java/com/android/modules/annotation:modules-annotation-minsdk for turbine [common]
+[ 83% 103839/123797] //frameworks/base/proto:framework-protos turbine [common]
+[ 83% 103840/123797] //frameworks/base/proto:framework-protos for turbine [common]
+[ 83% 103841/123797] //packages/modules/common/java/com/android/modules/annotation:modules-annotation-minsdk turbine [common apex29]
+[ 83% 103842/123797] //packages/modules/common/java/com/android/modules/annotation:modules-annotation-minsdk for turbine [common apex29]
+[ 83% 103843/123797] //libcore/mmodules/intracoreapi:art-module-intra-core-api-stubs-bootstrap-system-modules system modules [common]
+[ 83% 103844/123797] //frameworks/base/proto:framework-protos jarjar [common]
+[ 83% 103845/123797] //libcore/mmodules/intracoreapi:art-module-intra-core-api-stubs-system-modules-lib turbine [common]
+[ 83% 103846/123797] //libcore/mmodules/intracoreapi:art-module-intra-core-api-stubs-system-modules-lib for turbine [common]
+[ 83% 103847/123797] //build/make/tools/releasetools:ota_metadata_proto_java turbine [common]
+[ 83% 103848/123797] //frameworks/base/proto:framework-protos javac [common]
+[ 83% 103849/123797] //frameworks/base/proto:framework-protos for javac [common]
+[ 83% 103850/123797] //external/mp4parser:mp4parser turbine [common]
+[ 83% 103851/123797] //frameworks/base/proto:framework-protos jarjar [common]
+[ 83% 103852/123797] //external/mp4parser:mp4parser for turbine [common]
+[ 83% 103853/123797] //build/make/tools/releasetools:ota_metadata_proto_java for turbine [common]
+[ 83% 103854/123797] //build/make/tools/releasetools:ota_metadata_proto_java jarjar [common]
+[ 83% 103855/123797] //libcore/mmodules/intracoreapi:art-module-intra-core-api-stubs-system-modules system modules [common]
+[ 83% 103856/123797] //build/make/tools/releasetools:ota_metadata_proto_java javac [common]
+[ 83% 103857/123797] //build/make/tools/releasetools:ota_metadata_proto_java for javac [common]
+[ 83% 103858/123797] //build/make/tools/releasetools:ota_metadata_proto_java jarjar [common]
+[ 83% 103859/123797] //frameworks/base/tools/processors/view_inspector:view-inspector-annotation-processor for javac [linux_glibc common]
+[ 83% 103860/123797] //frameworks/base/tools/processors/view_inspector:view-inspector-annotation-processor for resources [linux_glibc common]
+[ 83% 103861/123797] //tools/metalava:stub-annotations turbine [common]
+[ 83% 103862/123797] //tools/metalava:stub-annotations for turbine [common]
+[ 83% 103863/123797] //packages/apps/WallpaperPicker2:wallpaper-common-deps overlay resource file list [common]
+[ 83% 103864/123797] //external/volley:volley turbine [common]
+[ 83% 103865/123797] //external/volley:volley for turbine [common]
+[ 83% 103866/123797] Copy: out/target/common/obj/JAVA_LIBRARIES/volley_intermediates/classes-header.jar
+[ 83% 103867/123797] //packages/apps/Settings:windowExtLib aapt2 compile zip [common]
+[ 83% 103868/123797] //packages/apps/Settings:windowExtLib overlay resource file list [common]
+[ 83% 103869/123797] //packages/apps/Settings:windowExtLib aapt2 link [common]
+[ 83% 103870/123797] //packages/apps/Settings:Settings-core overlay resource file list [common]
+[ 83% 103871/123797] //packages/apps/WallpaperPicker2:wallpaper-common-deps aapt2 link [common]
+[ 83% 103872/123797] //packages/apps/ThemePicker:ThemePicker overlay resource file list [common]
+[ 83% 103873/123797] //external/conscrypt:conscrypt.module.intra.core.api.stubs.source metalava merged [common]
+[ 83% 103874/123797] //external/conscrypt:conscrypt.module.intra.core.api.stubs turbine [common]
+[ 83% 103875/123797] //external/conscrypt:conscrypt.module.intra.core.api.stubs for turbine [common]
+[ 83% 103876/123797] //external/xmp_toolkit/XMPCore:xmp_toolkit turbine [common]
+[ 83% 103877/123797] //external/xmp_toolkit/XMPCore:xmp_toolkit for turbine [common]
+[ 83% 103878/123797] Copy: out/target/common/obj/JAVA_LIBRARIES/xmp_toolkit_intermediates/classes-header.jar
+[ 83% 103879/123797] //packages/apps/ThemePicker:ThemePicker aapt2 link [common]
+[ 83% 103880/123797] Copy: out/target/common/obj/APPS/ThemePicker_intermediates/package-export.apk
+[ 83% 103881/123797] //external/xmp_toolkit/XMPCore:xmp_toolkit javac [common]
+[ 83% 103882/123797] Copy: out/target/common/obj/JAVA_LIBRARIES/xmp_toolkit_intermediates/classes.jar
+[ 83% 103883/123797] //system/libziparchive:ziptool clang++ ziptool.cpp
+[ 83% 103884/123797] //external/zstd:zstd clang programs/benchfn.c
+[ 83% 103885/123797] //external/zstd:zstd clang programs/benchzstd.c
+[ 83% 103886/123797] //external/zstd:zstd clang programs/datagen.c
+[ 83% 103887/123797] //system/tools/xsdc:xsdc javac [linux_glibc common]
+[ 83% 103888/123797] //system/tools/xsdc:xsdc for javac [linux_glibc common]
+[ 83% 103889/123797] //system/tools/xsdc:xsdc install xsdc.jar [linux_glibc common]
+[ 83% 103890/123797] //system/tools/xsdc:xsdc install xsdc [linux_glibc]
+[ 83% 103891/123797] //external/zstd:zstd clang programs/dibio.c
+[ 83% 103892/123797] //system/apex/apexd:apex-info-list xsdc system/apex/apexd/ApexInfoList.xsd
+[ 83% 103893/123797] //art/odrefresh:art-apex-cache-info xsdc art/odrefresh/CacheInfo.xsd
+[ 83% 103894/123797] //hardware/interfaces/audio/7.0/config:audio_policy_configuration_V7_0 xsdc hardware/interfaces/audio/7.0/config/audio_policy_configuration.xsd
+[ 83% 103895/123797] //hardware/interfaces/audio/7.0/config:audio_policy_configuration_V7_0_enums xsdc hardware/interfaces/audio/7.0/config/audio_policy_configuration.xsd
+[ 83% 103896/123797] //packages/modules/Wifi/service/coex-table-parser:coex-table-parser xsdc packages/modules/Wifi/service/coex-table-parser/coex_table.xsd
+[ 83% 103897/123797] //external/icu/android_icu4j:i18n.module.intra.core.api.stubs.source metalava merged [common]
+[ 83% 103898/123797] //hardware/interfaces/audio/common/7.0:android.hardware.audio.common@7.0-enums clang++ cpp/android_audio_policy_configuration_V7_0_enums.cpp
+[ 83% 103899/123797] //hardware/interfaces/audio/common/7.0:android.hardware.audio.common@7.0-enums clang++ cpp/android_audio_policy_configuration_V7_0_enums.cpp [arm]
+[ 83% 103900/123797] //hardware/interfaces/audio/common/all-versions/default:android.hardware.audio.common@7.0-util clang++ HidlUtilsCommon.cpp
+[ 83% 103901/123797] //hardware/interfaces/audio/common/all-versions/default:android.hardware.audio.common@7.0-util clang++ UuidUtils.cpp
+[ 83% 103902/123797] //hardware/interfaces/audio/common/all-versions/default:android.hardware.audio.common@7.0-util clang++ 7.0/HidlUtils.cpp
+[ 83% 103903/123797] //hardware/interfaces/audio/common/all-versions/default:android.hardware.audio.common@7.0-util clang++ HidlUtilsCommon.cpp [arm]
+[ 83% 103904/123797] //hardware/interfaces/audio/common/all-versions/default:android.hardware.audio.common@7.0-util clang++ UuidUtils.cpp [arm]
+[ 83% 103905/123797] //hardware/interfaces/audio/core/all-versions/default:android.hardware.audio@7.0-impl clang++ DevicesFactory.cpp [arm]
+[ 83% 103906/123797] //hardware/interfaces/audio/core/all-versions/default:android.hardware.audio@7.0-impl clang++ Device.cpp [arm]
+[ 83% 103907/123797] //hardware/interfaces/audio/core/all-versions/default:android.hardware.audio@7.0-impl clang++ ParametersUtil.cpp [arm]
+[ 83% 103908/123797] //hardware/interfaces/audio/core/all-versions/default:android.hardware.audio@7.0-impl clang++ PrimaryDevice.cpp [arm]
+[ 83% 103909/123797] //hardware/interfaces/audio/common/all-versions/default:android.hardware.audio.common@7.0-util clang++ 7.0/HidlUtils.cpp [arm]
+[ 83% 103910/123797] //hardware/interfaces/audio/core/all-versions/default:android.hardware.audio@7.0-impl clang++ Stream.cpp [arm]
+[ 83% 103911/123797] //hardware/interfaces/audio/core/all-versions/default:android.hardware.audio@7.0-impl clang++ StreamIn.cpp [arm]
+[ 83% 103912/123797] //hardware/interfaces/audio/core/all-versions/default:android.hardware.audio@7.0-impl clang++ StreamOut.cpp [arm]
+[ 83% 103913/123797] //hardware/interfaces/audio/core/all-versions/default/util:android.hardware.audio@7.0-util clang++ CoreUtils.cpp
+[ 83% 103914/123797] //hardware/interfaces/audio/core/all-versions/default/util:android.hardware.audio@7.0-util clang++ CoreUtils.cpp [arm]
+[ 83% 103915/123797] //frameworks/base/services/core/xsd:device-state-config xsdc frameworks/base/services/core/xsd/device-state-config/device-state-config.xsd
+[ 83% 103916/123797] //frameworks/base/services/core/xsd:display-device-config xsdc frameworks/base/services/core/xsd/display-device-config/display-device-config.xsd
+[ 83% 103917/123797] //frameworks/base/services/core/xsd:display-layout-config xsdc frameworks/base/services/core/xsd/display-layout-config/display-layout-config.xsd
+[ 83% 103918/123797] //external/icu/android_icu4j:i18n.module.intra.core.api.stubs turbine [common]
+[ 83% 103919/123797] //external/icu/android_icu4j:i18n.module.intra.core.api.stubs for turbine [common]
+[ 83% 103920/123797] //libcore:core-all turbine [common]
+[ 83% 103921/123797] //libcore:core-all for turbine [common]
+[ 83% 103922/123797] //system/apex/apexd:libapexd clang++ apex_database.cpp
+[ 83% 103923/123797] //libcore:core-all-system-modules system modules [common]
+[ 83% 103924/123797] //libcore:core-lambda-stubs turbine [common]
+[ 83% 103925/123797] //external/apache-xml:apache-xml turbine [common apex31]
+[ 83% 103926/123797] //external/apache-xml:apache-xml for turbine [common apex31]
+[ 83% 103927/123797] Copy: out/target/common/obj/JAVA_LIBRARIES/apache-xml.com.android.art_intermediates/classes-header.jar
+[ 83% 103928/123797] //libcore:core-generated-annotation-stubs turbine [common]
+[ 83% 103929/123797] //libcore:core-generated-annotation-stubs for turbine [common]
+[ 83% 103930/123797] //libcore:core-lambda-stubs for turbine [common]
+[ 83% 103931/123797] Copy: out/target/common/obj/JAVA_LIBRARIES/core-lambda-stubs_intermediates/classes-header.jar
+[ 83% 103932/123797] //packages/apps/Settings:Settings-core aapt2 link [common]
+[ 83% 103933/123797] //packages/apps/Settings:Settings overlay resource file list [common]
+[ 83% 103934/123797] //libcore:core-lambda-stubs javac [common]
+[ 83% 103935/123797] //libcore:core-lambda-stubs-for-system-modules turbine [common]
+[ 83% 103936/123797] //libcore:core-lambda-stubs-for-system-modules for turbine [common]
+[ 83% 103937/123797] //libcore:core-libart turbine [common apex31]
+[ 83% 103938/123797] //libcore:core-libart for turbine [common apex31]
+[ 83% 103939/123797] Copy: out/target/common/obj/JAVA_LIBRARIES/core-libart.com.android.art_intermediates/classes-header.jar
+[ 83% 103940/123797] //external/apache-xml:apache-xml javac [common apex31]
+[ 83% 103941/123797] //external/apache-xml:apache-xml for resources [common apex31]
+[ 83% 103942/123797] Copy: out/target/common/obj/JAVA_LIBRARIES/apache-xml.com.android.art_intermediates/classes.jar
+[ 83% 103943/123797] //libcore:core-libart javac [common apex31]
+[ 83% 103944/123797] Copy: out/target/common/obj/JAVA_LIBRARIES/core-libart.com.android.art_intermediates/classes.jar
+[ 83% 103945/123797] //external/apache-xml:apache-xml d8 [common apex31]
+[ 83% 103946/123797] //external/apache-xml:apache-xml align [common apex31]
+[ 83% 103947/123797] //external/apache-xml:apache-xml for dex resources [common apex31]
+[ 83% 103948/123797] //external/apache-xml:apache-xml align [common apex31]
+[ 83% 103949/123797] //libcore:core-libart d8 [common apex31]
+[ 83% 103950/123797] //libcore:core-libart align [common apex31]
+[ 83% 103951/123797] //libcore:core-all javac [common]
+[ 83% 103952/123797] //libcore:core-all for resources [common]
+[ 83% 103953/123797] //libcore:core-oj turbine [common apex31]
+[ 83% 103954/123797] //libcore:core-oj for turbine [common apex31]
+[ 83% 103955/123797] Copy: out/target/common/obj/JAVA_LIBRARIES/core-oj.com.android.art_intermediates/classes-header.jar
+[ 83% 103956/123797] //libcore:framework-api-annotations-lib turbine [common]
+[ 83% 103957/123797] //libcore:framework-api-annotations-lib for turbine [common]
+[ 83% 103958/123797] //libcore:core-oj-hiddenapi-annotations javac [common]
+[ 83% 103959/123797] //libcore:core-oj javac [common apex31]
+[ 83% 103960/123797] //packages/apps/Settings:Settings aapt2 link [common]
+[ 83% 103961/123797] Copy: out/target/common/obj/APPS/Settings_intermediates/package-export.apk
+[ 83% 103962/123797] //libcore:core-oj for resources [common apex31]
+[ 83% 103963/123797] Copy: out/target/common/obj/JAVA_LIBRARIES/core-oj.com.android.art_intermediates/classes.jar
