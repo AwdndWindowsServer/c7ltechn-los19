@@ -1,543 +1,4 @@
-dware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk_platform clang++ android/hardware/security/keymint/KeyParameterValue.cpp
-[ 54% 67630/123809] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk_platform clang-tidy android/hardware/security/keymint/KeyCreationResult.cpp
-[ 54% 67631/123809] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk_platform clang++ android/hardware/security/keymint/KeyPurpose.cpp
-[ 54% 67632/123809] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk_platform clang-tidy android/hardware/security/keymint/KeyPurpose.cpp
-[ 54% 67633/123809] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk_platform clang++ android/hardware/security/keymint/MacedPublicKey.cpp
-[ 54% 67634/123809] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk_platform clang-tidy android/hardware/security/keymint/KeyParameter.cpp
-[ 54% 67635/123809] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk_platform clang++ android/hardware/security/keymint/PaddingMode.cpp
-[ 54% 67636/123809] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk_platform clang-tidy android/hardware/security/keymint/PaddingMode.cpp
-[ 54% 67637/123809] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk_platform clang++ android/hardware/security/keymint/ProtectedData.cpp
-[ 54% 67638/123809] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk_platform clang-tidy android/hardware/security/keymint/KeyParameterValue.cpp
-[ 54% 67639/123809] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk_platform clang++ android/hardware/security/keymint/RpcHardwareInfo.cpp
-[ 54% 67640/123809] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk_platform clang-tidy android/hardware/security/keymint/MacedPublicKey.cpp
-[ 54% 67641/123809] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk_platform clang++ android/hardware/security/keymint/SecurityLevel.cpp
-[ 54% 67642/123809] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk_platform clang-tidy android/hardware/security/keymint/SecurityLevel.cpp
-[ 54% 67643/123809] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk_platform clang++ android/hardware/security/keymint/Tag.cpp
-[ 54% 67644/123809] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk_platform clang-tidy android/hardware/security/keymint/Tag.cpp
-[ 54% 67645/123809] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk_platform clang++ android/hardware/security/keymint/TagType.cpp
-[ 54% 67646/123809] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk_platform clang-tidy android/hardware/security/keymint/TagType.cpp
-[ 54% 67647/123809] //hardware/interfaces/security/secureclock/aidl:android.hardware.security.secureclock-V1-ndk_platform clang++ android/hardware/security/secureclock/ISecureClock.cpp
-[ 54% 67648/123809] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk_platform clang-tidy android/hardware/security/keymint/ProtectedData.cpp
-[ 54% 67649/123809] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk_platform clang-tidy android/hardware/security/keymint/RpcHardwareInfo.cpp
-[ 54% 67650/123809] //hardware/interfaces/security/secureclock/aidl:android.hardware.security.secureclock-V1-ndk_platform clang++ android/hardware/security/secureclock/TimeStampToken.cpp
-[ 54% 67651/123809] //hardware/interfaces/security/secureclock/aidl:android.hardware.security.secureclock-V1-ndk_platform clang++ android/hardware/security/secureclock/Timestamp.cpp
-[ 54% 67652/123809] //hardware/interfaces/security/secureclock/aidl:android.hardware.security.secureclock-V1-ndk_platform clang-tidy android/hardware/security/secureclock/ISecureClock.cpp
-[ 54% 67653/123809] create out/soong/.intermediates/hardware/interfaces/security/secureclock/aidl/android.hardware.security.secureclock-V1-rust-source/gen/timestamp
-[ 54% 67654/123809] AIDL Rust hardware/interfaces/security/secureclock/aidl/aidl_api/android.hardware.security.secureclock/1/android/hardware/security/secureclock/ISecureClock.aidl
-[ 54% 67655/123809] AIDL Rust hardware/interfaces/security/secureclock/aidl/aidl_api/android.hardware.security.secureclock/1/android/hardware/security/secureclock/TimeStampToken.aidl
-[ 54% 67656/123809] AIDL Rust hardware/interfaces/security/secureclock/aidl/aidl_api/android.hardware.security.secureclock/1/android/hardware/security/secureclock/Timestamp.aidl
-[ 54% 67657/123809] system/tools/aidl/build/aidl_rust_glue.py out/soong/.intermediates/hardware/interfaces/security/secureclock/aidl/android.hardware.security.secureclock-V1-rust/android_arm64_armv8-a_cortex-a53_source/android_hardware_security_secureclock_V1.rs out/soong/.intermediates/hardware/interfaces/security/secureclock/aidl/android.hardware.security.secureclock-V1-rust-source/gen out/soong/.intermediates/hardware/interfaces/security/secureclock/aidl/android.hardware.security.secureclock-V1-rust-source/gen/android/hardware/security/secureclock/ISecureClock.rs out/soong/.intermediates/hardware/interfaces/security/secureclock/aidl/android.hardware.security.secureclock-V1-rust-source/gen/android/hardware/security/secureclock/TimeStampToken.rs out/soong/.intermediates/hardware/interfaces/security/secureclock/aidl/android.hardware.security.secureclock-V1-rust-source/gen/android/hardware/security/secureclock/Timestamp.rs 
-[ 54% 67658/123809] rm -rf "out/soong/.intermediates/hardware/interfaces/security/sharedsecret/aidl/android.hardware.security.sharedsecret-api/dump" && mkdir -p "out/soong/.intermediates/hardware/interfaces/security/sharedsecret/aidl/android.hardware.security.sharedsecret-api/dump" && out/soong/host/linux-x86/bin/aidl --dumpapi --structured -Ihardware/interfaces/security/sharedsecret/aidl -Ihardware/interfaces/security/sharedsecret/aidl --stability vintf --out out/soong/.intermediates/hardware/interfaces/security/sharedsecret/aidl/android.hardware.security.sharedsecret-api/dump hardware/interfaces/security/sharedsecret/aidl/android/hardware/security/sharedsecret/ISharedSecret.aidl hardware/interfaces/security/sharedsecret/aidl/android/hardware/security/sharedsecret/SharedSecretParameters.aidl && (cd out/soong/.intermediates/hardware/interfaces/security/sharedsecret/aidl/android.hardware.security.sharedsecret-api/dump && find ./ -name "*.aidl" -print0 | LC_ALL=C sort -z | xargs -0 sha1sum && echo 1) | sha1sum | cut -d " " -f 1 > out/soong/.intermediates/hardware/interfaces/security/sharedsecret/aidl/android.hardware.security.sharedsecret-api/dump/.hash 
-[ 54% 67659/123809] AIDL CHECK API: out/soong/.intermediates/hardware/interfaces/security/sharedsecret/aidl/android.hardware.security.sharedsecret-api/dump against hardware/interfaces/security/sharedsecret/aidl/aidl_api/android.hardware.security.sharedsecret/current
-[ 54% 67660/123809] AIDL CHECK API: hardware/interfaces/security/sharedsecret/aidl/aidl_api/android.hardware.security.sharedsecret/current against hardware/interfaces/security/sharedsecret/aidl/aidl_api/android.hardware.security.sharedsecret/1
-[ 54% 67661/123809] create out/soong/.intermediates/hardware/interfaces/security/sharedsecret/aidl/android.hardware.security.sharedsecret-V1-ndk_platform-source/gen/timestamp
-[ 54% 67662/123809] AIDL ndk hardware/interfaces/security/sharedsecret/aidl/aidl_api/android.hardware.security.sharedsecret/1/android/hardware/security/sharedsecret/ISharedSecret.aidl
-[ 54% 67663/123809] AIDL ndk hardware/interfaces/security/sharedsecret/aidl/aidl_api/android.hardware.security.sharedsecret/1/android/hardware/security/sharedsecret/SharedSecretParameters.aidl
-[ 54% 67664/123809] //hardware/interfaces/security/secureclock/aidl:android.hardware.security.secureclock-V1-ndk_platform clang-tidy android/hardware/security/secureclock/Timestamp.cpp
-[ 54% 67665/123809] //hardware/interfaces/security/sharedsecret/aidl:android.hardware.security.sharedsecret-V1-ndk_platform clang++ android/hardware/security/sharedsecret/ISharedSecret.cpp
-[ 54% 67666/123809] //hardware/interfaces/security/secureclock/aidl:android.hardware.security.secureclock-V1-ndk_platform clang-tidy android/hardware/security/secureclock/TimeStampToken.cpp
-[ 54% 67667/123809] create out/soong/.intermediates/hardware/interfaces/security/sharedsecret/aidl/android.hardware.security.sharedsecret-V1-rust-source/gen/timestamp
-[ 54% 67668/123809] AIDL Rust hardware/interfaces/security/sharedsecret/aidl/aidl_api/android.hardware.security.sharedsecret/1/android/hardware/security/sharedsecret/ISharedSecret.aidl
-[ 54% 67669/123809] AIDL Rust hardware/interfaces/security/sharedsecret/aidl/aidl_api/android.hardware.security.sharedsecret/1/android/hardware/security/sharedsecret/SharedSecretParameters.aidl
-[ 54% 67670/123809] system/tools/aidl/build/aidl_rust_glue.py out/soong/.intermediates/hardware/interfaces/security/sharedsecret/aidl/android.hardware.security.sharedsecret-V1-rust/android_arm64_armv8-a_cortex-a53_source/android_hardware_security_sharedsecret_V1.rs out/soong/.intermediates/hardware/interfaces/security/sharedsecret/aidl/android.hardware.security.sharedsecret-V1-rust-source/gen out/soong/.intermediates/hardware/interfaces/security/sharedsecret/aidl/android.hardware.security.sharedsecret-V1-rust-source/gen/android/hardware/security/sharedsecret/ISharedSecret.rs out/soong/.intermediates/hardware/interfaces/security/sharedsecret/aidl/android.hardware.security.sharedsecret-V1-rust-source/gen/android/hardware/security/sharedsecret/SharedSecretParameters.rs 
-[ 54% 67671/123809] rm -rf "out/soong/.intermediates/hardware/interfaces/vibrator/aidl/android.hardware.vibrator-api/dump" && mkdir -p "out/soong/.intermediates/hardware/interfaces/vibrator/aidl/android.hardware.vibrator-api/dump" && out/soong/host/linux-x86/bin/aidl --dumpapi --structured -Ihardware/interfaces/vibrator/aidl -Ihardware/interfaces/vibrator/aidl --stability vintf --out out/soong/.intermediates/hardware/interfaces/vibrator/aidl/android.hardware.vibrator-api/dump hardware/interfaces/vibrator/aidl/android/hardware/vibrator/ActivePwle.aidl hardware/interfaces/vibrator/aidl/android/hardware/vibrator/Braking.aidl hardware/interfaces/vibrator/aidl/android/hardware/vibrator/BrakingPwle.aidl hardware/interfaces/vibrator/aidl/android/hardware/vibrator/CompositeEffect.aidl hardware/interfaces/vibrator/aidl/android/hardware/vibrator/CompositePrimitive.aidl hardware/interfaces/vibrator/aidl/android/hardware/vibrator/Effect.aidl hardware/interfaces/vibrator/aidl/android/hardware/vibrator/EffectStrength.aidl hardware/interfaces/vibrator/aidl/android/hardware/vibrator/IVibrator.aidl hardware/interfaces/vibrator/aidl/android/hardware/vibrator/IVibratorCallback.aidl hardware/interfaces/vibrator/aidl/android/hardware/vibrator/IVibratorManager.aidl hardware/interfaces/vibrator/aidl/android/hardware/vibrator/PrimitivePwle.aidl && (cd out/soong/.intermediates/hardware/interfaces/vibrator/aidl/android.hardware.vibrator-api/dump && find ./ -name "*.aidl" -print0 | LC_ALL=C sort -z | xargs -0 sha1sum && echo 2) | sha1sum | cut -d " " -f 1 > out/soong/.intermediates/hardware/interfaces/vibrator/aidl/android.hardware.vibrator-api/dump/.hash 
-[ 54% 67672/123809] //hardware/interfaces/security/sharedsecret/aidl:android.hardware.security.sharedsecret-V1-ndk_platform clang++ android/hardware/security/sharedsecret/SharedSecretParameters.cpp
-[ 54% 67673/123809] AIDL CHECK API: out/soong/.intermediates/hardware/interfaces/vibrator/aidl/android.hardware.vibrator-api/dump against hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/current
-[ 54% 67674/123809] AIDL CHECK API: hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/2 against hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/1
-[ 54% 67675/123809] AIDL CHECK API: hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/current against hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/2
-[ 54% 67676/123809] create out/soong/.intermediates/hardware/interfaces/vibrator/aidl/android.hardware.vibrator-V2-cpp-source/gen/timestamp
-[ 54% 67677/123809] AIDL cpp hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/2/android/hardware/vibrator/ActivePwle.aidl
-[ 54% 67678/123809] AIDL cpp hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/2/android/hardware/vibrator/Braking.aidl
-[ 54% 67679/123809] AIDL cpp hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/2/android/hardware/vibrator/BrakingPwle.aidl
-[ 54% 67680/123809] AIDL cpp hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/2/android/hardware/vibrator/CompositeEffect.aidl
-[ 54% 67681/123809] AIDL cpp hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/2/android/hardware/vibrator/CompositePrimitive.aidl
-[ 54% 67682/123809] AIDL cpp hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/2/android/hardware/vibrator/Effect.aidl
-[ 54% 67683/123809] AIDL cpp hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/2/android/hardware/vibrator/EffectStrength.aidl
-[ 54% 67684/123809] AIDL cpp hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/2/android/hardware/vibrator/IVibrator.aidl
-[ 54% 67685/123809] AIDL cpp hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/2/android/hardware/vibrator/IVibratorCallback.aidl
-[ 54% 67686/123809] AIDL cpp hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/2/android/hardware/vibrator/IVibratorManager.aidl
-[ 54% 67687/123809] AIDL cpp hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/2/android/hardware/vibrator/PrimitivePwle.aidl
-[ 54% 67688/123809] create out/soong/.intermediates/hardware/interfaces/vibrator/aidl/android.hardware.vibrator-V2-java-source/gen/timestamp
-[ 54% 67689/123809] AIDL Java hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/2/android/hardware/vibrator/ActivePwle.aidl
-[ 54% 67690/123809] AIDL Java hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/2/android/hardware/vibrator/Braking.aidl
-[ 54% 67691/123809] AIDL Java hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/2/android/hardware/vibrator/BrakingPwle.aidl
-[ 54% 67692/123809] AIDL Java hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/2/android/hardware/vibrator/CompositeEffect.aidl
-[ 54% 67693/123809] AIDL Java hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/2/android/hardware/vibrator/CompositePrimitive.aidl
-[ 54% 67694/123809] AIDL Java hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/2/android/hardware/vibrator/Effect.aidl
-[ 54% 67695/123809] AIDL Java hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/2/android/hardware/vibrator/EffectStrength.aidl
-[ 54% 67696/123809] AIDL Java hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/2/android/hardware/vibrator/IVibrator.aidl
-[ 54% 67697/123809] AIDL Java hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/2/android/hardware/vibrator/IVibratorCallback.aidl
-[ 54% 67698/123809] AIDL Java hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/2/android/hardware/vibrator/IVibratorManager.aidl
-[ 54% 67699/123809] AIDL Java hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/2/android/hardware/vibrator/PrimitivePwle.aidl
-[ 54% 67700/123809] create out/soong/.intermediates/hardware/interfaces/vibrator/aidl/android.hardware.vibrator-V2-ndk_platform-source/gen/timestamp
-[ 54% 67701/123809] AIDL ndk hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/2/android/hardware/vibrator/ActivePwle.aidl
-[ 54% 67702/123809] AIDL ndk hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/2/android/hardware/vibrator/Braking.aidl
-[ 54% 67703/123809] AIDL ndk hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/2/android/hardware/vibrator/BrakingPwle.aidl
-[ 54% 67704/123809] AIDL ndk hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/2/android/hardware/vibrator/CompositeEffect.aidl
-[ 54% 67705/123809] AIDL ndk hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/2/android/hardware/vibrator/CompositePrimitive.aidl
-[ 54% 67706/123809] AIDL ndk hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/2/android/hardware/vibrator/Effect.aidl
-[ 54% 67707/123809] AIDL ndk hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/2/android/hardware/vibrator/EffectStrength.aidl
-[ 54% 67708/123809] AIDL ndk hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/2/android/hardware/vibrator/IVibrator.aidl
-[ 54% 67709/123809] AIDL ndk hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/2/android/hardware/vibrator/IVibratorCallback.aidl
-[ 54% 67710/123809] AIDL ndk hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/2/android/hardware/vibrator/IVibratorManager.aidl
-[ 54% 67711/123809] AIDL ndk hardware/interfaces/vibrator/aidl/aidl_api/android.hardware.vibrator/2/android/hardware/vibrator/PrimitivePwle.aidl
-[ 54% 67712/123809] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk_platform clang++ android/hardware/vibrator/ActivePwle.cpp
-[ 54% 67713/123809] //hardware/interfaces/security/sharedsecret/aidl:android.hardware.security.sharedsecret-V1-ndk_platform clang-tidy android/hardware/security/sharedsecret/ISharedSecret.cpp
-[ 54% 67714/123809] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk_platform clang++ android/hardware/vibrator/Braking.cpp
-[ 54% 67715/123809] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk_platform clang-tidy android/hardware/vibrator/Braking.cpp
-[ 54% 67716/123809] //hardware/interfaces/security/sharedsecret/aidl:android.hardware.security.sharedsecret-V1-ndk_platform clang-tidy android/hardware/security/sharedsecret/SharedSecretParameters.cpp
-[ 54% 67717/123809] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk_platform clang++ android/hardware/vibrator/BrakingPwle.cpp
-[ 54% 67718/123809] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk_platform clang++ android/hardware/vibrator/CompositeEffect.cpp
-[ 54% 67719/123809] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk_platform clang-tidy android/hardware/vibrator/ActivePwle.cpp
-[ 54% 67720/123809] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk_platform clang++ android/hardware/vibrator/CompositePrimitive.cpp
-[ 54% 67721/123809] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk_platform clang-tidy android/hardware/vibrator/CompositePrimitive.cpp
-[ 54% 67722/123809] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk_platform clang++ android/hardware/vibrator/Effect.cpp
-[ 54% 67723/123809] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk_platform clang-tidy android/hardware/vibrator/Effect.cpp
-[ 54% 67724/123809] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk_platform clang++ android/hardware/vibrator/EffectStrength.cpp
-[ 54% 67725/123809] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk_platform clang-tidy android/hardware/vibrator/EffectStrength.cpp
-[ 54% 67726/123809] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk_platform clang-tidy android/hardware/vibrator/CompositeEffect.cpp
-[ 54% 67727/123809] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk_platform clang-tidy android/hardware/vibrator/BrakingPwle.cpp
-[ 54% 67728/123809] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk_platform clang++ android/hardware/vibrator/IVibrator.cpp
-[ 54% 67729/123809] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk_platform clang++ android/hardware/vibrator/IVibratorCallback.cpp
-[ 54% 67730/123809] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk_platform clang++ android/hardware/vibrator/IVibratorManager.cpp
-[ 54% 67731/123809] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk_platform clang-tidy android/hardware/vibrator/IVibratorCallback.cpp
-[ 54% 67732/123809] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk_platform clang-tidy android/hardware/vibrator/IVibrator.cpp
-[ 54% 67733/123809] AIDL Rust frameworks/base/core/java/android/os/IPermissionController.aidl
-[ 54% 67734/123809] system/tools/aidl/build/aidl_rust_glue.py out/soong/.intermediates/frameworks/base/core/java/android.os.permissions_aidl-rust/android_arm64_armv8-a_cortex-a53_source/android_os_permissions_aidl.rs out/soong/.intermediates/frameworks/base/core/java/android.os.permissions_aidl-rust-source/gen out/soong/.intermediates/frameworks/base/core/java/android.os.permissions_aidl-rust-source/gen/android/os/IPermissionController.rs 
-[ 54% 67735/123809] AIDL Java system/security/keystore2/aidl/android/security/apc/IConfirmationCallback.aidl
-[ 54% 67736/123809] AIDL Java system/security/keystore2/aidl/android/security/apc/IProtectedConfirmation.aidl
-[ 54% 67737/123809] AIDL Java system/security/keystore2/aidl/android/security/apc/ResponseCode.aidl
-[ 54% 67738/123809] AIDL ndk system/security/keystore2/aidl/android/security/apc/IConfirmationCallback.aidl
-[ 54% 67739/123809] AIDL ndk system/security/keystore2/aidl/android/security/apc/IProtectedConfirmation.aidl
-[ 54% 67740/123809] AIDL ndk system/security/keystore2/aidl/android/security/apc/ResponseCode.aidl
-[ 54% 67741/123809] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk_platform clang++ android/hardware/vibrator/PrimitivePwle.cpp
-[ 54% 67742/123809] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk_platform clang-tidy android/hardware/vibrator/IVibratorManager.cpp
-[ 54% 67743/123809] //system/security/keystore2/aidl:android.security.apc-ndk_platform clang++ android/security/apc/IConfirmationCallback.cpp
-[ 54% 67744/123809] //system/security/keystore2/aidl:android.security.apc-ndk_platform clang++ android/security/apc/IProtectedConfirmation.cpp
-[ 54% 67745/123809] //system/security/keystore2/aidl:android.security.apc-ndk_platform clang-tidy android/security/apc/IProtectedConfirmation.cpp
-[ 54% 67746/123809] //system/security/keystore2/aidl:android.security.apc-ndk_platform clang++ android/security/apc/ResponseCode.cpp
-[ 54% 67747/123809] //system/security/keystore2/aidl:android.security.apc-ndk_platform clang-tidy android/security/apc/ResponseCode.cpp
-[ 54% 67748/123809] AIDL Rust system/security/keystore2/aidl/android/security/apc/IConfirmationCallback.aidl
-[ 54% 67749/123809] AIDL Rust system/security/keystore2/aidl/android/security/apc/IProtectedConfirmation.aidl
-[ 54% 67750/123809] AIDL Rust system/security/keystore2/aidl/android/security/apc/ResponseCode.aidl
-[ 54% 67751/123809] system/tools/aidl/build/aidl_rust_glue.py out/soong/.intermediates/system/security/keystore2/aidl/android.security.apc-rust/android_arm64_armv8-a_cortex-a53_source/android_security_apc.rs out/soong/.intermediates/system/security/keystore2/aidl/android.security.apc-rust-source/gen out/soong/.intermediates/system/security/keystore2/aidl/android.security.apc-rust-source/gen/android/security/apc/IConfirmationCallback.rs out/soong/.intermediates/system/security/keystore2/aidl/android.security.apc-rust-source/gen/android/security/apc/IProtectedConfirmation.rs out/soong/.intermediates/system/security/keystore2/aidl/android.security.apc-rust-source/gen/android/security/apc/ResponseCode.rs 
-[ 54% 67752/123809] AIDL Java system/security/keystore2/aidl/android/security/authorization/AuthorizationTokens.aidl
-[ 54% 67753/123809] AIDL Java system/security/keystore2/aidl/android/security/authorization/IKeystoreAuthorization.aidl
-[ 54% 67754/123809] AIDL Java system/security/keystore2/aidl/android/security/authorization/LockScreenEvent.aidl
-[ 54% 67755/123809] AIDL Java system/security/keystore2/aidl/android/security/authorization/ResponseCode.aidl
-[ 54% 67756/123809] AIDL ndk system/security/keystore2/aidl/android/security/authorization/AuthorizationTokens.aidl
-[ 54% 67757/123809] AIDL ndk system/security/keystore2/aidl/android/security/authorization/IKeystoreAuthorization.aidl
-[ 54% 67758/123809] AIDL ndk system/security/keystore2/aidl/android/security/authorization/LockScreenEvent.aidl
-[ 54% 67759/123809] AIDL ndk system/security/keystore2/aidl/android/security/authorization/ResponseCode.aidl
-[ 54% 67760/123809] //system/security/keystore2/aidl:android.security.apc-ndk_platform clang-tidy android/security/apc/IConfirmationCallback.cpp
-[ 54% 67761/123809] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk_platform clang-tidy android/hardware/vibrator/PrimitivePwle.cpp
-[ 54% 67762/123809] //system/security/keystore2/aidl:android.security.authorization-ndk_platform clang++ android/security/authorization/LockScreenEvent.cpp
-[ 54% 67763/123809] //system/security/keystore2/aidl:android.security.authorization-ndk_platform clang-tidy android/security/authorization/LockScreenEvent.cpp
-[ 54% 67764/123809] //system/security/keystore2/aidl:android.security.authorization-ndk_platform clang++ android/security/authorization/ResponseCode.cpp
-[ 54% 67765/123809] //system/security/keystore2/aidl:android.security.authorization-ndk_platform clang-tidy android/security/authorization/ResponseCode.cpp
-[ 54% 67766/123809] AIDL Rust system/security/keystore2/aidl/android/security/authorization/AuthorizationTokens.aidl
-[ 54% 67767/123809] AIDL Rust system/security/keystore2/aidl/android/security/authorization/IKeystoreAuthorization.aidl
-[ 54% 67768/123809] AIDL Rust system/security/keystore2/aidl/android/security/authorization/LockScreenEvent.aidl
-[ 54% 67769/123809] AIDL Rust system/security/keystore2/aidl/android/security/authorization/ResponseCode.aidl
-[ 54% 67770/123809] //system/security/keystore2/aidl:android.security.authorization-ndk_platform clang++ android/security/authorization/AuthorizationTokens.cpp
-[ 54% 67771/123809] system/tools/aidl/build/aidl_rust_glue.py out/soong/.intermediates/system/security/keystore2/aidl/android.security.authorization-rust/android_arm64_armv8-a_cortex-a53_source/android_security_authorization.rs out/soong/.intermediates/system/security/keystore2/aidl/android.security.authorization-rust-source/gen out/soong/.intermediates/system/security/keystore2/aidl/android.security.authorization-rust-source/gen/android/security/authorization/AuthorizationTokens.rs out/soong/.intermediates/system/security/keystore2/aidl/android.security.authorization-rust-source/gen/android/security/authorization/IKeystoreAuthorization.rs out/soong/.intermediates/system/security/keystore2/aidl/android.security.authorization-rust-source/gen/android/security/authorization/LockScreenEvent.rs out/soong/.intermediates/system/security/keystore2/aidl/android.security.authorization-rust-source/gen/android/security/authorization/ResponseCode.rs -Iandroid_hardware_security_keymint -Iandroid_hardware_security_secureclock
-[ 54% 67772/123809] AIDL ndk system/security/keystore2/aidl/android/security/compat/IKeystoreCompatService.aidl
-[ 54% 67773/123809] //system/security/keystore2/aidl:android.security.authorization-ndk_platform clang++ android/security/authorization/IKeystoreAuthorization.cpp
-[ 54% 67774/123809] //system/security/keystore2/aidl:android.security.compat-ndk_platform clang++ android/security/compat/IKeystoreCompatService.cpp
-[ 54% 67775/123809] //system/security/keystore2/aidl:android.security.authorization-ndk_platform clang-tidy android/security/authorization/AuthorizationTokens.cpp
-[ 54% 67776/123809] AIDL Rust system/security/keystore2/aidl/android/security/compat/IKeystoreCompatService.aidl
-[ 54% 67777/123809] system/tools/aidl/build/aidl_rust_glue.py out/soong/.intermediates/system/security/keystore2/aidl/android.security.compat-rust/android_arm64_armv8-a_cortex-a53_source/android_security_compat.rs out/soong/.intermediates/system/security/keystore2/aidl/android.security.compat-rust-source/gen out/soong/.intermediates/system/security/keystore2/aidl/android.security.compat-rust-source/gen/android/security/compat/IKeystoreCompatService.rs -Iandroid_hardware_security_keymint -Iandroid_hardware_security_secureclock -Iandroid_hardware_security_sharedsecret
-[ 54% 67778/123809] AIDL Java system/security/keystore2/aidl/android/security/legacykeystore/ILegacyKeystore.aidl
-[ 54% 67779/123809] AIDL ndk system/security/keystore2/aidl/android/security/legacykeystore/ILegacyKeystore.aidl
-[ 54% 67780/123809] //system/security/keystore2/aidl:android.security.authorization-ndk_platform clang-tidy android/security/authorization/IKeystoreAuthorization.cpp
-[ 54% 67781/123809] AIDL Rust system/security/keystore2/aidl/android/security/legacykeystore/ILegacyKeystore.aidl
-[ 54% 67782/123809] system/tools/aidl/build/aidl_rust_glue.py out/soong/.intermediates/system/security/keystore2/aidl/android.security.legacykeystore-rust/android_arm64_armv8-a_cortex-a53_source/android_security_legacykeystore.rs out/soong/.intermediates/system/security/keystore2/aidl/android.security.legacykeystore-rust-source/gen out/soong/.intermediates/system/security/keystore2/aidl/android.security.legacykeystore-rust-source/gen/android/security/legacykeystore/ILegacyKeystore.rs 
-[ 54% 67783/123809] AIDL Java system/security/keystore2/aidl/android/security/maintenance/IKeystoreMaintenance.aidl
-[ 54% 67784/123809] AIDL Java system/security/keystore2/aidl/android/security/maintenance/UserState.aidl
-[ 54% 67785/123809] AIDL ndk system/security/keystore2/aidl/android/security/maintenance/IKeystoreMaintenance.aidl
-[ 54% 67786/123809] AIDL ndk system/security/keystore2/aidl/android/security/maintenance/UserState.aidl
-[ 54% 67787/123809] AIDL Rust system/security/keystore2/aidl/android/security/maintenance/IKeystoreMaintenance.aidl
-[ 54% 67788/123809] AIDL Rust system/security/keystore2/aidl/android/security/maintenance/UserState.aidl
-[ 54% 67789/123809] //system/security/keystore2/aidl:android.security.legacykeystore-ndk_platform clang++ android/security/legacykeystore/ILegacyKeystore.cpp
-[ 54% 67790/123809] system/tools/aidl/build/aidl_rust_glue.py out/soong/.intermediates/system/security/keystore2/aidl/android.security.maintenance-rust/android_arm64_armv8-a_cortex-a53_source/android_security_maintenance.rs out/soong/.intermediates/system/security/keystore2/aidl/android.security.maintenance-rust-source/gen out/soong/.intermediates/system/security/keystore2/aidl/android.security.maintenance-rust-source/gen/android/security/maintenance/IKeystoreMaintenance.rs out/soong/.intermediates/system/security/keystore2/aidl/android.security.maintenance-rust-source/gen/android/security/maintenance/UserState.rs -Iandroid_system_keystore2
-[ 54% 67791/123809] AIDL Java system/security/keystore2/aidl/android/security/metrics/Algorithm.aidl
-[ 54% 67792/123809] AIDL Java system/security/keystore2/aidl/android/security/metrics/AtomID.aidl
-[ 54% 67793/123809] AIDL Java system/security/keystore2/aidl/android/security/metrics/CrashStats.aidl
-[ 54% 67794/123809] AIDL Java system/security/keystore2/aidl/android/security/metrics/EcCurve.aidl
-[ 54% 67795/123809] AIDL Java system/security/keystore2/aidl/android/security/metrics/HardwareAuthenticatorType.aidl
-[ 54% 67796/123809] AIDL Java system/security/keystore2/aidl/android/security/metrics/IKeystoreMetrics.aidl
-[ 54% 67797/123809] AIDL Java system/security/keystore2/aidl/android/security/metrics/KeyCreationWithAuthInfo.aidl
-WARNING: system/security/keystore2/aidl/android/security/metrics/KeyCreationWithAuthInfo.aidl:28.30-45: The enum field 'user_auth_type' has no explicit value. [-Wenum-explicit-default]
-WARNING: system/security/keystore2/aidl/android/security/metrics/KeyCreationWithAuthInfo.aidl:34.18-33: The enum field 'security_level' has no explicit value. [-Wenum-explicit-default]
-[ 54% 67798/123809] AIDL Java system/security/keystore2/aidl/android/security/metrics/KeyCreationWithGeneralInfo.aidl
-WARNING: system/security/keystore2/aidl/android/security/metrics/KeyCreationWithGeneralInfo.aidl:29.14-24: The enum field 'algorithm' has no explicit value. [-Wenum-explicit-default]
-WARNING: system/security/keystore2/aidl/android/security/metrics/KeyCreationWithGeneralInfo.aidl:31.12-21: The enum field 'ec_curve' has no explicit value. [-Wenum-explicit-default]
-WARNING: system/security/keystore2/aidl/android/security/metrics/KeyCreationWithGeneralInfo.aidl:32.14-25: The enum field 'key_origin' has no explicit value. [-Wenum-explicit-default]
-[ 54% 67799/123809] AIDL Java system/security/keystore2/aidl/android/security/metrics/KeyCreationWithPurposeAndModesInfo.aidl
-WARNING: system/security/keystore2/aidl/android/security/metrics/KeyCreationWithPurposeAndModesInfo.aidl:27.14-24: The enum field 'algorithm' has no explicit value. [-Wenum-explicit-default]
-[ 54% 67800/123809] AIDL Java system/security/keystore2/aidl/android/security/metrics/KeyOperationWithGeneralInfo.aidl
-WARNING: system/security/keystore2/aidl/android/security/metrics/KeyOperationWithGeneralInfo.aidl:28.12-20: The enum field 'outcome' has no explicit value. [-Wenum-explicit-default]
-WARNING: system/security/keystore2/aidl/android/security/metrics/KeyOperationWithGeneralInfo.aidl:31.18-33: The enum field 'security_level' has no explicit value. [-Wenum-explicit-default]
-[ 54% 67801/123809] AIDL Java system/security/keystore2/aidl/android/security/metrics/KeyOperationWithPurposeAndModesInfo.aidl
-WARNING: system/security/keystore2/aidl/android/security/metrics/KeyOperationWithPurposeAndModesInfo.aidl:27.12-20: The enum field 'purpose' has no explicit value. [-Wenum-explicit-default]
-[ 54% 67802/123809] AIDL Java system/security/keystore2/aidl/android/security/metrics/KeyOrigin.aidl
-[ 54% 67803/123809] AIDL Java system/security/keystore2/aidl/android/security/metrics/Keystore2AtomWithOverflow.aidl
-WARNING: system/security/keystore2/aidl/android/security/metrics/Keystore2AtomWithOverflow.aidl:33.11-19: The enum field 'atom_id' has no explicit value. [-Wenum-explicit-default]
-[ 54% 67804/123809] AIDL Java system/security/keystore2/aidl/android/security/metrics/KeystoreAtom.aidl
-[ 54% 67805/123809] AIDL Java system/security/keystore2/aidl/android/security/metrics/KeystoreAtomPayload.aidl
-[ 54% 67806/123809] AIDL Java system/security/keystore2/aidl/android/security/metrics/Outcome.aidl
-[ 54% 67807/123809] AIDL Java system/security/keystore2/aidl/android/security/metrics/PoolStatus.aidl
-[ 54% 67808/123809] AIDL Java system/security/keystore2/aidl/android/security/metrics/Purpose.aidl
-[ 54% 67809/123809] AIDL Java system/security/keystore2/aidl/android/security/metrics/RkpError.aidl
-[ 54% 67810/123809] AIDL Java system/security/keystore2/aidl/android/security/metrics/RkpErrorStats.aidl
-WARNING: system/security/keystore2/aidl/android/security/metrics/RkpErrorStats.aidl:26.13-22: The enum field 'rkpError' has no explicit value. [-Wenum-explicit-default]
-[ 54% 67811/123809] AIDL Java system/security/keystore2/aidl/android/security/metrics/RkpPoolStats.aidl
-WARNING: system/security/keystore2/aidl/android/security/metrics/RkpPoolStats.aidl:27.18-33: The enum field 'security_level' has no explicit value. [-Wenum-explicit-default]
-[ 54% 67812/123809] AIDL Java system/security/keystore2/aidl/android/security/metrics/SecurityLevel.aidl
-[ 54% 67813/123809] AIDL Java system/security/keystore2/aidl/android/security/metrics/Storage.aidl
-[ 54% 67814/123809] AIDL Java system/security/keystore2/aidl/android/security/metrics/StorageStats.aidl
-WARNING: system/security/keystore2/aidl/android/security/metrics/StorageStats.aidl:27.12-25: The enum field 'storage_type' has no explicit value. [-Wenum-explicit-default]
-[ 54% 67815/123809] AIDL Rust system/security/keystore2/aidl/android/security/metrics/Algorithm.aidl
-[ 54% 67816/123809] AIDL Rust system/security/keystore2/aidl/android/security/metrics/AtomID.aidl
-[ 54% 67817/123809] AIDL Rust system/security/keystore2/aidl/android/security/metrics/CrashStats.aidl
-[ 54% 67818/123809] AIDL Rust system/security/keystore2/aidl/android/security/metrics/EcCurve.aidl
-[ 54% 67819/123809] AIDL Rust system/security/keystore2/aidl/android/security/metrics/HardwareAuthenticatorType.aidl
-[ 54% 67820/123809] AIDL Rust system/security/keystore2/aidl/android/security/metrics/IKeystoreMetrics.aidl
-[ 54% 67821/123809] AIDL Rust system/security/keystore2/aidl/android/security/metrics/KeyCreationWithAuthInfo.aidl
-WARNING: system/security/keystore2/aidl/android/security/metrics/KeyCreationWithAuthInfo.aidl:28.30-45: The enum field 'user_auth_type' has no explicit value. [-Wenum-explicit-default]
-WARNING: system/security/keystore2/aidl/android/security/metrics/KeyCreationWithAuthInfo.aidl:34.18-33: The enum field 'security_level' has no explicit value. [-Wenum-explicit-default]
-[ 54% 67822/123809] AIDL Rust system/security/keystore2/aidl/android/security/metrics/KeyCreationWithGeneralInfo.aidl
-WARNING: system/security/keystore2/aidl/android/security/metrics/KeyCreationWithGeneralInfo.aidl:29.14-24: The enum field 'algorithm' has no explicit value. [-Wenum-explicit-default]
-WARNING: system/security/keystore2/aidl/android/security/metrics/KeyCreationWithGeneralInfo.aidl:31.12-21: The enum field 'ec_curve' has no explicit value. [-Wenum-explicit-default]
-WARNING: system/security/keystore2/aidl/android/security/metrics/KeyCreationWithGeneralInfo.aidl:32.14-25: The enum field 'key_origin' has no explicit value. [-Wenum-explicit-default]
-[ 54% 67823/123809] AIDL Rust system/security/keystore2/aidl/android/security/metrics/KeyCreationWithPurposeAndModesInfo.aidl
-WARNING: system/security/keystore2/aidl/android/security/metrics/KeyCreationWithPurposeAndModesInfo.aidl:27.14-24: The enum field 'algorithm' has no explicit value. [-Wenum-explicit-default]
-[ 54% 67824/123809] AIDL Rust system/security/keystore2/aidl/android/security/metrics/KeyOperationWithGeneralInfo.aidl
-WARNING: system/security/keystore2/aidl/android/security/metrics/KeyOperationWithGeneralInfo.aidl:28.12-20: The enum field 'outcome' has no explicit value. [-Wenum-explicit-default]
-WARNING: system/security/keystore2/aidl/android/security/metrics/KeyOperationWithGeneralInfo.aidl:31.18-33: The enum field 'security_level' has no explicit value. [-Wenum-explicit-default]
-[ 54% 67825/123809] AIDL Rust system/security/keystore2/aidl/android/security/metrics/KeyOperationWithPurposeAndModesInfo.aidl
-WARNING: system/security/keystore2/aidl/android/security/metrics/KeyOperationWithPurposeAndModesInfo.aidl:27.12-20: The enum field 'purpose' has no explicit value. [-Wenum-explicit-default]
-[ 54% 67826/123809] AIDL Rust system/security/keystore2/aidl/android/security/metrics/KeyOrigin.aidl
-[ 54% 67827/123809] AIDL Rust system/security/keystore2/aidl/android/security/metrics/Keystore2AtomWithOverflow.aidl
-WARNING: system/security/keystore2/aidl/android/security/metrics/Keystore2AtomWithOverflow.aidl:33.11-19: The enum field 'atom_id' has no explicit value. [-Wenum-explicit-default]
-[ 54% 67828/123809] AIDL Rust system/security/keystore2/aidl/android/security/metrics/KeystoreAtom.aidl
-[ 54% 67829/123809] AIDL Rust system/security/keystore2/aidl/android/security/metrics/KeystoreAtomPayload.aidl
-[ 54% 67830/123809] AIDL Rust system/security/keystore2/aidl/android/security/metrics/Outcome.aidl
-[ 54% 67831/123809] AIDL Rust system/security/keystore2/aidl/android/security/metrics/PoolStatus.aidl
-[ 54% 67832/123809] AIDL Rust system/security/keystore2/aidl/android/security/metrics/Purpose.aidl
-[ 54% 67833/123809] AIDL Rust system/security/keystore2/aidl/android/security/metrics/RkpError.aidl
-[ 54% 67834/123809] AIDL Rust system/security/keystore2/aidl/android/security/metrics/RkpErrorStats.aidl
-WARNING: system/security/keystore2/aidl/android/security/metrics/RkpErrorStats.aidl:26.13-22: The enum field 'rkpError' has no explicit value. [-Wenum-explicit-default]
-[ 54% 67835/123809] AIDL Rust system/security/keystore2/aidl/android/security/metrics/RkpPoolStats.aidl
-WARNING: system/security/keystore2/aidl/android/security/metrics/RkpPoolStats.aidl:27.18-33: The enum field 'security_level' has no explicit value. [-Wenum-explicit-default]
-[ 54% 67836/123809] AIDL Rust system/security/keystore2/aidl/android/security/metrics/SecurityLevel.aidl
-[ 54% 67837/123809] AIDL Rust system/security/keystore2/aidl/android/security/metrics/Storage.aidl
-[ 54% 67838/123809] AIDL Rust system/security/keystore2/aidl/android/security/metrics/StorageStats.aidl
-WARNING: system/security/keystore2/aidl/android/security/metrics/StorageStats.aidl:27.12-25: The enum field 'storage_type' has no explicit value. [-Wenum-explicit-default]
-[ 54% 67839/123809] system/tools/aidl/build/aidl_rust_glue.py out/soong/.intermediates/system/security/keystore2/aidl/android.security.metrics-rust/android_arm64_armv8-a_cortex-a53_source/android_security_metrics.rs out/soong/.intermediates/system/security/keystore2/aidl/android.security.metrics-rust-source/gen out/soong/.intermediates/system/security/keystore2/aidl/android.security.metrics-rust-source/gen/android/security/metrics/Algorithm.rs out/soong/.intermediates/system/security/keystore2/aidl/android.security.metrics-rust-source/gen/android/security/metrics/AtomID.rs out/soong/.intermediates/system/security/keystore2/aidl/android.security.metrics-rust-source/gen/android/security/metrics/CrashStats.rs out/soong/.intermediates/system/security/keystore2/aidl/android.security.metrics-rust-source/gen/android/security/metrics/EcCurve.rs out/soong/.intermediates/system/security/keystore2/aidl/android.security.metrics-rust-source/gen/android/security/metrics/HardwareAuthenticatorType.rs out/soong/.intermediates/system/security/keystore2/aidl/android.security.metrics-rust-source/gen/android/security/metrics/IKeystoreMetrics.rs out/soong/.intermediates/system/security/keystore2/aidl/android.security.metrics-rust-source/gen/android/security/metrics/KeyCreationWithAuthInfo.rs out/soong/.intermediates/system/security/keystore2/aidl/android.security.metrics-rust-source/gen/android/security/metrics/KeyCreationWithGeneralInfo.rs out/soong/.intermediates/system/security/keystore2/aidl/android.security.metrics-rust-source/gen/android/security/metrics/KeyCreationWithPurposeAndModesInfo.rs out/soong/.intermediates/system/security/keystore2/aidl/android.security.metrics-rust-source/gen/android/security/metrics/KeyOperationWithGeneralInfo.rs out/soong/.intermediates/system/security/keystore2/aidl/android.security.metrics-rust-source/gen/android/security/metrics/KeyOperationWithPurposeAndModesInfo.rs out/soong/.intermediates/system/security/keystore2/aidl/android.security.metrics-rust-source/gen/android/security/metrics/KeyOrigin.rs out/soong/.intermediates/system/security/keystore2/aidl/android.security.metrics-rust-source/gen/android/security/metrics/Keystore2AtomWithOverflow.rs out/soong/.intermediates/system/security/keystore2/aidl/android.security.metrics-rust-source/gen/android/security/metrics/KeystoreAtom.rs out/soong/.intermediates/system/security/keystore2/aidl/android.security.metrics-rust-source/gen/android/security/metrics/KeystoreAtomPayload.rs out/soong/.intermediates/system/security/keystore2/aidl/android.security.metrics-rust-source/gen/android/security/metrics/Outcome.rs out/soong/.intermediates/system/security/keystore2/aidl/android.security.metrics-rust-source/gen/android/security/metrics/PoolStatus.rs out/soong/.intermediates/system/security/keystore2/aidl/android.security.metrics-rust-source/gen/android/security/metrics/Purpose.rs out/soong/.intermediates/system/security/keystore2/aidl/android.security.metrics-rust-source/gen/android/security/metrics/RkpError.rs out/soong/.intermediates/system/security/keystore2/aidl/android.security.metrics-rust-source/gen/android/security/metrics/RkpErrorStats.rs out/soong/.intermediates/system/security/keystore2/aidl/android.security.metrics-rust-source/gen/android/security/metrics/RkpPoolStats.rs out/soong/.intermediates/system/security/keystore2/aidl/android.security.metrics-rust-source/gen/android/security/metrics/SecurityLevel.rs out/soong/.intermediates/system/security/keystore2/aidl/android.security.metrics-rust-source/gen/android/security/metrics/Storage.rs out/soong/.intermediates/system/security/keystore2/aidl/android.security.metrics-rust-source/gen/android/security/metrics/StorageStats.rs -Iandroid_system_keystore2
-[ 54% 67840/123809] AIDL Rust system/security/keystore2/aidl/android/security/remoteprovisioning/AttestationPoolStatus.aidl
-[ 54% 67841/123809] AIDL Rust system/security/keystore2/aidl/android/security/remoteprovisioning/IRemoteProvisioning.aidl
-[ 54% 67842/123809] AIDL Rust system/security/keystore2/aidl/android/security/remoteprovisioning/ImplInfo.aidl
-WARNING: system/security/keystore2/aidl/android/security/remoteprovisioning/ImplInfo.aidl:30.18-27: The enum field 'secLevel' has no explicit value. [-Wenum-explicit-default]
-[ 54% 67843/123809] AIDL Rust system/security/keystore2/aidl/android/security/remoteprovisioning/ResponseCode.aidl
-[ 54% 67844/123809] system/tools/aidl/build/aidl_rust_glue.py out/soong/.intermediates/system/security/keystore2/aidl/android.security.remoteprovisioning-rust/android_arm64_armv8-a_cortex-a53_source/android_security_remoteprovisioning.rs out/soong/.intermediates/system/security/keystore2/aidl/android.security.remoteprovisioning-rust-source/gen out/soong/.intermediates/system/security/keystore2/aidl/android.security.remoteprovisioning-rust-source/gen/android/security/remoteprovisioning/AttestationPoolStatus.rs out/soong/.intermediates/system/security/keystore2/aidl/android.security.remoteprovisioning-rust-source/gen/android/security/remoteprovisioning/IRemoteProvisioning.rs out/soong/.intermediates/system/security/keystore2/aidl/android.security.remoteprovisioning-rust-source/gen/android/security/remoteprovisioning/ImplInfo.rs out/soong/.intermediates/system/security/keystore2/aidl/android.security.remoteprovisioning-rust-source/gen/android/security/remoteprovisioning/ResponseCode.rs -Iandroid_hardware_security_keymint
-[ 54% 67845/123809] rm -rf "out/soong/.intermediates/system/hardware/interfaces/keystore2/aidl/android.system.keystore2-api/dump" && mkdir -p "out/soong/.intermediates/system/hardware/interfaces/keystore2/aidl/android.system.keystore2-api/dump" && out/soong/host/linux-x86/bin/aidl --dumpapi --structured -Isystem/hardware/interfaces/keystore2/aidl -Ihardware/interfaces/security/keymint/aidl -Isystem/hardware/interfaces/keystore2/aidl --stability vintf --out out/soong/.intermediates/system/hardware/interfaces/keystore2/aidl/android.system.keystore2-api/dump system/hardware/interfaces/keystore2/aidl/android/system/keystore2/AuthenticatorSpec.aidl system/hardware/interfaces/keystore2/aidl/android/system/keystore2/Authorization.aidl system/hardware/interfaces/keystore2/aidl/android/system/keystore2/CreateOperationResponse.aidl system/hardware/interfaces/keystore2/aidl/android/system/keystore2/Domain.aidl system/hardware/interfaces/keystore2/aidl/android/system/keystore2/EphemeralStorageKeyResponse.aidl system/hardware/interfaces/keystore2/aidl/android/system/keystore2/IKeystoreOperation.aidl system/hardware/interfaces/keystore2/aidl/android/system/keystore2/IKeystoreSecurityLevel.aidl system/hardware/interfaces/keystore2/aidl/android/system/keystore2/IKeystoreService.aidl system/hardware/interfaces/keystore2/aidl/android/system/keystore2/KeyDescriptor.aidl system/hardware/interfaces/keystore2/aidl/android/system/keystore2/KeyEntryResponse.aidl system/hardware/interfaces/keystore2/aidl/android/system/keystore2/KeyMetadata.aidl system/hardware/interfaces/keystore2/aidl/android/system/keystore2/KeyParameters.aidl system/hardware/interfaces/keystore2/aidl/android/system/keystore2/KeyPermission.aidl system/hardware/interfaces/keystore2/aidl/android/system/keystore2/OperationChallenge.aidl system/hardware/interfaces/keystore2/aidl/android/system/keystore2/ResponseCode.aidl && (cd out/soong/.intermediates/system/hardware/interfaces/keystore2/aidl/android.system.keystore2-api/dump && find ./ -name "*.aidl" -print0 | LC_ALL=C sort -z | xargs -0 sha1sum && echo 1) | sha1sum | cut -d " " -f 1 > out/soong/.intermediates/system/hardware/interfaces/keystore2/aidl/android.system.keystore2-api/dump/.hash 
-[ 54% 67846/123809] AIDL CHECK API: out/soong/.intermediates/system/hardware/interfaces/keystore2/aidl/android.system.keystore2-api/dump against system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/current
-[ 54% 67847/123809] AIDL CHECK API: system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/current against system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/1
-[ 54% 67848/123809] create out/soong/.intermediates/system/hardware/interfaces/keystore2/aidl/android.system.keystore2-V1-cpp-source/gen/timestamp
-[ 54% 67849/123809] AIDL cpp system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/1/android/system/keystore2/AuthenticatorSpec.aidl
-[ 54% 67850/123809] AIDL cpp system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/1/android/system/keystore2/Authorization.aidl
-[ 54% 67851/123809] AIDL cpp system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/1/android/system/keystore2/CreateOperationResponse.aidl
-[ 54% 67852/123809] AIDL cpp system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/1/android/system/keystore2/Domain.aidl
-[ 54% 67853/123809] AIDL cpp system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/1/android/system/keystore2/EphemeralStorageKeyResponse.aidl
-[ 54% 67854/123809] AIDL cpp system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/1/android/system/keystore2/IKeystoreOperation.aidl
-[ 54% 67855/123809] AIDL cpp system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/1/android/system/keystore2/IKeystoreSecurityLevel.aidl
-[ 54% 67856/123809] AIDL cpp system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/1/android/system/keystore2/IKeystoreService.aidl
-[ 54% 67857/123809] AIDL cpp system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/1/android/system/keystore2/KeyDescriptor.aidl
-[ 54% 67858/123809] AIDL cpp system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/1/android/system/keystore2/KeyEntryResponse.aidl
-[ 54% 67859/123809] AIDL cpp system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/1/android/system/keystore2/KeyMetadata.aidl
-[ 54% 67860/123809] AIDL cpp system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/1/android/system/keystore2/KeyParameters.aidl
-[ 54% 67861/123809] AIDL cpp system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/1/android/system/keystore2/KeyPermission.aidl
-[ 54% 67862/123809] AIDL cpp system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/1/android/system/keystore2/OperationChallenge.aidl
-[ 54% 67863/123809] AIDL cpp system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/1/android/system/keystore2/ResponseCode.aidl
-[ 54% 67864/123809] create out/soong/.intermediates/system/hardware/interfaces/keystore2/aidl/android.system.keystore2-V1-java-source/gen/timestamp
-[ 54% 67865/123809] AIDL Java system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/1/android/system/keystore2/AuthenticatorSpec.aidl
-[ 54% 67866/123809] AIDL Java system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/1/android/system/keystore2/Authorization.aidl
-[ 54% 67867/123809] AIDL Java system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/1/android/system/keystore2/CreateOperationResponse.aidl
-[ 54% 67868/123809] AIDL Java system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/1/android/system/keystore2/Domain.aidl
-[ 54% 67869/123809] AIDL Java system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/1/android/system/keystore2/EphemeralStorageKeyResponse.aidl
-[ 54% 67870/123809] AIDL Java system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/1/android/system/keystore2/IKeystoreOperation.aidl
-[ 54% 67871/123809] AIDL Java system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/1/android/system/keystore2/IKeystoreSecurityLevel.aidl
-[ 54% 67872/123809] AIDL Java system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/1/android/system/keystore2/IKeystoreService.aidl
-[ 54% 67873/123809] AIDL Java system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/1/android/system/keystore2/KeyDescriptor.aidl
-[ 54% 67874/123809] AIDL Java system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/1/android/system/keystore2/KeyEntryResponse.aidl
-[ 54% 67875/123809] AIDL Java system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/1/android/system/keystore2/KeyMetadata.aidl
-[ 54% 67876/123809] AIDL Java system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/1/android/system/keystore2/KeyParameters.aidl
-[ 54% 67877/123809] AIDL Java system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/1/android/system/keystore2/KeyPermission.aidl
-[ 54% 67878/123809] AIDL Java system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/1/android/system/keystore2/OperationChallenge.aidl
-[ 54% 67879/123809] AIDL Java system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/1/android/system/keystore2/ResponseCode.aidl
-[ 54% 67880/123809] create out/soong/.intermediates/system/hardware/interfaces/keystore2/aidl/android.system.keystore2-V1-ndk_platform-source/gen/timestamp
-[ 54% 67881/123809] AIDL ndk system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/1/android/system/keystore2/AuthenticatorSpec.aidl
-[ 54% 67882/123809] AIDL ndk system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/1/android/system/keystore2/Authorization.aidl
-[ 54% 67883/123809] AIDL ndk system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/1/android/system/keystore2/CreateOperationResponse.aidl
-[ 54% 67884/123809] AIDL ndk system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/1/android/system/keystore2/Domain.aidl
-[ 54% 67885/123809] AIDL ndk system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/1/android/system/keystore2/EphemeralStorageKeyResponse.aidl
-[ 54% 67886/123809] AIDL ndk system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/1/android/system/keystore2/IKeystoreOperation.aidl
-[ 54% 67887/123809] AIDL ndk system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/1/android/system/keystore2/IKeystoreSecurityLevel.aidl
-[ 54% 67888/123809] AIDL ndk system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/1/android/system/keystore2/IKeystoreService.aidl
-[ 54% 67889/123809] AIDL ndk system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/1/android/system/keystore2/KeyDescriptor.aidl
-[ 54% 67890/123809] AIDL ndk system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/1/android/system/keystore2/KeyEntryResponse.aidl
-[ 54% 67891/123809] AIDL ndk system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/1/android/system/keystore2/KeyMetadata.aidl
-[ 54% 67892/123809] AIDL ndk system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/1/android/system/keystore2/KeyParameters.aidl
-[ 54% 67893/123809] AIDL ndk system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/1/android/system/keystore2/KeyPermission.aidl
-[ 54% 67894/123809] AIDL ndk system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/1/android/system/keystore2/OperationChallenge.aidl
-[ 54% 67895/123809] AIDL ndk system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/1/android/system/keystore2/ResponseCode.aidl
-[ 54% 67896/123809] //system/security/keystore2/aidl:android.security.compat-ndk_platform clang-tidy android/security/compat/IKeystoreCompatService.cpp
-[ 54% 67897/123809] //system/security/keystore2/aidl:android.security.maintenance-ndk_platform clang++ android/security/maintenance/UserState.cpp
-[ 54% 67898/123809] //system/security/keystore2/aidl:android.security.maintenance-ndk_platform clang-tidy android/security/maintenance/UserState.cpp
-[ 54% 67899/123809] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk_platform clang++ android/system/keystore2/AuthenticatorSpec.cpp
-[ 54% 67900/123809] //system/security/keystore2/aidl:android.security.maintenance-ndk_platform clang++ android/security/maintenance/IKeystoreMaintenance.cpp
-[ 54% 67901/123809] //system/security/keystore2/aidl:android.security.legacykeystore-ndk_platform clang-tidy android/security/legacykeystore/ILegacyKeystore.cpp
-[ 54% 67902/123809] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk_platform clang++ android/system/keystore2/Authorization.cpp
-[ 54% 67903/123809] //system/security/keystore2/aidl:android.security.maintenance-ndk_platform clang-tidy android/security/maintenance/IKeystoreMaintenance.cpp
-[ 54% 67904/123809] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk_platform clang-tidy android/system/keystore2/AuthenticatorSpec.cpp
-[ 54% 67905/123809] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk_platform clang++ android/system/keystore2/Domain.cpp
-[ 54% 67906/123809] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk_platform clang-tidy android/system/keystore2/Domain.cpp
-[ 54% 67907/123809] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk_platform clang++ android/system/keystore2/CreateOperationResponse.cpp
-[ 54% 67908/123809] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk_platform clang++ android/system/keystore2/EphemeralStorageKeyResponse.cpp
-[ 54% 67909/123809] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk_platform clang-tidy android/system/keystore2/Authorization.cpp
-[ 54% 67910/123809] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk_platform clang++ android/system/keystore2/IKeystoreOperation.cpp
-[ 54% 67911/123809] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk_platform clang-tidy android/system/keystore2/EphemeralStorageKeyResponse.cpp
-[ 54% 67912/123809] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk_platform clang-tidy android/system/keystore2/CreateOperationResponse.cpp
-[ 54% 67913/123809] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk_platform clang++ android/system/keystore2/IKeystoreSecurityLevel.cpp
-[ 54% 67914/123809] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk_platform clang++ android/system/keystore2/IKeystoreService.cpp
-[ 54% 67915/123809] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk_platform clang-tidy android/system/keystore2/IKeystoreOperation.cpp
-[ 54% 67916/123809] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk_platform clang++ android/system/keystore2/KeyDescriptor.cpp
-[ 54% 67917/123809] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk_platform clang-tidy android/system/keystore2/IKeystoreService.cpp
-[ 54% 67918/123809] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk_platform clang++ android/system/keystore2/KeyEntryResponse.cpp
-[ 54% 67919/123809] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk_platform clang-tidy android/system/keystore2/KeyDescriptor.cpp
-[ 54% 67920/123809] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk_platform clang-tidy android/system/keystore2/IKeystoreSecurityLevel.cpp
-[ 54% 67921/123809] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk_platform clang++ android/system/keystore2/KeyMetadata.cpp
-[ 54% 67922/123809] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk_platform clang++ android/system/keystore2/KeyParameters.cpp
-[ 54% 67923/123809] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk_platform clang-tidy android/system/keystore2/KeyEntryResponse.cpp
-[ 54% 67924/123809] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk_platform clang++ android/system/keystore2/KeyPermission.cpp
-[ 54% 67925/123809] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk_platform clang-tidy android/system/keystore2/KeyPermission.cpp
-[ 54% 67926/123809] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk_platform clang++ android/system/keystore2/OperationChallenge.cpp
-[ 54% 67927/123809] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk_platform clang-tidy android/system/keystore2/KeyMetadata.cpp
-[ 54% 67928/123809] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk_platform clang++ android/system/keystore2/ResponseCode.cpp
-[ 54% 67929/123809] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk_platform clang-tidy android/system/keystore2/ResponseCode.cpp
-[ 54% 67930/123809] create out/soong/.intermediates/system/hardware/interfaces/keystore2/aidl/android.system.keystore2-V1-rust-source/gen/timestamp
-[ 54% 67931/123809] AIDL Rust system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/1/android/system/keystore2/AuthenticatorSpec.aidl
-[ 54% 67932/123809] AIDL Rust system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/1/android/system/keystore2/Authorization.aidl
-[ 54% 67933/123809] AIDL Rust system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/1/android/system/keystore2/CreateOperationResponse.aidl
-[ 54% 67934/123809] AIDL Rust system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/1/android/system/keystore2/Domain.aidl
-[ 54% 67935/123809] AIDL Rust system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/1/android/system/keystore2/EphemeralStorageKeyResponse.aidl
-[ 54% 67936/123809] AIDL Rust system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/1/android/system/keystore2/IKeystoreOperation.aidl
-[ 54% 67937/123809] AIDL Rust system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/1/android/system/keystore2/IKeystoreSecurityLevel.aidl
-[ 54% 67938/123809] AIDL Rust system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/1/android/system/keystore2/IKeystoreService.aidl
-[ 54% 67939/123809] AIDL Rust system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/1/android/system/keystore2/KeyDescriptor.aidl
-[ 54% 67940/123809] AIDL Rust system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/1/android/system/keystore2/KeyEntryResponse.aidl
-[ 54% 67941/123809] AIDL Rust system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/1/android/system/keystore2/KeyMetadata.aidl
-[ 54% 67942/123809] AIDL Rust system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/1/android/system/keystore2/KeyParameters.aidl
-[ 54% 67943/123809] AIDL Rust system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/1/android/system/keystore2/KeyPermission.aidl
-[ 54% 67944/123809] AIDL Rust system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/1/android/system/keystore2/OperationChallenge.aidl
-[ 54% 67945/123809] AIDL Rust system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/1/android/system/keystore2/ResponseCode.aidl
-[ 54% 67946/123809] system/tools/aidl/build/aidl_rust_glue.py out/soong/.intermediates/system/hardware/interfaces/keystore2/aidl/android.system.keystore2-V1-rust/android_arm64_armv8-a_cortex-a53_source/android_system_keystore2_V1.rs out/soong/.intermediates/system/hardware/interfaces/keystore2/aidl/android.system.keystore2-V1-rust-source/gen out/soong/.intermediates/system/hardware/interfaces/keystore2/aidl/android.system.keystore2-V1-rust-source/gen/android/system/keystore2/AuthenticatorSpec.rs out/soong/.intermediates/system/hardware/interfaces/keystore2/aidl/android.system.keystore2-V1-rust-source/gen/android/system/keystore2/Authorization.rs out/soong/.intermediates/system/hardware/interfaces/keystore2/aidl/android.system.keystore2-V1-rust-source/gen/android/system/keystore2/CreateOperationResponse.rs out/soong/.intermediates/system/hardware/interfaces/keystore2/aidl/android.system.keystore2-V1-rust-source/gen/android/system/keystore2/Domain.rs out/soong/.intermediates/system/hardware/interfaces/keystore2/aidl/android.system.keystore2-V1-rust-source/gen/android/system/keystore2/EphemeralStorageKeyResponse.rs out/soong/.intermediates/system/hardware/interfaces/keystore2/aidl/android.system.keystore2-V1-rust-source/gen/android/system/keystore2/IKeystoreOperation.rs out/soong/.intermediates/system/hardware/interfaces/keystore2/aidl/android.system.keystore2-V1-rust-source/gen/android/system/keystore2/IKeystoreSecurityLevel.rs out/soong/.intermediates/system/hardware/interfaces/keystore2/aidl/android.system.keystore2-V1-rust-source/gen/android/system/keystore2/IKeystoreService.rs out/soong/.intermediates/system/hardware/interfaces/keystore2/aidl/android.system.keystore2-V1-rust-source/gen/android/system/keystore2/KeyDescriptor.rs out/soong/.intermediates/system/hardware/interfaces/keystore2/aidl/android.system.keystore2-V1-rust-source/gen/android/system/keystore2/KeyEntryResponse.rs out/soong/.intermediates/system/hardware/interfaces/keystore2/aidl/android.system.keystore2-V1-rust-source/gen/android/system/keystore2/KeyMetadata.rs out/soong/.intermediates/system/hardware/interfaces/keystore2/aidl/android.system.keystore2-V1-rust-source/gen/android/system/keystore2/KeyParameters.rs out/soong/.intermediates/system/hardware/interfaces/keystore2/aidl/android.system.keystore2-V1-rust-source/gen/android/system/keystore2/KeyPermission.rs out/soong/.intermediates/system/hardware/interfaces/keystore2/aidl/android.system.keystore2-V1-rust-source/gen/android/system/keystore2/OperationChallenge.rs out/soong/.intermediates/system/hardware/interfaces/keystore2/aidl/android.system.keystore2-V1-rust-source/gen/android/system/keystore2/ResponseCode.rs -Iandroid_hardware_security_keymint
-[ 54% 67947/123809] rm -rf "out/soong/.intermediates/system/hardware/interfaces/suspend/aidl/android.system.suspend.control-api/dump" && mkdir -p "out/soong/.intermediates/system/hardware/interfaces/suspend/aidl/android.system.suspend.control-api/dump" && out/soong/host/linux-x86/bin/aidl --dumpapi --structured -Isystem/hardware/interfaces/suspend/aidl -Isystem/hardware/interfaces/suspend/aidl  --out out/soong/.intermediates/system/hardware/interfaces/suspend/aidl/android.system.suspend.control-api/dump system/hardware/interfaces/suspend/aidl/android/system/suspend/ISuspendCallback.aidl system/hardware/interfaces/suspend/aidl/android/system/suspend/ISuspendControlService.aidl system/hardware/interfaces/suspend/aidl/android/system/suspend/IWakelockCallback.aidl && (cd out/soong/.intermediates/system/hardware/interfaces/suspend/aidl/android.system.suspend.control-api/dump && find ./ -name "*.aidl" -print0 | LC_ALL=C sort -z | xargs -0 sha1sum && echo 1) | sha1sum | cut -d " " -f 1 > out/soong/.intermediates/system/hardware/interfaces/suspend/aidl/android.system.suspend.control-api/dump/.hash 
-[ 54% 67948/123809] AIDL CHECK API: out/soong/.intermediates/system/hardware/interfaces/suspend/aidl/android.system.suspend.control-api/dump against system/hardware/interfaces/suspend/aidl/aidl_api/android.system.suspend.control/current
-[ 54% 67949/123809] AIDL CHECK API: system/hardware/interfaces/suspend/aidl/aidl_api/android.system.suspend.control/current against system/hardware/interfaces/suspend/aidl/aidl_api/android.system.suspend.control/1
-[ 54% 67950/123809] create out/soong/.intermediates/system/hardware/interfaces/suspend/aidl/android.system.suspend.control-V1-cpp-source/gen/timestamp
-[ 54% 67951/123809] AIDL cpp system/hardware/interfaces/suspend/aidl/aidl_api/android.system.suspend.control/1/android/system/suspend/ISuspendCallback.aidl
-[ 54% 67952/123809] AIDL cpp system/hardware/interfaces/suspend/aidl/aidl_api/android.system.suspend.control/1/android/system/suspend/ISuspendControlService.aidl
-[ 54% 67953/123809] AIDL cpp system/hardware/interfaces/suspend/aidl/aidl_api/android.system.suspend.control/1/android/system/suspend/IWakelockCallback.aidl
-[ 54% 67954/123809] create out/soong/.intermediates/system/hardware/interfaces/suspend/aidl/android.system.suspend.control-V1-ndk-source/gen/timestamp
-[ 54% 67955/123809] AIDL ndk system/hardware/interfaces/suspend/aidl/aidl_api/android.system.suspend.control/1/android/system/suspend/ISuspendCallback.aidl
-[ 54% 67956/123809] AIDL ndk system/hardware/interfaces/suspend/aidl/aidl_api/android.system.suspend.control/1/android/system/suspend/ISuspendControlService.aidl
-[ 54% 67957/123809] AIDL ndk system/hardware/interfaces/suspend/aidl/aidl_api/android.system.suspend.control/1/android/system/suspend/IWakelockCallback.aidl
-[ 54% 67958/123809] //system/hardware/interfaces/suspend/aidl:android.system.suspend.control-V1-ndk clang++ android/system/suspend/ISuspendCallback.cpp
-[ 54% 67959/123809] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk_platform clang-tidy android/system/keystore2/KeyParameters.cpp
-[ 54% 67960/123809] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk_platform clang-tidy android/system/keystore2/OperationChallenge.cpp
-[ 54% 67961/123809] //system/hardware/interfaces/suspend/aidl:android.system.suspend.control-V1-ndk clang++ android/system/suspend/ISuspendControlService.cpp
-[ 54% 67962/123809] //system/hardware/interfaces/suspend/aidl:android.system.suspend.control-V1-ndk clang++ android/system/suspend/IWakelockCallback.cpp
-[ 54% 67963/123809] //system/hardware/interfaces/suspend/aidl:android.system.suspend.control-V1-ndk clang-tidy android/system/suspend/ISuspendCallback.cpp
-[ 54% 67964/123809] //system/hardware/interfaces/suspend/aidl:android.system.suspend.control-V1-ndk clang-tidy android/system/suspend/IWakelockCallback.cpp
-[ 54% 67965/123809] //system/hardware/interfaces/suspend/aidl:android.system.suspend.control-V1-ndk clang++ android/system/suspend/ISuspendCallback.cpp [arm]
-[ 54% 67966/123809] //system/hardware/interfaces/suspend/aidl:android.system.suspend.control-V1-ndk clang-tidy android/system/suspend/ISuspendControlService.cpp
-[ 54% 67967/123809] //system/hardware/interfaces/suspend/aidl:android.system.suspend.control-V1-ndk clang++ android/system/suspend/ISuspendControlService.cpp [arm]
-[ 54% 67968/123809] //system/hardware/interfaces/suspend/aidl:android.system.suspend.control-V1-ndk clang++ android/system/suspend/IWakelockCallback.cpp [arm]
-[ 54% 67969/123809] //system/hardware/interfaces/suspend/aidl:android.system.suspend.control-V1-ndk clang-tidy android/system/suspend/ISuspendCallback.cpp [arm]
-[ 54% 67970/123809] AIDL cpp system/hardware/interfaces/suspend/aidl/android/system/suspend/internal/ISuspendControlServiceInternal.aidl
-[ 54% 67971/123809] AIDL cpp system/hardware/interfaces/suspend/aidl/android/system/suspend/internal/SuspendInfo.aidl
-[ 54% 67972/123809] AIDL cpp system/hardware/interfaces/suspend/aidl/android/system/suspend/internal/WakeLockInfo.aidl
-[ 54% 67973/123809] AIDL cpp system/hardware/interfaces/suspend/aidl/android/system/suspend/internal/WakeupInfo.aidl
-[ 54% 67974/123809] AIDL Java system/hardware/interfaces/suspend/aidl/android/system/suspend/internal/ISuspendControlServiceInternal.aidl
-[ 54% 67975/123809] AIDL Java system/hardware/interfaces/suspend/aidl/android/system/suspend/internal/SuspendInfo.aidl
-[ 54% 67976/123809] AIDL Java system/hardware/interfaces/suspend/aidl/android/system/suspend/internal/WakeLockInfo.aidl
-[ 54% 67977/123809] AIDL Java system/hardware/interfaces/suspend/aidl/android/system/suspend/internal/WakeupInfo.aidl
-[ 54% 67978/123809] AIDL cpp system/apex/apexd/aidl/android/apex/ApexInfo.aidl
-[ 54% 67979/123809] AIDL cpp system/apex/apexd/aidl/android/apex/ApexInfoList.aidl
-[ 54% 67980/123809] AIDL cpp system/apex/apexd/aidl/android/apex/ApexSessionInfo.aidl
-[ 54% 67981/123809] AIDL cpp system/apex/apexd/aidl/android/apex/ApexSessionParams.aidl
-[ 54% 67982/123809] AIDL cpp system/apex/apexd/aidl/android/apex/CompressedApexInfo.aidl
-[ 54% 67983/123809] AIDL cpp system/apex/apexd/aidl/android/apex/CompressedApexInfoList.aidl
-[ 54% 67984/123809] AIDL cpp system/apex/apexd/aidl/android/apex/IApexService.aidl
-[ 54% 67985/123809] AIDL Java system/apex/apexd/aidl/android/apex/ApexInfo.aidl
-[ 54% 67986/123809] AIDL Java system/apex/apexd/aidl/android/apex/ApexInfoList.aidl
-[ 54% 67987/123809] AIDL Java system/apex/apexd/aidl/android/apex/ApexSessionInfo.aidl
-[ 54% 67988/123809] AIDL Java system/apex/apexd/aidl/android/apex/ApexSessionParams.aidl
-[ 54% 67989/123809] AIDL Java system/apex/apexd/aidl/android/apex/CompressedApexInfo.aidl
-[ 54% 67990/123809] AIDL Java system/apex/apexd/aidl/android/apex/CompressedApexInfoList.aidl
-[ 54% 67991/123809] AIDL Java system/apex/apexd/aidl/android/apex/IApexService.aidl
-[ 54% 67992/123809] AIDL cpp frameworks/base/media/aidl/android/media/audio/common/AudioChannelMask.aidl
-[ 54% 67993/123809] AIDL cpp frameworks/base/media/aidl/android/media/audio/common/AudioConfig.aidl
-WARNING: frameworks/base/media/aidl/android/media/audio/common/AudioConfig.aidl:33.16-23: The enum field 'format' has no explicit value. [-Wenum-explicit-default]
-[ 54% 67994/123809] AIDL cpp frameworks/base/media/aidl/android/media/audio/common/AudioFormat.aidl
-[ 54% 67995/123809] AIDL cpp frameworks/base/media/aidl/android/media/audio/common/AudioOffloadInfo.aidl
-WARNING: frameworks/base/media/aidl/android/media/audio/common/AudioOffloadInfo.aidl:34.16-23: The enum field 'format' has no explicit value. [-Wenum-explicit-default]
-WARNING: frameworks/base/media/aidl/android/media/audio/common/AudioOffloadInfo.aidl:35.20-31: The enum field 'streamType' has no explicit value. [-Wenum-explicit-default]
-WARNING: frameworks/base/media/aidl/android/media/audio/common/AudioOffloadInfo.aidl:42.15-21: The enum field 'usage' has no explicit value. [-Wenum-explicit-default]
-[ 54% 67996/123809] AIDL cpp frameworks/base/media/aidl/android/media/audio/common/AudioStreamType.aidl
-[ 54% 67997/123809] AIDL cpp frameworks/base/media/aidl/android/media/audio/common/AudioUsage.aidl
-[ 54% 67998/123809] AIDL Java frameworks/base/media/aidl/android/media/audio/common/AudioChannelMask.aidl
-[ 54% 67999/123809] AIDL Java frameworks/base/media/aidl/android/media/audio/common/AudioConfig.aidl
-WARNING: frameworks/base/media/aidl/android/media/audio/common/AudioConfig.aidl:33.16-23: The enum field 'format' has no explicit value. [-Wenum-explicit-default]
-[ 54% 68000/123809] AIDL Java frameworks/base/media/aidl/android/media/audio/common/AudioFormat.aidl
-[ 54% 68001/123809] AIDL Java frameworks/base/media/aidl/android/media/audio/common/AudioOffloadInfo.aidl
-WARNING: frameworks/base/media/aidl/android/media/audio/common/AudioOffloadInfo.aidl:34.16-23: The enum field 'format' has no explicit value. [-Wenum-explicit-default]
-WARNING: frameworks/base/media/aidl/android/media/audio/common/AudioOffloadInfo.aidl:35.20-31: The enum field 'streamType' has no explicit value. [-Wenum-explicit-default]
-WARNING: frameworks/base/media/aidl/android/media/audio/common/AudioOffloadInfo.aidl:42.15-21: The enum field 'usage' has no explicit value. [-Wenum-explicit-default]
-[ 54% 68002/123809] AIDL Java frameworks/base/media/aidl/android/media/audio/common/AudioStreamType.aidl
-[ 54% 68003/123809] AIDL Java frameworks/base/media/aidl/android/media/audio/common/AudioUsage.aidl
-[ 54% 68004/123809] AIDL cpp frameworks/av/media/libaudioclient/aidl/android/media/AudioAttributesInternal.aidl
-WARNING: frameworks/av/media/libaudioclient/aidl/android/media/AudioAttributesInternal.aidl:29.21-33: The enum field 'contentType' has no explicit value. [-Wenum-explicit-default]
-WARNING: frameworks/av/media/libaudioclient/aidl/android/media/AudioAttributesInternal.aidl:30.15-21: The enum field 'usage' has no explicit value. [-Wenum-explicit-default]
-WARNING: frameworks/av/media/libaudioclient/aidl/android/media/AudioAttributesInternal.aidl:31.20-27: The enum field 'source' has no explicit value. [-Wenum-explicit-default]
-[ 54% 68005/123809] AIDL cpp frameworks/av/media/libaudioclient/aidl/android/media/AudioClient.aidl
-[ 54% 68006/123809] AIDL cpp frameworks/av/media/libaudioclient/aidl/android/media/AudioConfig.aidl
-WARNING: frameworks/av/media/libaudioclient/aidl/android/media/AudioConfig.aidl:32.16-23: The enum field 'format' has no explicit value. [-Wenum-explicit-default]
-[ 54% 68007/123809] AIDL cpp frameworks/av/media/libaudioclient/aidl/android/media/AudioConfigBase.aidl
-WARNING: frameworks/av/media/libaudioclient/aidl/android/media/AudioConfigBase.aidl:28.16-23: The enum field 'format' has no explicit value. [-Wenum-explicit-default]
-[ 54% 68008/123809] AIDL cpp frameworks/av/media/libaudioclient/aidl/android/media/AudioContentType.aidl
-[ 54% 68009/123809] AIDL cpp frameworks/av/media/libaudioclient/aidl/android/media/AudioDevice.aidl
-[ 54% 68010/123809] AIDL cpp frameworks/av/media/libaudioclient/aidl/android/media/AudioDualMonoMode.aidl
-[ 54% 68011/123809] AIDL cpp frameworks/av/media/libaudioclient/aidl/android/media/AudioEncapsulationMode.aidl
-[ 54% 68012/123809] AIDL cpp frameworks/av/media/libaudioclient/aidl/android/media/AudioEncapsulationMetadataType.aidl
-[ 54% 68013/123809] AIDL cpp frameworks/av/media/libaudioclient/aidl/android/media/AudioEncapsulationType.aidl
-[ 54% 68014/123809] AIDL cpp frameworks/av/media/libaudioclient/aidl/android/media/AudioFlag.aidl
-[ 54% 68015/123809] AIDL cpp frameworks/av/media/libaudioclient/aidl/android/media/AudioGain.aidl
-[ 54% 68016/123809] AIDL cpp frameworks/av/media/libaudioclient/aidl/android/media/AudioGainConfig.aidl
-[ 54% 68017/123809] AIDL cpp frameworks/av/media/libaudioclient/aidl/android/media/AudioGainMode.aidl
-[ 54% 68018/123809] AIDL cpp frameworks/av/media/libaudioclient/aidl/android/media/AudioInputFlags.aidl
-[ 54% 68019/123809] AIDL cpp frameworks/av/media/libaudioclient/aidl/android/media/AudioIoConfigEvent.aidl
-[ 54% 68020/123809] AIDL cpp frameworks/av/media/libaudioclient/aidl/android/media/AudioIoDescriptor.aidl
-WARNING: frameworks/av/media/libaudioclient/aidl/android/media/AudioIoDescriptor.aidl:30.16-23: The enum field 'format' has no explicit value. [-Wenum-explicit-default]
-[ 54% 68021/123809] AIDL cpp frameworks/av/media/libaudioclient/aidl/android/media/AudioIoFlags.aidl
-[ 54% 68022/123809] AIDL cpp frameworks/av/media/libaudioclient/aidl/android/media/AudioMixLatencyClass.aidl
-[ 54% 68023/123809] AIDL cpp frameworks/av/media/libaudioclient/aidl/android/media/AudioMode.aidl
-[ 54% 68024/123809] AIDL cpp frameworks/av/media/libaudioclient/aidl/android/media/AudioOffloadInfo.aidl
-WARNING: frameworks/av/media/libaudioclient/aidl/android/media/AudioOffloadInfo.aidl:34.20-31: The enum field 'streamType' has no explicit value. [-Wenum-explicit-default]
-WARNING: frameworks/av/media/libaudioclient/aidl/android/media/AudioOffloadInfo.aidl:46.15-21: The enum field 'usage' has no explicit value. [-Wenum-explicit-default]
-WARNING: frameworks/av/media/libaudioclient/aidl/android/media/AudioOffloadInfo.aidl:47.27-45: The enum field 'encapsulationMode' has no explicit value. [-Wenum-explicit-default]
-[ 54% 68025/123809] AIDL cpp frameworks/av/media/libaudioclient/aidl/android/media/AudioOutputFlags.aidl
-[ 54% 68026/123809] AIDL cpp frameworks/av/media/libaudioclient/aidl/android/media/AudioPatch.aidl
-[ 54% 68027/123809] AIDL cpp frameworks/av/media/libaudioclient/aidl/android/media/AudioPlaybackRate.aidl
-[ 54% 68028/123809] AIDL cpp frameworks/av/media/libaudioclient/aidl/android/media/AudioPort.aidl
-WARNING: frameworks/av/media/libaudioclient/aidl/android/media/AudioPort.aidl:34.18-23: The enum field 'role' has no explicit value. [-Wenum-explicit-default]
-WARNING: frameworks/av/media/libaudioclient/aidl/android/media/AudioPort.aidl:36.18-23: The enum field 'type' has no explicit value. [-Wenum-explicit-default]
-[ 54% 68029/123809] AIDL cpp frameworks/av/media/libaudioclient/aidl/android/media/AudioPortConfig.aidl
-WARNING: frameworks/av/media/libaudioclient/aidl/android/media/AudioPortConfig.aidl:37.18-23: The enum field 'role' has no explicit value. [-Wenum-explicit-default]
-WARNING: frameworks/av/media/libaudioclient/aidl/android/media/AudioPortConfig.aidl:39.18-23: The enum field 'type' has no explicit value. [-Wenum-explicit-default]
-WARNING: frameworks/av/media/libaudioclient/aidl/android/media/AudioPortConfig.aidl:53.16-23: The enum field 'format' has no explicit value. [-Wenum-explicit-default]
-[ 54% 68030/123809] AIDL cpp frameworks/av/media/libaudioclient/aidl/android/media/AudioPortConfigType.aidl
-[ 54% 68031/123809] AIDL cpp frameworks/av/media/libaudioclient/aidl/android/media/AudioPortConfigDeviceExt.aidl
-[ 54% 68032/123809] AIDL cpp frameworks/av/media/libaudioclient/aidl/android/media/AudioPortConfigExt.aidl
-[ 54% 68033/123809] AIDL cpp frameworks/av/media/libaudioclient/aidl/android/media/AudioPortConfigMixExt.aidl
-[ 54% 68034/123809] AIDL cpp frameworks/av/media/libaudioclient/aidl/android/media/AudioPortConfigMixExtUseCase.aidl
-[ 54% 68035/123809] AIDL cpp frameworks/av/media/libaudioclient/aidl/android/media/AudioPortConfigSessionExt.aidl
-[ 54% 68036/123809] AIDL cpp frameworks/av/media/libaudioclient/aidl/android/media/AudioPortDeviceExt.aidl
-[ 54% 68037/123809] AIDL cpp frameworks/av/media/libaudioclient/aidl/android/media/AudioPortExt.aidl
-[ 54% 68038/123809] AIDL cpp frameworks/av/media/libaudioclient/aidl/android/media/AudioPortMixExt.aidl
-WARNING: frameworks/av/media/libaudioclient/aidl/android/media/AudioPortMixExt.aidl:30.25-38: The enum field 'latencyClass' has no explicit value. [-Wenum-explicit-default]
-[ 54% 68039/123809] AIDL cpp frameworks/av/media/libaudioclient/aidl/android/media/AudioPortRole.aidl
-[ 54% 68040/123809] AIDL cpp frameworks/av/media/libaudioclient/aidl/android/media/AudioPortSessionExt.aidl
-[ 54% 68041/123809] AIDL cpp frameworks/av/media/libaudioclient/aidl/android/media/AudioPortType.aidl
-[ 54% 68042/123809] AIDL cpp frameworks/av/media/libaudioclient/aidl/android/media/AudioProfile.aidl
-WARNING: frameworks/av/media/libaudioclient/aidl/android/media/AudioProfile.aidl:28.16-23: The enum field 'format' has no explicit value. [-Wenum-explicit-default]
-WARNING: frameworks/av/media/libaudioclient/aidl/android/media/AudioProfile.aidl:35.27-45: The enum field 'encapsulationType' has no explicit value. [-Wenum-explicit-default]
-[ 54% 68043/123809] AIDL cpp frameworks/av/media/libaudioclient/aidl/android/media/AudioSourceType.aidl
-[ 54% 68044/123809] AIDL cpp frameworks/av/media/libaudioclient/aidl/android/media/AudioStandard.aidl
-[ 54% 68045/123809] AIDL cpp frameworks/av/media/libaudioclient/aidl/android/media/AudioStreamType.aidl
-[ 54% 68046/123809] AIDL cpp frameworks/av/media/libaudioclient/aidl/android/media/AudioTimestampInternal.aidl
-[ 54% 68047/123809] AIDL cpp frameworks/av/media/libaudioclient/aidl/android/media/AudioUniqueIdUse.aidl
-[ 54% 68048/123809] AIDL cpp frameworks/av/media/libaudioclient/aidl/android/media/AudioUsage.aidl
-[ 54% 68049/123809] AIDL cpp frameworks/av/media/libaudioclient/aidl/android/media/AudioUuid.aidl
-[ 54% 68050/123809] AIDL cpp frameworks/av/media/libaudioclient/aidl/android/media/AudioVibratorInfo.aidl
-[ 54% 68051/123809] AIDL cpp frameworks/av/media/libaudioclient/aidl/android/media/EffectDescriptor.aidl
-[ 54% 68052/123809] AIDL cpp frameworks/av/media/libaudioclient/aidl/android/media/ExtraAudioDescriptor.aidl
-WARNING: frameworks/av/media/libaudioclient/aidl/android/media/ExtraAudioDescriptor.aidl:29.18-27: The enum field 'standard' has no explicit value. [-Wenum-explicit-default]
-WARNING: frameworks/av/media/libaudioclient/aidl/android/media/ExtraAudioDescriptor.aidl:31.27-45: The enum field 'encapsulationType' has no explicit value. [-Wenum-explicit-default]
-[ 54% 68053/123809] AIDL cpp frameworks/av/media/libaudioclient/aidl/android/media/TrackSecondaryOutputInfo.aidl
-[ 54% 68054/123809] AIDL Java frameworks/av/media/libaudioclient/aidl/android/media/AudioAttributesInternal.aidl
-WARNING: frameworks/av/media/libaudioclient/aidl/android/media/AudioAttributesInternal.aidl:29.21-33: The enum field 'contentType' has no explicit value. [-Wenum-explicit-default]
-WARNING: frameworks/av/media/libaudioclient/aidl/android/media/AudioAttributesInternal.aidl:30.15-21: The enum field 'usage' has no explicit value. [-Wenum-explicit-default]
-WARNING: frameworks/av/media/libaudioclient/aidl/android/media/AudioAttributesInternal.aidl:31.20-27: The enum field 'source' has no explicit value. [-Wenum-explicit-default]
-[ 54% 68055/123809] AIDL Java frameworks/av/media/libaudioclient/aidl/android/media/AudioClient.aidl
-[ 54% 68056/123809] AIDL Java frameworks/av/media/libaudioclient/aidl/android/media/AudioConfig.aidl
-WARNING: frameworks/av/media/libaudioclient/aidl/android/media/AudioConfig.aidl:32.16-23: The enum field 'format' has no explicit value. [-Wenum-explicit-default]
-[ 54% 68057/123809] AIDL Java frameworks/av/media/libaudioclient/aidl/android/media/AudioConfigBase.aidl
-WARNING: frameworks/av/media/libaudioclient/aidl/android/media/AudioConfigBase.aidl:28.16-23: The enum field 'format' has no explicit value. [-Wenum-explicit-default]
-[ 54% 68058/123809] AIDL Java frameworks/av/media/libaudioclient/aidl/android/media/AudioContentType.aidl
-[ 54% 68059/123809] AIDL Java frameworks/av/media/libaudioclient/aidl/android/media/AudioDevice.aidl
-[ 54% 68060/123809] AIDL Java frameworks/av/media/libaudioclient/aidl/android/media/AudioDualMonoMode.aidl
-[ 54% 68061/123809] AIDL Java frameworks/av/media/libaudioclient/aidl/android/media/AudioEncapsulationMode.aidl
-[ 54% 68062/123809] AIDL Java frameworks/av/media/libaudioclient/aidl/android/media/AudioEncapsulationMetadataType.aidl
-[ 54% 68063/123809] AIDL Java frameworks/av/media/libaudioclient/aidl/android/media/AudioEncapsulationType.aidl
-[ 54% 68064/123809] AIDL Java frameworks/av/media/libaudioclient/aidl/android/media/AudioFlag.aidl
-[ 54% 68065/123809] AIDL Java frameworks/av/media/libaudioclient/aidl/android/media/AudioGain.aidl
-[ 54% 68066/123809] AIDL Java frameworks/av/media/libaudioclient/aidl/android/media/AudioGainConfig.aidl
-[ 54% 68067/123809] AIDL Java frameworks/av/media/libaudioclient/aidl/android/media/AudioGainMode.aidl
-[ 54% 68068/123809] AIDL Java frameworks/av/media/libaudioclient/aidl/android/media/AudioInputFlags.aidl
-[ 54% 68069/123809] AIDL Java frameworks/av/media/libaudioclient/aidl/android/media/AudioIoConfigEvent.aidl
-[ 54% 68070/123809] AIDL Java frameworks/av/media/libaudioclient/aidl/android/media/AudioIoDescriptor.aidl
-WARNING: frameworks/av/media/libaudioclient/aidl/android/media/AudioIoDescriptor.aidl:30.16-23: The enum field 'format' has no explicit value. [-Wenum-explicit-default]
-[ 54% 68071/123809] AIDL Java frameworks/av/media/libaudioclient/aidl/android/media/AudioIoFlags.aidl
-[ 54% 68072/123809] AIDL Java frameworks/av/media/libaudioclient/aidl/android/media/AudioMixLatencyClass.aidl
-[ 54% 68073/123809] AIDL Java frameworks/av/media/libaudioclient/aidl/android/media/AudioMode.aidl
-[ 54% 68074/123809] AIDL Java frameworks/av/media/libaudioclient/aidl/android/media/AudioOffloadInfo.aidl
-WARNING: frameworks/av/media/libaudioclient/aidl/android/media/AudioOffloadInfo.aidl:34.20-31: The enum field 'streamType' has no explicit value. [-Wenum-explicit-default]
-WARNING: frameworks/av/media/libaudioclient/aidl/android/media/AudioOffloadInfo.aidl:46.15-21: The enum field 'usage' has no explicit value. [-Wenum-explicit-default]
-WARNING: frameworks/av/media/libaudioclient/aidl/android/media/AudioOffloadInfo.aidl:47.27-45: The enum field 'encapsulationMode' has no explicit value. [-Wenum-explicit-default]
-[ 54% 68075/123809] AIDL Java frameworks/av/media/libaudioclient/aidl/android/media/AudioOutputFlags.aidl
-[ 54% 68076/123809] AIDL Java frameworks/av/media/libaudioclient/aidl/android/media/AudioPatch.aidl
-[ 54% 68077/123809] AIDL Java frameworks/av/media/libaudioclient/aidl/android/media/AudioPlaybackRate.aidl
-[ 54% 68078/123809] AIDL Java frameworks/av/media/libaudioclient/aidl/android/media/AudioPort.aidl
-WARNING: frameworks/av/media/libaudioclient/aidl/android/media/AudioPort.aidl:34.18-23: The enum field 'role' has no explicit value. [-Wenum-explicit-default]
-WARNING: frameworks/av/media/libaudioclient/aidl/android/media/AudioPort.aidl:36.18-23: The enum field 'type' has no explicit value. [-Wenum-explicit-default]
-[ 54% 68079/123809] AIDL Java frameworks/av/media/libaudioclient/aidl/android/media/AudioPortConfig.aidl
-WARNING: frameworks/av/media/libaudioclient/aidl/android/media/AudioPortConfig.aidl:37.18-23: The enum field 'role' has no explicit value. [-Wenum-explicit-default]
-WARNING: frameworks/av/media/libaudioclient/aidl/android/media/AudioPortConfig.aidl:39.18-23: The enum field 'type' has no explicit value. [-Wenum-explicit-default]
-WARNING: frameworks/av/media/libaudioclient/aidl/android/media/AudioPortConfig.aidl:53.16-23: The enum field 'format' has no explicit value. [-Wenum-explicit-default]
-[ 54% 68080/123809] AIDL Java frameworks/av/media/libaudioclient/aidl/android/media/AudioPortConfigType.aidl
-[ 54% 68081/123809] AIDL Java frameworks/av/media/libaudioclient/aidl/android/media/AudioPortConfigDeviceExt.aidl
-[ 54% 68082/123809] AIDL Java frameworks/av/media/libaudioclient/aidl/android/media/AudioPortConfigExt.aidl
-[ 54% 68083/123809] AIDL Java frameworks/av/media/libaudioclient/aidl/android/media/AudioPortConfigMixExt.aidl
-[ 54% 68084/123809] AIDL Java frameworks/av/media/libaudioclient/aidl/android/media/AudioPortConfigMixExtUseCase.aidl
-[ 54% 68085/123809] AIDL Java frameworks/av/media/libaudioclient/aidl/android/media/AudioPortConfigSessionExt.aidl
-[ 54% 68086/123809] AIDL Java frameworks/av/media/libaudioclient/aidl/android/media/AudioPortDeviceExt.aidl
-[ 54% 68087/123809] AIDL Java frameworks/av/media/libaudioclient/aidl/android/media/AudioPortExt.aidl
-[ 54% 68088/123809] AIDL Java frameworks/av/media/libaudioclient/aidl/android/media/AudioPortMixExt.aidl
-WARNING: frameworks/av/media/libaudioclient/aidl/android/media/AudioPortMixExt.aidl:30.25-38: The enum field 'latencyClass' has no explicit value. [-Wenum-explicit-default]
-[ 54% 68089/123809] AIDL Java frameworks/av/media/libaudioclient/aidl/android/media/AudioPortRole.aidl
-[ 54% 68090/123809] AIDL Java frameworks/av/media/libaudioclient/aidl/android/media/AudioPortSessionExt.aidl
-[ 54% 68091/123809] AIDL Java frameworks/av/media/libaudioclient/aidl/android/media/AudioPortType.aidl
-[ 54% 68092/123809] AIDL Java frameworks/av/media/libaudioclient/aidl/android/media/AudioProfile.aidl
-WARNING: frameworks/av/media/libaudioclient/aidl/android/media/AudioProfile.aidl:28.16-23: The enum field 'format' has no explicit value. [-Wenum-explicit-default]
-WARNING: frameworks/av/media/libaudioclient/aidl/android/media/AudioProfile.aidl:35.27-45: The enum field 'encapsulationType' has no explicit value. [-Wenum-explicit-default]
-[ 54% 68093/123809] AIDL Java frameworks/av/media/libaudioclient/aidl/android/media/AudioSourceType.aidl
-[ 54% 68094/123809] AIDL Java frameworks/av/media/libaudioclient/aidl/android/media/AudioStandard.aidl
-[ 55% 68095/123809] AIDL Java frameworks/av/media/libaudioclient/aidl/android/media/AudioStreamType.aidl
-[ 55% 68096/123809] AIDL Java frameworks/av/media/libaudioclient/aidl/android/media/AudioTimestampInternal.aidl
-[ 55% 68097/123809] AIDL Java frameworks/av/media/libaudioclient/aidl/android/media/AudioUniqueIdUse.aidl
+dioUniqueIdUse.aidl
 [ 55% 68098/123809] AIDL Java frameworks/av/media/libaudioclient/aidl/android/media/AudioUsage.aidl
 [ 55% 68099/123809] AIDL Java frameworks/av/media/libaudioclient/aidl/android/media/AudioUuid.aidl
 [ 55% 68100/123809] AIDL Java frameworks/av/media/libaudioclient/aidl/android/media/AudioVibratorInfo.aidl
@@ -2268,3 +1729,1022 @@ WARNING: system/gsid/aidl/android/gsi/IGsiService.aidl:26.1-10: The interface 'I
 [ 56% 69800/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/grp_pwd_file.cpp [apex10000]
 [ 56% 69801/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/heap_zero_init.cpp [apex10000]
 [ 56% 69802/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/heap_zero_init.cpp [apex10000]
+[ 56% 69803/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/iconv.cpp [apex10000]
+[ 56% 69804/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/iconv.cpp [apex10000]
+[ 56% 69805/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/icu_wrappers.cpp [apex10000]
+[ 56% 69806/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/icu_wrappers.cpp [apex10000]
+[ 56% 69807/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/ifaddrs.cpp [apex10000]
+[ 56% 69808/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/ifaddrs.cpp [apex10000]
+[ 56% 69809/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/inotify_init.cpp [apex10000]
+[ 56% 69810/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/inotify_init.cpp [apex10000]
+[ 56% 69811/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/ioctl.cpp [apex10000]
+[ 56% 69812/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/ioctl.cpp [apex10000]
+[ 56% 69813/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/killpg.cpp [apex10000]
+[ 56% 69814/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/killpg.cpp [apex10000]
+[ 56% 69815/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/langinfo.cpp [apex10000]
+[ 56% 69816/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/langinfo.cpp [apex10000]
+[ 56% 69817/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/lchown.cpp [apex10000]
+[ 56% 69818/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/lchown.cpp [apex10000]
+[ 56% 69819/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/lfs64_support.cpp [apex10000]
+[ 56% 69820/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/lfs64_support.cpp [apex10000]
+[ 56% 69821/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/libc_init_common.cpp [apex10000]
+[ 56% 69822/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/libc_init_common.cpp [apex10000]
+[ 56% 69823/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/libgen.cpp [apex10000]
+[ 56% 69824/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/libgen.cpp [apex10000]
+[ 56% 69825/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/link.cpp [apex10000]
+[ 56% 69826/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/link.cpp [apex10000]
+[ 56% 69827/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/locale.cpp [apex10000]
+[ 56% 69828/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/locale.cpp [apex10000]
+[ 56% 69829/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/lockf.cpp [apex10000]
+[ 56% 69830/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/lockf.cpp [apex10000]
+[ 56% 69831/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/lstat.cpp [apex10000]
+[ 56% 69832/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/lstat.cpp [apex10000]
+[ 56% 69833/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/mblen.cpp [apex10000]
+[ 56% 69834/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/mblen.cpp [apex10000]
+[ 56% 69835/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/mbrtoc16.cpp [apex10000]
+[ 56% 69836/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/mbrtoc16.cpp [apex10000]
+[ 56% 69837/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/mbrtoc32.cpp [apex10000]
+[ 56% 69838/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/mbrtoc32.cpp [apex10000]
+[ 56% 69839/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/mempcpy.cpp [apex10000]
+[ 56% 69840/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/mempcpy.cpp [apex10000]
+[ 56% 69841/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/mkdir.cpp [apex10000]
+[ 56% 69842/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/mkdir.cpp [apex10000]
+[ 56% 69843/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/mkfifo.cpp [apex10000]
+[ 56% 69844/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/mkfifo.cpp [apex10000]
+[ 56% 69845/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/mknod.cpp [apex10000]
+[ 56% 69846/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/mknod.cpp [apex10000]
+[ 56% 69847/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/mntent.cpp [apex10000]
+[ 56% 69848/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/mntent.cpp [apex10000]
+[ 56% 69849/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/mremap.cpp [apex10000]
+[ 56% 69850/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/mremap.cpp [apex10000]
+[ 56% 69851/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/net_if.cpp [apex10000]
+[ 56% 69852/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/net_if.cpp [apex10000]
+[ 56% 69853/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/netdb.cpp [apex10000]
+[ 56% 69854/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/netdb.cpp [apex10000]
+[ 56% 69855/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/netinet_in.cpp [apex10000]
+[ 56% 69856/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/netinet_in.cpp [apex10000]
+[ 56% 69857/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/nl_types.cpp [apex10000]
+[ 56% 69858/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/nl_types.cpp [apex10000]
+[ 56% 69859/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/open.cpp [apex10000]
+[ 56% 69860/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/open.cpp [apex10000]
+[ 56% 69861/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/pathconf.cpp [apex10000]
+[ 56% 69862/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/pathconf.cpp [apex10000]
+[ 56% 69863/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/pause.cpp [apex10000]
+[ 56% 69864/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/pause.cpp [apex10000]
+[ 56% 69865/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/pidfd.cpp [apex10000]
+[ 56% 69866/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/pidfd.cpp [apex10000]
+[ 56% 69867/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/pipe.cpp [apex10000]
+[ 56% 69868/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/pipe.cpp [apex10000]
+[ 56% 69869/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/poll.cpp [apex10000]
+[ 56% 69870/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/poll.cpp [apex10000]
+[ 56% 69871/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/posix_fadvise.cpp [apex10000]
+[ 56% 69872/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/posix_fadvise.cpp [apex10000]
+[ 56% 69873/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/posix_fallocate.cpp [apex10000]
+[ 56% 69874/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/posix_fallocate.cpp [apex10000]
+[ 56% 69875/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/posix_madvise.cpp [apex10000]
+[ 56% 69876/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/posix_madvise.cpp [apex10000]
+[ 56% 69877/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/posix_timers.cpp [apex10000]
+[ 56% 69878/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/posix_timers.cpp [apex10000]
+[ 56% 69879/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/ptrace.cpp [apex10000]
+[ 56% 69880/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/ptrace.cpp [apex10000]
+[ 56% 69881/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/pty.cpp [apex10000]
+[ 56% 69882/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/pty.cpp [apex10000]
+[ 56% 69883/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/raise.cpp [apex10000]
+[ 56% 69884/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/raise.cpp [apex10000]
+[ 56% 69885/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/rand.cpp [apex10000]
+[ 56% 69886/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/rand.cpp [apex10000]
+[ 56% 69887/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/readlink.cpp [apex10000]
+[ 56% 69888/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/readlink.cpp [apex10000]
+[ 56% 69889/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/realpath.cpp [apex10000]
+[ 56% 69890/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/realpath.cpp [apex10000]
+[ 56% 69891/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/reboot.cpp [apex10000]
+[ 56% 69892/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/reboot.cpp [apex10000]
+[ 56% 69893/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/recv.cpp [apex10000]
+[ 56% 69894/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/recv.cpp [apex10000]
+[ 56% 69895/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/recvmsg.cpp [apex10000]
+[ 56% 69896/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/recvmsg.cpp [apex10000]
+[ 56% 69897/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/rename.cpp [apex10000]
+[ 56% 69898/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/rename.cpp [apex10000]
+[ 56% 69899/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/rmdir.cpp [apex10000]
+[ 56% 69900/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/rmdir.cpp [apex10000]
+[ 56% 69901/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/scandir.cpp [apex10000]
+[ 56% 69902/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/scandir.cpp [apex10000]
+[ 56% 69903/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/sched_getaffinity.cpp [apex10000]
+[ 56% 69904/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/sched_getaffinity.cpp [apex10000]
+[ 56% 69905/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/sched_getcpu.cpp [apex10000]
+[ 56% 69906/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/sched_getcpu.cpp [apex10000]
+[ 56% 69907/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/semaphore.cpp [apex10000]
+[ 56% 69908/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/semaphore.cpp [apex10000]
+[ 56% 69909/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/send.cpp [apex10000]
+[ 56% 69910/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/send.cpp [apex10000]
+[ 56% 69911/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/setegid.cpp [apex10000]
+[ 56% 69912/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/setegid.cpp [apex10000]
+[ 56% 69913/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/seteuid.cpp [apex10000]
+[ 56% 69914/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/seteuid.cpp [apex10000]
+[ 56% 69915/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/setpgrp.cpp [apex10000]
+[ 56% 69916/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/setpgrp.cpp [apex10000]
+[ 56% 69917/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/sigaction.cpp [apex10000]
+[ 56% 69918/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/sigaction.cpp [apex10000]
+[ 56% 69919/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/signal.cpp [apex10000]
+[ 56% 69920/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/signal.cpp [apex10000]
+[ 56% 69921/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/sigprocmask.cpp [apex10000]
+[ 56% 69922/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/sigprocmask.cpp [apex10000]
+[ 56% 69923/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/sleep.cpp [apex10000]
+[ 56% 69924/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/sleep.cpp [apex10000]
+[ 56% 69925/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/socketpair.cpp [apex10000]
+[ 56% 69926/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/socketpair.cpp [apex10000]
+[ 56% 69927/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/spawn.cpp [apex10000]
+[ 56% 69928/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/spawn.cpp [apex10000]
+[ 56% 69929/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/stat.cpp [apex10000]
+[ 56% 69930/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/stat.cpp [apex10000]
+[ 56% 69931/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/stdlib_l.cpp [apex10000]
+[ 56% 69932/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/stdlib_l.cpp [apex10000]
+[ 56% 69933/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/strerror.cpp [apex10000]
+[ 56% 69934/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/strerror.cpp [apex10000]
+[ 56% 69935/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/string_l.cpp [apex10000]
+[ 56% 69936/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/string_l.cpp [apex10000]
+[ 56% 69937/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/strings_l.cpp [apex10000]
+[ 56% 69938/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/strings_l.cpp [apex10000]
+[ 56% 69939/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/strsignal.cpp [apex10000]
+[ 56% 69940/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/strsignal.cpp [apex10000]
+[ 56% 69941/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/strtol.cpp [apex10000]
+[ 56% 69942/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/strtol.cpp [apex10000]
+[ 56% 69943/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/strtold.cpp [apex10000]
+[ 56% 69944/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/strtold.cpp [apex10000]
+[ 56% 69945/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/swab.cpp [apex10000]
+[ 56% 69946/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/swab.cpp [apex10000]
+[ 56% 69947/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/symlink.cpp [apex10000]
+[ 56% 69948/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/symlink.cpp [apex10000]
+[ 56% 69949/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/sync_file_range.cpp [apex10000]
+[ 56% 69950/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/sync_file_range.cpp [apex10000]
+[ 56% 69951/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/sys_epoll.cpp [apex10000]
+[ 56% 69952/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/sys_epoll.cpp [apex10000]
+[ 56% 69953/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/sys_msg.cpp [apex10000]
+[ 56% 69954/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/sys_msg.cpp [apex10000]
+[ 56% 69955/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/sys_sem.cpp [apex10000]
+[ 56% 69956/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/sys_sem.cpp [apex10000]
+[ 56% 69957/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/sys_shm.cpp [apex10000]
+[ 56% 69958/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/sys_shm.cpp [apex10000]
+[ 56% 69959/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/sys_signalfd.cpp [apex10000]
+[ 56% 69960/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/sys_signalfd.cpp [apex10000]
+[ 56% 69961/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/sys_statfs.cpp [apex10000]
+[ 56% 69962/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/sys_statfs.cpp [apex10000]
+[ 56% 69963/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/sys_statvfs.cpp [apex10000]
+[ 56% 69964/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/sys_statvfs.cpp [apex10000]
+[ 56% 69965/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/sys_time.cpp [apex10000]
+[ 56% 69966/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/sys_time.cpp [apex10000]
+[ 56% 69967/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/sysinfo.cpp [apex10000]
+[ 56% 69968/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/sysinfo.cpp [apex10000]
+[ 56% 69969/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/syslog.cpp [apex10000]
+[ 56% 69970/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/syslog.cpp [apex10000]
+[ 56% 69971/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/system.cpp [apex10000]
+[ 56% 69972/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/system.cpp [apex10000]
+[ 56% 69973/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/system_property_api.cpp [apex10000]
+[ 56% 69974/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/system_property_api.cpp [apex10000]
+[ 56% 69975/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/system_property_set.cpp [apex10000]
+[ 56% 69976/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/system_property_set.cpp [apex10000]
+[ 56% 69977/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/tdestroy.cpp [apex10000]
+[ 56% 69978/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/tdestroy.cpp [apex10000]
+[ 56% 69979/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/termios.cpp [apex10000]
+[ 56% 69980/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/termios.cpp [apex10000]
+[ 56% 69981/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/thread_private.cpp [apex10000]
+[ 56% 69982/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/thread_private.cpp [apex10000]
+[ 56% 69983/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/threads.cpp [apex10000]
+[ 56% 69984/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/threads.cpp [apex10000]
+[ 56% 69985/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/timespec_get.cpp [apex10000]
+[ 56% 69986/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/timespec_get.cpp [apex10000]
+[ 56% 69987/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/tmpfile.cpp [apex10000]
+[ 56% 69988/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/tmpfile.cpp [apex10000]
+[ 56% 69989/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/umount.cpp [apex10000]
+[ 56% 69990/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/umount.cpp [apex10000]
+[ 56% 69991/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/unlink.cpp [apex10000]
+[ 56% 69992/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/unlink.cpp [apex10000]
+[ 56% 69993/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/usleep.cpp [apex10000]
+[ 56% 69994/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/usleep.cpp [apex10000]
+[ 56% 69995/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/utmp.cpp [apex10000]
+[ 56% 69996/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/utmp.cpp [apex10000]
+[ 56% 69997/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/wait.cpp [apex10000]
+[ 56% 69998/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/wait.cpp [apex10000]
+[ 56% 69999/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/wchar.cpp [apex10000]
+[ 56% 70000/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/wchar.cpp [apex10000]
+[ 56% 70001/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/wchar_l.cpp [apex10000]
+[ 56% 70002/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/wchar_l.cpp [apex10000]
+[ 56% 70003/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/wcstod.cpp [apex10000]
+[ 56% 70004/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/wcstod.cpp [apex10000]
+[ 56% 70005/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/wctype.cpp [apex10000]
+[ 56% 70006/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/wctype.cpp [apex10000]
+[ 56% 70007/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/wcwidth.cpp [apex10000]
+[ 56% 70008/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/wcwidth.cpp [apex10000]
+[ 56% 70009/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/wmempcpy.cpp [apex10000]
+[ 56% 70010/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/wmempcpy.cpp [apex10000]
+[ 56% 70011/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/icu_static.cpp [apex10000]
+[ 56% 70012/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/icu_static.cpp [apex10000]
+[ 56% 70013/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/NetdClientDispatch.cpp [arm]
+[ 56% 70014/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/__bionic_get_shell_path.cpp [arm]
+[ 56% 70015/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/__cmsg_nxthdr.cpp [arm]
+[ 56% 70016/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/__errno.cpp [arm]
+[ 56% 70017/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/__gnu_basename.cpp [arm]
+[ 56% 70018/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/__libc_current_sigrtmax.cpp [arm]
+[ 56% 70019/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/__libc_current_sigrtmin.cpp [arm]
+[ 56% 70020/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/abort.cpp [arm]
+[ 56% 70021/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/accept.cpp [arm]
+[ 56% 70022/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/access.cpp [arm]
+[ 56% 70023/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/arpa_inet.cpp [arm]
+[ 56% 70024/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/assert.cpp [arm]
+[ 56% 70025/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/atof.cpp [arm]
+[ 56% 70026/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/bionic_allocator.cpp [arm]
+[ 56% 70027/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/bionic_arc4random.cpp [arm]
+[ 56% 70028/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/bionic_futex.cpp [arm]
+[ 56% 70029/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/bionic_netlink.cpp [arm]
+[ 56% 70030/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/bionic_time_conversions.cpp [arm]
+[ 56% 70031/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/brk.cpp [arm]
+[ 56% 70032/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/c16rtomb.cpp [arm]
+[ 56% 70033/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/c32rtomb.cpp [arm]
+[ 56% 70034/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/chmod.cpp [arm]
+[ 56% 70035/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/chown.cpp [arm]
+[ 56% 70036/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/clearenv.cpp [arm]
+[ 56% 70037/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/clock.cpp [arm]
+[ 56% 70038/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/clock_getcpuclockid.cpp [arm]
+[ 56% 70039/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/clock_nanosleep.cpp [arm]
+[ 56% 70040/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/clone.cpp [arm]
+[ 56% 70041/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/ctype.cpp [arm]
+[ 56% 70042/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/dirent.cpp [arm]
+[ 56% 70043/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/dup.cpp [arm]
+[ 56% 70044/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/environ.cpp [arm]
+[ 56% 70045/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/error.cpp [arm]
+[ 56% 70046/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/eventfd.cpp [arm]
+[ 56% 70047/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/exec.cpp [arm]
+[ 56% 70048/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/faccessat.cpp [arm]
+[ 56% 70049/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/fchmod.cpp [arm]
+[ 56% 70050/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/fchmodat.cpp [arm]
+[ 56% 70051/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/fcntl.cpp [arm]
+[ 56% 70052/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/fdsan.cpp [arm]
+[ 56% 70053/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/fdtrack.cpp [arm]
+[ 56% 70054/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/ffs.cpp [arm]
+[ 56% 70055/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/fgetxattr.cpp [arm]
+[ 56% 70056/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/flistxattr.cpp [arm]
+[ 56% 70057/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/flockfile.cpp [arm]
+[ 56% 70058/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/fpclassify.cpp [arm]
+[ 56% 70059/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/fsetxattr.cpp [arm]
+[ 56% 70060/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/ftruncate.cpp [arm]
+[ 56% 70061/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/ftw.cpp [arm]
+[ 56% 70062/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/futimens.cpp [arm]
+[ 56% 70063/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/getcwd.cpp [arm]
+[ 56% 70064/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/getdomainname.cpp [arm]
+[ 56% 70065/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/getentropy.cpp [arm]
+[ 56% 70066/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/gethostname.cpp [arm]
+[ 56% 70067/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/getloadavg.cpp [arm]
+[ 56% 70068/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/getpagesize.cpp [arm]
+[ 56% 70069/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/getpgrp.cpp [arm]
+[ 56% 70070/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/getpid.cpp [arm]
+[ 56% 70071/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/getpriority.cpp [arm]
+[ 56% 70072/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/gettid.cpp [arm]
+[ 56% 70073/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/get_device_api_level.cpp [arm]
+[ 56% 70074/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/grp_pwd.cpp [arm]
+[ 56% 70075/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/grp_pwd_file.cpp [arm]
+[ 56% 70076/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/heap_zero_init.cpp [arm]
+[ 56% 70077/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/iconv.cpp [arm]
+[ 56% 70078/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/icu_wrappers.cpp [arm]
+[ 56% 70079/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/ifaddrs.cpp [arm]
+[ 56% 70080/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/inotify_init.cpp [arm]
+[ 56% 70081/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/ioctl.cpp [arm]
+[ 56% 70082/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/killpg.cpp [arm]
+[ 56% 70083/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/langinfo.cpp [arm]
+[ 56% 70084/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/lchown.cpp [arm]
+[ 56% 70085/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/lfs64_support.cpp [arm]
+[ 56% 70086/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/libc_init_common.cpp [arm]
+[ 56% 70087/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/libgen.cpp [arm]
+[ 56% 70088/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/link.cpp [arm]
+[ 56% 70089/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/locale.cpp [arm]
+[ 56% 70090/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/lockf.cpp [arm]
+[ 56% 70091/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/lstat.cpp [arm]
+[ 56% 70092/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/mblen.cpp [arm]
+[ 56% 70093/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/mbrtoc16.cpp [arm]
+[ 56% 70094/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/mbrtoc32.cpp [arm]
+[ 56% 70095/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/mempcpy.cpp [arm]
+[ 56% 70096/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/mkdir.cpp [arm]
+[ 56% 70097/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/mkfifo.cpp [arm]
+[ 56% 70098/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/mknod.cpp [arm]
+[ 56% 70099/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/mntent.cpp [arm]
+[ 56% 70100/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/mremap.cpp [arm]
+[ 56% 70101/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/net_if.cpp [arm]
+[ 56% 70102/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/netdb.cpp [arm]
+[ 56% 70103/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/netinet_in.cpp [arm]
+[ 56% 70104/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/nl_types.cpp [arm]
+[ 56% 70105/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/open.cpp [arm]
+[ 56% 70106/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/pathconf.cpp [arm]
+[ 56% 70107/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/pause.cpp [arm]
+[ 56% 70108/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/pidfd.cpp [arm]
+[ 56% 70109/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/pipe.cpp [arm]
+[ 56% 70110/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/poll.cpp [arm]
+[ 56% 70111/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/posix_fadvise.cpp [arm]
+[ 56% 70112/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/posix_fallocate.cpp [arm]
+[ 56% 70113/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/posix_madvise.cpp [arm]
+[ 56% 70114/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/posix_timers.cpp [arm]
+[ 56% 70115/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/ptrace.cpp [arm]
+[ 56% 70116/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/pty.cpp [arm]
+[ 56% 70117/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/raise.cpp [arm]
+[ 56% 70118/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/rand.cpp [arm]
+[ 56% 70119/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/readlink.cpp [arm]
+[ 56% 70120/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/realpath.cpp [arm]
+[ 56% 70121/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/reboot.cpp [arm]
+[ 56% 70122/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/recv.cpp [arm]
+[ 56% 70123/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/recvmsg.cpp [arm]
+[ 56% 70124/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/rename.cpp [arm]
+[ 56% 70125/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/rmdir.cpp [arm]
+[ 56% 70126/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/scandir.cpp [arm]
+[ 56% 70127/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/sched_getaffinity.cpp [arm]
+[ 56% 70128/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/sched_getcpu.cpp [arm]
+[ 56% 70129/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/semaphore.cpp [arm]
+[ 56% 70130/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/send.cpp [arm]
+[ 56% 70131/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/setegid.cpp [arm]
+[ 56% 70132/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/seteuid.cpp [arm]
+[ 56% 70133/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/setpgrp.cpp [arm]
+[ 56% 70134/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/sigaction.cpp [arm]
+[ 56% 70135/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/signal.cpp [arm]
+[ 56% 70136/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/sigprocmask.cpp [arm]
+[ 56% 70137/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/sleep.cpp [arm]
+[ 56% 70138/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/socketpair.cpp [arm]
+[ 56% 70139/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/spawn.cpp [arm]
+[ 56% 70140/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/stat.cpp [arm]
+[ 56% 70141/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/stdlib_l.cpp [arm]
+[ 56% 70142/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/strerror.cpp [arm]
+[ 56% 70143/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/string_l.cpp [arm]
+[ 56% 70144/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/strings_l.cpp [arm]
+[ 56% 70145/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/strsignal.cpp [arm]
+[ 56% 70146/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/strtol.cpp [arm]
+[ 56% 70147/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/strtold.cpp [arm]
+[ 56% 70148/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/swab.cpp [arm]
+[ 56% 70149/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/symlink.cpp [arm]
+[ 56% 70150/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/sync_file_range.cpp [arm]
+[ 56% 70151/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/sys_epoll.cpp [arm]
+[ 56% 70152/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/sys_msg.cpp [arm]
+[ 56% 70153/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/sys_sem.cpp [arm]
+[ 56% 70154/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/sys_shm.cpp [arm]
+[ 56% 70155/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/sys_signalfd.cpp [arm]
+[ 56% 70156/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/sys_statfs.cpp [arm]
+[ 56% 70157/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/sys_statvfs.cpp [arm]
+[ 56% 70158/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/sys_time.cpp [arm]
+[ 56% 70159/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/sysinfo.cpp [arm]
+[ 56% 70160/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/syslog.cpp [arm]
+[ 56% 70161/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/system.cpp [arm]
+[ 56% 70162/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/system_property_api.cpp [arm]
+[ 56% 70163/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/system_property_set.cpp [arm]
+[ 56% 70164/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/tdestroy.cpp [arm]
+[ 56% 70165/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/termios.cpp [arm]
+[ 56% 70166/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/thread_private.cpp [arm]
+[ 56% 70167/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/threads.cpp [arm]
+[ 56% 70168/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/timespec_get.cpp [arm]
+[ 56% 70169/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/tmpfile.cpp [arm]
+[ 56% 70170/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/umount.cpp [arm]
+[ 56% 70171/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/unlink.cpp [arm]
+[ 56% 70172/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/usleep.cpp [arm]
+[ 56% 70173/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/utmp.cpp [arm]
+[ 56% 70174/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/wait.cpp [arm]
+[ 56% 70175/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/wchar.cpp [arm]
+[ 56% 70176/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/wchar_l.cpp [arm]
+[ 56% 70177/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/wcstod.cpp [arm]
+[ 56% 70178/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/wctype.cpp [arm]
+[ 56% 70179/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/wcwidth.cpp [arm]
+[ 56% 70180/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/wmempcpy.cpp [arm]
+[ 56% 70181/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/icu_static.cpp [arm]
+[ 56% 70182/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/mmap.cpp [arm]
+[ 56% 70183/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/NetdClientDispatch.cpp [arm apex10000]
+[ 56% 70184/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/NetdClientDispatch.cpp [arm apex10000]
+[ 56% 70185/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/__bionic_get_shell_path.cpp [arm apex10000]
+[ 56% 70186/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/__bionic_get_shell_path.cpp [arm apex10000]
+[ 56% 70187/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/__cmsg_nxthdr.cpp [arm apex10000]
+[ 56% 70188/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/__cmsg_nxthdr.cpp [arm apex10000]
+[ 56% 70189/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/__errno.cpp [arm apex10000]
+[ 56% 70190/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/__errno.cpp [arm apex10000]
+[ 56% 70191/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/__gnu_basename.cpp [arm apex10000]
+[ 56% 70192/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/__gnu_basename.cpp [arm apex10000]
+[ 56% 70193/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/__libc_current_sigrtmax.cpp [arm apex10000]
+[ 56% 70194/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/__libc_current_sigrtmax.cpp [arm apex10000]
+[ 56% 70195/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/__libc_current_sigrtmin.cpp [arm apex10000]
+[ 56% 70196/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/__libc_current_sigrtmin.cpp [arm apex10000]
+[ 56% 70197/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/abort.cpp [arm apex10000]
+[ 56% 70198/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/abort.cpp [arm apex10000]
+[ 56% 70199/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/accept.cpp [arm apex10000]
+[ 56% 70200/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/accept.cpp [arm apex10000]
+[ 56% 70201/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/access.cpp [arm apex10000]
+[ 56% 70202/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/access.cpp [arm apex10000]
+[ 56% 70203/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/arpa_inet.cpp [arm apex10000]
+[ 56% 70204/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/arpa_inet.cpp [arm apex10000]
+[ 56% 70205/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/assert.cpp [arm apex10000]
+[ 56% 70206/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/assert.cpp [arm apex10000]
+[ 56% 70207/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/atof.cpp [arm apex10000]
+[ 56% 70208/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/atof.cpp [arm apex10000]
+[ 56% 70209/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/bionic_allocator.cpp [arm apex10000]
+[ 56% 70210/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/bionic_allocator.cpp [arm apex10000]
+[ 56% 70211/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/bionic_arc4random.cpp [arm apex10000]
+[ 56% 70212/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/bionic_arc4random.cpp [arm apex10000]
+[ 56% 70213/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/bionic_futex.cpp [arm apex10000]
+[ 56% 70214/123809] //system/bt/gd:libbt_packets clippy rust/packets/lib.rs [arm]
+[ 56% 70215/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/bionic_futex.cpp [arm apex10000]
+[ 56% 70216/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/bionic_netlink.cpp [arm apex10000]
+[ 56% 70217/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/bionic_netlink.cpp [arm apex10000]
+[ 56% 70218/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/bionic_time_conversions.cpp [arm apex10000]
+[ 56% 70219/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/bionic_time_conversions.cpp [arm apex10000]
+[ 56% 70220/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/brk.cpp [arm apex10000]
+[ 56% 70221/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/brk.cpp [arm apex10000]
+[ 56% 70222/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/c16rtomb.cpp [arm apex10000]
+[ 56% 70223/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/c16rtomb.cpp [arm apex10000]
+[ 56% 70224/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/c32rtomb.cpp [arm apex10000]
+[ 56% 70225/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/c32rtomb.cpp [arm apex10000]
+[ 56% 70226/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/chmod.cpp [arm apex10000]
+[ 56% 70227/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/chmod.cpp [arm apex10000]
+[ 56% 70228/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/chown.cpp [arm apex10000]
+[ 56% 70229/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/chown.cpp [arm apex10000]
+[ 56% 70230/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/clearenv.cpp [arm apex10000]
+[ 56% 70231/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/clearenv.cpp [arm apex10000]
+[ 56% 70232/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/clock.cpp [arm apex10000]
+[ 56% 70233/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/clock.cpp [arm apex10000]
+[ 56% 70234/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/clock_getcpuclockid.cpp [arm apex10000]
+[ 56% 70235/123809] //system/bt/gd:libbt_packets clippy rust/packets/lib.rs
+[ 56% 70236/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/clock_getcpuclockid.cpp [arm apex10000]
+[ 56% 70237/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/clock_nanosleep.cpp [arm apex10000]
+[ 56% 70238/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/clock_nanosleep.cpp [arm apex10000]
+[ 56% 70239/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/clone.cpp [arm apex10000]
+[ 56% 70240/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/clone.cpp [arm apex10000]
+[ 56% 70241/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/ctype.cpp [arm apex10000]
+[ 56% 70242/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/ctype.cpp [arm apex10000]
+[ 56% 70243/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/dirent.cpp [arm apex10000]
+[ 56% 70244/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/dirent.cpp [arm apex10000]
+[ 56% 70245/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/dup.cpp [arm apex10000]
+[ 56% 70246/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/dup.cpp [arm apex10000]
+[ 56% 70247/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/environ.cpp [arm apex10000]
+[ 56% 70248/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/environ.cpp [arm apex10000]
+[ 56% 70249/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/error.cpp [arm apex10000]
+[ 56% 70250/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/error.cpp [arm apex10000]
+[ 56% 70251/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/eventfd.cpp [arm apex10000]
+[ 56% 70252/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/eventfd.cpp [arm apex10000]
+[ 56% 70253/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/exec.cpp [arm apex10000]
+[ 56% 70254/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/exec.cpp [arm apex10000]
+[ 56% 70255/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/faccessat.cpp [arm apex10000]
+[ 56% 70256/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/faccessat.cpp [arm apex10000]
+[ 56% 70257/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/fchmod.cpp [arm apex10000]
+[ 56% 70258/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/fchmod.cpp [arm apex10000]
+[ 56% 70259/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/fchmodat.cpp [arm apex10000]
+[ 56% 70260/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/fchmodat.cpp [arm apex10000]
+[ 56% 70261/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/fcntl.cpp [arm apex10000]
+[ 56% 70262/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/fcntl.cpp [arm apex10000]
+[ 56% 70263/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/fdsan.cpp [arm apex10000]
+[ 56% 70264/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/fdsan.cpp [arm apex10000]
+[ 56% 70265/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/fdtrack.cpp [arm apex10000]
+[ 56% 70266/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/fdtrack.cpp [arm apex10000]
+[ 56% 70267/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/ffs.cpp [arm apex10000]
+[ 56% 70268/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/ffs.cpp [arm apex10000]
+[ 56% 70269/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/fgetxattr.cpp [arm apex10000]
+[ 56% 70270/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/fgetxattr.cpp [arm apex10000]
+[ 56% 70271/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/flistxattr.cpp [arm apex10000]
+[ 56% 70272/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/flistxattr.cpp [arm apex10000]
+[ 56% 70273/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/flockfile.cpp [arm apex10000]
+[ 56% 70274/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/flockfile.cpp [arm apex10000]
+[ 56% 70275/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/fpclassify.cpp [arm apex10000]
+[ 56% 70276/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/fpclassify.cpp [arm apex10000]
+[ 56% 70277/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/fsetxattr.cpp [arm apex10000]
+[ 56% 70278/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/fsetxattr.cpp [arm apex10000]
+[ 56% 70279/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/ftruncate.cpp [arm apex10000]
+[ 56% 70280/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/ftruncate.cpp [arm apex10000]
+[ 56% 70281/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/ftw.cpp [arm apex10000]
+[ 56% 70282/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/ftw.cpp [arm apex10000]
+[ 56% 70283/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/futimens.cpp [arm apex10000]
+[ 56% 70284/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/futimens.cpp [arm apex10000]
+[ 56% 70285/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/getcwd.cpp [arm apex10000]
+[ 56% 70286/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/getcwd.cpp [arm apex10000]
+[ 56% 70287/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/getdomainname.cpp [arm apex10000]
+[ 56% 70288/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/getdomainname.cpp [arm apex10000]
+[ 56% 70289/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/getentropy.cpp [arm apex10000]
+[ 56% 70290/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/getentropy.cpp [arm apex10000]
+[ 56% 70291/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/gethostname.cpp [arm apex10000]
+[ 56% 70292/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/gethostname.cpp [arm apex10000]
+[ 56% 70293/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/getloadavg.cpp [arm apex10000]
+[ 56% 70294/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/getloadavg.cpp [arm apex10000]
+[ 56% 70295/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/getpagesize.cpp [arm apex10000]
+[ 56% 70296/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/getpagesize.cpp [arm apex10000]
+[ 56% 70297/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/getpgrp.cpp [arm apex10000]
+[ 56% 70298/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/getpgrp.cpp [arm apex10000]
+[ 56% 70299/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/getpid.cpp [arm apex10000]
+[ 56% 70300/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/getpid.cpp [arm apex10000]
+[ 56% 70301/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/getpriority.cpp [arm apex10000]
+[ 56% 70302/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/getpriority.cpp [arm apex10000]
+[ 56% 70303/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/gettid.cpp [arm apex10000]
+[ 56% 70304/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/gettid.cpp [arm apex10000]
+[ 56% 70305/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/get_device_api_level.cpp [arm apex10000]
+[ 56% 70306/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/get_device_api_level.cpp [arm apex10000]
+[ 56% 70307/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/grp_pwd.cpp [arm apex10000]
+[ 56% 70308/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/grp_pwd.cpp [arm apex10000]
+[ 56% 70309/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/grp_pwd_file.cpp [arm apex10000]
+[ 56% 70310/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/grp_pwd_file.cpp [arm apex10000]
+[ 56% 70311/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/heap_zero_init.cpp [arm apex10000]
+[ 56% 70312/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/heap_zero_init.cpp [arm apex10000]
+[ 56% 70313/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/iconv.cpp [arm apex10000]
+[ 56% 70314/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/iconv.cpp [arm apex10000]
+[ 56% 70315/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/icu_wrappers.cpp [arm apex10000]
+[ 56% 70316/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/icu_wrappers.cpp [arm apex10000]
+[ 56% 70317/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/ifaddrs.cpp [arm apex10000]
+[ 56% 70318/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/ifaddrs.cpp [arm apex10000]
+[ 56% 70319/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/inotify_init.cpp [arm apex10000]
+[ 56% 70320/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/inotify_init.cpp [arm apex10000]
+[ 56% 70321/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/ioctl.cpp [arm apex10000]
+[ 56% 70322/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/ioctl.cpp [arm apex10000]
+[ 56% 70323/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/killpg.cpp [arm apex10000]
+[ 56% 70324/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/killpg.cpp [arm apex10000]
+[ 56% 70325/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/langinfo.cpp [arm apex10000]
+[ 56% 70326/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/langinfo.cpp [arm apex10000]
+[ 56% 70327/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/lchown.cpp [arm apex10000]
+[ 56% 70328/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/lchown.cpp [arm apex10000]
+[ 56% 70329/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/lfs64_support.cpp [arm apex10000]
+[ 56% 70330/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/lfs64_support.cpp [arm apex10000]
+[ 56% 70331/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/libc_init_common.cpp [arm apex10000]
+[ 56% 70332/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/libc_init_common.cpp [arm apex10000]
+[ 56% 70333/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/libgen.cpp [arm apex10000]
+[ 56% 70334/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/libgen.cpp [arm apex10000]
+[ 56% 70335/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/link.cpp [arm apex10000]
+[ 56% 70336/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/link.cpp [arm apex10000]
+[ 56% 70337/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/locale.cpp [arm apex10000]
+[ 56% 70338/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/locale.cpp [arm apex10000]
+[ 56% 70339/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/lockf.cpp [arm apex10000]
+[ 56% 70340/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/lockf.cpp [arm apex10000]
+[ 56% 70341/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/lstat.cpp [arm apex10000]
+[ 56% 70342/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/lstat.cpp [arm apex10000]
+[ 56% 70343/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/mblen.cpp [arm apex10000]
+[ 56% 70344/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/mblen.cpp [arm apex10000]
+[ 56% 70345/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/mbrtoc16.cpp [arm apex10000]
+[ 56% 70346/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/mbrtoc16.cpp [arm apex10000]
+[ 56% 70347/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/mbrtoc32.cpp [arm apex10000]
+[ 56% 70348/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/mbrtoc32.cpp [arm apex10000]
+[ 56% 70349/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/mempcpy.cpp [arm apex10000]
+[ 56% 70350/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/mempcpy.cpp [arm apex10000]
+[ 56% 70351/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/mkdir.cpp [arm apex10000]
+[ 56% 70352/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/mkdir.cpp [arm apex10000]
+[ 56% 70353/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/mkfifo.cpp [arm apex10000]
+[ 56% 70354/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/mkfifo.cpp [arm apex10000]
+[ 56% 70355/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/mknod.cpp [arm apex10000]
+[ 56% 70356/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/mknod.cpp [arm apex10000]
+[ 56% 70357/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/mntent.cpp [arm apex10000]
+[ 56% 70358/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/mntent.cpp [arm apex10000]
+[ 56% 70359/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/mremap.cpp [arm apex10000]
+[ 56% 70360/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/mremap.cpp [arm apex10000]
+[ 56% 70361/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/net_if.cpp [arm apex10000]
+[ 56% 70362/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/net_if.cpp [arm apex10000]
+[ 56% 70363/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/netdb.cpp [arm apex10000]
+[ 56% 70364/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/netdb.cpp [arm apex10000]
+[ 56% 70365/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/netinet_in.cpp [arm apex10000]
+[ 56% 70366/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/netinet_in.cpp [arm apex10000]
+[ 56% 70367/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/nl_types.cpp [arm apex10000]
+[ 56% 70368/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/nl_types.cpp [arm apex10000]
+[ 56% 70369/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/open.cpp [arm apex10000]
+[ 56% 70370/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/open.cpp [arm apex10000]
+[ 56% 70371/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/pathconf.cpp [arm apex10000]
+[ 56% 70372/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/pathconf.cpp [arm apex10000]
+[ 56% 70373/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/pause.cpp [arm apex10000]
+[ 56% 70374/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/pause.cpp [arm apex10000]
+[ 56% 70375/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/pidfd.cpp [arm apex10000]
+[ 56% 70376/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/pidfd.cpp [arm apex10000]
+[ 56% 70377/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/pipe.cpp [arm apex10000]
+[ 56% 70378/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/pipe.cpp [arm apex10000]
+[ 56% 70379/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/poll.cpp [arm apex10000]
+[ 56% 70380/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/poll.cpp [arm apex10000]
+[ 56% 70381/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/posix_fadvise.cpp [arm apex10000]
+[ 56% 70382/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/posix_fadvise.cpp [arm apex10000]
+[ 56% 70383/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/posix_fallocate.cpp [arm apex10000]
+[ 56% 70384/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/posix_fallocate.cpp [arm apex10000]
+[ 56% 70385/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/posix_madvise.cpp [arm apex10000]
+[ 56% 70386/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/posix_madvise.cpp [arm apex10000]
+[ 56% 70387/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/posix_timers.cpp [arm apex10000]
+[ 56% 70388/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/posix_timers.cpp [arm apex10000]
+[ 56% 70389/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/ptrace.cpp [arm apex10000]
+[ 56% 70390/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/ptrace.cpp [arm apex10000]
+[ 56% 70391/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/pty.cpp [arm apex10000]
+[ 56% 70392/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/pty.cpp [arm apex10000]
+[ 56% 70393/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/raise.cpp [arm apex10000]
+[ 56% 70394/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/raise.cpp [arm apex10000]
+[ 56% 70395/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/rand.cpp [arm apex10000]
+[ 56% 70396/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/rand.cpp [arm apex10000]
+[ 56% 70397/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/readlink.cpp [arm apex10000]
+[ 56% 70398/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/readlink.cpp [arm apex10000]
+[ 56% 70399/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/realpath.cpp [arm apex10000]
+[ 56% 70400/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/realpath.cpp [arm apex10000]
+[ 56% 70401/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/reboot.cpp [arm apex10000]
+[ 56% 70402/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/reboot.cpp [arm apex10000]
+[ 56% 70403/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/recv.cpp [arm apex10000]
+[ 56% 70404/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/recv.cpp [arm apex10000]
+[ 56% 70405/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/recvmsg.cpp [arm apex10000]
+[ 56% 70406/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/recvmsg.cpp [arm apex10000]
+[ 56% 70407/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/rename.cpp [arm apex10000]
+[ 56% 70408/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/rename.cpp [arm apex10000]
+[ 56% 70409/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/rmdir.cpp [arm apex10000]
+[ 56% 70410/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/rmdir.cpp [arm apex10000]
+[ 56% 70411/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/scandir.cpp [arm apex10000]
+[ 56% 70412/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/scandir.cpp [arm apex10000]
+[ 56% 70413/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/sched_getaffinity.cpp [arm apex10000]
+[ 56% 70414/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/sched_getaffinity.cpp [arm apex10000]
+[ 56% 70415/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/sched_getcpu.cpp [arm apex10000]
+[ 56% 70416/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/sched_getcpu.cpp [arm apex10000]
+[ 56% 70417/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/semaphore.cpp [arm apex10000]
+[ 56% 70418/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/semaphore.cpp [arm apex10000]
+[ 56% 70419/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/send.cpp [arm apex10000]
+[ 56% 70420/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/send.cpp [arm apex10000]
+[ 56% 70421/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/setegid.cpp [arm apex10000]
+[ 56% 70422/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/setegid.cpp [arm apex10000]
+[ 56% 70423/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/seteuid.cpp [arm apex10000]
+[ 56% 70424/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/seteuid.cpp [arm apex10000]
+[ 56% 70425/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/setpgrp.cpp [arm apex10000]
+[ 56% 70426/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/setpgrp.cpp [arm apex10000]
+[ 56% 70427/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/sigaction.cpp [arm apex10000]
+[ 56% 70428/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/sigaction.cpp [arm apex10000]
+[ 56% 70429/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/signal.cpp [arm apex10000]
+[ 56% 70430/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/signal.cpp [arm apex10000]
+[ 56% 70431/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/sigprocmask.cpp [arm apex10000]
+[ 56% 70432/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/sigprocmask.cpp [arm apex10000]
+[ 56% 70433/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/sleep.cpp [arm apex10000]
+[ 56% 70434/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/sleep.cpp [arm apex10000]
+[ 56% 70435/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/socketpair.cpp [arm apex10000]
+[ 56% 70436/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/socketpair.cpp [arm apex10000]
+[ 56% 70437/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/spawn.cpp [arm apex10000]
+[ 56% 70438/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/spawn.cpp [arm apex10000]
+[ 56% 70439/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/stat.cpp [arm apex10000]
+[ 56% 70440/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/stat.cpp [arm apex10000]
+[ 56% 70441/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/stdlib_l.cpp [arm apex10000]
+[ 56% 70442/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/stdlib_l.cpp [arm apex10000]
+[ 56% 70443/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/strerror.cpp [arm apex10000]
+[ 56% 70444/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/strerror.cpp [arm apex10000]
+[ 56% 70445/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/string_l.cpp [arm apex10000]
+[ 56% 70446/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/string_l.cpp [arm apex10000]
+[ 56% 70447/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/strings_l.cpp [arm apex10000]
+[ 56% 70448/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/strings_l.cpp [arm apex10000]
+[ 56% 70449/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/strsignal.cpp [arm apex10000]
+[ 56% 70450/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/strsignal.cpp [arm apex10000]
+[ 56% 70451/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/strtol.cpp [arm apex10000]
+[ 56% 70452/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/strtol.cpp [arm apex10000]
+[ 56% 70453/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/strtold.cpp [arm apex10000]
+[ 56% 70454/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/strtold.cpp [arm apex10000]
+[ 56% 70455/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/swab.cpp [arm apex10000]
+[ 56% 70456/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/swab.cpp [arm apex10000]
+[ 56% 70457/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/symlink.cpp [arm apex10000]
+[ 56% 70458/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/symlink.cpp [arm apex10000]
+[ 56% 70459/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/sync_file_range.cpp [arm apex10000]
+[ 56% 70460/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/sync_file_range.cpp [arm apex10000]
+[ 56% 70461/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/sys_epoll.cpp [arm apex10000]
+[ 56% 70462/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/sys_epoll.cpp [arm apex10000]
+[ 56% 70463/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/sys_msg.cpp [arm apex10000]
+[ 56% 70464/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/sys_msg.cpp [arm apex10000]
+[ 56% 70465/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/sys_sem.cpp [arm apex10000]
+[ 56% 70466/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/sys_sem.cpp [arm apex10000]
+[ 56% 70467/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/sys_shm.cpp [arm apex10000]
+[ 56% 70468/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/sys_shm.cpp [arm apex10000]
+[ 56% 70469/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/sys_signalfd.cpp [arm apex10000]
+[ 56% 70470/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/sys_signalfd.cpp [arm apex10000]
+[ 56% 70471/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/sys_statfs.cpp [arm apex10000]
+[ 56% 70472/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/sys_statfs.cpp [arm apex10000]
+[ 56% 70473/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/sys_statvfs.cpp [arm apex10000]
+[ 56% 70474/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/sys_statvfs.cpp [arm apex10000]
+[ 56% 70475/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/sys_time.cpp [arm apex10000]
+[ 56% 70476/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/sys_time.cpp [arm apex10000]
+[ 56% 70477/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/sysinfo.cpp [arm apex10000]
+[ 56% 70478/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/sysinfo.cpp [arm apex10000]
+[ 56% 70479/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/syslog.cpp [arm apex10000]
+[ 56% 70480/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/syslog.cpp [arm apex10000]
+[ 56% 70481/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/system.cpp [arm apex10000]
+[ 56% 70482/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/system.cpp [arm apex10000]
+[ 56% 70483/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/system_property_api.cpp [arm apex10000]
+[ 56% 70484/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/system_property_api.cpp [arm apex10000]
+[ 56% 70485/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/system_property_set.cpp [arm apex10000]
+[ 56% 70486/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/system_property_set.cpp [arm apex10000]
+[ 56% 70487/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/tdestroy.cpp [arm apex10000]
+[ 56% 70488/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/tdestroy.cpp [arm apex10000]
+[ 56% 70489/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/termios.cpp [arm apex10000]
+[ 56% 70490/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/termios.cpp [arm apex10000]
+[ 56% 70491/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/thread_private.cpp [arm apex10000]
+[ 56% 70492/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/thread_private.cpp [arm apex10000]
+[ 56% 70493/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/threads.cpp [arm apex10000]
+[ 56% 70494/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/threads.cpp [arm apex10000]
+[ 56% 70495/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/timespec_get.cpp [arm apex10000]
+[ 56% 70496/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/timespec_get.cpp [arm apex10000]
+[ 56% 70497/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/tmpfile.cpp [arm apex10000]
+[ 56% 70498/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/tmpfile.cpp [arm apex10000]
+[ 56% 70499/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/umount.cpp [arm apex10000]
+[ 56% 70500/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/umount.cpp [arm apex10000]
+[ 56% 70501/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/unlink.cpp [arm apex10000]
+[ 56% 70502/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/unlink.cpp [arm apex10000]
+[ 56% 70503/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/usleep.cpp [arm apex10000]
+[ 56% 70504/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/usleep.cpp [arm apex10000]
+[ 56% 70505/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/utmp.cpp [arm apex10000]
+[ 56% 70506/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/utmp.cpp [arm apex10000]
+[ 56% 70507/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/wait.cpp [arm apex10000]
+[ 56% 70508/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/wait.cpp [arm apex10000]
+[ 56% 70509/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/wchar.cpp [arm apex10000]
+[ 56% 70510/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/wchar.cpp [arm apex10000]
+[ 56% 70511/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/wchar_l.cpp [arm apex10000]
+[ 56% 70512/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/wchar_l.cpp [arm apex10000]
+[ 56% 70513/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/wcstod.cpp [arm apex10000]
+[ 56% 70514/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/wcstod.cpp [arm apex10000]
+[ 56% 70515/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/wctype.cpp [arm apex10000]
+[ 56% 70516/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/wctype.cpp [arm apex10000]
+[ 56% 70517/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/wcwidth.cpp [arm apex10000]
+[ 56% 70518/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/wcwidth.cpp [arm apex10000]
+[ 56% 70519/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/wmempcpy.cpp [arm apex10000]
+[ 56% 70520/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/wmempcpy.cpp [arm apex10000]
+[ 56% 70521/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/icu_static.cpp [arm apex10000]
+[ 56% 70522/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/icu_static.cpp [arm apex10000]
+[ 56% 70523/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/mmap.cpp [arm apex10000]
+[ 56% 70524/123809] //bionic/libc:libc_bionic_ndk header-abi-dumper bionic/mmap.cpp [arm apex10000]
+[ 56% 70525/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/NetdClientDispatch.cpp
+[ 56% 70526/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/__bionic_get_shell_path.cpp
+[ 56% 70527/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/__cmsg_nxthdr.cpp
+[ 56% 70528/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/__errno.cpp
+[ 56% 70529/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/__gnu_basename.cpp
+[ 56% 70530/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/__libc_current_sigrtmax.cpp
+[ 56% 70531/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/__libc_current_sigrtmin.cpp
+[ 56% 70532/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/abort.cpp
+[ 56% 70533/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/accept.cpp
+[ 56% 70534/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/access.cpp
+[ 56% 70535/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/arpa_inet.cpp
+[ 56% 70536/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/assert.cpp
+[ 56% 70537/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/atof.cpp
+[ 56% 70538/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/bionic_allocator.cpp
+[ 56% 70539/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/bionic_arc4random.cpp
+[ 56% 70540/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/bionic_futex.cpp
+[ 56% 70541/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/bionic_netlink.cpp
+[ 56% 70542/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/bionic_time_conversions.cpp
+[ 56% 70543/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/brk.cpp
+[ 56% 70544/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/c16rtomb.cpp
+[ 56% 70545/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/c32rtomb.cpp
+[ 56% 70546/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/chmod.cpp
+[ 56% 70547/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/chown.cpp
+[ 56% 70548/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/clearenv.cpp
+[ 56% 70549/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/clock.cpp
+[ 56% 70550/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/clock_getcpuclockid.cpp
+[ 56% 70551/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/clock_nanosleep.cpp
+[ 56% 70552/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/clone.cpp
+[ 56% 70553/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/ctype.cpp
+[ 56% 70554/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/dirent.cpp
+[ 56% 70555/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/dup.cpp
+[ 56% 70556/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/environ.cpp
+[ 56% 70557/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/error.cpp
+[ 56% 70558/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/eventfd.cpp
+[ 56% 70559/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/exec.cpp
+[ 56% 70560/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/faccessat.cpp
+[ 56% 70561/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/fchmod.cpp
+[ 56% 70562/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/fchmodat.cpp
+[ 56% 70563/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/fcntl.cpp
+[ 56% 70564/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/fdsan.cpp
+[ 56% 70565/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/fdtrack.cpp
+[ 56% 70566/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/ffs.cpp
+[ 56% 70567/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/fgetxattr.cpp
+[ 56% 70568/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/flistxattr.cpp
+[ 56% 70569/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/flockfile.cpp
+[ 56% 70570/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/fpclassify.cpp
+[ 56% 70571/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/fsetxattr.cpp
+[ 57% 70572/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/ftruncate.cpp
+[ 57% 70573/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/ftw.cpp
+[ 57% 70574/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/futimens.cpp
+[ 57% 70575/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/getcwd.cpp
+[ 57% 70576/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/getdomainname.cpp
+[ 57% 70577/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/getentropy.cpp
+[ 57% 70578/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/gethostname.cpp
+[ 57% 70579/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/getloadavg.cpp
+[ 57% 70580/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/getpagesize.cpp
+[ 57% 70581/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/getpgrp.cpp
+[ 57% 70582/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/getpid.cpp
+[ 57% 70583/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/getpriority.cpp
+[ 57% 70584/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/gettid.cpp
+[ 57% 70585/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/get_device_api_level.cpp
+[ 57% 70586/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/grp_pwd.cpp
+[ 57% 70587/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/grp_pwd_file.cpp
+[ 57% 70588/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/heap_zero_init.cpp
+[ 57% 70589/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/iconv.cpp
+[ 57% 70590/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/icu_wrappers.cpp
+[ 57% 70591/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/ifaddrs.cpp
+[ 57% 70592/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/inotify_init.cpp
+[ 57% 70593/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/ioctl.cpp
+[ 57% 70594/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/killpg.cpp
+[ 57% 70595/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/langinfo.cpp
+[ 57% 70596/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/lchown.cpp
+[ 57% 70597/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/lfs64_support.cpp
+[ 57% 70598/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/libc_init_common.cpp
+[ 57% 70599/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/libgen.cpp
+[ 57% 70600/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/link.cpp
+[ 57% 70601/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/locale.cpp
+[ 57% 70602/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/lockf.cpp
+[ 57% 70603/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/lstat.cpp
+[ 57% 70604/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/mblen.cpp
+[ 57% 70605/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/mbrtoc16.cpp
+[ 57% 70606/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/mbrtoc32.cpp
+[ 57% 70607/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/mempcpy.cpp
+[ 57% 70608/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/mkdir.cpp
+[ 57% 70609/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/mkfifo.cpp
+[ 57% 70610/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/mknod.cpp
+[ 57% 70611/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/mntent.cpp
+[ 57% 70612/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/mremap.cpp
+[ 57% 70613/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/net_if.cpp
+[ 57% 70614/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/netdb.cpp
+[ 57% 70615/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/netinet_in.cpp
+[ 57% 70616/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/nl_types.cpp
+[ 57% 70617/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/open.cpp
+[ 57% 70618/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/pathconf.cpp
+[ 57% 70619/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/pause.cpp
+[ 57% 70620/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/pidfd.cpp
+[ 57% 70621/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/pipe.cpp
+[ 57% 70622/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/poll.cpp
+[ 57% 70623/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/posix_fadvise.cpp
+[ 57% 70624/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/posix_fallocate.cpp
+[ 57% 70625/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/posix_madvise.cpp
+[ 57% 70626/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/posix_timers.cpp
+[ 57% 70627/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/ptrace.cpp
+[ 57% 70628/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/pty.cpp
+[ 57% 70629/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/raise.cpp
+[ 57% 70630/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/rand.cpp
+[ 57% 70631/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/readlink.cpp
+[ 57% 70632/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/realpath.cpp
+[ 57% 70633/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/reboot.cpp
+[ 57% 70634/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/recv.cpp
+[ 57% 70635/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/recvmsg.cpp
+[ 57% 70636/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/rename.cpp
+[ 57% 70637/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/rmdir.cpp
+[ 57% 70638/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/scandir.cpp
+[ 57% 70639/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/sched_getaffinity.cpp
+[ 57% 70640/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/sched_getcpu.cpp
+[ 57% 70641/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/semaphore.cpp
+[ 57% 70642/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/send.cpp
+[ 57% 70643/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/setegid.cpp
+[ 57% 70644/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/seteuid.cpp
+[ 57% 70645/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/setpgrp.cpp
+[ 57% 70646/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/sigaction.cpp
+[ 57% 70647/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/signal.cpp
+[ 57% 70648/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/sigprocmask.cpp
+[ 57% 70649/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/sleep.cpp
+[ 57% 70650/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/socketpair.cpp
+[ 57% 70651/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/spawn.cpp
+[ 57% 70652/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/stat.cpp
+[ 57% 70653/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/stdlib_l.cpp
+[ 57% 70654/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/strerror.cpp
+[ 57% 70655/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/string_l.cpp
+[ 57% 70656/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/strings_l.cpp
+[ 57% 70657/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/strsignal.cpp
+[ 57% 70658/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/strtol.cpp
+[ 57% 70659/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/strtold.cpp
+[ 57% 70660/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/swab.cpp
+[ 57% 70661/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/symlink.cpp
+[ 57% 70662/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/sync_file_range.cpp
+[ 57% 70663/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/sys_epoll.cpp
+[ 57% 70664/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/sys_msg.cpp
+[ 57% 70665/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/sys_sem.cpp
+[ 57% 70666/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/sys_shm.cpp
+[ 57% 70667/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/sys_signalfd.cpp
+[ 57% 70668/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/sys_statfs.cpp
+[ 57% 70669/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/sys_statvfs.cpp
+[ 57% 70670/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/sys_time.cpp
+[ 57% 70671/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/sysinfo.cpp
+[ 57% 70672/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/syslog.cpp
+[ 57% 70673/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/system.cpp
+[ 57% 70674/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/system_property_api.cpp
+[ 57% 70675/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/system_property_set.cpp
+[ 57% 70676/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/tdestroy.cpp
+[ 57% 70677/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/termios.cpp
+[ 57% 70678/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/thread_private.cpp
+[ 57% 70679/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/threads.cpp
+[ 57% 70680/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/timespec_get.cpp
+[ 57% 70681/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/tmpfile.cpp
+[ 57% 70682/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/umount.cpp
+[ 57% 70683/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/unlink.cpp
+[ 57% 70684/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/usleep.cpp
+[ 57% 70685/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/utmp.cpp
+[ 57% 70686/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/wait.cpp
+[ 57% 70687/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/wchar.cpp
+[ 57% 70688/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/wchar_l.cpp
+[ 57% 70689/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/wcstod.cpp
+[ 57% 70690/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/wctype.cpp
+[ 57% 70691/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/wcwidth.cpp
+[ 57% 70692/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/wmempcpy.cpp
+[ 57% 70693/123809] //bionic/libc:libc_bionic_ndk clang++ bionic/icu_static.cpp
+[ 57% 70694/123809] //frameworks/av/camera:libcamera_client gen aidl
+[ 57% 70695/123809] //frameworks/av/camera:libcamera_client gen aidl [arm]
+[ 57% 70696/123809] //external/libcap:libcap clang libcap/cap_alloc.c
+[ 57% 70697/123809] //external/libcap:libcap clang libcap/cap_extint.c
+[ 57% 70698/123809] //external/libcap:libcap clang libcap/cap_file.c
+[ 57% 70699/123809] //external/libcap:libcap clang libcap/cap_flag.c
+[ 57% 70700/123809] //external/libcap:libcap clang libcap/cap_proc.c
+[ 57% 70701/123809] //external/libcap:libcap clang libcap/cap_text.c
+[ 57% 70702/123809] //external/libcap:libcap static link libcap.a
+[ 57% 70703/123809] target Prebuilt: libcap (out/target/product/c7ltechn/obj/STATIC_LIBRARIES/libcap_intermediates/libcap.a)
+[ 57% 70704/123809] //external/libcap:libcap clang libcap/cap_alloc.c [apex10000]
+[ 57% 70705/123809] //external/libcap:libcap clang libcap/cap_extint.c [apex10000]
+[ 57% 70706/123809] //external/libcap:libcap clang libcap/cap_file.c [apex10000]
+[ 57% 70707/123809] //external/libcap:libcap clang libcap/cap_flag.c [apex10000]
+[ 57% 70708/123809] //external/libcap:libcap clang libcap/cap_proc.c [apex10000]
+[ 57% 70709/123809] //external/libcap:libcap clang libcap/cap_text.c [apex10000]
+[ 57% 70710/123809] //external/libcap:libcap static link libcap.a [apex10000]
+[ 57% 70711/123809] //external/libcap:libcap clang libcap/cap_alloc.c [apex29]
+[ 57% 70712/123809] //external/libcap:libcap clang libcap/cap_extint.c [apex29]
+[ 57% 70713/123809] //external/libcap:libcap clang libcap/cap_file.c [apex29]
+[ 57% 70714/123809] //external/libcap:libcap clang libcap/cap_flag.c [apex29]
+[ 57% 70715/123809] //external/libcap:libcap clang libcap/cap_proc.c [apex29]
+[ 57% 70716/123809] //external/libcap:libcap clang libcap/cap_text.c [apex29]
+[ 57% 70717/123809] //external/libcap:libcap clang libcap/cap_alloc.c [arm]
+[ 57% 70718/123809] //external/libcap:libcap clang libcap/cap_extint.c [arm]
+[ 57% 70719/123809] //external/libcap:libcap clang libcap/cap_file.c [arm]
+[ 57% 70720/123809] //external/libcap:libcap clang libcap/cap_flag.c [arm]
+[ 57% 70721/123809] //external/libcap:libcap clang libcap/cap_proc.c [arm]
+[ 57% 70722/123809] //external/libcap:libcap clang libcap/cap_text.c [arm]
+[ 57% 70723/123809] //external/libcap:libcap clang libcap/cap_alloc.c
+[ 57% 70724/123809] //external/libcap:libcap clang libcap/cap_extint.c
+[ 57% 70725/123809] //external/libcap:libcap clang libcap/cap_file.c
+[ 57% 70726/123809] //external/libcap:libcap clang libcap/cap_flag.c
+[ 57% 70727/123809] //external/libcap:libcap clang libcap/cap_proc.c
+[ 57% 70728/123809] //external/libcap:libcap clang libcap/cap_text.c
+[ 57% 70729/123809] //external/libcap:libcap static link libcap.a
+[ 57% 70730/123809] //external/libcap:libcap clang libcap/cap_alloc.c [linux_glibc]
+[ 57% 70731/123809] //external/libcap:libcap clang libcap/cap_extint.c [linux_glibc]
+[ 57% 70732/123809] //external/libcap:libcap clang libcap/cap_file.c [linux_glibc]
+[ 57% 70733/123809] //external/libcap:libcap clang libcap/cap_flag.c [linux_glibc]
+[ 57% 70734/123809] //external/libcap:libcap clang libcap/cap_proc.c [linux_glibc]
+[ 57% 70735/123809] //external/libcap:libcap clang libcap/cap_text.c [linux_glibc]
+[ 57% 70736/123809] //external/libcap:libcap static link libcap.a [linux_glibc]
+[ 57% 70737/123809] //external/libchrome:libchrome-include generate 0
+[ 57% 70738/123809] //external/libchrome:libchrome-include generate 1
+[ 57% 70739/123809] //external/libchrome:libchrome-include generate 2
+[ 57% 70740/123809] //external/libchrome:libchrome-include generate 3
+[ 57% 70741/123809] //external/libchrome:libchrome-include generate 4
+[ 57% 70742/123809] //external/libchrome:libchrome-include generate 5
+[ 57% 70743/123809] //external/libchrome:libchrome-include generate 6
+[ 57% 70744/123809] //external/libchrome:libchrome-include generate 7
+[ 57% 70745/123809] //external/libchrome:libchrome-include generate 8
+[ 57% 70746/123809] //external/rust/crates/clang-sys:libclang_sys cp out [linux_glibc]
+[ 57% 70747/123809] //external/rust/crates/clang-sys:libclang_sys rustc src/lib.rs [linux_glibc]
+[ 57% 70748/123809] //system/bt/gd:libbt_packets rustc rust/packets/lib.rs
+[ 57% 70749/123809] //system/bt/gd:libbt_packets rustc rust/packets/lib.rs [arm]
+[ 57% 70750/123809] //system/security/identity:libcredstore_aidl gen aidl
+[ 57% 70751/123809] //frameworks/native/cmds/cmd:libcmd clang++ cmd.cpp
+[ 57% 70752/123809] //frameworks/native/cmds/cmd:libcmd static link libcmd.a
+[ 57% 70753/123809] //system/security/identity:libcredstore_aidl clang++ android/security/identity/ICredential.cpp
+[ 57% 70754/123809] //system/security/identity:libcredstore_aidl clang++ android/security/identity/IWritableCredential.cpp
+[ 57% 70755/123809] //system/security/identity:libcredstore_aidl clang++ android/security/identity/ICredentialStore.cpp
+[ 57% 70756/123809] //system/security/identity:libcredstore_aidl clang++ android/security/identity/AccessControlProfileParcel.cpp
+[ 57% 70757/123809] //system/security/identity:libcredstore_aidl clang++ android/security/identity/EntryNamespaceParcel.cpp
+[ 57% 70758/123809] //system/security/identity:libcredstore_aidl clang++ android/security/identity/EntryParcel.cpp
+[ 57% 70759/123809] //system/security/identity:libcredstore_aidl clang++ android/security/identity/RequestNamespaceParcel.cpp
+[ 57% 70760/123809] //system/security/identity:libcredstore_aidl clang++ android/security/identity/RequestEntryParcel.cpp
+[ 57% 70761/123809] //system/security/identity:libcredstore_aidl clang++ android/security/identity/ResultNamespaceParcel.cpp
+[ 57% 70762/123809] //system/security/identity:libcredstore_aidl clang++ android/security/identity/ResultEntryParcel.cpp
+[ 57% 70763/123809] //system/security/identity:libcredstore_aidl clang++ android/security/identity/GetEntriesResultParcel.cpp
+[ 57% 70764/123809] //system/security/identity:libcredstore_aidl clang++ android/security/identity/AuthKeyParcel.cpp
+[ 57% 70765/123809] //system/security/identity:libcredstore_aidl clang++ android/security/identity/ICredentialStoreFactory.cpp
+[ 57% 70766/123809] //system/security/identity:libcredstore_aidl clang++ android/security/identity/SecurityHardwareInfoParcel.cpp
+[ 57% 70767/123809] //frameworks/base/core/java:libdataloader_aidl-cpp gen aidl
+[ 57% 70768/123809] //frameworks/base/core/java:libdataloader_aidl-cpp gen aidl [arm]
+[ 57% 70769/123809] //bionic/libdl:libdl.arm.map generate libdl.arm.map
+[ 57% 70770/123809] //bionic/libdl:libdl link libdl.so [arm]
+[ 57% 70771/123809] //bionic/libdl:libdl.arm64.map generate libdl.arm64.map
+[ 57% 70772/123809] Copy: out/target/product/c7ltechn/symbols/system/lib/bootstrap/libdl.so
+[ 57% 70773/123809] //bionic/libdl:libdl link libdl.so
+[ 57% 70774/123809] //bionic/libdl:libdl link libdl.so [apex10000]
+[ 57% 70775/123809] Copy: out/target/product/c7ltechn/symbols/system/lib64/bootstrap/libdl.so
+[ 57% 70776/123809] Copy: out/target/product/c7ltechn/symbols/apex/com.android.runtime/lib64/bionic/libdl.so
+[ 57% 70777/123809] //bionic/libdl:libdl strip libdl.so
+[ 57% 70778/123809] //bionic/libdl:libdl strip libdl.so [apex10000]
+[ 57% 70779/123809] target Prebuilt: libdl.bootstrap (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libdl.bootstrap_intermediates/libdl.bootstrap.so)
+[ 57% 70780/123809] Install: out/target/product/c7ltechn/system/lib64/bootstrap/libdl.so
+[ 57% 70781/123809] //bionic/libdl:libdl generate toc libdl.so
+[ 57% 70782/123809] //bionic/libdl:libdl generate toc libdl.so [apex10000]
+[ 57% 70783/123809] //bionic/libdl:libdl header-abi-linker libdl.so.lsdump [apex10000]
+[ 57% 70784/123809] //bionic/libdl:libdl strip libdl.so [arm]
+[ 57% 70785/123809] target Prebuilt: libdl.bootstrap_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libdl.bootstrap_intermediates/libdl.bootstrap.so)
+[ 57% 70786/123809] //bionic/libdl:libdl header-abi-diff libdl.so.abidiff [apex10000]
+[ 57% 70787/123809] Install: out/target/product/c7ltechn/system/lib/bootstrap/libdl.so
+[ 57% 70788/123809] target Prebuilt: libdl.com.android.runtime (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libdl.com.android.runtime_intermediates/libdl.so)
+[ 57% 70789/123809] Install: out/target/product/c7ltechn/system/apex/com.android.runtime/lib64/bionic/libdl.so
+[ 57% 70790/123809] //bionic/libdl:libdl generate toc libdl.so [arm]
+[ 57% 70791/123809] //bionic/libdl:libdl link libdl.so [arm apex10000]
+[ 57% 70792/123809] //bionic/libdl:libdl link libdl.so
+[ 57% 70793/123809] Copy: out/target/product/c7ltechn/symbols/apex/com.android.runtime/lib/bionic/libdl.so
+[ 57% 70794/123809] Copy: out/target/product/c7ltechn/symbols/recovery/root/system/lib64/libdl.so
+[ 57% 70795/123809] //bionic/libdl:libdl strip libdl.so [arm apex10000]
+[ 57% 70796/123809] //bionic/libdl:libdl strip libdl.so
+[ 57% 70797/123809] target Prebuilt: libdl.recovery (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libdl.recovery_intermediates/libdl.recovery.so)
+[ 57% 70798/123809] //bionic/libdl:libdl generate toc libdl.so [arm apex10000]
+[ 57% 70799/123809] Install: out/target/product/c7ltechn/recovery/root/system/lib64/libdl.so
+[ 57% 70800/123809] //bionic/libdl:libdl header-abi-linker libdl.so.lsdump [arm apex10000]
+[ 57% 70801/123809] //bionic/libdl:libdl generate toc libdl.so
+[ 57% 70802/123809] //bionic/libdl:libdl header-abi-diff libdl.so.abidiff [arm apex10000]
+[ 57% 70803/123809] target Prebuilt: libdl.com.android.runtime_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libdl.com.android.runtime_intermediates/libdl.so)
+[ 57% 70804/123809] Install: out/target/product/c7ltechn/system/apex/com.android.runtime/lib/bionic/libdl.so
+[ 57% 70805/123809] //frameworks/av/drm/libdrmframework:libdrmframework clang++ DrmManagerClient.cpp
+[ 57% 70806/123809] //frameworks/av/drm/libdrmframework:libdrmframework clang++ DrmManagerClientImpl.cpp
+[ 57% 70807/123809] //frameworks/av/drm/libdrmframework:libdrmframework clang++ DrmManagerClientImpl.cpp [arm]
+[ 57% 70808/123809] //frameworks/av/drm/libdrmframework:libdrmframework clang++ NoOpDrmManagerClientImpl.cpp
+[ 57% 70809/123809] //frameworks/av/drm/libdrmframework:libdrmframework clang++ DrmManagerClient.cpp [arm]
+[ 57% 70810/123809] //frameworks/av/drm/libdrmframework:libdrmframework clang++ NoOpDrmManagerClientImpl.cpp [arm]
+[ 57% 70811/123809] //frameworks/base/drm/jni:libdrmframework_jni clang++ android_drm_DrmManagerClient.cpp
+[ 57% 70812/123809] //frameworks/base/drm/jni:libdrmframework_jni clang++ android_drm_DrmManagerClient.cpp [arm]
+[ 57% 70813/123809] //frameworks/av/drm/common:libdrmframeworkcommon clang++ DrmMetadata.cpp
+[ 57% 70814/123809] //frameworks/av/drm/common:libdrmframeworkcommon clang++ DrmConstraints.cpp
+[ 57% 70815/123809] //frameworks/av/drm/common:libdrmframeworkcommon clang++ DrmConvertedStatus.cpp
+[ 57% 70816/123809] //frameworks/av/drm/common:libdrmframeworkcommon clang++ DrmEngineBase.cpp
+[ 57% 70817/123809] //frameworks/av/drm/common:libdrmframeworkcommon clang++ DrmInfo.cpp
+[ 57% 70818/123809] //frameworks/av/drm/common:libdrmframeworkcommon clang++ DrmInfoRequest.cpp
+[ 57% 70819/123809] //frameworks/av/drm/common:libdrmframeworkcommon clang++ DrmInfoStatus.cpp
+[ 57% 70820/123809] //frameworks/av/drm/common:libdrmframeworkcommon clang++ DrmRights.cpp
+[ 57% 70821/123809] //frameworks/av/drm/common:libdrmframeworkcommon clang++ DrmSupportInfo.cpp
