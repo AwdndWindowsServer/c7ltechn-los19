@@ -32,19 +32,24 @@ def list_cpio(data):
     pos = 0
     while pos + 110 <= len(data):
         if data[pos:pos+6] not in (b'070701', b'070702'):
-            entries.append(('BAD_MAGIC@%d' % pos, 0, 0, data[pos:pos+8]))
-            break
+            raise ValueError('invalid cpio magic at offset %d' % pos)
         mode = int(data[pos+14:pos+22], 16)
         filesize = int(data[pos+54:pos+62], 16)
         namesize = int(data[pos+94:pos+102], 16)
+        if namesize < 1 or pos + 110 + namesize > len(data):
+            raise ValueError('truncated cpio name')
+        if data[pos+110+namesize-1] != 0:
+            raise ValueError('cpio name is not NUL terminated')
         name = data[pos+110:pos+110+namesize-1].decode('utf-8', 'replace')
         dataoff = align4(pos + 110 + namesize)
+        if dataoff + filesize > len(data):
+            raise ValueError('truncated cpio payload for %s' % name)
         blob = data[dataoff:dataoff+filesize]
         entries.append((name, mode, filesize, blob))
         pos = align4(dataoff + filesize)
         if name == 'TRAILER!!!':
-            break
-    return entries
+            return entries
+    raise ValueError('cpio trailer missing')
 
 
 def inspect_boot(path, out):
@@ -251,14 +256,20 @@ def main():
         out.append('- %s %d bytes' % (name, os.path.getsize(p)))
     boot = os.path.join(d, 'boot.img')
     if os.path.exists(boot):
-        inspect_boot(boot, out)
+        try:
+            inspect_boot(boot, out)
+        except Exception as e:
+            out.append('ERROR: boot inspection failed: %s' % e)
     else:
         out.append('ERROR: boot.img missing')
     sysgz = os.path.join(d, 'system.img.gz')
     sysimg = os.path.join(d, 'system.img')
     work = tempfile.mkdtemp(prefix='c7inspect-', dir='/tmp')
     if os.path.exists(sysgz) or os.path.exists(sysimg):
-        inspect_system(sysgz if os.path.exists(sysgz) else sysimg, work, out)
+        try:
+            inspect_system(sysgz if os.path.exists(sysgz) else sysimg, work, out)
+        except Exception as e:
+            out.append('ERROR: system inspection failed: %s' % e)
     else:
         out.append('ERROR: system.img.gz/system.img missing')
     open(report, 'w').write('\n'.join(out) + '\n')
