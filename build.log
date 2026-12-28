@@ -1,770 +1,4 @@
-_vendor clang toys/posix/pwd.c
-[ 78% 97452/123809] //external/toybox:toybox_vendor clang toys/posix/patch.c
-[ 78% 97453/123809] //external/toybox:toybox_vendor clang toys/posix/sleep.c
-[ 78% 97454/123809] //external/toybox:toybox_vendor clang toys/posix/rmdir.c
-[ 78% 97455/123809] //external/toybox:toybox_vendor clang toys/posix/sort.c
-[ 78% 97456/123809] //external/toybox:toybox_vendor clang toys/posix/tail.c
-[ 78% 97457/123809] //external/toybox:toybox_vendor clang toys/posix/tee.c
-[ 78% 97458/123809] //external/toybox:toybox_vendor clang toys/posix/sed.c
-[ 78% 97459/123809] //external/toybox:toybox_vendor clang toys/posix/touch.c
-[ 78% 97460/123809] //external/toybox:toybox_vendor clang toys/posix/test.c
-[ 78% 97461/123809] //external/toybox:toybox_vendor clang toys/posix/true.c
-[ 78% 97462/123809] //external/toybox:toybox_vendor clang toys/posix/uname.c
-[ 78% 97463/123809] //external/toybox:toybox_vendor clang toys/posix/tar.c
-[ 78% 97464/123809] //external/toybox:toybox_vendor clang toys/posix/uniq.c
-[ 78% 97465/123809] //external/toybox:toybox_vendor clang toys/posix/xargs.c
-[ 78% 97466/123809] //external/toybox:toybox_vendor clang toys/posix/wc.c
-[ 78% 97467/123809] //external/toybox:toybox_vendor clang toys/android/getenforce.c
-[ 78% 97468/123809] //external/toybox:toybox_vendor clang toys/other/taskset.c
-[ 78% 97469/123809] //external/toybox:toybox_vendor clang toys/android/load_policy.c
-[ 78% 97470/123809] //external/toybox:toybox_vendor clang toys/android/log.c
-[ 78% 97471/123809] //external/toybox:toybox_vendor clang toys/android/restorecon.c
-[ 78% 97472/123809] //external/toybox:toybox_vendor clang toys/android/runcon.c
-[ 78% 97473/123809] //external/toybox:toybox_vendor clang toys/posix/ps.c
-[ 78% 97474/123809] //external/toybox:toybox_vendor clang toys/android/sendevent.c
-[ 78% 97475/123809] //external/toybox:toybox_vendor clang toys/android/setenforce.c
-[ 78% 97476/123809] //external/toybox:toybox_vendor clang toys/lsb/mknod.c
-[ 78% 97477/123809] //external/toybox:toybox_vendor clang toys/lsb/dmesg.c
-[ 78% 97478/123809] //external/toybox:toybox_vendor clang toys/lsb/killall.c
-[ 78% 97479/123809] //external/toybox:toybox_vendor clang toys/lsb/sync.c
-[ 78% 97480/123809] //external/toybox:toybox_vendor clang toys/lsb/pidof.c
-[ 78% 97481/123809] //external/toybox:toybox_vendor clang toys/lsb/mount.c
-[ 78% 97482/123809] //external/toybox:toybox_vendor clang toys/lsb/umount.c
-[ 78% 97483/123809] //external/toybox:toybox_vendor clang toys/net/netcat.c
-[ 78% 97484/123809] //external/toybox:toybox_vendor clang toys/net/ping.c
-[ 78% 97485/123809] //external/toybox:toybox_vendor clang toys/net/ifconfig.c
-[ 78% 97486/123809] //external/toybox:toybox_vendor clang toys/net/netstat.c
-[ 78% 97487/123809] //external/toybox:toybox_vendor clang toys/net/tunctl.c
-[ 78% 97488/123809] //external/toybox:toybox_vendor clang toys/other/acpi.c
-[ 78% 97489/123809] //external/toybox:toybox_vendor clang toys/net/rfkill.c
-[ 78% 97490/123809] //external/toybox:toybox_vendor clang toys/other/blkdiscard.c
-[ 78% 97491/123809] //external/toybox:toybox_vendor clang toys/other/base64.c
-[ 78% 97492/123809] //external/toybox:toybox_vendor clang toys/other/blockdev.c
-[ 78% 97493/123809] //external/toybox:toybox_vendor clang toys/other/blkid.c
-[ 78% 97494/123809] //external/toybox:toybox_vendor clang toys/other/chcon.c
-[ 78% 97495/123809] //external/toybox:toybox_vendor clang toys/other/chroot.c
-[ 78% 97496/123809] //external/toybox:toybox_vendor clang toys/other/chrt.c
-[ 78% 97497/123809] //external/toybox:toybox_vendor clang toys/other/clear.c
-[ 78% 97498/123809] //external/toybox:toybox_vendor clang toys/other/fallocate.c
-[ 78% 97499/123809] //external/toybox:toybox_vendor clang toys/other/devmem.c
-[ 78% 97500/123809] //external/toybox:toybox_vendor clang toys/other/flock.c
-[ 78% 97501/123809] //external/toybox:toybox_vendor clang toys/other/freeramdisk.c
-[ 78% 97502/123809] //external/toybox:toybox_vendor clang toys/other/fmt.c
-[ 78% 97503/123809] //external/toybox:toybox_vendor clang toys/other/free.c
-[ 78% 97504/123809] //external/toybox:toybox_vendor clang toys/other/fsfreeze.c
-[ 78% 97505/123809] //external/toybox:toybox_vendor clang toys/other/help.c
-[ 78% 97506/123809] //external/toybox:toybox_vendor clang toys/other/fsync.c
-[ 78% 97507/123809] //external/toybox:toybox_vendor clang toys/other/hwclock.c
-[ 78% 97508/123809] //external/toybox:toybox_vendor clang toys/other/inotifyd.c
-[ 78% 97509/123809] //external/toybox:toybox_vendor clang toys/other/insmod.c
-[ 78% 97510/123809] //external/toybox:toybox_vendor clang toys/other/i2ctools.c
-[ 78% 97511/123809] //external/toybox:toybox_vendor clang toys/other/ionice.c
-[ 78% 97512/123809] //external/toybox:toybox_vendor clang toys/other/lsmod.c
-[ 78% 97513/123809] //external/toybox:toybox_vendor clang toys/other/losetup.c
-[ 78% 97514/123809] //external/toybox:toybox_vendor clang toys/other/lsattr.c
-[ 78% 97515/123809] //external/toybox:toybox_vendor clang toys/other/lspci.c
-[ 78% 97516/123809] //external/toybox:toybox_vendor clang toys/other/lsusb.c
-[ 78% 97517/123809] //external/toybox:toybox_vendor clang toys/other/mkswap.c
-[ 78% 97518/123809] //external/toybox:toybox_vendor clang toys/other/makedevs.c
-[ 78% 97519/123809] //external/toybox:toybox_vendor clang toys/other/mountpoint.c
-[ 78% 97520/123809] //external/toybox:toybox_vendor clang toys/other/modinfo.c
-[ 78% 97521/123809] //external/toybox:toybox_vendor clang toys/other/nbd_client.c
-[ 78% 97522/123809] //external/toybox:toybox_vendor clang toys/other/nsenter.c
-[ 78% 97523/123809] //external/toybox:toybox_vendor clang toys/other/partprobe.c
-[ 78% 97524/123809] //external/toybox:toybox_vendor clang toys/other/pivot_root.c
-[ 78% 97525/123809] //external/toybox:toybox_vendor clang toys/other/printenv.c
-[ 78% 97526/123809] //external/toybox:toybox_vendor clang toys/other/pmap.c
-[ 78% 97527/123809] //external/toybox:toybox_vendor clang toys/other/pwdx.c
-[ 78% 97528/123809] //external/toybox:toybox_vendor clang toys/other/rev.c
-[ 78% 97529/123809] //external/toybox:toybox_vendor clang toys/other/rmmod.c
-[ 78% 97530/123809] //external/toybox:toybox_vendor clang toys/other/setfattr.c
-[ 78% 97531/123809] //external/toybox:toybox_vendor clang toys/other/rtcwake.c
-[ 78% 97532/123809] //external/toybox:toybox_vendor clang toys/other/swapoff.c
-[ 78% 97533/123809] //external/toybox:toybox_vendor clang toys/other/swapon.c
-[ 78% 97534/123809] //external/toybox:toybox_vendor clang toys/other/sysctl.c
-[ 78% 97535/123809] //external/toybox:toybox_vendor clang toys/other/tac.c
-[ 78% 97536/123809] //external/toybox:toybox_vendor clang toys/other/uptime.c
-[ 78% 97537/123809] //external/toybox:toybox_vendor clang toys/other/usleep.c
-[ 78% 97538/123809] //external/toybox:toybox_vendor clang toys/other/uuidgen.c
-[ 78% 97539/123809] //external/toybox:toybox_vendor clang toys/other/vmstat.c
-[ 78% 97540/123809] //external/toybox:toybox_vendor clang toys/other/vconfig.c
-[ 78% 97541/123809] //external/toybox:toybox_vendor clang toys/other/watch.c
-[ 78% 97542/123809] //external/toybox:toybox_vendor clang toys/pending/getfattr.c
-[ 78% 97543/123809] //external/toybox:toybox_vendor clang toys/pending/lsof.c
-[ 78% 97544/123809] //external/toybox:toybox_vendor clang toys/pending/more.c
-[ 78% 97545/123809] //external/toybox:toybox_vendor clang toys/pending/modprobe.c
-[ 78% 97546/123809] //external/toybox:toybox_vendor clang toys/pending/traceroute.c
-[ 78% 97547/123809] //external/toybox:toybox_vendor clang toys/pending/stty.c
-[ 78% 97548/123809] //external/toybox:toybox_vendor clang toys/pending/readelf.c
-[ 78% 97549/123809] //external/toybox:toybox_vendor clang toys/posix/cal.c
-[ 78% 97550/123809] //external/toybox:toybox_vendor clang toys/posix/chgrp.c
-[ 78% 97551/123809] //external/toybox:toybox_vendor clang toys/posix/cksum.c
-[ 78% 97552/123809] //external/toybox:toybox_vendor clang toys/posix/expand.c
-[ 78% 97553/123809] //external/toybox:toybox_vendor clang toys/posix/df.c
-[ 78% 97554/123809] //external/toybox:toybox_vendor clang toys/posix/false.c
-[ 78% 97555/123809] //external/toybox:toybox_vendor clang toys/posix/iconv.c
-[ 78% 97556/123809] //external/toybox:toybox_vendor clang toys/posix/kill.c
-[ 78% 97557/123809] //external/toybox:toybox_vendor clang toys/pending/vi.c
-[ 78% 97558/123809] //external/toybox:toybox_vendor clang toys/posix/mkfifo.c
-[ 78% 97559/123809] //external/toybox:toybox_vendor clang toys/posix/nice.c
-[ 78% 97560/123809] //external/toybox:toybox_vendor clang toys/posix/nohup.c
-[ 78% 97561/123809] //external/toybox:toybox_vendor clang toys/posix/file.c
-[ 78% 97562/123809] //external/toybox:toybox_vendor clang toys/posix/renice.c
-[ 78% 97563/123809] //external/toybox:toybox_vendor clang toys/posix/strings.c
-[ 78% 97564/123809] //external/toybox:toybox_vendor clang toys/posix/split.c
-[ 78% 97565/123809] //external/toybox:toybox_vendor clang toys/posix/time.c
-[ 78% 97566/123809] //external/toybox:toybox_vendor clang toys/posix/tty.c
-[ 78% 97567/123809] //external/toybox:toybox_vendor clang toys/posix/unlink.c
-[ 78% 97568/123809] //external/toybox:toybox_vendor clang toys/posix/ulimit.c
-[ 78% 97569/123809] //external/toybox:toybox_vendor clang toys/posix/uuencode.c
-[ 78% 97570/123809] //external/perfetto:traced clang++ src/traced/service/main.cc
-[ 78% 97571/123809] //external/toybox:toybox_vendor clang toys/posix/uudecode.c
-[ 78% 97572/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/common/builtin_clock.gen.cc
-[ 78% 97573/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/common/android_log_constants.gen.cc
-[ 78% 97574/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/common/android_energy_consumer_descriptor.gen.cc
-[ 78% 97575/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/common/commit_data_request.gen.cc
-[ 78% 97576/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/common/data_source_descriptor.gen.cc
-[ 78% 97577/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/common/interceptor_descriptor.gen.cc
-[ 78% 97578/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/common/gpu_counter_descriptor.gen.cc
-[ 78% 97579/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/common/perf_events.gen.cc
-[ 78% 97580/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/common/observable_events.gen.cc
-[ 78% 97581/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/common/sys_stats_counters.gen.cc
-[ 78% 97582/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/common/descriptor.gen.cc
-[ 78% 97583/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/common/tracing_service_capabilities.gen.cc
-[ 78% 97584/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/common/trace_stats.gen.cc
-[ 78% 97585/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/common/android_energy_consumer_descriptor.pbzero.cc
-[ 78% 97586/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/common/android_log_constants.pbzero.cc
-[ 78% 97587/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/common/builtin_clock.pbzero.cc
-[ 78% 97588/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/common/commit_data_request.pbzero.cc
-[ 78% 97589/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/common/data_source_descriptor.pbzero.cc
-[ 78% 97590/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/common/descriptor.pbzero.cc
-[ 78% 97591/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/common/gpu_counter_descriptor.pbzero.cc
-[ 78% 97592/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/common/interceptor_descriptor.pbzero.cc
-[ 78% 97593/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/common/observable_events.pbzero.cc
-[ 78% 97594/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/common/perf_events.pbzero.cc
-[ 78% 97595/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/common/sys_stats_counters.pbzero.cc
-[ 78% 97596/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/common/trace_stats.pbzero.cc
-[ 78% 97597/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/common/tracing_service_capabilities.pbzero.cc
-[ 78% 97598/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/common/tracing_service_state.pbzero.cc
-[ 78% 97599/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/common/track_event_descriptor.pbzero.cc
-[ 78% 97600/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/common/tracing_service_state.gen.cc
-[ 78% 97601/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/common/track_event_descriptor.gen.cc
-[ 78% 97602/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/config/android/android_polled_state_config.gen.cc
-[ 78% 97603/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/config/android/android_log_config.pbzero.cc
-[ 78% 97604/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/config/android/android_polled_state_config.pbzero.cc
-[ 78% 97605/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/config/android/packages_list_config.pbzero.cc
-[ 78% 97606/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/config/android/android_log_config.gen.cc
-[ 78% 97607/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/config/chrome/chrome_config.gen.cc
-[ 78% 97608/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/config/android/packages_list_config.gen.cc
-[ 78% 97609/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/config/interceptor_config.gen.cc
-[ 78% 97610/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/config/data_source_config.gen.cc
-[ 78% 97611/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/config/test_config.gen.cc
-[ 78% 97612/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/config/stress_test_config.gen.cc
-[ 78% 97613/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/config/ftrace/ftrace_config.pbzero.cc
-[ 78% 97614/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/config/ftrace/ftrace_config.gen.cc
-[ 78% 97615/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/config/gpu/gpu_counter_config.gen.cc
-[ 78% 97616/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/config/gpu/gpu_counter_config.pbzero.cc
-[ 78% 97617/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/config/gpu/vulkan_memory_config.pbzero.cc
-[ 78% 97618/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/config/gpu/vulkan_memory_config.gen.cc
-[ 78% 97619/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/config/inode_file/inode_file_config.pbzero.cc
-[ 78% 97620/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/config/interceptors/console_config.gen.cc
-[ 78% 97621/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/config/interceptors/console_config.pbzero.cc
-[ 78% 97622/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/config/trace_config.gen.cc
-[ 78% 97623/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/config/power/android_power_config.pbzero.cc
-[ 78% 97624/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/config/power/android_power_config.gen.cc
-[ 78% 97625/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/config/process_stats/process_stats_config.pbzero.cc
-[ 78% 97626/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/config/inode_file/inode_file_config.gen.cc
-[ 78% 97627/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/config/process_stats/process_stats_config.gen.cc
-[ 78% 97628/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/config/profiling/java_hprof_config.gen.cc
-[ 78% 97629/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/config/profiling/heapprofd_config.pbzero.cc
-[ 78% 97630/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/config/profiling/perf_event_config.gen.cc
-[ 78% 97631/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/config/profiling/java_hprof_config.pbzero.cc
-[ 78% 97632/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/config/profiling/perf_event_config.pbzero.cc
-[ 78% 97633/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/config/profiling/heapprofd_config.gen.cc
-[ 78% 97634/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/config/sys_stats/sys_stats_config.pbzero.cc
-[ 78% 97635/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/config/track_event/track_event_config.pbzero.cc
-[ 78% 97636/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/config/chrome/chrome_config.pbzero.cc
-[ 78% 97637/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/config/data_source_config.pbzero.cc
-[ 78% 97638/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/config/interceptor_config.pbzero.cc
-[ 78% 97639/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/config/stress_test_config.pbzero.cc
-[ 78% 97640/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/config/test_config.pbzero.cc
-[ 78% 97641/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/config/trace_config.pbzero.cc
-[ 78% 97642/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/config/track_event/track_event_config.gen.cc
-[ 78% 97643/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/config/sys_stats/sys_stats_config.gen.cc
-[ 78% 97644/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/ipc/consumer_port.gen.cc
-[ 78% 97645/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/ipc/consumer_port.ipc.cc
-[ 78% 97646/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/ipc/producer_port.gen.cc
-[ 78% 97647/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/android/android_log.pbzero.cc
-[ 78% 97648/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/android/frame_timeline_event.pbzero.cc
-[ 78% 97649/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/ipc/producer_port.ipc.cc
-[ 78% 97650/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/android/gpu_mem_event.pbzero.cc
-[ 78% 97651/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/android/graphics_frame_event.pbzero.cc
-[ 78% 97652/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/android/initial_display_state.pbzero.cc
-[ 78% 97653/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/android/packages_list.pbzero.cc
-[ 78% 97654/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/chrome/chrome_benchmark_metadata.pbzero.cc
-[ 78% 97655/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/chrome/chrome_metadata.pbzero.cc
-[ 78% 97656/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/chrome/chrome_trace_event.pbzero.cc
-[ 78% 97657/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/filesystem/inode_file_map.pbzero.cc
-[ 78% 97658/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ftrace/binder.pbzero.cc
-[ 78% 97659/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ftrace/block.pbzero.cc
-[ 78% 97660/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ftrace/cgroup.pbzero.cc
-[ 78% 97661/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ftrace/clk.pbzero.cc
-[ 78% 97662/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ftrace/compaction.pbzero.cc
-[ 78% 97663/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ftrace/cpuhp.pbzero.cc
-[ 78% 97664/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ftrace/dmabuf_heap.pbzero.cc
-[ 78% 97665/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ftrace/dpu.pbzero.cc
-[ 78% 97666/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ftrace/ext4.pbzero.cc
-[ 78% 97667/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ftrace/f2fs.pbzero.cc
-[ 78% 97668/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ftrace/fastrpc.pbzero.cc
-[ 78% 97669/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ftrace/fence.pbzero.cc
-[ 78% 97670/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ftrace/filemap.pbzero.cc
-[ 78% 97671/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ftrace/ftrace.pbzero.cc
-[ 78% 97672/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ftrace/ftrace_event.pbzero.cc
-[ 78% 97673/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ftrace/ftrace_event_bundle.pbzero.cc
-[ 78% 97674/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ftrace/g2d.pbzero.cc
-[ 78% 97675/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ftrace/ftrace_stats.pbzero.cc
-[ 78% 97676/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ftrace/generic.pbzero.cc
-[ 78% 97677/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ftrace/gpu_mem.pbzero.cc
-[ 78% 97678/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ftrace/i2c.pbzero.cc
-[ 78% 97679/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ftrace/ion.pbzero.cc
-[ 78% 97680/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ftrace/ipi.pbzero.cc
-[ 78% 97681/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ftrace/irq.pbzero.cc
-[ 78% 97682/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ftrace/kmem.pbzero.cc
-[ 78% 97683/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ftrace/lowmemorykiller.pbzero.cc
-[ 78% 97684/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ftrace/mali.pbzero.cc
-[ 78% 97685/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ftrace/mdss.pbzero.cc
-[ 78% 97686/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ftrace/mm_event.pbzero.cc
-[ 78% 97687/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ftrace/oom.pbzero.cc
-[ 78% 97688/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ftrace/power.pbzero.cc
-[ 78% 97689/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ftrace/raw_syscalls.pbzero.cc
-[ 78% 97690/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ftrace/regulator.pbzero.cc
-[ 78% 97691/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ftrace/sched.pbzero.cc
-[ 78% 97692/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ftrace/scm.pbzero.cc
-[ 78% 97693/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ftrace/sde.pbzero.cc
-[ 78% 97694/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ftrace/signal.pbzero.cc
-[ 78% 97695/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ftrace/sync.pbzero.cc
-[ 78% 97696/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ftrace/systrace.pbzero.cc
-[ 78% 97697/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ftrace/task.pbzero.cc
-[ 78% 97698/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ftrace/test_bundle_wrapper.pbzero.cc
-[ 78% 97699/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ftrace/thermal.pbzero.cc
-[ 78% 97700/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ftrace/vmscan.pbzero.cc
-[ 78% 97701/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ftrace/workqueue.pbzero.cc
-[ 78% 97702/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/gpu/gpu_counter_event.pbzero.cc
-[ 78% 97703/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/gpu/gpu_log.pbzero.cc
-[ 78% 97704/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/gpu/vulkan_api_event.pbzero.cc
-[ 78% 97705/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/gpu/gpu_render_stage_event.pbzero.cc
-[ 78% 97706/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/gpu/vulkan_memory_event.pbzero.cc
-[ 78% 97707/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/interned_data/interned_data.pbzero.cc
-[ 78% 97708/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/ipc/wire_protocol.gen.cc
-[ 78% 97709/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/clock_snapshot.pbzero.cc
-[ 78% 97710/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/system_info.pbzero.cc
-[ 78% 97711/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/extension_descriptor.pbzero.cc
-[ 78% 97712/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/trigger.pbzero.cc
-[ 78% 97713/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/memory_graph.pbzero.cc
-[ 78% 97714/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/test_extensions.pbzero.cc
-[ 78% 97715/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/test_event.pbzero.cc
-[ 78% 97716/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/trace.pbzero.cc
-[ 78% 97717/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/trace_packet.pbzero.cc
-[ 78% 97718/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/trace_packet_defaults.pbzero.cc
-[ 78% 97719/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ui_state.pbzero.cc
-[ 78% 97720/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/perfetto/perfetto_metatrace.pbzero.cc
-[ 78% 97721/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/perfetto/tracing_service_event.pbzero.cc
-[ 78% 97722/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/power/android_energy_estimation_breakdown.pbzero.cc
-[ 78% 97723/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/profiling/deobfuscation.pbzero.cc
-[ 78% 97724/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/power/battery_counters.pbzero.cc
-[ 78% 97725/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/power/power_rails.pbzero.cc
-[ 78% 97726/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/profiling/heap_graph.pbzero.cc
-[ 78% 97727/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/profiling/profile_common.pbzero.cc
-[ 78% 97728/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/profiling/profile_packet.pbzero.cc
-[ 78% 97729/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/profiling/smaps.pbzero.cc
-[ 78% 97730/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ps/process_stats.pbzero.cc
-[ 78% 97731/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ps/process_tree.pbzero.cc
-[ 78% 97732/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/sys_stats/sys_stats.pbzero.cc
-[ 78% 97733/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/system_info/cpu_info.pbzero.cc
-[ 78% 97734/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_application_state_info.gen.cc
-[ 78% 97735/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_content_settings_event_info.gen.cc
-[ 78% 97736/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_frame_reporter.gen.cc
-[ 78% 97737/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_histogram_sample.gen.cc
-[ 78% 97738/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_compositor_scheduler_state.gen.cc
-[ 78% 97739/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_keyed_service.gen.cc
-[ 78% 97740/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_latency_info.gen.cc
-[ 78% 97741/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_legacy_ipc.gen.cc
-[ 78% 97742/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_mojo_event_info.gen.cc
-[ 78% 97743/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_message_pump.gen.cc
-[ 78% 97744/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_process_descriptor.gen.cc
-[ 78% 97745/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_renderer_scheduler_state.gen.cc
-[ 78% 97746/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_thread_descriptor.gen.cc
-[ 78% 97747/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_user_event.gen.cc
-[ 78% 97748/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_window_handle_event_info.gen.cc
-[ 78% 97749/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/counter_descriptor.gen.cc
-[ 78% 97750/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/log_message.gen.cc
-[ 78% 97751/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/process_descriptor.gen.cc
-[ 78% 97752/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/source_location.gen.cc
-[ 78% 97753/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/debug_annotation.gen.cc
-[ 78% 97754/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/task_execution.gen.cc
-[ 78% 97755/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/thread_descriptor.gen.cc
-[ 78% 97756/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_application_state_info.pbzero.cc
-[ 78% 97757/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_compositor_scheduler_state.pbzero.cc
-[ 78% 97758/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_content_settings_event_info.pbzero.cc
-[ 78% 97759/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_frame_reporter.pbzero.cc
-[ 78% 97760/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_histogram_sample.pbzero.cc
-[ 78% 97761/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_keyed_service.pbzero.cc
-[ 78% 97762/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_latency_info.pbzero.cc
-[ 78% 97763/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_legacy_ipc.pbzero.cc
-[ 78% 97764/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_message_pump.pbzero.cc
-[ 78% 97765/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_mojo_event_info.pbzero.cc
-[ 78% 97766/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_process_descriptor.pbzero.cc
-[ 78% 97767/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_renderer_scheduler_state.pbzero.cc
-[ 78% 97768/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_thread_descriptor.pbzero.cc
-[ 78% 97769/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_user_event.pbzero.cc
-[ 78% 97770/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_window_handle_event_info.pbzero.cc
-[ 78% 97771/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/counter_descriptor.pbzero.cc
-[ 78% 97772/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/debug_annotation.pbzero.cc
-[ 78% 97773/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/log_message.pbzero.cc
-[ 78% 97774/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/process_descriptor.pbzero.cc
-[ 78% 97775/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/track_descriptor.gen.cc
-[ 78% 97776/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/source_location.pbzero.cc
-[ 78% 97777/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/task_execution.pbzero.cc
-[ 78% 97778/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/thread_descriptor.pbzero.cc
-[ 78% 97779/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/track_descriptor.pbzero.cc
-[ 78% 97780/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/track_event.pbzero.cc
-[ 78% 97781/123809] //external/perfetto:traced_perf clang++ src/android_internal/lazy_library_loader.cc
-[ 78% 97782/123809] //external/perfetto:traced_perf clang++ src/base/ctrl_c_handler.cc
-[ 78% 97783/123809] //external/perfetto:traced_perf clang++ src/base/event_fd.cc
-[ 78% 97784/123809] //external/perfetto:traced_perf clang++ src/android_stats/statsd_logging_helper.cc
-[ 78% 97785/123809] //external/perfetto:traced_perf clang++ src/base/file_utils.cc
-[ 78% 97786/123809] //external/perfetto:traced_perf clang++ src/base/getopt_compat.cc
-[ 78% 97787/123809] //external/perfetto:traced_perf clang++ src/base/logging.cc
-[ 78% 97788/123809] //external/perfetto:traced_perf clang++ src/base/metatrace.cc
-[ 78% 97789/123809] //external/perfetto:traced_perf clang++ src/base/paged_memory.cc
-[ 78% 97790/123809] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/track_event.gen.cc
-[ 78% 97791/123809] //external/perfetto:traced_perf clang++ src/base/pipe.cc
-[ 78% 97792/123809] //external/perfetto:traced_perf clang++ src/base/periodic_task.cc
-[ 78% 97793/123809] //external/perfetto:traced_perf clang++ src/base/status.cc
-[ 78% 97794/123809] //external/perfetto:traced_perf clang++ src/base/string_splitter.cc
-[ 78% 97795/123809] //external/perfetto:traced_perf clang++ src/base/string_view.cc
-[ 78% 97796/123809] //external/perfetto:traced_perf clang++ src/base/string_utils.cc
-[ 78% 97797/123809] //external/perfetto:traced_perf clang++ src/base/subprocess.cc
-[ 78% 97798/123809] //external/perfetto:traced_perf clang++ src/base/subprocess_posix.cc
-[ 78% 97799/123809] //external/perfetto:traced_perf clang++ src/base/subprocess_windows.cc
-[ 78% 97800/123809] //external/perfetto:traced_perf clang++ src/base/temp_file.cc
-[ 78% 97801/123809] //external/perfetto:traced_perf clang++ src/base/thread_checker.cc
-[ 78% 97802/123809] //external/perfetto:traced_perf clang++ src/base/time.cc
-[ 78% 97803/123809] //external/perfetto:traced_perf clang++ src/base/utils.cc
-[ 78% 97804/123809] //external/perfetto:traced_perf clang++ src/base/thread_task_runner.cc
-[ 78% 97805/123809] //external/perfetto:traced_perf clang++ src/base/version.cc
-[ 78% 97806/123809] //external/perfetto:traced_perf clang++ src/base/uuid.cc
-[ 78% 97807/123809] //external/perfetto:traced_perf clang++ src/base/virtual_destructors.cc
-[ 78% 97808/123809] //external/perfetto:traced_perf clang++ src/base/waitable_event.cc
-[ 78% 97809/123809] //external/perfetto:traced_perf clang++ src/base/unix_task_runner.cc
-[ 79% 97810/123809] //external/perfetto:traced_perf clang++ src/base/watchdog_posix.cc
-[ 79% 97811/123809] //external/perfetto:traced_perf clang++ src/ipc/client_impl.cc
-[ 79% 97812/123809] //external/perfetto:traced_perf clang++ src/base/unix_socket.cc
-[ 79% 97813/123809] //external/perfetto:traced_perf clang++ src/ipc/service_proxy.cc
-[ 79% 97814/123809] //external/perfetto:traced_perf clang++ src/ipc/buffered_frame_deserializer.cc
-[ 79% 97815/123809] //external/perfetto:traced_perf clang++ src/ipc/deferred.cc
-[ 79% 97816/123809] //external/perfetto:traced_perf clang++ src/ipc/virtual_destructors.cc
-[ 79% 97817/123809] //external/perfetto:traced_perf clang++ src/kallsyms/lazy_kernel_symbolizer.cc
-[ 79% 97818/123809] //external/perfetto:traced_perf clang++ src/kallsyms/kernel_symbol_map.cc
-[ 79% 97819/123809] //external/perfetto:traced_perf clang++ src/profiling/common/interning_output.cc
-[ 79% 97820/123809] //external/perfetto:traced_perf clang++ src/profiling/common/producer_support.cc
-[ 79% 97821/123809] //external/perfetto:traced_perf clang++ src/profiling/common/proc_utils.cc
-[ 79% 97822/123809] //external/perfetto:traced_perf clang++ src/profiling/common/callstack_trie.cc
-[ 79% 97823/123809] //external/perfetto:traced_perf clang++ src/profiling/common/profiler_guardrails.cc
-[ 79% 97824/123809] //external/perfetto:traced_perf clang++ src/profiling/perf/proc_descriptors.cc
-[ 79% 97825/123809] //external/perfetto:traced_perf clang++ src/profiling/perf/event_config.cc
-[ 79% 97826/123809] //external/perfetto:traced_perf clang++ src/profiling/common/unwind_support.cc
-[ 79% 97827/123809] //external/perfetto:traced_perf clang++ src/profiling/perf/event_reader.cc
-[ 79% 97828/123809] //external/perfetto:traced_perf clang++ src/profiling/perf/regs_parsing.cc
-[ 79% 97829/123809] //external/perfetto:traced_perf clang++ src/profiling/perf/traced_perf.cc
-[ 79% 97830/123809] //external/perfetto:traced_perf clang++ src/protozero/filtering/filter_bytecode_parser.cc
-[ 79% 97831/123809] //external/perfetto:traced_perf clang++ src/profiling/perf/unwinding.cc
-[ 79% 97832/123809] //external/perfetto:traced_perf clang++ src/profiling/perf/perf_producer.cc
-[ 79% 97833/123809] //external/perfetto:traced_perf clang++ src/protozero/filtering/message_filter.cc
-[ 79% 97834/123809] //external/perfetto:traced_perf clang++ src/protozero/field.cc
-[ 79% 97835/123809] //external/perfetto:traced_perf clang++ src/protozero/message_arena.cc
-[ 79% 97836/123809] //external/perfetto:traced_perf clang++ src/protozero/message_handle.cc
-[ 79% 97837/123809] //external/perfetto:traced_perf clang++ src/protozero/message.cc
-[ 79% 97838/123809] //external/perfetto:traced_perf clang++ src/protozero/packed_repeated_fields.cc
-[ 79% 97839/123809] //external/perfetto:traced_perf clang++ src/protozero/proto_decoder.cc
-[ 79% 97840/123809] //external/perfetto:traced_perf clang++ src/protozero/scattered_stream_writer.cc
-[ 79% 97841/123809] //external/perfetto:traced_perf clang++ src/protozero/scattered_stream_null_delegate.cc
-[ 79% 97842/123809] //external/perfetto:traced_perf clang++ src/protozero/scattered_heap_buffer.cc
-[ 79% 97843/123809] //external/perfetto:traced_perf clang++ src/protozero/static_buffer.cc
-[ 79% 97844/123809] //external/perfetto:traced_perf clang++ src/protozero/virtual_destructors.cc
-[ 79% 97845/123809] //external/perfetto:traced_perf clang++ src/tracing/trace_writer_base.cc
-[ 79% 97846/123809] //external/perfetto:traced_perf clang++ src/traced/probes/packages_list/packages_list_parser.cc
-[ 79% 97847/123809] //external/perfetto:traced_perf clang++ src/tracing/core/id_allocator.cc
-[ 79% 97848/123809] //external/perfetto:traced_perf clang++ src/tracing/core/null_trace_writer.cc
-[ 79% 97849/123809] //external/perfetto:traced_perf clang++ src/traced/probes/ftrace/ftrace_procfs.cc
-[ 79% 97850/123809] //external/perfetto:traced_perf clang++ src/tracing/core/shared_memory_abi.cc
-[ 79% 97851/123809] //external/perfetto:traced_perf clang++ src/tracing/core/trace_packet.cc
-[ 79% 97852/123809] //external/perfetto:traced_perf clang++ src/tracing/core/trace_writer_impl.cc
-[ 79% 97853/123809] //external/perfetto:traced_perf clang++ src/tracing/core/virtual_destructors.cc
-[ 79% 97854/123809] //external/perfetto:traced_perf clang++ src/tracing/core/shared_memory_arbiter_impl.cc
-[ 79% 97855/123809] //external/perfetto:traced_perf clang++ src/tracing/core/packet_stream_validator.cc
-[ 79% 97856/123809] //external/perfetto:traced_perf clang++ src/tracing/core/metatrace_writer.cc
-[ 79% 97857/123809] //external/perfetto:traced_perf clang++ src/tracing/ipc/default_socket.cc
-[ 79% 97858/123809] //external/perfetto:traced_perf clang++ src/tracing/ipc/memfd.cc
-[ 79% 97859/123809] //external/perfetto:traced_perf clang++ src/tracing/core/trace_buffer.cc
-[ 79% 97860/123809] //external/perfetto:traced_perf clang++ src/tracing/ipc/posix_shared_memory.cc
-[ 79% 97861/123809] //external/perfetto:traced_perf clang++ src/profiling/perf/main.cc
-[ 79% 97862/123809] //external/perfetto:traced_probes clang++ src/traced/probes/main.cc
-[ 79% 97863/123809] //external/iputils:tracepath clang tracepath.c
-[ 79% 97864/123809] //external/iputils:tracepath6 clang tracepath6.c
-[ 79% 97865/123809] //external/iputils:traceroute6 clang traceroute6.c
-[ 79% 97866/123809] //tools/asuite/atest/tf_proto:tradefed-protos-py protoc build_info.proto [linux_glibc]
-[ 79% 97867/123809] //tools/asuite/atest/tf_proto:tradefed-protos-py protoc configuration_description.proto [linux_glibc]
-[ 79% 97868/123809] //tools/asuite/atest/tf_proto:tradefed-protos-py protoc invocation_context.proto [linux_glibc]
-[ 79% 97869/123809] //tools/asuite/atest/tf_proto:tradefed-protos-py protoc log_file.proto [linux_glibc]
-[ 79% 97870/123809] //tools/asuite/atest/tf_proto:tradefed-protos-py protoc metric_measurement.proto [linux_glibc]
-[ 79% 97871/123809] //tools/asuite/atest/tf_proto:tradefed-protos-py protoc test_record.proto [linux_glibc]
-[ 79% 97872/123809] //tools/asuite/atest/tf_proto:tradefed-protos-py combine python library archive [linux_glibc]
-[ 79% 97873/123809] //tools/asuite/atest:atest host python archive [linux_glibc]
-[ 79% 97874/123809] //tools/asuite/atest:atest install atest-dev [linux_glibc]
-[ 79% 97875/123809] host Prebuilt: atest (out/host/linux-x86/obj/EXECUTABLES/atest_intermediates/atest-dev)
-[ 79% 97876/123809] Install: out/host/linux-x86/bin/atest-dev
-[ 79% 97877/123809] //external/firebase-messaging:transport-api-aar unzip AAR [common]
-[ 79% 97878/123809] //external/firebase-messaging:transport-backend-cct-aar unzip AAR [common]
-[ 79% 97879/123809] //external/firebase-messaging:transport-runtime-aar unzip AAR [common]
-[ 79% 97880/123809] //packages/apps/ImsServiceEntitlement:ImsServiceEntitlement merge manifest [common]
-[ 79% 97881/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/common/android_energy_consumer_descriptor.gen.cc
-[ 79% 97882/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/common/android_log_constants.gen.cc
-[ 79% 97883/123809] //external/perfetto:traced_perf clang++ src/tracing/ipc/producer/producer_ipc_client_impl.cc
-[ 79% 97884/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/common/builtin_clock.gen.cc
-[ 79% 97885/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/common/data_source_descriptor.gen.cc
-[ 79% 97886/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/common/commit_data_request.gen.cc
-[ 79% 97887/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/common/gpu_counter_descriptor.gen.cc
-[ 79% 97888/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/common/interceptor_descriptor.gen.cc
-[ 79% 97889/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/common/observable_events.gen.cc
-[ 79% 97890/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/common/descriptor.gen.cc
-[ 79% 97891/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/common/perf_events.gen.cc
-[ 79% 97892/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/common/sys_stats_counters.gen.cc
-[ 79% 97893/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/common/trace_stats.gen.cc
-[ 79% 97894/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/common/tracing_service_capabilities.gen.cc
-[ 79% 97895/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/common/tracing_service_state.gen.cc
-[ 79% 97896/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/common/android_energy_consumer_descriptor.pbzero.cc
-[ 79% 97897/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/common/android_log_constants.pbzero.cc
-[ 79% 97898/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/common/builtin_clock.pbzero.cc
-[ 79% 97899/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/common/commit_data_request.pbzero.cc
-[ 79% 97900/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/common/data_source_descriptor.pbzero.cc
-[ 79% 97901/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/common/descriptor.pbzero.cc
-[ 79% 97902/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/common/gpu_counter_descriptor.pbzero.cc
-[ 79% 97903/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/common/interceptor_descriptor.pbzero.cc
-[ 79% 97904/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/common/observable_events.pbzero.cc
-[ 79% 97905/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/common/perf_events.pbzero.cc
-[ 79% 97906/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/common/sys_stats_counters.pbzero.cc
-[ 79% 97907/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/common/trace_stats.pbzero.cc
-[ 79% 97908/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/common/tracing_service_capabilities.pbzero.cc
-[ 79% 97909/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/common/tracing_service_state.pbzero.cc
-[ 79% 97910/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/common/track_event_descriptor.pbzero.cc
-[ 79% 97911/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/common/track_event_descriptor.gen.cc
-[ 79% 97912/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/config/android/android_log_config.gen.cc
-[ 79% 97913/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/config/android/android_polled_state_config.gen.cc
-[ 79% 97914/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/config/android/android_log_config.pbzero.cc
-[ 79% 97915/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/config/android/android_polled_state_config.pbzero.cc
-[ 79% 97916/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/config/android/packages_list_config.pbzero.cc
-[ 79% 97917/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/config/android/packages_list_config.gen.cc
-[ 79% 97918/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/config/chrome/chrome_config.gen.cc
-[ 79% 97919/123809] //external/perfetto:traced_perf clang++ src/tracing/core/tracing_service_impl.cc
-[ 79% 97920/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/config/data_source_config.gen.cc
-[ 79% 97921/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/config/interceptor_config.gen.cc
-[ 79% 97922/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/config/stress_test_config.gen.cc
-[ 79% 97923/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/config/test_config.gen.cc
-[ 79% 97924/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/config/ftrace/ftrace_config.pbzero.cc
-[ 79% 97925/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/config/ftrace/ftrace_config.gen.cc
-[ 79% 97926/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/config/gpu/gpu_counter_config.gen.cc
-[ 79% 97927/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/config/gpu/gpu_counter_config.pbzero.cc
-[ 79% 97928/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/config/gpu/vulkan_memory_config.pbzero.cc
-[ 79% 97929/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/config/trace_config.gen.cc
-[ 79% 97930/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/config/inode_file/inode_file_config.pbzero.cc
-[ 79% 97931/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/config/gpu/vulkan_memory_config.gen.cc
-[ 79% 97932/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/config/interceptors/console_config.pbzero.cc
-[ 79% 97933/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/config/interceptors/console_config.gen.cc
-[ 79% 97934/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/config/power/android_power_config.pbzero.cc
-[ 79% 97935/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/config/inode_file/inode_file_config.gen.cc
-[ 79% 97936/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/config/process_stats/process_stats_config.pbzero.cc
-[ 79% 97937/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/config/power/android_power_config.gen.cc
-[ 79% 97938/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/config/process_stats/process_stats_config.gen.cc
-[ 79% 97939/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/config/profiling/java_hprof_config.gen.cc
-[ 79% 97940/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/config/profiling/heapprofd_config.pbzero.cc
-[ 79% 97941/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/config/profiling/java_hprof_config.pbzero.cc
-[ 79% 97942/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/config/profiling/perf_event_config.pbzero.cc
-[ 79% 97943/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/config/profiling/heapprofd_config.gen.cc
-[ 79% 97944/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/config/sys_stats/sys_stats_config.pbzero.cc
-[ 79% 97945/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/config/sys_stats/sys_stats_config.gen.cc
-[ 79% 97946/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/config/track_event/track_event_config.pbzero.cc
-[ 79% 97947/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/config/chrome/chrome_config.pbzero.cc
-[ 79% 97948/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/config/data_source_config.pbzero.cc
-[ 79% 97949/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/config/interceptor_config.pbzero.cc
-[ 79% 97950/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/config/stress_test_config.pbzero.cc
-[ 79% 97951/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/config/profiling/perf_event_config.gen.cc
-[ 79% 97952/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/config/test_config.pbzero.cc
-[ 79% 97953/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/config/trace_config.pbzero.cc
-[ 79% 97954/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/config/track_event/track_event_config.gen.cc
-[ 79% 97955/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/ipc/consumer_port.ipc.cc
-[ 79% 97956/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/ipc/producer_port.gen.cc
-[ 79% 97957/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/ipc/consumer_port.gen.cc
-[ 79% 97958/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/android/android_log.pbzero.cc
-[ 79% 97959/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/android/frame_timeline_event.pbzero.cc
-[ 79% 97960/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/android/gpu_mem_event.pbzero.cc
-[ 79% 97961/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/android/graphics_frame_event.pbzero.cc
-[ 79% 97962/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/android/initial_display_state.pbzero.cc
-[ 79% 97963/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/android/packages_list.pbzero.cc
-[ 79% 97964/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/ipc/producer_port.ipc.cc
-[ 79% 97965/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/chrome/chrome_benchmark_metadata.pbzero.cc
-[ 79% 97966/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/chrome/chrome_metadata.pbzero.cc
-[ 79% 97967/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/filesystem/inode_file_map.pbzero.cc
-[ 79% 97968/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/chrome/chrome_trace_event.pbzero.cc
-[ 79% 97969/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/ftrace/binder.pbzero.cc
-[ 79% 97970/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/ftrace/block.pbzero.cc
-[ 79% 97971/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/ftrace/cgroup.pbzero.cc
-[ 79% 97972/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/ftrace/clk.pbzero.cc
-[ 79% 97973/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/ftrace/compaction.pbzero.cc
-[ 79% 97974/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/ftrace/cpuhp.pbzero.cc
-[ 79% 97975/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/ftrace/dpu.pbzero.cc
-[ 79% 97976/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/ftrace/dmabuf_heap.pbzero.cc
-[ 79% 97977/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/ftrace/ext4.pbzero.cc
-[ 79% 97978/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/ftrace/f2fs.pbzero.cc
-[ 79% 97979/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/ftrace/fastrpc.pbzero.cc
-[ 79% 97980/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/ftrace/fence.pbzero.cc
-[ 79% 97981/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/ftrace/filemap.pbzero.cc
-[ 79% 97982/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/ftrace/ftrace.pbzero.cc
-[ 79% 97983/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/ftrace/ftrace_event.pbzero.cc
-[ 79% 97984/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/ftrace/ftrace_event_bundle.pbzero.cc
-[ 79% 97985/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/ftrace/ftrace_stats.pbzero.cc
-[ 79% 97986/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/ftrace/g2d.pbzero.cc
-[ 79% 97987/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/ftrace/generic.pbzero.cc
-[ 79% 97988/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/ftrace/i2c.pbzero.cc
-[ 79% 97989/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/ftrace/gpu_mem.pbzero.cc
-[ 79% 97990/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/ftrace/ipi.pbzero.cc
-[ 79% 97991/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/ftrace/ion.pbzero.cc
-[ 79% 97992/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/ftrace/irq.pbzero.cc
-[ 79% 97993/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/ftrace/kmem.pbzero.cc
-[ 79% 97994/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/ftrace/mali.pbzero.cc
-[ 79% 97995/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/ftrace/lowmemorykiller.pbzero.cc
-[ 79% 97996/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/ftrace/mm_event.pbzero.cc
-[ 79% 97997/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/ftrace/mdss.pbzero.cc
-[ 79% 97998/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/ftrace/power.pbzero.cc
-[ 79% 97999/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/ftrace/oom.pbzero.cc
-[ 79% 98000/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/ftrace/raw_syscalls.pbzero.cc
-[ 79% 98001/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/ftrace/regulator.pbzero.cc
-[ 79% 98002/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/ipc/wire_protocol.gen.cc
-[ 79% 98003/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/ftrace/scm.pbzero.cc
-[ 79% 98004/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/ftrace/sched.pbzero.cc
-[ 79% 98005/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/ftrace/sde.pbzero.cc
-[ 79% 98006/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/ftrace/signal.pbzero.cc
-[ 79% 98007/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/ftrace/sync.pbzero.cc
-[ 79% 98008/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/ftrace/systrace.pbzero.cc
-[ 79% 98009/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/ftrace/task.pbzero.cc
-[ 79% 98010/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/ftrace/test_bundle_wrapper.pbzero.cc
-[ 79% 98011/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/ftrace/thermal.pbzero.cc
-[ 79% 98012/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/ftrace/workqueue.pbzero.cc
-[ 79% 98013/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/ftrace/vmscan.pbzero.cc
-[ 79% 98014/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/gpu/gpu_counter_event.pbzero.cc
-[ 79% 98015/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/gpu/gpu_render_stage_event.pbzero.cc
-[ 79% 98016/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/gpu/gpu_log.pbzero.cc
-[ 79% 98017/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/gpu/vulkan_api_event.pbzero.cc
-[ 79% 98018/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/gpu/vulkan_memory_event.pbzero.cc
-[ 79% 98019/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/interned_data/interned_data.pbzero.cc
-[ 79% 98020/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/clock_snapshot.pbzero.cc
-[ 79% 98021/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/system_info.pbzero.cc
-[ 79% 98022/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/trigger.pbzero.cc
-[ 79% 98023/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/memory_graph.pbzero.cc
-[ 79% 98024/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/extension_descriptor.pbzero.cc
-[ 79% 98025/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/test_event.pbzero.cc
-[ 79% 98026/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/trace_packet.pbzero.cc
-[ 79% 98027/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/test_extensions.pbzero.cc
-[ 79% 98028/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/trace.pbzero.cc
-[ 79% 98029/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/perfetto/perfetto_metatrace.pbzero.cc
-[ 79% 98030/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/trace_packet_defaults.pbzero.cc
-[ 79% 98031/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/ui_state.pbzero.cc
-[ 79% 98032/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/perfetto/tracing_service_event.pbzero.cc
-[ 79% 98033/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/power/android_energy_estimation_breakdown.pbzero.cc
-[ 79% 98034/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/power/battery_counters.pbzero.cc
-[ 79% 98035/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/power/power_rails.pbzero.cc
-[ 79% 98036/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/profiling/deobfuscation.pbzero.cc
-[ 79% 98037/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/profiling/heap_graph.pbzero.cc
-[ 79% 98038/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/profiling/profile_common.pbzero.cc
-[ 79% 98039/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/profiling/smaps.pbzero.cc
-[ 79% 98040/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/profiling/profile_packet.pbzero.cc
-[ 79% 98041/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/sys_stats/sys_stats.pbzero.cc
-[ 79% 98042/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/ps/process_stats.pbzero.cc
-[ 79% 98043/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/ps/process_tree.pbzero.cc
-[ 79% 98044/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/system_info/cpu_info.pbzero.cc
-[ 79% 98045/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_application_state_info.gen.cc
-[ 79% 98046/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_content_settings_event_info.gen.cc
-[ 79% 98047/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_compositor_scheduler_state.gen.cc
-[ 79% 98048/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_frame_reporter.gen.cc
-[ 79% 98049/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_histogram_sample.gen.cc
-[ 79% 98050/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_keyed_service.gen.cc
-[ 79% 98051/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_legacy_ipc.gen.cc
-[ 79% 98052/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_message_pump.gen.cc
-[ 79% 98053/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_latency_info.gen.cc
-[ 79% 98054/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_mojo_event_info.gen.cc
-[ 79% 98055/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_process_descriptor.gen.cc
-[ 79% 98056/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_renderer_scheduler_state.gen.cc
-[ 79% 98057/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_thread_descriptor.gen.cc
-[ 79% 98058/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_user_event.gen.cc
-[ 79% 98059/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_window_handle_event_info.gen.cc
-[ 79% 98060/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/counter_descriptor.gen.cc
-[ 79% 98061/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/log_message.gen.cc
-[ 79% 98062/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/debug_annotation.gen.cc
-[ 79% 98063/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/task_execution.gen.cc
-[ 79% 98064/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/process_descriptor.gen.cc
-[ 79% 98065/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/source_location.gen.cc
-[ 79% 98066/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/thread_descriptor.gen.cc
-[ 79% 98067/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_application_state_info.pbzero.cc
-[ 79% 98068/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_compositor_scheduler_state.pbzero.cc
-[ 79% 98069/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_content_settings_event_info.pbzero.cc
-[ 79% 98070/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_frame_reporter.pbzero.cc
-[ 79% 98071/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_histogram_sample.pbzero.cc
-[ 79% 98072/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_keyed_service.pbzero.cc
-[ 79% 98073/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_latency_info.pbzero.cc
-[ 79% 98074/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_legacy_ipc.pbzero.cc
-[ 79% 98075/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_message_pump.pbzero.cc
-[ 79% 98076/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_mojo_event_info.pbzero.cc
-[ 79% 98077/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_process_descriptor.pbzero.cc
-[ 79% 98078/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_renderer_scheduler_state.pbzero.cc
-[ 79% 98079/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_thread_descriptor.pbzero.cc
-[ 79% 98080/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_user_event.pbzero.cc
-[ 79% 98081/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_window_handle_event_info.pbzero.cc
-[ 79% 98082/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/counter_descriptor.pbzero.cc
-[ 79% 98083/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/debug_annotation.pbzero.cc
-[ 79% 98084/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/log_message.pbzero.cc
-[ 79% 98085/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/process_descriptor.pbzero.cc
-[ 79% 98086/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/source_location.pbzero.cc
-[ 79% 98087/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/task_execution.pbzero.cc
-[ 79% 98088/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/thread_descriptor.pbzero.cc
-[ 79% 98089/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/track_descriptor.pbzero.cc
-[ 79% 98090/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/track_event.pbzero.cc
-[ 79% 98091/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/track_descriptor.gen.cc
-[ 79% 98092/123809] //external/perfetto:trigger_perfetto clang++ src/android_internal/lazy_library_loader.cc
-[ 79% 98093/123809] //external/perfetto:trigger_perfetto clang++ src/base/ctrl_c_handler.cc
-[ 79% 98094/123809] //external/perfetto:trigger_perfetto clang++ src/android_stats/statsd_logging_helper.cc
-[ 79% 98095/123809] //external/perfetto:trigger_perfetto clang++ src/base/event_fd.cc
-[ 79% 98096/123809] //external/perfetto:trigger_perfetto clang++ src/base/file_utils.cc
-[ 79% 98097/123809] //external/perfetto:trigger_perfetto clang++ src/base/getopt_compat.cc
-[ 79% 98098/123809] //external/perfetto:trigger_perfetto clang++ src/base/logging.cc
-[ 79% 98099/123809] //external/perfetto:trigger_perfetto clang++ src/base/paged_memory.cc
-[ 79% 98100/123809] //external/perfetto:trigger_perfetto clang++ src/base/metatrace.cc
-[ 79% 98101/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/track_event.gen.cc
-[ 79% 98102/123809] //external/perfetto:trigger_perfetto clang++ src/base/periodic_task.cc
-[ 79% 98103/123809] //external/perfetto:trigger_perfetto clang++ src/base/pipe.cc
-[ 79% 98104/123809] //external/perfetto:trigger_perfetto clang++ src/base/status.cc
-[ 79% 98105/123809] //external/perfetto:trigger_perfetto clang++ src/base/string_splitter.cc
-[ 79% 98106/123809] //external/perfetto:trigger_perfetto clang++ src/base/string_view.cc
-[ 79% 98107/123809] //external/perfetto:trigger_perfetto clang++ src/base/string_utils.cc
-[ 79% 98108/123809] //external/perfetto:trigger_perfetto clang++ src/base/subprocess.cc
-[ 79% 98109/123809] //external/perfetto:trigger_perfetto clang++ src/base/subprocess_windows.cc
-[ 79% 98110/123809] //external/perfetto:trigger_perfetto clang++ src/base/thread_checker.cc
-[ 79% 98111/123809] //external/perfetto:trigger_perfetto clang++ src/base/temp_file.cc
-[ 79% 98112/123809] //external/perfetto:trigger_perfetto clang++ src/base/subprocess_posix.cc
-[ 79% 98113/123809] //external/perfetto:trigger_perfetto clang++ src/base/time.cc
-[ 79% 98114/123809] //external/perfetto:trigger_perfetto clang++ src/base/utils.cc
-[ 79% 98115/123809] //external/perfetto:trigger_perfetto clang++ src/base/thread_task_runner.cc
-[ 79% 98116/123809] //external/perfetto:trigger_perfetto clang++ src/base/version.cc
-[ 79% 98117/123809] //external/perfetto:trigger_perfetto clang++ src/base/virtual_destructors.cc
-[ 79% 98118/123809] //external/perfetto:trigger_perfetto clang++ src/base/unix_task_runner.cc
-[ 79% 98119/123809] //external/perfetto:trigger_perfetto clang++ src/base/waitable_event.cc
-[ 79% 98120/123809] //external/perfetto:trigger_perfetto clang++ src/base/uuid.cc
-[ 79% 98121/123809] //external/perfetto:trigger_perfetto clang++ src/base/watchdog_posix.cc
-[ 79% 98122/123809] //external/perfetto:trigger_perfetto clang++ src/base/unix_socket.cc
-[ 79% 98123/123809] //external/perfetto:trigger_perfetto clang++ src/ipc/service_proxy.cc
-[ 79% 98124/123809] //external/perfetto:trigger_perfetto clang++ src/ipc/buffered_frame_deserializer.cc
-[ 79% 98125/123809] //external/perfetto:trigger_perfetto clang++ src/ipc/client_impl.cc
-[ 79% 98126/123809] //external/perfetto:trigger_perfetto clang++ src/ipc/deferred.cc
-[ 79% 98127/123809] //external/perfetto:trigger_perfetto clang++ src/ipc/virtual_destructors.cc
-[ 79% 98128/123809] //external/perfetto:trigger_perfetto clang++ src/perfetto_cmd/trigger_perfetto.cc
-[ 79% 98129/123809] //external/perfetto:trigger_perfetto clang++ external/perfetto/src/perfetto_cmd/perfetto_cmd_state.gen.cc
-[ 79% 98130/123809] //external/perfetto:trigger_perfetto clang++ src/protozero/field.cc
-[ 79% 98131/123809] //external/perfetto:trigger_perfetto clang++ src/perfetto_cmd/trigger_producer.cc
-[ 79% 98132/123809] //external/perfetto:trigger_perfetto clang++ src/protozero/message_handle.cc
-[ 79% 98133/123809] //external/perfetto:trigger_perfetto clang++ src/protozero/message.cc
-[ 79% 98134/123809] //external/perfetto:trigger_perfetto clang++ src/protozero/message_arena.cc
-[ 79% 98135/123809] //external/perfetto:trigger_perfetto clang++ src/protozero/packed_repeated_fields.cc
-[ 79% 98136/123809] //external/perfetto:trigger_perfetto clang++ src/protozero/scattered_stream_null_delegate.cc
-[ 79% 98137/123809] //external/perfetto:trigger_perfetto clang++ src/protozero/proto_decoder.cc
-[ 79% 98138/123809] //external/perfetto:trigger_perfetto clang++ src/protozero/scattered_stream_writer.cc
-[ 79% 98139/123809] //external/perfetto:trigger_perfetto clang++ src/protozero/static_buffer.cc
-[ 79% 98140/123809] //external/perfetto:trigger_perfetto clang++ src/protozero/scattered_heap_buffer.cc
-[ 79% 98141/123809] //external/perfetto:trigger_perfetto clang++ src/protozero/virtual_destructors.cc
-[ 79% 98142/123809] //external/perfetto:trigger_perfetto clang++ src/tracing/trace_writer_base.cc
-[ 79% 98143/123809] //external/perfetto:trigger_perfetto clang++ src/tracing/core/id_allocator.cc
-[ 79% 98144/123809] //external/perfetto:trigger_perfetto clang++ src/tracing/core/null_trace_writer.cc
-[ 79% 98145/123809] //external/perfetto:trigger_perfetto clang++ src/tracing/core/shared_memory_abi.cc
-[ 79% 98146/123809] //external/perfetto:trigger_perfetto clang++ src/tracing/core/trace_packet.cc
-[ 79% 98147/123809] //external/perfetto:trigger_perfetto clang++ src/tracing/core/trace_writer_impl.cc
-[ 79% 98148/123809] //external/perfetto:trigger_perfetto clang++ src/tracing/core/virtual_destructors.cc
-[ 79% 98149/123809] //external/perfetto:trigger_perfetto clang++ src/tracing/ipc/default_socket.cc
-[ 79% 98150/123809] //external/perfetto:trigger_perfetto clang++ src/tracing/ipc/memfd.cc
-[ 79% 98151/123809] //external/perfetto:trigger_perfetto clang++ src/tracing/ipc/posix_shared_memory.cc
-[ 79% 98152/123809] //external/perfetto:trigger_perfetto clang++ src/perfetto_cmd/trigger_perfetto_main.cc
-[ 79% 98153/123809] //external/perfetto:trigger_perfetto clang++ src/tracing/core/shared_memory_arbiter_impl.cc
-[ 79% 98154/123809] //external/e2fsprogs/misc:tune2fs clang util.c
-[ 79% 98155/123809] //external/e2fsprogs/misc:tune2fs clang tune2fs.c
-[ 79% 98156/123809] //external/e2fsprogs/misc:tune2fs clang tune2fs.c [linux_glibc]
-[ 79% 98157/123809] //external/turbine:turbine protoc [linux_glibc common]
-[ 79% 98158/123809] create out/soong/.intermediates/frameworks/av/services/tuner/tv_tuner_frontend_info_aidl_interface-java-source/gen/timestamp
-[ 79% 98159/123809] AIDL Java frameworks/av/services/tuner/aidl/android/media/tv/tuner/TunerFrontendInfo.aidl
-[ 79% 98160/123809] AIDL Java frameworks/av/services/tuner/aidl/android/media/tv/tuner/TunerFrontendAnalogCapabilities.aidl
-[ 79% 98161/123809] AIDL Java frameworks/av/services/tuner/aidl/android/media/tv/tuner/TunerFrontendAtsc3Capabilities.aidl
-[ 79% 98162/123809] AIDL Java frameworks/av/services/tuner/aidl/android/media/tv/tuner/TunerFrontendAtscCapabilities.aidl
-[ 79% 98163/123809] AIDL Java frameworks/av/services/tuner/aidl/android/media/tv/tuner/TunerFrontendCableCapabilities.aidl
-[ 79% 98164/123809] AIDL Java frameworks/av/services/tuner/aidl/android/media/tv/tuner/TunerFrontendCapabilities.aidl
-[ 79% 98165/123809] AIDL Java frameworks/av/services/tuner/aidl/android/media/tv/tuner/TunerFrontendDtmbCapabilities.aidl
-[ 79% 98166/123809] AIDL Java frameworks/av/services/tuner/aidl/android/media/tv/tuner/TunerFrontendDvbsCapabilities.aidl
-[ 79% 98167/123809] AIDL Java frameworks/av/services/tuner/aidl/android/media/tv/tuner/TunerFrontendDvbtCapabilities.aidl
-[ 79% 98168/123809] //external/e2fsprogs/misc:tune2fs clang util.c [linux_glibc]
-[ 79% 98169/123809] AIDL Java frameworks/av/services/tuner/aidl/android/media/tv/tuner/TunerFrontendIsdbs3Capabilities.aidl
-[ 79% 98170/123809] AIDL Java frameworks/av/services/tuner/aidl/android/media/tv/tuner/TunerFrontendIsdbsCapabilities.aidl
-[ 79% 98171/123809] AIDL Java frameworks/av/services/tuner/aidl/android/media/tv/tuner/TunerFrontendIsdbtCapabilities.aidl
-[ 79% 98172/123809] create out/soong/.intermediates/frameworks/base/media/java/android/media/tv/tunerresourcemanager/tv_tuner_resource_manager_aidl_interface-java-source/gen/timestamp
-[ 79% 98173/123809] //external/e2fsprogs/misc:tune2fs link tune2fs [linux_glibc]
-[ 79% 98174/123809] AIDL Java frameworks/base/media/java/android/media/tv/tunerresourcemanager/aidl/android/media/tv/tunerresourcemanager/CasSessionRequest.aidl
-[ 79% 98175/123809] //external/e2fsprogs/misc:tune2fs install tune2fs [linux_glibc]
-[ 79% 98176/123809] AIDL Java frameworks/base/media/java/android/media/tv/tunerresourcemanager/aidl/android/media/tv/tunerresourcemanager/IResourcesReclaimListener.aidl
-[ 79% 98177/123809] host Prebuilt: tune2fs (out/host/linux-x86/obj/EXECUTABLES/tune2fs_intermediates/tune2fs)
-[ 79% 98178/123809] Install: out/host/linux-x86/bin/tune2fs
-[ 79% 98179/123809] AIDL Java frameworks/base/media/java/android/media/tv/tunerresourcemanager/aidl/android/media/tv/tunerresourcemanager/ResourceClientProfile.aidl
-[ 79% 98180/123809] AIDL Java frameworks/base/media/java/android/media/tv/tunerresourcemanager/aidl/android/media/tv/tunerresourcemanager/TunerCiCamRequest.aidl
-[ 79% 98181/123809] AIDL Java frameworks/base/media/java/android/media/tv/tunerresourcemanager/aidl/android/media/tv/tunerresourcemanager/ITunerResourceManager.aidl
-WARNING: frameworks/base/media/java/android/media/tv/tunerresourcemanager/aidl/android/media/tv/tunerresourcemanager/ITunerResourceManager.aidl:64.9-31: The method 'registerClientProfile' an array output parameter 'clientId'. Instead prefer APIs like 'int[] registerClientProfile(...). [-Wout-array]
-WARNING: frameworks/base/media/java/android/media/tv/tunerresourcemanager/aidl/android/media/tv/tunerresourcemanager/ITunerResourceManager.aidl:142.12-28: The method 'requestFrontend' an array output parameter 'frontendHandle'. Instead prefer APIs like 'int[] requestFrontend(...). [-Wout-array]
-WARNING: frameworks/base/media/java/android/media/tv/tunerresourcemanager/aidl/android/media/tv/tunerresourcemanager/ITunerResourceManager.aidl:176.12-25: The method 'requestDemux' an array output parameter 'demuxHandle'. Instead prefer APIs like 'int[] requestDemux(...). [-Wout-array]
-WARNING: frameworks/base/media/java/android/media/tv/tunerresourcemanager/aidl/android/media/tv/tunerresourcemanager/ITunerResourceManager.aidl:200.12-31: The method 'requestDescrambler' an array output parameter 'descramblerHandle'. Instead prefer APIs like 'int[] requestDescrambler(...). [-Wout-array]
-WARNING: frameworks/base/media/java/android/media/tv/tunerresourcemanager/aidl/android/media/tv/tunerresourcemanager/ITunerResourceManager.aidl:226.12-30: The method 'requestCasSession' an array output parameter 'casSessionHandle'. Instead prefer APIs like 'int[] requestCasSession(...). [-Wout-array]
-WARNING: frameworks/base/media/java/android/media/tv/tunerresourcemanager/aidl/android/media/tv/tunerresourcemanager/ITunerResourceManager.aidl:251.12-25: The method 'requestCiCam' an array output parameter 'ciCamHandle'. Instead prefer APIs like 'int[] requestCiCam(...). [-Wout-array]
-WARNING: frameworks/base/media/java/android/media/tv/tunerresourcemanager/aidl/android/media/tv/tunerresourcemanager/ITunerResourceManager.aidl:275.12-23: The method 'requestLnb' an array output parameter 'lnbHandle'. Instead prefer APIs like 'int[] requestLnb(...). [-Wout-array]
-[ 79% 98182/123809] AIDL Java frameworks/base/media/java/android/media/tv/tunerresourcemanager/aidl/android/media/tv/tunerresourcemanager/TunerDemuxRequest.aidl
-[ 79% 98183/123809] AIDL Java frameworks/base/media/java/android/media/tv/tunerresourcemanager/aidl/android/media/tv/tunerresourcemanager/TunerDescramblerRequest.aidl
-[ 79% 98184/123809] AIDL Java frameworks/base/media/java/android/media/tv/tunerresourcemanager/aidl/android/media/tv/tunerresourcemanager/TunerFrontendRequest.aidl
-[ 79% 98185/123809] AIDL Java frameworks/base/media/java/android/media/tv/tunerresourcemanager/aidl/android/media/tv/tunerresourcemanager/TunerLnbRequest.aidl
-[ 79% 98186/123809] cp out/soong/.intermediates/system/timezone/output_data/version/tz_version/android_arm64_armv8-a_cortex-a53/tz_version
-[ 79% 98187/123809] cp out/soong/.intermediates/system/timezone/output_data/version/tz_version_host/linux_glibc_common/tz_version
-[ 79% 98188/123809] target Prebuilt: tz_version (out/target/product/c7ltechn/obj/ETC/tz_version_intermediates/tz_version)
-[ 79% 98189/123809] host Prebuilt: tz_version_host (out/host/linux-x86/obj/ETC/tz_version_host_intermediates/tz_version_host)
-[ 79% 98190/123809] Install: out/target/product/c7ltechn/system/usr/share/zoneinfo/tz_version
-[ 79% 98191/123809] Install: out/host/linux-x86/usr/share/zoneinfo/tz_version
-[ 79% 98192/123809] cp out/soong/.intermediates/system/timezone/output_data/iana/tzdata/android_arm64_armv8-a_cortex-a53/tzdata
-[ 79% 98193/123809] cp out/soong/.intermediates/system/timezone/output_data/iana/tzdata_host/linux_glibc_common/tzdata
-[ 79% 98194/123809] target Prebuilt: tzdata (out/target/product/c7ltechn/obj/ETC/tzdata_intermediates/tzdata)
-[ 79% 98195/123809] host Prebuilt: tzdata_host (out/host/linux-x86/obj/ETC/tzdata_host_intermediates/tzdata_host)
-[ 79% 98196/123809] Install: out/target/product/c7ltechn/system/usr/share/zoneinfo/tzdata
-[ 79% 98197/123809] Install: out/host/linux-x86/usr/share/zoneinfo/tzdata
-[ 79% 98198/123809] Install: out/target/product/c7ltechn/recovery/root/system/lib64/libc.so
-[ 79% 98199/123809] Install: out/target/product/c7ltechn/system/lib/bootstrap/libc.so
-[ 79% 98200/123809] Install: out/target/product/c7ltechn/recovery/root/system/lib64/libm.so
-[ 79% 98201/123809] Install: out/target/product/c7ltechn/system/lib64/bootstrap/libc.so
-[ 79% 98202/123809] //system/timezone/tzdatacheck:tzdatacheck clang++ tzdatacheck.cpp [linux_glibc]
-[ 79% 98203/123809] //system/timezone/tzdatacheck:tzdatacheck link tzdatacheck [linux_glibc]
-[ 79% 98204/123809] //system/timezone/tzdatacheck:tzdatacheck install tzdatacheck [linux_glibc]
-[ 79% 98205/123809] host Prebuilt: tzdatacheck (out/host/linux-x86/obj/EXECUTABLES/tzdatacheck_intermediates/tzdatacheck)
-[ 79% 98206/123809] Install: out/host/linux-x86/bin/tzdatacheck
-[ 79% 98207/123809] cp out/soong/.intermediates/system/core/rootdir/ueventd.rc/android_arm64_armv8-a_cortex-a53/ueventd.rc
-[ 79% 98208/123809] target Prebuilt: ueventd.rc (out/target/product/c7ltechn/obj/ETC/ueventd.rc_intermediates/ueventd.rc)
-[ 79% 98209/123809] Install: out/target/product/c7ltechn/system/etc/ueventd.rc
-[ 79% 98210/123809] cp out/soong/.intermediates/system/core/rootdir/ueventd.rc/android_recovery_arm64_armv8-a_cortex-a53/ueventd.rc
+ex-a53/ueventd.rc
 [ 79% 98211/123809] target Prebuilt: ueventd.rc.recovery (out/target/product/c7ltechn/obj/ETC/ueventd.rc.recovery_intermediates/ueventd.rc.recovery)
 [ 79% 98212/123809] Install: out/target/product/c7ltechn/recovery/root/system/etc/ueventd.rc
 [ 79% 98213/123809] //frameworks/base/cmds/uinput:uinput aidl [common]
@@ -2353,3 +1587,759 @@ Warning: An API level of 1000 is not supported by this compiler. Please use an A
 [ 80% 99762/123809] //prebuilts/sdk/current/androidx:androidx.interpolator_interpolator-nodeps aapt2 link [common apex30]
 [ 80% 99763/123809] //prebuilts/sdk/current/androidx:androidx.interpolator_interpolator overlay resource file list [common apex30]
 [ 80% 99764/123809] //prebuilts/sdk/current/androidx:androidx.interpolator_interpolator aapt2 link [common apex30]
+[ 80% 99765/123809] //prebuilts/sdk/current/androidx:androidx.heifwriter_heifwriter javac [common]
+[ 80% 99766/123809] //prebuilts/sdk/current/androidx:androidx.heifwriter_heifwriter for javac [common]
+[ 80% 99767/123809] //prebuilts/sdk/current/androidx:androidx.interpolator_interpolator javac [common]
+[ 80% 99768/123809] //prebuilts/sdk/current/androidx:androidx.interpolator_interpolator for javac [common]
+[ 80% 99769/123809] //prebuilts/sdk/current/androidx:androidx.leanback_leanback-nodeps aapt2 compile zip [common]
+[ 80% 99770/123809] //prebuilts/sdk/current/androidx:androidx.leanback_leanback-preference-nodeps aapt2 compile zip [common apex30]
+[ 80% 99771/123809] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-support-core-ui-nodeps aapt2 compile zip [common]
+[ 80% 99772/123809] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-support-core-ui-nodeps aapt2 compile zip [common apex30]
+[ 80% 99773/123809] //prebuilts/sdk/current/androidx:androidx.leanback_leanback-nodeps aapt2 compile zip [common apex30]
+[ 80% 99774/123809] //prebuilts/sdk/current/androidx:androidx.legacy_legacy-support-core-utils-nodeps aapt2 compile zip [common]
+[ 80% 99775/123809] //prebuilts/sdk/current/androidx:androidx.legacy_legacy-support-core-utils-nodeps aapt2 compile zip [common apex30]
+[ 80% 99776/123809] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-support-v13-nodeps aapt2 compile zip [common]
+[ 80% 99777/123809] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-support-v13-nodeps aapt2 compile zip [common apex30]
+[ 80% 99778/123809] //prebuilts/sdk/current/androidx-legacy:androidx.lifecycle_lifecycle-extensions-nodeps aapt2 compile zip [common]
+[ 80% 99779/123809] //prebuilts/sdk/current/androidx-legacy:androidx.lifecycle_lifecycle-extensions-nodeps aapt2 compile zip [common apex30]
+[ 80% 99780/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata-core-ktx-nodeps aapt2 compile zip [common]
+[ 80% 99781/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata-core-ktx-nodeps aapt2 compile zip [common apex30]
+[ 80% 99782/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata-core-nodeps aapt2 compile zip [common]
+[ 80% 99783/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata-core-nodeps aapt2 compile zip [common apex30]
+[ 80% 99784/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata-core-nodeps overlay resource file list [common apex30]
+[ 80% 99785/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata-core-nodeps overlay resource file list [common]
+[ 80% 99786/123809] //prebuilts/sdk/current/androidx:androidx.interpolator_interpolator javac [common apex30]
+[ 80% 99787/123809] //prebuilts/sdk/current/androidx:androidx.interpolator_interpolator for javac [common apex30]
+[ 80% 99788/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata-ktx-nodeps aapt2 compile zip [common]
+[ 80% 99789/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata-nodeps aapt2 compile zip [common]
+[ 80% 99790/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata-nodeps aapt2 compile zip [common apex30]
+[ 80% 99791/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-process-nodeps aapt2 compile zip [common]
+[ 80% 99792/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-process-nodeps aapt2 compile zip [common apex30]
+[ 80% 99793/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-runtime-ktx-nodeps aapt2 compile zip [common]
+[ 80% 99794/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-runtime-ktx-nodeps aapt2 compile zip [common apex30]
+[ 80% 99795/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-runtime-nodeps aapt2 compile zip [common]
+[ 80% 99796/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-runtime-nodeps overlay resource file list [common]
+[ 80% 99797/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata-core-nodeps aapt2 link [common]
+[ 80% 99798/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata-core-nodeps aapt2 link [common apex30]
+[ 80% 99799/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata-core overlay resource file list [common]
+[ 80% 99800/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata-core overlay resource file list [common apex30]
+[ 80% 99801/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-runtime-nodeps aapt2 link [common]
+[ 80% 99802/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-runtime overlay resource file list [common]
+[ 80% 99803/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata-core aapt2 link [common apex30]
+[ 80% 99804/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata-core-ktx-nodeps overlay resource file list [common apex30]
+[ 80% 99805/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata-core aapt2 link [common]
+[ 80% 99806/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata-core-ktx-nodeps overlay resource file list [common]
+[ 80% 99807/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-runtime aapt2 link [common]
+[ 80% 99808/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata-nodeps overlay resource file list [common]
+[ 80% 99809/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata-core-ktx-nodeps aapt2 link [common apex30]
+[ 80% 99810/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata-core-ktx overlay resource file list [common apex30]
+[ 80% 99811/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata-core-ktx-nodeps aapt2 link [common]
+[ 80% 99812/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata-nodeps aapt2 link [common]
+[ 80% 99813/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata-core-ktx overlay resource file list [common]
+[ 80% 99814/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata overlay resource file list [common]
+[ 80% 99815/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata-core-ktx aapt2 link [common apex30]
+[ 80% 99816/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata-nodeps overlay resource file list [common apex30]
+[ 80% 99817/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata-core-ktx aapt2 link [common]
+[ 80% 99818/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata aapt2 link [common]
+[ 80% 99819/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-process-nodeps overlay resource file list [common]
+[ 80% 99820/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata-ktx-nodeps overlay resource file list [common]
+[ 80% 99821/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata-nodeps aapt2 link [common apex30]
+[ 80% 99822/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata overlay resource file list [common apex30]
+[ 80% 99823/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-process-nodeps aapt2 link [common]
+[ 80% 99824/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-process overlay resource file list [common]
+[ 80% 99825/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata-ktx-nodeps aapt2 link [common]
+[ 80% 99826/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata-ktx overlay resource file list [common]
+[ 80% 99827/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata aapt2 link [common apex30]
+[ 80% 99828/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-runtime-ktx-nodeps overlay resource file list [common]
+[ 80% 99829/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata-ktx aapt2 link [common]
+[ 80% 99830/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-runtime-nodeps aapt2 compile zip [common apex30]
+[ 80% 99831/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-runtime-nodeps overlay resource file list [common apex30]
+[ 80% 99832/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-process aapt2 link [common]
+[ 80% 99833/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-service-nodeps aapt2 compile zip [common]
+[ 80% 99834/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-service-nodeps overlay resource file list [common]
+[ 80% 99835/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-runtime-nodeps aapt2 link [common apex30]
+[ 80% 99836/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-runtime overlay resource file list [common apex30]
+[ 80% 99837/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-runtime-ktx-nodeps aapt2 link [common]
+[ 80% 99838/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-runtime-ktx overlay resource file list [common]
+[ 80% 99839/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-service-nodeps aapt2 link [common]
+[ 80% 99840/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-service overlay resource file list [common]
+[ 80% 99841/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-runtime aapt2 link [common apex30]
+[ 80% 99842/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-process-nodeps overlay resource file list [common apex30]
+[ 80% 99843/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-runtime-ktx aapt2 link [common]
+[ 80% 99844/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-runtime-ktx-nodeps overlay resource file list [common apex30]
+[ 80% 99845/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-service aapt2 link [common]
+[ 80% 99846/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-service-nodeps aapt2 compile zip [common apex30]
+[ 80% 99847/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-service-nodeps overlay resource file list [common apex30]
+[ 80% 99848/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-process-nodeps aapt2 link [common apex30]
+[ 80% 99849/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-process overlay resource file list [common apex30]
+[ 80% 99850/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-runtime-ktx-nodeps aapt2 link [common apex30]
+[ 80% 99851/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-runtime-ktx overlay resource file list [common apex30]
+[ 80% 99852/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-service-nodeps aapt2 link [common apex30]
+[ 80% 99853/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-service overlay resource file list [common apex30]
+[ 80% 99854/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-process aapt2 link [common apex30]
+[ 80% 99855/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-viewmodel-ktx-nodeps aapt2 compile zip [common]
+[ 80% 99856/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-viewmodel-ktx-nodeps aapt2 compile zip [common apex30]
+[ 80% 99857/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-viewmodel-nodeps aapt2 compile zip [common]
+[ 80% 99858/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-viewmodel-nodeps overlay resource file list [common]
+[ 80% 99859/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-runtime-ktx aapt2 link [common apex30]
+[ 80% 99860/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-viewmodel-nodeps aapt2 compile zip [common apex30]
+[ 80% 99861/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-viewmodel-nodeps overlay resource file list [common apex30]
+[ 80% 99862/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-service aapt2 link [common apex30]
+[ 80% 99863/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-viewmodel-savedstate-nodeps aapt2 compile zip [common]
+[ 80% 99864/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-viewmodel-savedstate-nodeps aapt2 compile zip [common apex30]
+[ 80% 99865/123809] //prebuilts/sdk/current/androidx:androidx.loader_loader-nodeps aapt2 compile zip [common]
+[ 80% 99866/123809] //prebuilts/sdk/current/androidx:androidx.loader_loader-nodeps aapt2 compile zip [common apex30]
+[ 80% 99867/123809] //prebuilts/sdk/current/androidx:androidx.localbroadcastmanager_localbroadcastmanager-nodeps aapt2 compile zip [common]
+[ 80% 99868/123809] //prebuilts/sdk/current/androidx:androidx.localbroadcastmanager_localbroadcastmanager-nodeps overlay resource file list [common]
+[ 80% 99869/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-viewmodel-nodeps aapt2 link [common]
+[ 80% 99870/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-viewmodel overlay resource file list [common]
+[ 80% 99871/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-viewmodel-nodeps aapt2 link [common apex30]
+[ 80% 99872/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-viewmodel overlay resource file list [common apex30]
+[ 80% 99873/123809] //prebuilts/sdk/current/androidx:androidx.localbroadcastmanager_localbroadcastmanager-nodeps aapt2 link [common]
+[ 80% 99874/123809] //prebuilts/sdk/current/androidx:androidx.localbroadcastmanager_localbroadcastmanager overlay resource file list [common]
+[ 80% 99875/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-viewmodel aapt2 link [common]
+[ 80% 99876/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-viewmodel aapt2 link [common apex30]
+[ 80% 99877/123809] //prebuilts/sdk/current/androidx:androidx.localbroadcastmanager_localbroadcastmanager aapt2 link [common]
+[ 80% 99878/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-viewmodel-ktx-nodeps overlay resource file list [common]
+[ 80% 99879/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-viewmodel-ktx-nodeps aapt2 link [common]
+[ 80% 99880/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-viewmodel-ktx overlay resource file list [common]
+[ 80% 99881/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-viewmodel-ktx aapt2 link [common]
+[ 80% 99882/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-viewmodel-ktx-nodeps overlay resource file list [common apex30]
+[ 80% 99883/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-viewmodel-ktx-nodeps aapt2 link [common apex30]
+[ 80% 99884/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-viewmodel-ktx overlay resource file list [common apex30]
+[ 80% 99885/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-viewmodel javac [common]
+[ 80% 99886/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-viewmodel for javac [common]
+[ 80% 99887/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-viewmodel-ktx aapt2 link [common apex30]
+[ 80% 99888/123809] //prebuilts/sdk/current/androidx:androidx.localbroadcastmanager_localbroadcastmanager-nodeps aapt2 compile zip [common apex30]
+[ 80% 99889/123809] //prebuilts/sdk/current/androidx:androidx.localbroadcastmanager_localbroadcastmanager-nodeps overlay resource file list [common apex30]
+[ 80% 99890/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-viewmodel javac [common apex30]
+[ 80% 99891/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-viewmodel for javac [common apex30]
+[ 80% 99892/123809] //prebuilts/sdk/current/androidx:androidx.media_media-nodeps aapt2 compile zip [common]
+[ 80% 99893/123809] //prebuilts/sdk/current/androidx:androidx.media_media-nodeps aapt2 compile zip [common apex30]
+[ 80% 99894/123809] //prebuilts/sdk/current/androidx:androidx.localbroadcastmanager_localbroadcastmanager-nodeps aapt2 link [common apex30]
+[ 80% 99895/123809] //prebuilts/sdk/current/androidx:androidx.localbroadcastmanager_localbroadcastmanager overlay resource file list [common apex30]
+[ 80% 99896/123809] //prebuilts/sdk/current/androidx:androidx.localbroadcastmanager_localbroadcastmanager aapt2 link [common apex30]
+[ 80% 99897/123809] //prebuilts/sdk/current/androidx:androidx.mediarouter_mediarouter-nodeps aapt2 compile zip [common]
+[ 80% 99898/123809] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-common-ktx-nodeps aapt2 compile zip [common apex30]
+[ 80% 99899/123809] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-common-nodeps aapt2 compile zip [common apex30]
+[ 80% 99900/123809] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-fragment-ktx-nodeps aapt2 compile zip [common apex30]
+[ 80% 99901/123809] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-fragment-nodeps aapt2 compile zip [common apex30]
+[ 80% 99902/123809] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-runtime-ktx-nodeps aapt2 compile zip [common apex30]
+[ 80% 99903/123809] //prebuilts/sdk/current/androidx:androidx.localbroadcastmanager_localbroadcastmanager javac [common]
+[ 80% 99904/123809] //prebuilts/sdk/current/androidx:androidx.localbroadcastmanager_localbroadcastmanager for javac [common]
+[ 80% 99905/123809] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-runtime-nodeps aapt2 compile zip [common apex30]
+[ 80% 99906/123809] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-ui-ktx-nodeps aapt2 compile zip [common apex30]
+[ 80% 99907/123809] //prebuilts/sdk/current/androidx:androidx.palette_palette-nodeps aapt2 compile zip [common]
+[ 80% 99908/123809] //prebuilts/sdk/current/androidx:androidx.percentlayout_percentlayout-nodeps aapt2 compile zip [common]
+[ 80% 99909/123809] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-ui-nodeps aapt2 compile zip [common apex30]
+[ 80% 99910/123809] //prebuilts/sdk/current/androidx:androidx.preference_preference-nodeps aapt2 compile zip [common apex30]
+[ 80% 99911/123809] //prebuilts/sdk/current/androidx:androidx.preference_preference-nodeps aapt2 compile zip [common]
+[ 80% 99912/123809] //prebuilts/sdk/current/androidx:androidx.print_print-nodeps aapt2 compile zip [common]
+[ 80% 99913/123809] //prebuilts/sdk/current/androidx:androidx.print_print-nodeps aapt2 compile zip [common apex30]
+[ 80% 99914/123809] //prebuilts/sdk/current/androidx:androidx.print_print-nodeps overlay resource file list [common]
+[ 80% 99915/123809] //prebuilts/sdk/current/androidx:androidx.print_print-nodeps overlay resource file list [common apex30]
+[ 80% 99916/123809] //prebuilts/sdk/current/androidx:androidx.print_print-nodeps aapt2 link [common]
+[ 80% 99917/123809] //prebuilts/sdk/current/androidx:androidx.print_print overlay resource file list [common]
+[ 80% 99918/123809] //prebuilts/sdk/current/androidx:androidx.print_print-nodeps aapt2 link [common apex30]
+[ 80% 99919/123809] //prebuilts/sdk/current/androidx:androidx.print_print overlay resource file list [common apex30]
+[ 80% 99920/123809] //prebuilts/sdk/current/androidx:androidx.localbroadcastmanager_localbroadcastmanager javac [common apex30]
+[ 80% 99921/123809] //prebuilts/sdk/current/androidx:androidx.print_print aapt2 link [common]
+[ 80% 99922/123809] //prebuilts/sdk/current/androidx:androidx.localbroadcastmanager_localbroadcastmanager for javac [common apex30]
+[ 80% 99923/123809] //prebuilts/sdk/current/androidx:androidx.print_print aapt2 link [common apex30]
+[ 80% 99924/123809] //prebuilts/sdk/current/androidx:androidx.recyclerview_recyclerview-nodeps aapt2 compile zip [common]
+[ 80% 99925/123809] //prebuilts/sdk/current/androidx:androidx.recyclerview_recyclerview-nodeps aapt2 compile zip [common apex30]
+[ 80% 99926/123809] //prebuilts/sdk/current/androidx:androidx.recyclerview_recyclerview-selection-nodeps aapt2 compile zip [common]
+[ 80% 99927/123809] //prebuilts/sdk/current/androidx:androidx.remotecallback_remotecallback-nodeps aapt2 compile zip [common]
+[ 80% 99928/123809] //prebuilts/sdk/current/androidx:androidx.remotecallback_remotecallback-nodeps overlay resource file list [common]
+[ 80% 99929/123809] //prebuilts/sdk/current/androidx:androidx.remotecallback_remotecallback-nodeps aapt2 link [common]
+[ 80% 99930/123809] //prebuilts/sdk/current/androidx:androidx.remotecallback_remotecallback overlay resource file list [common]
+[ 80% 99931/123809] //prebuilts/sdk/current/androidx:androidx.remotecallback_remotecallback aapt2 link [common]
+[ 80% 99932/123809] //prebuilts/sdk/current/androidx:androidx.print_print javac [common apex30]
+[ 80% 99933/123809] //prebuilts/sdk/current/androidx:androidx.print_print javac [common]
+[ 80% 99934/123809] //prebuilts/sdk/current/androidx:androidx.print_print for javac [common apex30]
+[ 80% 99935/123809] //prebuilts/sdk/current/androidx:androidx.print_print for javac [common]
+[ 80% 99936/123809] //prebuilts/sdk/current/androidx:androidx.room_room-runtime-nodeps aapt2 compile zip [common]
+[ 80% 99937/123809] //prebuilts/sdk/current/androidx:androidx.savedstate_savedstate-ktx-nodeps aapt2 compile zip [common apex30]
+[ 80% 99938/123809] //prebuilts/sdk/current/androidx:androidx.savedstate_savedstate-nodeps aapt2 compile zip [common]
+[ 80% 99939/123809] //prebuilts/sdk/current/androidx:androidx.savedstate_savedstate-nodeps overlay resource file list [common]
+[ 80% 99940/123809] //prebuilts/sdk/current/androidx:androidx.savedstate_savedstate-nodeps aapt2 compile zip [common apex30]
+[ 80% 99941/123809] //prebuilts/sdk/current/androidx:androidx.savedstate_savedstate-nodeps overlay resource file list [common apex30]
+[ 80% 99942/123809] //prebuilts/sdk/current/androidx:androidx.savedstate_savedstate-nodeps aapt2 link [common apex30]
+[ 80% 99943/123809] //prebuilts/sdk/current/androidx:androidx.savedstate_savedstate overlay resource file list [common apex30]
+[ 80% 99944/123809] //prebuilts/sdk/current/androidx:androidx.savedstate_savedstate-nodeps aapt2 link [common]
+[ 80% 99945/123809] //prebuilts/sdk/current/androidx:androidx.savedstate_savedstate overlay resource file list [common]
+[ 80% 99946/123809] //prebuilts/sdk/current/androidx:androidx.remotecallback_remotecallback javac [common]
+[ 80% 99947/123809] //prebuilts/sdk/current/androidx:androidx.remotecallback_remotecallback for javac [common]
+[ 80% 99948/123809] //prebuilts/sdk/current/androidx:androidx.slice_slice-builders-nodeps aapt2 compile zip [common]
+[ 80% 99949/123809] //prebuilts/sdk/current/androidx:androidx.slice_slice-core-nodeps aapt2 compile zip [common]
+[ 80% 99950/123809] //prebuilts/sdk/current/androidx:androidx.savedstate_savedstate aapt2 link [common apex30]
+[ 80% 99951/123809] //prebuilts/sdk/current/androidx:androidx.savedstate_savedstate aapt2 link [common]
+[ 80% 99952/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-viewmodel-savedstate-nodeps overlay resource file list [common apex30]
+[ 80% 99953/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-viewmodel-savedstate-nodeps overlay resource file list [common]
+[ 80% 99954/123809] //prebuilts/sdk/current/androidx:androidx.slice_slice-view-nodeps aapt2 compile zip [common]
+[ 80% 99955/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-viewmodel-savedstate-nodeps aapt2 link [common apex30]
+[ 80% 99956/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-viewmodel-savedstate-nodeps aapt2 link [common]
+[ 80% 99957/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-viewmodel-savedstate overlay resource file list [common apex30]
+[ 80% 99958/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-viewmodel-savedstate overlay resource file list [common]
+[ 80% 99959/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-viewmodel-savedstate aapt2 link [common]
+[ 80% 99960/123809] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-viewmodel-savedstate aapt2 link [common apex30]
+[ 80% 99961/123809] //prebuilts/sdk/current/androidx:androidx.savedstate_savedstate-ktx-nodeps overlay resource file list [common apex30]
+[ 80% 99962/123809] //prebuilts/sdk/current/androidx:androidx.savedstate_savedstate-ktx-nodeps aapt2 link [common apex30]
+[ 80% 99963/123809] //prebuilts/sdk/current/androidx:androidx.savedstate_savedstate-ktx overlay resource file list [common apex30]
+[ 80% 99964/123809] //prebuilts/sdk/current/androidx:androidx.savedstate_savedstate-ktx aapt2 link [common apex30]
+[ 80% 99965/123809] //prebuilts/sdk/current/androidx:androidx.slidingpanelayout_slidingpanelayout-nodeps aapt2 compile zip [common]
+[ 80% 99966/123809] //prebuilts/sdk/current/androidx:androidx.savedstate_savedstate javac [common]
+[ 80% 99967/123809] //prebuilts/sdk/current/androidx:androidx.slidingpanelayout_slidingpanelayout-nodeps aapt2 compile zip [common apex30]
+[ 80% 99968/123809] //prebuilts/sdk/current/androidx:androidx.savedstate_savedstate for javac [common]
+[ 80% 99969/123809] //prebuilts/sdk/current/androidx:androidx.sqlite_sqlite-framework-nodeps aapt2 compile zip [common]
+[ 80% 99970/123809] //prebuilts/sdk/current/androidx:androidx.sqlite_sqlite-nodeps aapt2 compile zip [common]
+[ 80% 99971/123809] //prebuilts/sdk/current/androidx:androidx.swiperefreshlayout_swiperefreshlayout-nodeps aapt2 compile zip [common]
+[ 80% 99972/123809] //prebuilts/sdk/current/androidx:androidx.sqlite_sqlite-nodeps overlay resource file list [common]
+[ 80% 99973/123809] //prebuilts/sdk/current/androidx:androidx.swiperefreshlayout_swiperefreshlayout-nodeps aapt2 compile zip [common apex30]
+[ 80% 99974/123809] //prebuilts/sdk/current/androidx:androidx.tracing_tracing-nodeps aapt2 compile zip [common]
+[ 80% 99975/123809] //prebuilts/sdk/current/androidx:androidx.tracing_tracing-nodeps overlay resource file list [common]
+[ 80% 99976/123809] //prebuilts/sdk/current/androidx:androidx.sqlite_sqlite-nodeps aapt2 link [common]
+[ 80% 99977/123809] //prebuilts/sdk/current/androidx:androidx.sqlite_sqlite overlay resource file list [common]
+[ 80% 99978/123809] //prebuilts/sdk/current/androidx:androidx.tracing_tracing-nodeps aapt2 link [common]
+[ 80% 99979/123809] //prebuilts/sdk/current/androidx:androidx.tracing_tracing overlay resource file list [common]
+[ 80% 99980/123809] //prebuilts/sdk/current/androidx:androidx.sqlite_sqlite aapt2 link [common]
+[ 80% 99981/123809] //prebuilts/sdk/current/androidx:androidx.tracing_tracing aapt2 link [common]
+[ 80% 99982/123809] //prebuilts/sdk/current/androidx:androidx.sqlite_sqlite-framework-nodeps overlay resource file list [common]
+[ 80% 99983/123809] //prebuilts/sdk/current/androidx:androidx.savedstate_savedstate javac [common apex30]
+[ 80% 99984/123809] //prebuilts/sdk/current/androidx:androidx.savedstate_savedstate for javac [common apex30]
+[ 80% 99985/123809] //prebuilts/sdk/current/androidx:androidx.sqlite_sqlite-framework-nodeps aapt2 link [common]
+[ 80% 99986/123809] //prebuilts/sdk/current/androidx:androidx.sqlite_sqlite-framework overlay resource file list [common]
+[ 80% 99987/123809] //prebuilts/sdk/current/androidx:androidx.sqlite_sqlite-framework aapt2 link [common]
+[ 80% 99988/123809] //prebuilts/sdk/current/androidx:androidx.room_room-runtime-nodeps overlay resource file list [common]
+[ 80% 99989/123809] //prebuilts/sdk/current/androidx:androidx.room_room-runtime-nodeps aapt2 link [common]
+[ 80% 99990/123809] //prebuilts/sdk/current/androidx:androidx.room_room-runtime overlay resource file list [common]
+[ 80% 99991/123809] //prebuilts/sdk/current/androidx:androidx.room_room-runtime aapt2 link [common]
+[ 80% 99992/123809] //prebuilts/sdk/current/androidx:androidx.tracing_tracing-nodeps aapt2 compile zip [common apex30]
+[ 80% 99993/123809] //prebuilts/sdk/current/androidx:androidx.tracing_tracing-nodeps overlay resource file list [common apex30]
+[ 80% 99994/123809] //prebuilts/sdk/current/androidx:androidx.sqlite_sqlite javac [common]
+[ 80% 99995/123809] //prebuilts/sdk/current/androidx:androidx.tracing_tracing javac [common]
+[ 80% 99996/123809] //prebuilts/sdk/current/androidx:androidx.sqlite_sqlite for javac [common]
+[ 80% 99997/123809] //prebuilts/sdk/current/androidx:androidx.tracing_tracing for javac [common]
+[ 80% 99998/123809] //prebuilts/sdk/current/androidx:androidx.transition_transition-nodeps aapt2 compile zip [common]
+[ 80% 99999/123809] //prebuilts/sdk/current/androidx:androidx.transition_transition-nodeps aapt2 compile zip [common apex30]
+[ 80% 100000/123809] //prebuilts/sdk/current/androidx:androidx.vectordrawable_vectordrawable-animated-nodeps aapt2 compile zip [common]
+[ 80% 100001/123809] //prebuilts/sdk/current/androidx:androidx.vectordrawable_vectordrawable-animated-nodeps aapt2 compile zip [common apex30]
+[ 80% 100002/123809] //prebuilts/sdk/current/androidx:androidx.vectordrawable_vectordrawable-nodeps aapt2 compile zip [common]
+[ 80% 100003/123809] //prebuilts/sdk/current/androidx:androidx.vectordrawable_vectordrawable-nodeps aapt2 compile zip [common apex30]
+[ 80% 100004/123809] //prebuilts/sdk/current/androidx:androidx.versionedparcelable_versionedparcelable-nodeps aapt2 compile zip [common]
+[ 80% 100005/123809] //prebuilts/sdk/current/androidx:androidx.versionedparcelable_versionedparcelable-nodeps aapt2 compile zip [common apex30]
+[ 80% 100006/123809] //prebuilts/sdk/current/androidx:androidx.versionedparcelable_versionedparcelable-nodeps overlay resource file list [common]
+[ 80% 100007/123809] //prebuilts/sdk/current/androidx:androidx.versionedparcelable_versionedparcelable-nodeps overlay resource file list [common apex30]
+[ 80% 100008/123809] //prebuilts/sdk/current/androidx:androidx.tracing_tracing-nodeps aapt2 link [common apex30]
+[ 80% 100009/123809] //prebuilts/sdk/current/androidx:androidx.tracing_tracing overlay resource file list [common apex30]
+[ 80% 100010/123809] //prebuilts/sdk/current/androidx:androidx.versionedparcelable_versionedparcelable-nodeps aapt2 link [common]
+[ 80% 100011/123809] //prebuilts/sdk/current/androidx:androidx.versionedparcelable_versionedparcelable overlay resource file list [common]
+[ 80% 100012/123809] //prebuilts/sdk/current/androidx:androidx.versionedparcelable_versionedparcelable-nodeps aapt2 link [common apex30]
+[ 80% 100013/123809] //prebuilts/sdk/current/androidx:androidx.versionedparcelable_versionedparcelable overlay resource file list [common apex30]
+[ 80% 100014/123809] //prebuilts/sdk/current/androidx:androidx.tracing_tracing aapt2 link [common apex30]
+[ 80% 100015/123809] //prebuilts/sdk/current/androidx:androidx.versionedparcelable_versionedparcelable aapt2 link [common]
+[ 80% 100016/123809] //prebuilts/sdk/current/androidx:androidx.versionedparcelable_versionedparcelable aapt2 link [common apex30]
+[ 80% 100017/123809] //prebuilts/sdk/current/androidx:androidx.core_core-nodeps overlay resource file list [common]
+[ 80% 100018/123809] //prebuilts/sdk/current/androidx:androidx.core_core-nodeps overlay resource file list [common apex30]
+[ 80% 100019/123809] //prebuilts/sdk/current/androidx:androidx.core_core-nodeps aapt2 link [common apex30]
+[ 80% 100020/123809] //prebuilts/sdk/current/androidx:androidx.core_core overlay resource file list [common apex30]
+[ 80% 100021/123809] //prebuilts/sdk/current/androidx:androidx.core_core-nodeps aapt2 link [common]
+[ 80% 100022/123809] //prebuilts/sdk/current/androidx:androidx.core_core overlay resource file list [common]
+[ 80% 100023/123809] //prebuilts/sdk/current/androidx:androidx.core_core aapt2 link [common apex30]
+[ 80% 100024/123809] //external/libtextclassifier/java:TextClassifierServiceLibNoManifest overlay resource file list [common apex30]
+[ 80% 100025/123809] //prebuilts/sdk/current/androidx:androidx.core_core aapt2 link [common]
+[ 80% 100026/123809] //prebuilts/sdk/current/androidx:androidx.activity_activity-nodeps overlay resource file list [common apex30]
+[ 80% 100027/123809] Copy: out/target/common/obj/JAVA_LIBRARIES/androidx.core_core_intermediates/package-res.apk
+[ 80% 100028/123809] Copy: out/target/common/obj/JAVA_LIBRARIES/androidx.core_core_intermediates/extra_packages
+[ 80% 100029/123809] //frameworks/base/packages/PrintRecommendationService:PrintRecommendationService overlay resource file list [common]
+[ 80% 100030/123809] //prebuilts/sdk/current/androidx:androidx.activity_activity-nodeps overlay resource file list [common]
+[ 80% 100031/123809] //prebuilts/sdk/current/androidx:androidx.tracing_tracing javac [common apex30]
+[ 80% 100032/123809] //prebuilts/sdk/current/androidx:androidx.asynclayoutinflater_asynclayoutinflater-nodeps overlay resource file list [common]
+[ 80% 100033/123809] //prebuilts/sdk/current/androidx:androidx.activity_activity-nodeps aapt2 link [common apex30]
+[ 80% 100034/123809] //prebuilts/sdk/current/androidx:androidx.activity_activity overlay resource file list [common apex30]
+[ 80% 100035/123809] //prebuilts/sdk/current/androidx:androidx.activity_activity-nodeps aapt2 link [common]
+[ 80% 100036/123809] //prebuilts/sdk/current/androidx:androidx.activity_activity overlay resource file list [common]
+[ 80% 100037/123809] //prebuilts/sdk/current/androidx:androidx.asynclayoutinflater_asynclayoutinflater-nodeps aapt2 link [common]
+[ 80% 100038/123809] //prebuilts/sdk/current/androidx:androidx.asynclayoutinflater_asynclayoutinflater overlay resource file list [common]
+[ 80% 100039/123809] //prebuilts/sdk/current/androidx:androidx.activity_activity aapt2 link [common apex30]
+[ 80% 100040/123809] //prebuilts/sdk/current/androidx:androidx.activity_activity aapt2 link [common]
+[ 80% 100041/123809] //prebuilts/sdk/current/androidx:androidx.asynclayoutinflater_asynclayoutinflater-nodeps overlay resource file list [common apex30]
+[ 80% 100042/123809] //prebuilts/sdk/current/androidx:androidx.autofill_autofill-nodeps overlay resource file list [common apex30]
+[ 80% 100043/123809] //prebuilts/sdk/current/androidx:androidx.autofill_autofill-nodeps aapt2 link [common apex30]
+[ 80% 100044/123809] //prebuilts/sdk/current/androidx:androidx.autofill_autofill overlay resource file list [common apex30]
+[ 80% 100045/123809] //prebuilts/sdk/current/androidx:androidx.asynclayoutinflater_asynclayoutinflater aapt2 link [common]
+[ 80% 100046/123809] //prebuilts/sdk/current/androidx:androidx.cardview_cardview-nodeps overlay resource file list [common]
+[ 80% 100047/123809] //prebuilts/sdk/current/androidx:androidx.asynclayoutinflater_asynclayoutinflater-nodeps aapt2 link [common apex30]
+[ 80% 100048/123809] //prebuilts/sdk/current/androidx:androidx.asynclayoutinflater_asynclayoutinflater overlay resource file list [common apex30]
+[ 80% 100049/123809] //prebuilts/sdk/current/androidx:androidx.autofill_autofill aapt2 link [common apex30]
+[ 80% 100050/123809] //prebuilts/sdk/current/androidx:androidx.cardview_cardview-nodeps overlay resource file list [common apex30]
+[ 80% 100051/123809] //prebuilts/sdk/current/androidx:androidx.cardview_cardview-nodeps aapt2 link [common]
+[ 80% 100052/123809] //prebuilts/sdk/current/androidx:androidx.cardview_cardview overlay resource file list [common]
+[ 80% 100053/123809] //prebuilts/sdk/current/androidx:androidx.asynclayoutinflater_asynclayoutinflater aapt2 link [common apex30]
+[ 80% 100054/123809] //prebuilts/sdk/current/androidx:androidx.core_core-ktx-nodeps overlay resource file list [common]
+[ 80% 100055/123809] //prebuilts/sdk/current/androidx:androidx.cardview_cardview-nodeps aapt2 link [common apex30]
+[ 80% 100056/123809] //prebuilts/sdk/current/androidx:androidx.cardview_cardview overlay resource file list [common apex30]
+[ 80% 100057/123809] //prebuilts/sdk/current/androidx:androidx.cardview_cardview aapt2 link [common]
+[ 80% 100058/123809] //prebuilts/sdk/current/androidx:androidx.core_core-ktx-nodeps overlay resource file list [common apex30]
+[ 80% 100059/123809] //prebuilts/sdk/current/androidx:androidx.core_core-ktx-nodeps aapt2 link [common]
+[ 80% 100060/123809] //prebuilts/sdk/current/androidx:androidx.core_core-ktx overlay resource file list [common]
+[ 80% 100061/123809] //prebuilts/sdk/current/androidx:androidx.cardview_cardview aapt2 link [common apex30]
+[ 80% 100062/123809] //prebuilts/sdk/current/androidx:androidx.customview_customview-nodeps overlay resource file list [common]
+[ 80% 100063/123809] //prebuilts/sdk/current/androidx:androidx.core_core-ktx-nodeps aapt2 link [common apex30]
+[ 80% 100064/123809] //prebuilts/sdk/current/androidx:androidx.core_core-ktx overlay resource file list [common apex30]
+[ 80% 100065/123809] //prebuilts/sdk/current/androidx:androidx.core_core-ktx aapt2 link [common]
+[ 80% 100066/123809] //prebuilts/sdk/current/androidx:androidx.customview_customview-nodeps overlay resource file list [common apex30]
+[ 80% 100067/123809] //prebuilts/sdk/current/androidx:androidx.customview_customview-nodeps aapt2 link [common]
+[ 80% 100068/123809] //prebuilts/sdk/current/androidx:androidx.customview_customview overlay resource file list [common]
+[ 80% 100069/123809] //prebuilts/sdk/current/androidx:androidx.customview_customview-nodeps aapt2 link [common apex30]
+[ 80% 100070/123809] //prebuilts/sdk/current/androidx:androidx.customview_customview overlay resource file list [common apex30]
+[ 80% 100071/123809] //prebuilts/sdk/current/androidx:androidx.core_core-ktx aapt2 link [common apex30]
+[ 80% 100072/123809] //prebuilts/sdk/current/androidx:androidx.activity_activity-ktx-nodeps overlay resource file list [common apex30]
+[ 80% 100073/123809] //prebuilts/sdk/current/androidx:androidx.customview_customview aapt2 link [common]
+[ 80% 100074/123809] //prebuilts/sdk/current/androidx:androidx.coordinatorlayout_coordinatorlayout-nodeps overlay resource file list [common]
+[ 80% 100075/123809] //prebuilts/sdk/current/androidx:androidx.customview_customview aapt2 link [common apex30]
+[ 80% 100076/123809] //prebuilts/sdk/current/androidx:androidx.coordinatorlayout_coordinatorlayout-nodeps overlay resource file list [common apex30]
+[ 80% 100077/123809] //prebuilts/sdk/current/androidx:androidx.activity_activity-ktx-nodeps aapt2 link [common apex30]
+[ 80% 100078/123809] //prebuilts/sdk/current/androidx:androidx.coordinatorlayout_coordinatorlayout-nodeps aapt2 link [common]
+[ 80% 100079/123809] //prebuilts/sdk/current/androidx:androidx.activity_activity-ktx overlay resource file list [common apex30]
+[ 80% 100080/123809] //prebuilts/sdk/current/androidx:androidx.coordinatorlayout_coordinatorlayout overlay resource file list [common]
+[ 80% 100081/123809] //prebuilts/sdk/current/androidx:androidx.coordinatorlayout_coordinatorlayout-nodeps aapt2 link [common apex30]
+[ 80% 100082/123809] //prebuilts/sdk/current/androidx:androidx.coordinatorlayout_coordinatorlayout overlay resource file list [common apex30]
+[ 80% 100083/123809] //prebuilts/sdk/current/androidx:androidx.activity_activity-ktx aapt2 link [common apex30]
+[ 80% 100084/123809] //prebuilts/sdk/current/androidx:androidx.drawerlayout_drawerlayout-nodeps overlay resource file list [common]
+[ 80% 100085/123809] //prebuilts/sdk/current/androidx:androidx.coordinatorlayout_coordinatorlayout aapt2 link [common]
+[ 80% 100086/123809] //prebuilts/sdk/current/androidx:androidx.drawerlayout_drawerlayout-nodeps overlay resource file list [common apex30]
+[ 80% 100087/123809] //prebuilts/sdk/current/androidx:androidx.coordinatorlayout_coordinatorlayout aapt2 link [common apex30]
+[ 80% 100088/123809] //prebuilts/sdk/current/androidx:androidx.dynamicanimation_dynamicanimation-nodeps overlay resource file list [common]
+[ 80% 100089/123809] //prebuilts/sdk/current/androidx:androidx.drawerlayout_drawerlayout-nodeps aapt2 link [common]
+[ 80% 100090/123809] //prebuilts/sdk/current/androidx:androidx.drawerlayout_drawerlayout overlay resource file list [common]
+[ 80% 100091/123809] //prebuilts/sdk/current/androidx:androidx.drawerlayout_drawerlayout-nodeps aapt2 link [common apex30]
+[ 80% 100092/123809] //prebuilts/sdk/current/androidx:androidx.drawerlayout_drawerlayout overlay resource file list [common apex30]
+[ 80% 100093/123809] //prebuilts/sdk/current/androidx:androidx.dynamicanimation_dynamicanimation-nodeps aapt2 link [common]
+[ 80% 100094/123809] //prebuilts/sdk/current/androidx:androidx.dynamicanimation_dynamicanimation overlay resource file list [common]
+[ 80% 100095/123809] //prebuilts/sdk/current/androidx:androidx.drawerlayout_drawerlayout aapt2 link [common apex30]
+[ 80% 100096/123809] //prebuilts/sdk/current/androidx:androidx.drawerlayout_drawerlayout aapt2 link [common]
+[ 80% 100097/123809] //prebuilts/sdk/current/androidx:androidx.dynamicanimation_dynamicanimation-nodeps overlay resource file list [common apex30]
+[ 80% 100098/123809] //prebuilts/sdk/current/androidx:androidx.gridlayout_gridlayout-nodeps overlay resource file list [common]
+[ 80% 100099/123809] //prebuilts/sdk/current/androidx:androidx.dynamicanimation_dynamicanimation aapt2 link [common]
+[ 80% 100100/123809] //frameworks/base/packages/SystemUI/shared:SystemUISharedLib overlay resource file list [common]
+[ 80% 100101/123809] //prebuilts/sdk/current/androidx:androidx.loader_loader-nodeps overlay resource file list [common]
+[ 80% 100102/123809] //prebuilts/sdk/current/androidx:androidx.dynamicanimation_dynamicanimation-nodeps aapt2 link [common apex30]
+[ 80% 100103/123809] //prebuilts/sdk/current/androidx:androidx.dynamicanimation_dynamicanimation overlay resource file list [common apex30]
+[ 80% 100104/123809] //prebuilts/sdk/current/androidx:androidx.gridlayout_gridlayout-nodeps aapt2 link [common]
+[ 80% 100105/123809] //prebuilts/sdk/current/androidx:androidx.gridlayout_gridlayout overlay resource file list [common]
+[ 80% 100106/123809] //prebuilts/sdk/current/androidx:androidx.loader_loader-nodeps aapt2 link [common]
+[ 80% 100107/123809] //prebuilts/sdk/current/androidx:androidx.loader_loader overlay resource file list [common]
+[ 80% 100108/123809] //prebuilts/sdk/current/androidx:androidx.dynamicanimation_dynamicanimation aapt2 link [common apex30]
+[ 80% 100109/123809] //prebuilts/sdk/current/androidx:androidx.loader_loader-nodeps overlay resource file list [common apex30]
+[ 80% 100110/123809] //prebuilts/sdk/current/androidx:androidx.gridlayout_gridlayout aapt2 link [common]
+[ 80% 100111/123809] //prebuilts/sdk/current/androidx:androidx.media_media-nodeps overlay resource file list [common]
+[ 80% 100112/123809] //prebuilts/sdk/current/androidx:androidx.loader_loader aapt2 link [common]
+[ 80% 100113/123809] //prebuilts/sdk/current/androidx:androidx.legacy_legacy-support-core-utils-nodeps overlay resource file list [common]
+[ 80% 100114/123809] //prebuilts/sdk/current/androidx:androidx.loader_loader-nodeps aapt2 link [common apex30]
+[ 80% 100115/123809] //prebuilts/sdk/current/androidx:androidx.loader_loader overlay resource file list [common apex30]
+[ 80% 100116/123809] //prebuilts/sdk/current/androidx:androidx.media_media-nodeps aapt2 link [common]
+[ 80% 100117/123809] //prebuilts/sdk/current/androidx:androidx.media_media overlay resource file list [common]
+[ 80% 100118/123809] //prebuilts/sdk/current/androidx:androidx.legacy_legacy-support-core-utils-nodeps aapt2 link [common]
+[ 80% 100119/123809] //prebuilts/sdk/current/androidx:androidx.legacy_legacy-support-core-utils overlay resource file list [common]
+[ 80% 100120/123809] //prebuilts/sdk/current/androidx:androidx.loader_loader aapt2 link [common apex30]
+[ 80% 100121/123809] //prebuilts/sdk/current/androidx:androidx.legacy_legacy-support-core-utils-nodeps overlay resource file list [common apex30]
+[ 80% 100122/123809] //prebuilts/sdk/current/androidx:androidx.media_media aapt2 link [common]
+[ 80% 100123/123809] Copy: out/target/common/obj/JAVA_LIBRARIES/androidx.media_media_intermediates/package-res.apk
+[ 80% 100124/123809] Copy: out/target/common/obj/JAVA_LIBRARIES/androidx.media_media_intermediates/extra_packages
+[ 80% 100125/123809] //prebuilts/sdk/current/androidx:androidx.legacy_legacy-support-core-utils aapt2 link [common]
+[ 80% 100126/123809] //prebuilts/sdk/current/androidx:androidx.media_media-nodeps overlay resource file list [common apex30]
+[ 80% 100127/123809] Copy: out/target/common/obj/JAVA_LIBRARIES/androidx.legacy_legacy-support-core-utils_intermediates/package-res.apk
+[ 80% 100128/123809] Copy: out/target/common/obj/JAVA_LIBRARIES/androidx.legacy_legacy-support-core-utils_intermediates/extra_packages
+[ 80% 100129/123809] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-common-nodeps overlay resource file list [common apex30]
+[ 80% 100130/123809] //prebuilts/sdk/current/androidx:androidx.legacy_legacy-support-core-utils-nodeps aapt2 link [common apex30]
+[ 80% 100131/123809] //prebuilts/sdk/current/androidx:androidx.legacy_legacy-support-core-utils overlay resource file list [common apex30]
+[ 80% 100132/123809] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-common-nodeps aapt2 link [common apex30]
+[ 80% 100133/123809] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-common overlay resource file list [common apex30]
+[ 80% 100134/123809] //prebuilts/sdk/current/androidx:androidx.media_media-nodeps aapt2 link [common apex30]
+[ 80% 100135/123809] //prebuilts/sdk/current/androidx:androidx.media_media overlay resource file list [common apex30]
+[ 80% 100136/123809] //prebuilts/sdk/current/androidx:androidx.legacy_legacy-support-core-utils aapt2 link [common apex30]
+[ 80% 100137/123809] //prebuilts/sdk/current/androidx:androidx.palette_palette-nodeps overlay resource file list [common]
+[ 80% 100138/123809] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-common aapt2 link [common apex30]
+[ 80% 100139/123809] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-common-ktx-nodeps overlay resource file list [common apex30]
+[ 80% 100140/123809] //prebuilts/sdk/current/androidx:androidx.media_media aapt2 link [common apex30]
+[ 80% 100141/123809] //prebuilts/sdk/current/androidx:androidx.percentlayout_percentlayout-nodeps overlay resource file list [common]
+[ 80% 100142/123809] //prebuilts/sdk/current/androidx:androidx.palette_palette-nodeps aapt2 link [common]
+[ 80% 100143/123809] //prebuilts/sdk/current/androidx:androidx.palette_palette overlay resource file list [common]
+[ 80% 100144/123809] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-common-ktx-nodeps aapt2 link [common apex30]
+[ 80% 100145/123809] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-common-ktx overlay resource file list [common apex30]
+[ 80% 100146/123809] //prebuilts/sdk/current/androidx:androidx.percentlayout_percentlayout-nodeps aapt2 link [common]
+[ 80% 100147/123809] //prebuilts/sdk/current/androidx:androidx.percentlayout_percentlayout overlay resource file list [common]
+[ 80% 100148/123809] //prebuilts/sdk/current/androidx:androidx.palette_palette aapt2 link [common]
+[ 80% 100149/123809] Copy: out/target/common/obj/JAVA_LIBRARIES/androidx.palette_palette_intermediates/package-res.apk
+[ 80% 100150/123809] Copy: out/target/common/obj/JAVA_LIBRARIES/androidx.palette_palette_intermediates/extra_packages
+[ 80% 100151/123809] //prebuilts/sdk/current/androidx:androidx.recyclerview_recyclerview-nodeps overlay resource file list [common]
+[ 80% 100152/123809] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-common-ktx aapt2 link [common apex30]
+[ 80% 100153/123809] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-runtime-nodeps overlay resource file list [common apex30]
+[ 80% 100154/123809] //prebuilts/sdk/current/androidx:androidx.percentlayout_percentlayout aapt2 link [common]
+[ 80% 100155/123809] //prebuilts/sdk/current/androidx:androidx.recyclerview_recyclerview-nodeps overlay resource file list [common apex30]
+[ 80% 100156/123809] //prebuilts/sdk/current/androidx:androidx.recyclerview_recyclerview-nodeps aapt2 link [common]
+[ 80% 100157/123809] //prebuilts/sdk/current/androidx:androidx.recyclerview_recyclerview overlay resource file list [common]
+[ 80% 100158/123809] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-runtime-nodeps aapt2 link [common apex30]
+[ 80% 100159/123809] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-runtime overlay resource file list [common apex30]
+[ 80% 100160/123809] //prebuilts/sdk/current/androidx:androidx.recyclerview_recyclerview-nodeps aapt2 link [common apex30]
+[ 80% 100161/123809] //prebuilts/sdk/current/androidx:androidx.recyclerview_recyclerview overlay resource file list [common apex30]
+[ 80% 100162/123809] //prebuilts/sdk/current/androidx:androidx.recyclerview_recyclerview aapt2 link [common]
+[ 80% 100163/123809] Copy: out/target/common/obj/JAVA_LIBRARIES/androidx.recyclerview_recyclerview_intermediates/package-res.apk
+[ 80% 100164/123809] Copy: out/target/common/obj/JAVA_LIBRARIES/androidx.recyclerview_recyclerview_intermediates/extra_packages
+[ 80% 100165/123809] //frameworks/base/packages/EasterEgg:EasterEgg overlay resource file list [common]
+[ 80% 100166/123809] //packages/apps/QuickAccessWallet:QuickAccessWallet overlay resource file list [common]
+[ 80% 100167/123809] //frameworks/base/packages/SettingsLib/ActionBarShadow:SettingsLibActionBarShadow overlay resource file list [common]
+[ 80% 100168/123809] //prebuilts/sdk/current/androidx:androidx.recyclerview_recyclerview-selection-nodeps overlay resource file list [common]
+[ 80% 100169/123809] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-runtime aapt2 link [common apex30]
+[ 80% 100170/123809] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-runtime-ktx-nodeps overlay resource file list [common apex30]
+[ 80% 100171/123809] //prebuilts/sdk/current/androidx:androidx.recyclerview_recyclerview aapt2 link [common apex30]
+[ 80% 100172/123809] //frameworks/base/packages/SettingsLib/ActionBarShadow:SettingsLibActionBarShadow overlay resource file list [common apex30]
+[ 80% 100173/123809] //prebuilts/sdk/current/androidx:androidx.slidingpanelayout_slidingpanelayout-nodeps overlay resource file list [common]
+[ 80% 100174/123809] //prebuilts/sdk/current/androidx:androidx.recyclerview_recyclerview-selection-nodeps aapt2 link [common]
+[ 80% 100175/123809] //prebuilts/sdk/current/androidx:androidx.recyclerview_recyclerview-selection overlay resource file list [common]
+[ 80% 100176/123809] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-runtime-ktx-nodeps aapt2 link [common apex30]
+[ 80% 100177/123809] //prebuilts/sdk/current/androidx:androidx.slidingpanelayout_slidingpanelayout-nodeps aapt2 link [common]
+[ 80% 100178/123809] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-runtime-ktx overlay resource file list [common apex30]
+[ 80% 100179/123809] //prebuilts/sdk/current/androidx:androidx.slidingpanelayout_slidingpanelayout overlay resource file list [common]
+[ 80% 100180/123809] //prebuilts/sdk/current/androidx:androidx.recyclerview_recyclerview-selection aapt2 link [common]
+[ 80% 100181/123809] //prebuilts/sdk/current/androidx:androidx.slidingpanelayout_slidingpanelayout-nodeps overlay resource file list [common apex30]
+[ 80% 100182/123809] //prebuilts/sdk/current/androidx:androidx.slidingpanelayout_slidingpanelayout aapt2 link [common]
+[ 80% 100183/123809] //prebuilts/sdk/current/androidx:androidx.swiperefreshlayout_swiperefreshlayout-nodeps overlay resource file list [common]
+[ 80% 100184/123809] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-runtime-ktx aapt2 link [common apex30]
+[ 80% 100185/123809] //prebuilts/sdk/current/androidx:androidx.swiperefreshlayout_swiperefreshlayout-nodeps overlay resource file list [common apex30]
+[ 80% 100186/123809] //prebuilts/sdk/current/androidx:androidx.slidingpanelayout_slidingpanelayout-nodeps aapt2 link [common apex30]
+[ 80% 100187/123809] //prebuilts/sdk/current/androidx:androidx.slidingpanelayout_slidingpanelayout overlay resource file list [common apex30]
+[ 80% 100188/123809] //prebuilts/sdk/current/androidx:androidx.swiperefreshlayout_swiperefreshlayout-nodeps aapt2 link [common]
+[ 80% 100189/123809] //prebuilts/sdk/current/androidx:androidx.swiperefreshlayout_swiperefreshlayout overlay resource file list [common]
+[ 80% 100190/123809] //prebuilts/sdk/current/androidx:androidx.swiperefreshlayout_swiperefreshlayout-nodeps aapt2 link [common apex30]
+[ 80% 100191/123809] //prebuilts/sdk/current/androidx:androidx.swiperefreshlayout_swiperefreshlayout overlay resource file list [common apex30]
+[ 80% 100192/123809] //prebuilts/sdk/current/androidx:androidx.swiperefreshlayout_swiperefreshlayout aapt2 link [common]
+[ 80% 100193/123809] //prebuilts/sdk/current/androidx:androidx.slidingpanelayout_slidingpanelayout aapt2 link [common apex30]
+[ 80% 100194/123809] //prebuilts/sdk/current/androidx:androidx.tracing_tracing for javac [common apex30]
+[ 80% 100195/123809] //prebuilts/sdk/current/androidx:androidx.swiperefreshlayout_swiperefreshlayout aapt2 link [common apex30]
+[ 80% 100196/123809] //prebuilts/sdk/current/androidx:androidx.transition_transition-nodeps overlay resource file list [common]
+[ 80% 100197/123809] //prebuilts/sdk/current/androidx:androidx.transition_transition-nodeps overlay resource file list [common apex30]
+[ 80% 100198/123809] //prebuilts/sdk/current/androidx:androidx.vectordrawable_vectordrawable-nodeps overlay resource file list [common]
+[ 80% 100199/123809] //prebuilts/sdk/current/androidx:androidx.vectordrawable_vectordrawable-nodeps aapt2 link [common]
+[ 80% 100200/123809] //prebuilts/sdk/current/androidx:androidx.vectordrawable_vectordrawable overlay resource file list [common]
+[ 80% 100201/123809] //prebuilts/sdk/current/androidx:androidx.transition_transition-nodeps aapt2 link [common]
+[ 80% 100202/123809] //prebuilts/sdk/current/androidx:androidx.transition_transition-nodeps aapt2 link [common apex30]
+[ 80% 100203/123809] //prebuilts/sdk/current/androidx:androidx.transition_transition overlay resource file list [common]
+[ 80% 100204/123809] //prebuilts/sdk/current/androidx:androidx.transition_transition overlay resource file list [common apex30]
+[ 80% 100205/123809] //prebuilts/sdk/current/androidx:androidx.vectordrawable_vectordrawable aapt2 link [common]
+[ 80% 100206/123809] //prebuilts/sdk/current/androidx:androidx.transition_transition aapt2 link [common apex30]
+[ 80% 100207/123809] //prebuilts/sdk/current/androidx:androidx.vectordrawable_vectordrawable-animated-nodeps overlay resource file list [common]
+[ 80% 100208/123809] //prebuilts/sdk/current/androidx:androidx.vectordrawable_vectordrawable-nodeps overlay resource file list [common apex30]
+[ 80% 100209/123809] //prebuilts/sdk/current/androidx:androidx.transition_transition aapt2 link [common]
+[ 80% 100210/123809] //prebuilts/sdk/current/androidx:androidx.vectordrawable_vectordrawable-animated-nodeps aapt2 link [common]
+[ 80% 100211/123809] //prebuilts/sdk/current/androidx:androidx.vectordrawable_vectordrawable-animated overlay resource file list [common]
+[ 80% 100212/123809] //prebuilts/sdk/current/androidx:androidx.vectordrawable_vectordrawable-nodeps aapt2 link [common apex30]
+[ 80% 100213/123809] //prebuilts/sdk/current/androidx:androidx.vectordrawable_vectordrawable overlay resource file list [common apex30]
+[ 80% 100214/123809] //prebuilts/sdk/current/androidx:androidx.vectordrawable_vectordrawable aapt2 link [common apex30]
+[ 80% 100215/123809] //prebuilts/sdk/current/androidx:androidx.vectordrawable_vectordrawable-animated-nodeps overlay resource file list [common apex30]
+[ 80% 100216/123809] //prebuilts/sdk/current/androidx:androidx.vectordrawable_vectordrawable-animated aapt2 link [common]
+[ 80% 100217/123809] //prebuilts/sdk/current/androidx:androidx.appcompat_appcompat-resources-nodeps overlay resource file list [common]
+[ 80% 100218/123809] //prebuilts/sdk/current/androidx:androidx.vectordrawable_vectordrawable-animated-nodeps aapt2 link [common apex30]
+[ 80% 100219/123809] //prebuilts/sdk/current/androidx:androidx.vectordrawable_vectordrawable-animated overlay resource file list [common apex30]
+[ 80% 100220/123809] //prebuilts/sdk/current/androidx:androidx.appcompat_appcompat-resources-nodeps aapt2 link [common]
+[ 80% 100221/123809] //prebuilts/sdk/current/androidx:androidx.appcompat_appcompat-resources overlay resource file list [common]
+[ 80% 100222/123809] //prebuilts/sdk/current/androidx:androidx.versionedparcelable_versionedparcelable javac [common]
+[ 80% 100223/123809] //prebuilts/sdk/current/androidx:androidx.versionedparcelable_versionedparcelable for javac [common]
+[ 80% 100224/123809] //prebuilts/sdk/current/androidx:androidx.vectordrawable_vectordrawable-animated aapt2 link [common apex30]
+[ 80% 100225/123809] //prebuilts/sdk/current/androidx:androidx.appcompat_appcompat-resources-nodeps overlay resource file list [common apex30]
+[ 80% 100226/123809] //prebuilts/sdk/current/androidx:androidx.appcompat_appcompat-resources aapt2 link [common]
+[ 80% 100227/123809] //prebuilts/sdk/current/androidx:androidx.viewpager2_viewpager2-nodeps aapt2 compile zip [common]
+[ 80% 100228/123809] //prebuilts/sdk/current/androidx:androidx.viewpager2_viewpager2-nodeps aapt2 compile zip [common apex30]
+[ 80% 100229/123809] //prebuilts/sdk/current/androidx:androidx.viewpager_viewpager-nodeps aapt2 compile zip [common]
+[ 80% 100230/123809] //prebuilts/sdk/current/androidx:androidx.viewpager_viewpager-nodeps overlay resource file list [common]
+[ 80% 100231/123809] //prebuilts/sdk/current/androidx:androidx.appcompat_appcompat-resources-nodeps aapt2 link [common apex30]
+[ 80% 100232/123809] //prebuilts/sdk/current/androidx:androidx.appcompat_appcompat-resources overlay resource file list [common apex30]
+[ 80% 100233/123809] //prebuilts/sdk/current/androidx:androidx.viewpager_viewpager-nodeps aapt2 link [common]
+[ 80% 100234/123809] //prebuilts/sdk/current/androidx:androidx.viewpager_viewpager overlay resource file list [common]
+[ 80% 100235/123809] //prebuilts/sdk/current/androidx:androidx.appcompat_appcompat-resources aapt2 link [common apex30]
+[ 80% 100236/123809] //prebuilts/sdk/current/androidx:androidx.viewpager_viewpager-nodeps aapt2 compile zip [common apex30]
+[ 80% 100237/123809] //prebuilts/sdk/current/androidx:androidx.viewpager_viewpager-nodeps overlay resource file list [common apex30]
+[ 80% 100238/123809] //prebuilts/sdk/current/androidx:androidx.viewpager_viewpager aapt2 link [common]
+[ 80% 100239/123809] Copy: out/target/common/obj/JAVA_LIBRARIES/androidx.viewpager_viewpager_intermediates/package-res.apk
+[ 80% 100240/123809] Copy: out/target/common/obj/JAVA_LIBRARIES/androidx.viewpager_viewpager_intermediates/extra_packages
+[ 80% 100241/123809] //prebuilts/sdk/current/androidx:androidx.fragment_fragment-nodeps overlay resource file list [common]
+[ 80% 100242/123809] //prebuilts/sdk/current/androidx:androidx.viewpager_viewpager-nodeps aapt2 link [common apex30]
+[ 80% 100243/123809] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-support-core-ui-nodeps overlay resource file list [common]
+[ 80% 100244/123809] //prebuilts/sdk/current/androidx:androidx.viewpager_viewpager overlay resource file list [common apex30]
+[ 80% 100245/123809] //prebuilts/sdk/current/androidx:androidx.versionedparcelable_versionedparcelable javac [common apex30]
+[ 80% 100246/123809] //prebuilts/sdk/current/androidx:androidx.versionedparcelable_versionedparcelable for javac [common apex30]
+[ 80% 100247/123809] //prebuilts/sdk/current/androidx:androidx.webkit_webkit-nodeps aapt2 compile zip [common]
+[ 80% 100248/123809] //prebuilts/sdk/current/androidx:androidx.webkit_webkit-nodeps overlay resource file list [common]
+[ 80% 100249/123809] //prebuilts/sdk/current/androidx:androidx.viewpager_viewpager aapt2 link [common apex30]
+[ 80% 100250/123809] //prebuilts/sdk/current/androidx:androidx.fragment_fragment-nodeps overlay resource file list [common apex30]
+[ 80% 100251/123809] //prebuilts/sdk/current/androidx:androidx.fragment_fragment-nodeps aapt2 link [common]
+[ 80% 100252/123809] //prebuilts/sdk/current/androidx:androidx.fragment_fragment overlay resource file list [common]
+[ 80% 100253/123809] //prebuilts/sdk/current/androidx:androidx.webkit_webkit-nodeps aapt2 link [common]
+[ 80% 100254/123809] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-support-core-ui-nodeps overlay resource file list [common apex30]
+[ 80% 100255/123809] //prebuilts/sdk/current/androidx:androidx.work_work-runtime-ktx-nodeps aapt2 compile zip [common]
+[ 80% 100256/123809] //prebuilts/sdk/current/androidx:androidx.work_work-runtime-nodeps aapt2 compile zip [common]
+[ 80% 100257/123809] //prebuilts/sdk/current/androidx:androidx.work_work-runtime-nodeps overlay resource file list [common]
+[ 80% 100258/123809] //prebuilts/sdk/current/androidx:androidx.fragment_fragment-nodeps aapt2 link [common apex30]
+[ 80% 100259/123809] //prebuilts/sdk/current/androidx:androidx.fragment_fragment overlay resource file list [common apex30]
+[ 80% 100260/123809] //prebuilts/sdk/current/androidx:androidx.fragment_fragment aapt2 link [common]
+[ 80% 100261/123809] //prebuilts/sdk/current/androidx:androidx.work_work-runtime-nodeps aapt2 link [common]
+[ 80% 100262/123809] Copy: out/target/common/obj/JAVA_LIBRARIES/androidx.fragment_fragment_intermediates/package-res.apk
+[ 80% 100263/123809] //frameworks/opt/timezonepicker:android-opt-timezonepicker overlay resource file list [common]
+[ 80% 100264/123809] Copy: out/target/common/obj/JAVA_LIBRARIES/androidx.fragment_fragment_intermediates/extra_packages
+[ 80% 100265/123809] //prebuilts/sdk/current/androidx:androidx.appcompat_appcompat-nodeps overlay resource file list [common]
+[ 80% 100266/123809] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-support-v13-nodeps overlay resource file list [common]
+[ 80% 100267/123809] //prebuilts/sdk/current/androidx-legacy:androidx.lifecycle_lifecycle-extensions-nodeps overlay resource file list [common]
+[ 80% 100268/123809] //prebuilts/sdk/current/androidx:androidx.viewpager2_viewpager2-nodeps overlay resource file list [common]
+[ 80% 100269/123809] //prebuilts/sdk/current/androidx:androidx.fragment_fragment aapt2 link [common apex30]
+[ 80% 100270/123809] //prebuilts/sdk/current/androidx:androidx.appcompat_appcompat-nodeps overlay resource file list [common apex30]
+[ 80% 100271/123809] //prebuilts/sdk/current/androidx:androidx.viewpager2_viewpager2-nodeps aapt2 link [common]
+[ 80% 100272/123809] //prebuilts/sdk/current/androidx:androidx.fragment_fragment-ktx-nodeps overlay resource file list [common apex30]
+[ 80% 100273/123809] //prebuilts/sdk/current/androidx:androidx.fragment_fragment-ktx-nodeps aapt2 link [common apex30]
+[ 80% 100274/123809] //prebuilts/sdk/current/androidx:androidx.fragment_fragment-ktx overlay resource file list [common apex30]
+[ 80% 100275/123809] //prebuilts/sdk/current/androidx:androidx.appcompat_appcompat-nodeps aapt2 link [common]
+[ 80% 100276/123809] //prebuilts/sdk/current/androidx:androidx.appcompat_appcompat overlay resource file list [common]
+[ 80% 100277/123809] //prebuilts/sdk/current/androidx:androidx.fragment_fragment-ktx aapt2 link [common apex30]
+[ 80% 100278/123809] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-support-v13-nodeps overlay resource file list [common apex30]
+[ 80% 100279/123809] //prebuilts/sdk/current/androidx-legacy:androidx.lifecycle_lifecycle-extensions-nodeps overlay resource file list [common apex30]
+[ 80% 100280/123809] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-fragment-nodeps overlay resource file list [common apex30]
+[ 80% 100281/123809] //prebuilts/sdk/current/androidx:androidx.appcompat_appcompat-nodeps aapt2 link [common apex30]
+[ 80% 100282/123809] //prebuilts/sdk/current/androidx:androidx.appcompat_appcompat overlay resource file list [common apex30]
+[ 80% 100283/123809] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-fragment-nodeps aapt2 link [common apex30]
+[ 80% 100284/123809] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-fragment overlay resource file list [common apex30]
+[ 80% 100285/123809] //prebuilts/sdk/current/androidx:androidx.appcompat_appcompat aapt2 link [common]
+[ 81% 100286/123809] Copy: out/target/common/obj/JAVA_LIBRARIES/androidx.appcompat_appcompat_intermediates/package-res.apk
+[ 81% 100287/123809] Copy: out/target/common/obj/JAVA_LIBRARIES/androidx.appcompat_appcompat_intermediates/extra_packages
+[ 81% 100288/123809] //packages/apps/CellBroadcastReceiver/legacy:CellBroadcastLegacyApp overlay resource file list [common]
+[ 81% 100289/123809] //packages/providers/MediaProvider:MediaProvider overlay resource file list [common]
+[ 81% 100290/123809] //packages/providers/MediaProvider/legacy:MediaProviderLegacy overlay resource file list [common]
+[ 81% 100291/123809] //packages/services/Mtp:MtpService overlay resource file list [common]
+[ 81% 100292/123809] //packages/apps/Nfc:NfcNci overlay resource file list [common]
+[ 81% 100293/123809] //frameworks/base/packages/SoundPicker:SoundPicker overlay resource file list [common]
+[ 81% 100294/123809] //prebuilts/sdk/current/extras/constraint-layout-x:androidx-constraintlayout_constraintlayout-nodeps overlay resource file list [common]
+[ 81% 100295/123809] //prebuilts/sdk/current/androidx:androidx.leanback_leanback-nodeps overlay resource file list [common]
+[ 81% 100296/123809] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-fragment aapt2 link [common apex30]
+[ 81% 100297/123809] //prebuilts/sdk/current/androidx:androidx.mediarouter_mediarouter-nodeps overlay resource file list [common]
+[ 81% 100298/123809] //prebuilts/sdk/current/androidx:androidx.appcompat_appcompat aapt2 link [common apex30]
+[ 81% 100299/123809] //packages/providers/MediaProvider:MediaProvider overlay resource file list [common apex30]
+[ 81% 100300/123809] //prebuilts/sdk/current/extras/constraint-layout-x:androidx-constraintlayout_constraintlayout-nodeps overlay resource file list [common apex30]
+[ 81% 100301/123809] //prebuilts/sdk/current/androidx:androidx.leanback_leanback-nodeps overlay resource file list [common apex30]
+[ 81% 100302/123809] //prebuilts/sdk/current/androidx:androidx.leanback_leanback-nodeps aapt2 link [common apex30]
+[ 81% 100303/123809] //prebuilts/sdk/current/androidx:androidx.leanback_leanback overlay resource file list [common apex30]
+[ 81% 100304/123809] //prebuilts/sdk/current/androidx:androidx.mediarouter_mediarouter-nodeps aapt2 link [common]
+[ 81% 100305/123809] //prebuilts/sdk/current/androidx:androidx.mediarouter_mediarouter overlay resource file list [common]
+[ 81% 100306/123809] //prebuilts/sdk/current/androidx:androidx.leanback_leanback-nodeps aapt2 link [common]
+[ 81% 100307/123809] //prebuilts/sdk/current/androidx:androidx.leanback_leanback overlay resource file list [common]
+[ 81% 100308/123809] //prebuilts/sdk/current/androidx:androidx.mediarouter_mediarouter aapt2 link [common]
+[ 81% 100309/123809] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-fragment-ktx-nodeps overlay resource file list [common apex30]
+[ 81% 100310/123809] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-fragment-ktx-nodeps aapt2 link [common apex30]
+[ 81% 100311/123809] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-fragment-ktx overlay resource file list [common apex30]
+[ 81% 100312/123809] //prebuilts/sdk/current/androidx:androidx.leanback_leanback aapt2 link [common apex30]
+[ 81% 100313/123809] //prebuilts/sdk/current/androidx:androidx.preference_preference-nodeps overlay resource file list [common]
+[ 81% 100314/123809] //prebuilts/sdk/current/androidx:androidx.leanback_leanback aapt2 link [common]
+[ 81% 100315/123809] //frameworks/base/packages/PackageInstaller:PackageInstaller overlay resource file list [common]
+[ 81% 100316/123809] //prebuilts/sdk/current/androidx:androidx.preference_preference-nodeps overlay resource file list [common apex30]
+[ 81% 100317/123809] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-fragment-ktx aapt2 link [common apex30]
+[ 81% 100318/123809] //prebuilts/sdk/current/androidx:androidx.slice_slice-core-nodeps overlay resource file list [common]
+[ 81% 100319/123809] //prebuilts/sdk/current/androidx:androidx.preference_preference-nodeps aapt2 link [common apex30]
+[ 81% 100320/123809] //prebuilts/sdk/current/androidx:androidx.preference_preference overlay resource file list [common apex30]
+[ 81% 100321/123809] //prebuilts/sdk/current/androidx:androidx.preference_preference-nodeps aapt2 link [common]
+[ 81% 100322/123809] //prebuilts/sdk/current/androidx:androidx.preference_preference overlay resource file list [common]
+[ 81% 100323/123809] //prebuilts/sdk/current/androidx:androidx.slice_slice-core-nodeps aapt2 link [common]
+[ 81% 100324/123809] //prebuilts/sdk/current/androidx:androidx.slice_slice-core overlay resource file list [common]
+[ 81% 100325/123809] //prebuilts/sdk/current/androidx:androidx.preference_preference aapt2 link [common]
+[ 81% 100326/123809] //frameworks/base/packages/SettingsLib/BarChartPreference:SettingsLibBarChartPreference overlay resource file list [common]
+[ 81% 100327/123809] //frameworks/base/packages/SettingsLib/LayoutPreference:SettingsLibLayoutPreference overlay resource file list [common]
+[ 81% 100328/123809] //frameworks/base/packages/SettingsLib/SettingsSpinner:SettingsLibSettingsSpinner overlay resource file list [common]
+[ 81% 100329/123809] //frameworks/base/packages/SettingsLib/SettingsTheme:SettingsLibSettingsTheme overlay resource file list [common]
+[ 81% 100330/123809] //frameworks/base/packages/SettingsLib/TopIntroPreference:SettingsLibTopIntroPreference overlay resource file list [common]
+[ 81% 100331/123809] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-preference-v14 overlay resource file list [common]
+[ 81% 100332/123809] //prebuilts/sdk/current/androidx:androidx.viewpager2_viewpager2 overlay resource file list [common]
+[ 81% 100333/123809] //prebuilts/sdk/current/androidx:androidx.preference_preference aapt2 link [common apex30]
+[ 81% 100334/123809] //frameworks/base/packages/SettingsLib/BarChartPreference:SettingsLibBarChartPreference overlay resource file list [common apex30]
+[ 81% 100335/123809] //frameworks/base/packages/SettingsLib/LayoutPreference:SettingsLibLayoutPreference overlay resource file list [common apex30]
+[ 81% 100336/123809] //frameworks/base/packages/SettingsLib/SettingsTheme:SettingsLibSettingsTheme overlay resource file list [common apex30]
+[ 81% 100337/123809] //prebuilts/sdk/current/androidx:androidx.leanback_leanback-preference-nodeps overlay resource file list [common apex30]
+[ 81% 100338/123809] //prebuilts/sdk/current/androidx:androidx.slice_slice-core aapt2 link [common]
+[ 81% 100339/123809] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-preference-v14 overlay resource file list [common apex30]
+[ 81% 100340/123809] //prebuilts/sdk/current/androidx:androidx.slice_slice-builders-nodeps overlay resource file list [common]
+[ 81% 100341/123809] //prebuilts/sdk/current/androidx:androidx.viewpager2_viewpager2 aapt2 link [common]
+[ 81% 100342/123809] //prebuilts/sdk/current/androidx:androidx.slice_slice-view-nodeps overlay resource file list [common]
+[ 81% 100343/123809] //prebuilts/sdk/current/androidx:androidx.slice_slice-builders-nodeps aapt2 link [common]
+[ 81% 100344/123809] //prebuilts/sdk/current/androidx:androidx.slice_slice-builders overlay resource file list [common]
+[ 81% 100345/123809] //prebuilts/sdk/current/androidx:androidx.slice_slice-view-nodeps aapt2 link [common]
+[ 81% 100346/123809] //prebuilts/sdk/current/androidx:androidx.slice_slice-view overlay resource file list [common]
+[ 81% 100347/123809] //prebuilts/sdk/current/androidx:androidx.leanback_leanback-preference-nodeps aapt2 link [common apex30]
+[ 81% 100348/123809] //prebuilts/sdk/current/androidx:androidx.leanback_leanback-preference overlay resource file list [common apex30]
+[ 81% 100349/123809] //prebuilts/sdk/current/androidx:androidx.slice_slice-view aapt2 link [common]
+[ 81% 100350/123809] //prebuilts/sdk/current/androidx:androidx.viewpager2_viewpager2-nodeps overlay resource file list [common apex30]
+[ 81% 100351/123809] //prebuilts/sdk/current/androidx:androidx.slice_slice-builders aapt2 link [common]
+[ 81% 100352/123809] //prebuilts/sdk/current/androidx:androidx.work_work-runtime overlay resource file list [common]
+[ 81% 100353/123809] //prebuilts/sdk/current/androidx:androidx.viewpager2_viewpager2-nodeps aapt2 link [common apex30]
+[ 81% 100354/123809] //prebuilts/sdk/current/androidx:androidx.viewpager2_viewpager2 overlay resource file list [common apex30]
+[ 81% 100355/123809] //prebuilts/sdk/current/androidx:androidx.work_work-runtime aapt2 link [common]
+[ 81% 100356/123809] //prebuilts/sdk/current/androidx:androidx.work_work-runtime-ktx-nodeps overlay resource file list [common]
+[ 81% 100357/123809] //prebuilts/sdk/current/androidx:androidx.viewpager2_viewpager2 aapt2 link [common apex30]
+[ 81% 100358/123809] //prebuilts/sdk/current/androidx:androidx.work_work-runtime-ktx-nodeps aapt2 link [common]
+[ 81% 100359/123809] //prebuilts/sdk/current/androidx:androidx.work_work-runtime-ktx overlay resource file list [common]
+[ 81% 100360/123809] //prebuilts/sdk/current/androidx:androidx.work_work-runtime-ktx aapt2 link [common]
+[ 81% 100361/123809] //frameworks/base/packages/StatementService:StatementService overlay resource file list [common]
+[ 81% 100362/123809] //prebuilts/sdk/current/androidx:androidx.leanback_leanback-preference aapt2 link [common apex30]
+[ 81% 100363/123809] //system/apex/apexd:apex_aidl_interface-java javac [common]
+[ 81% 100364/123809] //external/auto/android-annotation-stubs:auto_android_annotation_stubs javac [linux_glibc common]
+[ 81% 100365/123809] //external/auto/factory:auto_factory_annotations javac [linux_glibc common]
+[ 81% 100366/123809] //tools/apksig:apksig javac [linux_glibc common]
+[ 81% 100367/123809] //external/apache-commons-bcel:apache-bcel javac [linux_glibc common]
+[ 81% 100368/123809] //external/auto/service:auto_service_annotations javac [linux_glibc common]
+[ 81% 100369/123809] Copy: out/host/common/obj/JAVA_LIBRARIES/auto_service_annotations_intermediates/classes.jar
+[ 81% 100370/123809] //external/auto/value:auto_value_annotations javac [linux_glibc common]
+[ 81% 100371/123809] //external/auto/value:auto_value_memoized_extension_annotations javac [linux_glibc common]
+[ 81% 100372/123809] //packages/apps/Camera2/quickReader/libs:camera2-qreader-core aapt2 compile zip [common]
+[ 81% 100373/123809] //packages/apps/Camera2/quickReader/libs:camera2-qreader-core overlay resource file list [common]
+[ 81% 100374/123809] //packages/apps/Camera2/quickReader/libs:camera2-qreader-zxing aapt2 compile zip [common]
+[ 81% 100375/123809] //packages/apps/Camera2/quickReader/libs:camera2-qreader-zxing overlay resource file list [common]
+[ 81% 100376/123809] //packages/apps/Car/libs/car-ui-lib/car-rotary-lib:car-rotary-lib-resources overlay resource file list [common apex30]
+[ 81% 100377/123809] //frameworks/opt/calendar:calendar-common javac [common]
+[ 81% 100378/123809] //frameworks/opt/colorpicker:colorpicker overlay resource file list [common]
+[ 81% 100379/123809] //frameworks/opt/vcard:com.android.vcard javac [common]
+[ 81% 100380/123809] Copy: out/target/common/obj/JAVA_LIBRARIES/com.android.vcard_intermediates/classes.jar
+[ 81% 100381/123809] //prebuilts/sdk/current/extras/material-design-x:com.google.android.material_material-nodeps aapt2 compile zip [common]
+[ 81% 100382/123809] //prebuilts/sdk/current/extras/material-design-x:com.google.android.material_material-nodeps aapt2 compile zip [common apex30]
+[ 81% 100383/123809] //frameworks/base/tools/codegen:codegen-version-info kotlinc [linux_glibc common]
+[ 81% 100384/123809] //frameworks/base/tools/codegen:codegen-version-info for javac [linux_glibc common]
+[ 81% 100385/123809] //packages/apps/Settings:contextualcards aapt2 compile zip [common]
+[ 81% 100386/123809] //packages/apps/Settings:contextualcards overlay resource file list [common]
+[ 81% 100387/123809] //external/bouncycastle:bouncycastle-unbundled javac [linux_glibc common]
+[ 81% 100388/123809] //external/crcalc:cr javac [common]
+[ 81% 100389/123809] //external/conscrypt:conscrypt-unbundled javac [linux_glibc common]
+[ 81% 100390/123809] //system/extras/verity:boot_signer javac [linux_glibc common]
+[ 81% 100391/123809] //system/extras/verity:boot_signer for javac [linux_glibc common]
+[ 81% 100392/123809] Copy: out/host/common/obj/JAVA_LIBRARIES/boot_signer_intermediates/classes.jar
+[ 81% 100393/123809] Copy: out/host/common/obj/JAVA_LIBRARIES/boot_signer_intermediates/javalib.jar
+[ 81% 100394/123809] Install: out/host/linux-x86/framework/boot_signer.jar
+[ 81% 100395/123809] //system/extras/verity:boot_signer install boot_signer.jar [linux_glibc common]
+[ 81% 100396/123809] //system/extras/verity:boot_signer install boot_signer [linux_glibc]
+[ 81% 100397/123809] host Prebuilt: boot_signer (out/host/linux-x86/obj/EXECUTABLES/boot_signer_intermediates/boot_signer)
+[ 81% 100398/123809] Install: out/host/linux-x86/bin/boot_signer
+[ 81% 100399/123809] //external/firebase-messaging:firebase-common-aar aapt2 compile zip [common]
+[ 81% 100400/123809] //external/firebase-messaging:firebase-common-aar overlay resource file list [common]
+[ 81% 100401/123809] //external/firebase-messaging:firebase-components-aar aapt2 compile zip [common]
+[ 81% 100402/123809] //external/firebase-messaging:firebase-components-aar overlay resource file list [common]
+[ 81% 100403/123809] //external/firebase-messaging:firebase-datatransport-aar aapt2 compile zip [common]
+[ 81% 100404/123809] //external/firebase-messaging:firebase-datatransport-aar overlay resource file list [common]
+[ 81% 100405/123809] //external/firebase-messaging:firebase-encoders-json-aar aapt2 compile zip [common]
+[ 81% 100406/123809] //external/firebase-messaging:firebase-encoders-json-aar overlay resource file list [common]
+[ 81% 100407/123809] //external/firebase-messaging:firebase-iid-aar aapt2 compile zip [common]
+[ 81% 100408/123809] //external/firebase-messaging:firebase-iid-aar overlay resource file list [common]
+[ 81% 100409/123809] //external/firebase-messaging:firebase-iid-interop-aar aapt2 compile zip [common]
+[ 81% 100410/123809] //external/firebase-messaging:firebase-iid-interop-aar overlay resource file list [common]
+[ 81% 100411/123809] //external/firebase-messaging:firebase-installations-aar aapt2 compile zip [common]
+[ 81% 100412/123809] //external/firebase-messaging:firebase-installations-aar overlay resource file list [common]
+[ 81% 100413/123809] //external/firebase-messaging:firebase-installations-interop-aar aapt2 compile zip [common]
+[ 81% 100414/123809] //external/firebase-messaging:firebase-installations-interop-aar overlay resource file list [common]
+[ 81% 100415/123809] //external/firebase-messaging:firebase-measurement-connector-aar aapt2 compile zip [common]
+[ 81% 100416/123809] //external/firebase-messaging:firebase-measurement-connector-aar overlay resource file list [common]
+[ 81% 100417/123809] //external/firebase-messaging:firebase-messaging-aar aapt2 compile zip [common]
+[ 81% 100418/123809] //external/firebase-messaging:firebase-messaging-aar overlay resource file list [common]
+[ 81% 100419/123809] //external/dagger2:dagger2-android-annotation-stubs javac [linux_glibc common]
+[ 81% 100420/123809] //frameworks/base:framework-cppstream-protos merge shards
+[ 81% 100421/123809] //frameworks/base/core/res:framework-res aapt2 compile zip [common]
+[ 81% 100422/123809] //frameworks/base/core/res:framework-res overlay resource file list [common]
+[ 81% 100423/123809] //frameworks/base:framework-javastream-protos merge shards
+[ 81% 100424/123809] //external/google-java-format:google_java_format_android_annotation_stubs javac [linux_glibc common]
+[ 81% 100425/123809] //external/bouncycastle:bouncycastle-bcpkix-unbundled javac [linux_glibc common]
+[ 81% 100426/123809] //external/guava:guava-android-annotation-stubs javac [linux_glibc common]
+[ 81% 100427/123809] //frameworks/libs/systemui/iconloaderlib:iconloader overlay resource file list [common]
+[ 81% 100428/123809] //frameworks/libs/systemui/iconloaderlib:iconloader overlay resource file list [common apex30]
+[ 81% 100429/123809] //frameworks/libs/systemui/iconloaderlib:iconloader_base overlay resource file list [common]
+[ 81% 100430/123809] //frameworks/base/cmds/incident_helper:incident_helper clang++ src/parsers/BatteryTypeParser.cpp
+[ 81% 100431/123809] //external/hamcrest/hamcrest-core:hamcrest javac [linux_glibc common]
+[ 81% 100432/123809] //frameworks/base/cmds/incident_helper:incident_helper clang++ src/parsers/CpuFreqParser.cpp
+[ 81% 100433/123809] //frameworks/base/cmds/incident_helper:incident_helper clang++ src/parsers/CpuInfoParser.cpp
+[ 81% 100434/123809] //frameworks/base/cmds/incident_helper:incident_helper clang++ src/parsers/EventLogTagsParser.cpp
+[ 81% 100435/123809] //external/hamcrest/hamcrest-library:hamcrest-library javac [linux_glibc common]
+[ 81% 100436/123809] //frameworks/base/cmds/incident_helper:incident_helper clang++ src/parsers/KernelWakesParser.cpp
+[ 81% 100437/123809] //frameworks/base/cmds/incident_helper:incident_helper clang++ src/parsers/PageTypeInfoParser.cpp
+[ 81% 100438/123809] //frameworks/base/cmds/incident_helper:incident_helper clang++ src/parsers/ProcrankParser.cpp
+[ 81% 100439/123809] //frameworks/base/cmds/incident_helper:incident_helper clang++ src/parsers/PsParser.cpp
+[ 81% 100440/123809] //frameworks/base/cmds/incident_helper:incident_helper clang++ src/TextParserBase.cpp
+[ 81% 100441/123809] //frameworks/base/cmds/incident_helper:incident_helper clang++ src/parsers/SystemPropertiesParser.cpp
+[ 81% 100442/123809] //frameworks/base/cmds/incident_helper:incident_helper clang++ src/main.cpp
+[ 81% 100443/123809] //frameworks/base/core/res:framework-res aapt2 link [common]
+[ 81% 100444/123809] Copy: out/target/common/obj/APPS/framework-res_intermediates/package-export.apk
+[ 81% 100445/123809] AAPT2 link out/target/product/c7ltechn/obj/APPS/Backgrounds_intermediates/package-res.apk
+[ 81% 100446/123809] //frameworks/base/cmds/incident_helper:incident_helper clang++ src/ih_util.cpp
+[ 81% 100447/123809] AAPT2 link out/target/product/c7ltechn/obj/APPS/LineageBlackTheme_intermediates/package-res.apk
+[ 81% 100448/123809] AAPT2 link out/target/product/c7ltechn/obj/APPS/LineageNavigationBarNoHint_intermediates/package-res.apk
+[ 81% 100449/123809] AAPT2 link out/target/product/c7ltechn/obj/APPS/LineageThemesStub_intermediates/package-res.apk
+[ 81% 100450/123809] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/frameworks/base/core/res/framework-res/android_common/framework-res-unsigned.apk out/soong/.intermediates/frameworks/base/core/res/framework-res/android_common/package-res.apk
+[ 81% 100451/123809] //frameworks/base/core/res:framework-res-package-jar generate framework-res-package.jar [common]
+[ 81% 100452/123809] //frameworks/base/cmds/incidentd:incidentd clang++ src/Broadcaster.cpp
+[ 81% 100453/123809] //frameworks/base/cmds/incidentd:incidentd clang++ src/FdBuffer.cpp
+[ 81% 100454/123809] //frameworks/base/cmds/incidentd:incidentd clang++ src/Privacy.cpp
+[ 81% 100455/123809] //frameworks/base/cmds/incidentd:incidentd clang++ src/IncidentService.cpp
+[ 81% 100456/123809] //frameworks/base/cmds/incidentd:incidentd clang++ src/PrivacyFilter.cpp
+[ 81% 100457/123809] //frameworks/base/cmds/incidentd:incidentd clang++ src/Section.cpp
+[ 81% 100458/123809] //frameworks/base/cmds/incidentd:incidentd clang++ src/Throttler.cpp
+[ 81% 100459/123809] //frameworks/base/cmds/incidentd:incidentd clang++ src/Reporter.cpp
+[ 81% 100460/123809] //frameworks/base/cmds/incidentd:incidentd clang++ src/incidentd_util.cpp
+[ 81% 100461/123809] //frameworks/base/cmds/incidentd:incidentd clang++ src/main.cpp
+[ 81% 100462/123809] //frameworks/base/cmds/incidentd:incidentd clang++ src/proto_util.cpp
+[ 81% 100463/123809] //frameworks/base/cmds/incidentd:incidentd clang++ src/WorkDirectory.cpp
+[ 81% 100464/123809] //frameworks/base/cmds/incidentd:incidentd clang++ src/report_directory.cpp
+[ 81% 100465/123809] //frameworks/base/cmds/incidentd:incidentd clang++ section_list.cpp
+[ 81% 100466/123809] //frameworks/base/cmds/incidentd:incidentd clang++ proto/frameworks/base/cmds/incidentd/src/report_file.pb.cc
+[ 81% 100467/123809] //external/jarjar:jarjar javac [linux_glibc common]
+[ 81% 100468/123809] //external/jarjar:jarjar for javac [linux_glibc common]
+[ 81% 100469/123809] //external/jarjar:jarjar for resources [linux_glibc common]
+[ 81% 100470/123809] //external/jarjar:jarjar install jarjar.jar [linux_glibc common]
+[ 81% 100471/123809] //packages/apps/Gallery2:Gallery2 jarjar [common]
+[ 81% 100472/123809] //external/icu/android_icu4j:core-icu4j jarjar [common]
+[ 81% 100473/123809] //external/icu/android_icu4j:core-icu4j jarjar [common apex10000]
+[ 81% 100474/123809] //external/javapoet:javapoet javac [linux_glibc common]
+[ 81% 100475/123809] //external/dagger2:dagger2-compiler jarjar [linux_glibc common]
+[ 81% 100476/123809] //external/jcommander:jcommander javac [linux_glibc common]
+[ 81% 100477/123809] //external/oj-libjdwp:jdwpgen javac [linux_glibc common]
+[ 81% 100478/123809] //external/oj-libjdwp:jdwpgen for javac [linux_glibc common]
+[ 81% 100479/123809] //external/oj-libjdwp:jdwp_generated_headers generate JDWPCommands.h
+[ 81% 100480/123809] //cts/libs/json:json javac [linux_glibc common]
+[ 81% 100481/123809] //external/dagger2:dagger2-bootstrap-compiler jarjar [linux_glibc common]
+[ 81% 100482/123809] //external/jsr305:jsr305 javac [linux_glibc common]
+[ 81% 100483/123809] //external/jsr330:jsr330 javac [linux_glibc common]
+[ 81% 100484/123809] //external/javaparser:javaparser javac [linux_glibc common]
+[ 81% 100485/123809] //frameworks/opt/chips:libchips overlay resource file list [common]
+[ 81% 100486/123809] //external/guava:guava-both javac [linux_glibc common]
+[ 81% 100487/123809] //external/guava:guava-both for javac [linux_glibc common]
+[ 81% 100488/123809] //external/libchrome:libchrome-include merge shards
+[ 81% 100489/123809] //external/junit:junit javac [linux_glibc common]
+[ 81% 100490/123809] //external/junit:junit for javac [linux_glibc common]
+[ 81% 100491/123809] //external/guice:guice_munge javac [linux_glibc common]
+[ 81% 100492/123809] //external/guice:guice_munge for javac [linux_glibc common]
+[ 81% 100493/123809] //external/guava:guava-android-host javac [linux_glibc common]
+[ 81% 100494/123809] //external/guava:guava-android-host for javac [linux_glibc common]
+[ 81% 100495/123809] Copy: out/target/common/obj/JAVA_LIBRARIES/guava_intermediates/classes.jar
+[ 81% 100496/123809] //external/guava:guava for turbine [common]
+[ 81% 100497/123809] Copy: out/target/common/obj/JAVA_LIBRARIES/guava_intermediates/classes-header.jar
+[ 81% 100498/123809] //external/guava:guava for turbine [common apex30]
+[ 81% 100499/123809] //external/guava:guava-jre javac [linux_glibc common]
+[ 81% 100500/123809] //packages/apps/Bluetooth:libbluetooth_jni clang++ jni/com_android_bluetooth_a2dp.cpp
+[ 81% 100501/123809] //packages/apps/Bluetooth:libbluetooth_jni clang++ jni/com_android_bluetooth_a2dp_sink.cpp
+[ 81% 100502/123809] //packages/apps/Bluetooth:libbluetooth_jni clang++ jni/com_android_bluetooth_avrcp_controller.cpp
+[ 81% 100503/123809] //packages/apps/Bluetooth:libbluetooth_jni clang++ jni/com_android_bluetooth_btservice_ActivityAttribution.cpp
+[ 81% 100504/123809] //packages/apps/Bluetooth:libbluetooth_jni clang++ jni/com_android_bluetooth_avrcp_target.cpp
+[ 81% 100505/123809] //packages/apps/Bluetooth:libbluetooth_jni clang++ jni/com_android_bluetooth_btservice_AdapterService.cpp
+[ 81% 100506/123809] //packages/apps/Bluetooth:libbluetooth_jni clang++ jni/com_android_bluetooth_btservice_BluetoothKeystore.cpp
+[ 81% 100507/123809] //packages/apps/Bluetooth:libbluetooth_jni clang++ jni/com_android_bluetooth_hearing_aid.cpp
+[ 81% 100508/123809] //packages/apps/Bluetooth:libbluetooth_jni clang++ jni/com_android_bluetooth_hfp.cpp
+[ 81% 100509/123809] //packages/apps/Bluetooth:libbluetooth_jni clang++ jni/com_android_bluetooth_gatt.cpp
+[ 81% 100510/123809] //packages/apps/Bluetooth:libbluetooth_jni clang++ jni/com_android_bluetooth_hfpclient.cpp
+[ 81% 100511/123809] //packages/apps/Bluetooth:libbluetooth_jni clang++ jni/com_android_bluetooth_hid_device.cpp
+[ 81% 100512/123809] //packages/apps/Bluetooth:libbluetooth_jni clang++ jni/com_android_bluetooth_hid_host.cpp
+[ 81% 100513/123809] //packages/apps/Bluetooth:libbluetooth_jni clang++ jni/com_android_bluetooth_le_audio.cpp
+[ 81% 100514/123809] //packages/apps/Bluetooth:libbluetooth_jni clang++ jni/com_android_bluetooth_pan.cpp
+[ 81% 100515/123809] //packages/apps/Bluetooth:libbluetooth_jni clang++ jni/com_android_bluetooth_sdp.cpp
+[ 81% 100516/123809] //system/bt/audio_a2dp_hw:audio.a2dp.default clang++ src/audio_a2dp_hw_utils.cc
+[ 81% 100517/123809] //system/bt/audio_a2dp_hw:audio.a2dp.default clang++ src/audio_a2dp_hw.cc
+[ 81% 100518/123809] //system/bt/audio_a2dp_hw:audio.a2dp.default clang++ src/audio_a2dp_hw_utils.cc [arm]
+[ 81% 100519/123809] //system/bt/audio_a2dp_hw:audio.a2dp.default clang++ src/audio_a2dp_hw.cc [arm]
+[ 81% 100520/123809] //system/bt/profile/avrcp:avrcp-target-service clang++ connection_handler.cc
