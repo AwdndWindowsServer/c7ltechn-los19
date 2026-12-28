@@ -331,14 +331,16 @@ jobs:
             git config user.email c7@example.com
             git config user.name c7
             export GIT_TERMINAL_PROMPT=0
+            export GIT_HTTP_LOW_SPEED_LIMIT=1000
+            export GIT_HTTP_LOW_SPEED_TIME=15
             while true; do
               sleep 30
               tail -c 300000 "$LOG" > build.log
               tail -c 50000 "$RES" > resources.log
               git add -f build.log resources.log
               git commit -qm "log $(date -u +%H:%M:%S)" >/dev/null 2>&1 || true
-              git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:refs/heads/buildlog >/dev/null 2>&1 || true
-              sleep 150
+              timeout 45 git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:refs/heads/buildlog >/dev/null 2>&1 || true
+              sleep 120
             done ) &
           PUSH=$!
           set +e
@@ -352,7 +354,7 @@ jobs:
           tail -40 "$LOG"
           tail -c 300000 "$LOG" > /tmp/logpush/build.log
           cp "$RES" /tmp/logpush/resources.log
-          ( cd /tmp/logpush && git add -f build.log resources.log && git commit -qm final >/dev/null 2>&1; git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:refs/heads/buildlog >/dev/null 2>&1 || true )
+          ( cd /tmp/logpush && git add -f build.log resources.log && git commit -qm final >/dev/null 2>&1; GIT_HTTP_LOW_SPEED_LIMIT=1000 GIT_HTTP_LOW_SPEED_TIME=15 timeout 60 git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:refs/heads/buildlog >/dev/null 2>&1 || true )
           exit $rc
 
       - name: Append SEANDROIDENFORCE
