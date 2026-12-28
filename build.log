@@ -1,958 +1,4 @@
-pl/typing/scoring_params.cpp
-[ 35% 44159/123798] //packages/inputmethods/LatinIME/native/jni:libjni_latinime clang++ src/suggest/core/layout/proximity_info_state_utils.cpp
-[ 35% 44160/123798] //packages/inputmethods/LatinIME/native/jni:libjni_latinime clang++ src/suggest/core/result/suggestions_output_utils.cpp
-[ 35% 44161/123798] //packages/inputmethods/LatinIME/native/jni:libjni_latinime clang++ src/suggest/policyimpl/typing/typing_scoring.cpp
-[ 35% 44162/123798] //packages/inputmethods/LatinIME/native/jni:libjni_latinime clang++ src/suggest/policyimpl/typing/typing_suggest_policy.cpp
-[ 35% 44163/123798] //packages/inputmethods/LatinIME/native/jni:libjni_latinime clang++ src/utils/autocorrection_threshold_utils.cpp
-[ 35% 44164/123798] //packages/inputmethods/LatinIME/native/jni:libjni_latinime clang++ src/suggest/policyimpl/typing/typing_traversal.cpp
-[ 35% 44165/123798] //packages/inputmethods/LatinIME/native/jni:libjni_latinime clang++ src/suggest/policyimpl/typing/typing_weighting.cpp
-[ 35% 44166/123798] //packages/inputmethods/LatinIME/native/jni:libjni_latinime clang++ src/utils/log_utils.cpp
-[ 35% 44167/123798] //packages/inputmethods/LatinIME/native/jni:libjni_latinime clang++ src/utils/char_utils.cpp
-[ 35% 44168/123798] //packages/inputmethods/LatinIME/native/jni:libjni_latinime clang++ src/utils/time_keeper.cpp
-[ 35% 44169/123798] //packages/inputmethods/LatinIME/native/jni:libjni_latinime clang++ src/dictionary/structure/backward/v402/ver4_dict_constants.cpp
-[ 35% 44170/123798] //packages/inputmethods/LatinIME/native/jni:libjni_latinime clang++ src/dictionary/structure/backward/v402/ver4_patricia_trie_node_reader.cpp
-[ 35% 44171/123798] //packages/inputmethods/LatinIME/native/jni:libjni_latinime clang++ src/utils/jni_data_utils.cpp
-[ 35% 44172/123798] //packages/inputmethods/LatinIME/native/jni:libjni_latinime clang++ src/dictionary/structure/backward/v402/ver4_dict_buffers.cpp
-[ 35% 44173/123798] //packages/inputmethods/LatinIME/native/jni:libjni_latinime clang++ src/dictionary/structure/backward/v402/ver4_patricia_trie_reading_utils.cpp
-[ 35% 44174/123798] //packages/inputmethods/LatinIME/native/jni:libjni_latinime clang++ src/dictionary/structure/backward/v402/ver4_patricia_trie_node_writer.cpp
-[ 35% 44175/123798] //packages/inputmethods/LatinIME/native/jni:libjni_latinime clang++ src/dictionary/structure/backward/v402/ver4_pt_node_array_reader.cpp
-[ 35% 44176/123798] //packages/inputmethods/LatinIME/native/jni:libjni_latinime clang++ src/dictionary/structure/backward/v402/content/bigram_dict_content.cpp
-[ 35% 44177/123798] //packages/inputmethods/LatinIME/native/jni:libjni_latinime clang++ src/dictionary/structure/backward/v402/content/probability_dict_content.cpp
-[ 35% 44178/123798] //packages/inputmethods/LatinIME/native/jni:libjni_latinime clang++ src/dictionary/structure/backward/v402/ver4_patricia_trie_writing_helper.cpp
-[ 35% 44179/123798] //packages/inputmethods/LatinIME/native/jni:libjni_latinime clang++ src/dictionary/structure/backward/v402/ver4_patricia_trie_policy.cpp
-[ 35% 44180/123798] //packages/inputmethods/LatinIME/native/jni:libjni_latinime clang++ src/dictionary/structure/backward/v402/content/sparse_table_dict_content.cpp
-[ 35% 44181/123798] //packages/inputmethods/LatinIME/native/jni:libjni_latinime clang++ src/dictionary/structure/backward/v402/content/shortcut_dict_content.cpp
-[ 35% 44182/123798] //external/libjpeg-turbo:libjpeg clang jaricom.c
-[ 35% 44183/123798] //external/libjpeg-turbo:libjpeg clang jcapimin.c
-[ 35% 44184/123798] //external/libjpeg-turbo:libjpeg clang jcapistd.c
-[ 35% 44185/123798] //packages/inputmethods/LatinIME/native/jni:libjni_latinime clang++ src/dictionary/structure/backward/v402/content/terminal_position_lookup_table.cpp
-[ 35% 44186/123798] //external/libjpeg-turbo:libjpeg clang jccoefct.c
-[ 35% 44187/123798] //external/libjpeg-turbo:libjpeg clang jcarith.c
-[ 35% 44188/123798] //packages/inputmethods/LatinIME/native/jni:libjni_latinime clang++ src/dictionary/structure/backward/v402/bigram/ver4_bigram_list_policy.cpp
-[ 35% 44189/123798] //external/libjpeg-turbo:libjpeg clang jcdctmgr.c
-[ 35% 44190/123798] //external/libjpeg-turbo:libjpeg clang jcicc.c
-[ 35% 44191/123798] //external/libjpeg-turbo:libjpeg clang jccolor.c
-[ 35% 44192/123798] //external/libjpeg-turbo:libjpeg clang jcinit.c
-[ 35% 44193/123798] //external/libjpeg-turbo:libjpeg clang jcmainct.c
-[ 35% 44194/123798] //external/libjpeg-turbo:libjpeg clang jcmaster.c
-[ 35% 44195/123798] //external/libjpeg-turbo:libjpeg clang jcomapi.c
-[ 35% 44196/123798] //external/libjpeg-turbo:libjpeg clang jcmarker.c
-[ 35% 44197/123798] //external/libjpeg-turbo:libjpeg clang jcparam.c
-[ 35% 44198/123798] //external/libjpeg-turbo:libjpeg clang jcprepct.c
-[ 35% 44199/123798] //external/libjpeg-turbo:libjpeg clang jcphuff.c
-[ 35% 44200/123798] //external/libjpeg-turbo:libjpeg clang jcsample.c
-[ 35% 44201/123798] //external/libjpeg-turbo:libjpeg clang jctrans.c
-[ 35% 44202/123798] //external/libjpeg-turbo:libjpeg clang jdapimin.c
-[ 35% 44203/123798] //external/libjpeg-turbo:libjpeg clang jdapistd.c
-[ 35% 44204/123798] //external/libjpeg-turbo:libjpeg clang jdatadst.c
-[ 35% 44205/123798] //external/libjpeg-turbo:libjpeg clang jdarith.c
-[ 35% 44206/123798] //external/libjpeg-turbo:libjpeg clang jdatasrc.c
-[ 35% 44207/123798] //external/libjpeg-turbo:libjpeg clang jdcoefct.c
-[ 35% 44208/123798] //external/libjpeg-turbo:libjpeg clang jddctmgr.c
-[ 35% 44209/123798] //external/libjpeg-turbo:libjpeg clang jchuff.c
-[ 35% 44210/123798] //external/libjpeg-turbo:libjpeg clang jdicc.c
-[ 35% 44211/123798] //external/libjpeg-turbo:libjpeg clang jdcolor.c
-[ 35% 44212/123798] //external/libjpeg-turbo:libjpeg clang jdinput.c
-[ 35% 44213/123798] //external/libjpeg-turbo:libjpeg clang jdmainct.c
-[ 35% 44214/123798] //external/libjpeg-turbo:libjpeg clang jdhuff.c
-[ 35% 44215/123798] //external/libjpeg-turbo:libjpeg clang jdmaster.c
-[ 35% 44216/123798] //external/libjpeg-turbo:libjpeg clang jdmarker.c
-[ 35% 44217/123798] //external/libjpeg-turbo:libjpeg clang jdpostct.c
-[ 35% 44218/123798] //external/libjpeg-turbo:libjpeg clang jdphuff.c
-[ 35% 44219/123798] //external/libjpeg-turbo:libjpeg clang jdsample.c
-[ 35% 44220/123798] //external/libjpeg-turbo:libjpeg clang jdtrans.c
-[ 35% 44221/123798] //external/libjpeg-turbo:libjpeg clang jerror.c
-[ 35% 44222/123798] //external/libjpeg-turbo:libjpeg clang jdmerge.c
-[ 35% 44223/123798] //external/libjpeg-turbo:libjpeg clang jfdctflt.c
-[ 35% 44224/123798] //external/libjpeg-turbo:libjpeg clang jfdctfst.c
-[ 35% 44225/123798] //external/libjpeg-turbo:libjpeg clang jidctfst.c
-[ 35% 44226/123798] //external/libjpeg-turbo:libjpeg clang jfdctint.c
-[ 35% 44227/123798] //external/libjpeg-turbo:libjpeg clang jidctflt.c
-[ 35% 44228/123798] //external/libjpeg-turbo:libjpeg clang jidctred.c
-[ 35% 44229/123798] //external/libjpeg-turbo:libjpeg clang jmemnobs.c
-[ 35% 44230/123798] //external/libjpeg-turbo:libjpeg clang jpeg_nbits_table.c
-[ 35% 44231/123798] //external/libjpeg-turbo:libjpeg clang jmemmgr.c
-[ 35% 44232/123798] //external/libjpeg-turbo:libjpeg clang jquant1.c
-[ 35% 44233/123798] //external/libjpeg-turbo:libjpeg clang jutils.c
-[ 35% 44234/123798] //external/libjpeg-turbo:libjpeg clang jidctint.c
-[ 35% 44235/123798] //external/libjpeg-turbo:libjpeg clang simd/arm/aarch64/jsimd.c
-[ 35% 44236/123798] //external/libjpeg-turbo:libjpeg clang jquant2.c
-[ 35% 44237/123798] //external/libjpeg-turbo:libjpeg clang simd/arm/aarch64/jchuff-neon.c
-[ 35% 44238/123798] //external/libjpeg-turbo:libjpeg clang simd/arm/jcphuff-neon.c
-[ 35% 44239/123798] //external/libjpeg-turbo:libjpeg clang simd/arm/jcgray-neon.c
-[ 35% 44240/123798] //external/libjpeg-turbo:libjpeg clang simd/arm/jcsample-neon.c
-[ 35% 44241/123798] //external/libjpeg-turbo:libjpeg clang simd/arm/jccolor-neon.c
-[ 35% 44242/123798] //external/libjpeg-turbo:libjpeg clang simd/arm/jdcolor-neon.c
-[ 35% 44243/123798] //external/libjpeg-turbo:libjpeg clang simd/arm/jdmerge-neon.c
-[ 35% 44244/123798] //external/libjpeg-turbo:libjpeg clang simd/arm/jdsample-neon.c
-[ 35% 44245/123798] //external/libjpeg-turbo:libjpeg clang simd/arm/jfdctint-neon.c
-[ 35% 44246/123798] //external/libjpeg-turbo:libjpeg clang simd/arm/jfdctfst-neon.c
-[ 35% 44247/123798] //external/libjpeg-turbo:libjpeg clang simd/arm/jidctfst-neon.c
-[ 35% 44248/123798] //external/libjpeg-turbo:libjpeg clang simd/arm/jquanti-neon.c
-[ 35% 44249/123798] //external/libjpeg-turbo:libjpeg clang simd/arm/jidctred-neon.c
-[ 35% 44250/123798] //external/libjpeg-turbo:libjpeg clang simd/arm/jidctint-neon.c
-[ 35% 44251/123798] //external/libjpeg-turbo:libjpeg clang jaricom.c [arm]
-[ 35% 44252/123798] //external/libjpeg-turbo:libjpeg clang jcapistd.c [arm]
-[ 35% 44253/123798] //external/libjpeg-turbo:libjpeg clang jcapimin.c [arm]
-[ 35% 44254/123798] //external/libjpeg-turbo:libjpeg clang jccoefct.c [arm]
-[ 35% 44255/123798] //external/libjpeg-turbo:libjpeg clang jcarith.c [arm]
-[ 35% 44256/123798] //external/libjpeg-turbo:libjpeg clang jccolor.c [arm]
-[ 35% 44257/123798] //external/libjpeg-turbo:libjpeg clang jcicc.c [arm]
-[ 35% 44258/123798] //external/libjpeg-turbo:libjpeg clang jcdctmgr.c [arm]
-[ 35% 44259/123798] //external/libjpeg-turbo:libjpeg clang jcinit.c [arm]
-[ 35% 44260/123798] //external/libjpeg-turbo:libjpeg clang jcmainct.c [arm]
-[ 35% 44261/123798] //external/libjpeg-turbo:libjpeg clang jcmaster.c [arm]
-[ 35% 44262/123798] //external/libjpeg-turbo:libjpeg clang jcomapi.c [arm]
-[ 35% 44263/123798] //external/libjpeg-turbo:libjpeg clang jcmarker.c [arm]
-[ 35% 44264/123798] //external/libjpeg-turbo:libjpeg clang jcparam.c [arm]
-[ 35% 44265/123798] //external/libjpeg-turbo:libjpeg clang jcprepct.c [arm]
-[ 35% 44266/123798] //external/libjpeg-turbo:libjpeg clang jcsample.c [arm]
-[ 35% 44267/123798] //external/libjpeg-turbo:libjpeg clang jctrans.c [arm]
-[ 35% 44268/123798] //external/libjpeg-turbo:libjpeg clang jdapimin.c [arm]
-[ 35% 44269/123798] //external/libjpeg-turbo:libjpeg clang jcphuff.c [arm]
-[ 35% 44270/123798] //external/libjpeg-turbo:libjpeg clang jdapistd.c [arm]
-[ 35% 44271/123798] //external/libjpeg-turbo:libjpeg clang jdatadst.c [arm]
-[ 35% 44272/123798] //external/libjpeg-turbo:libjpeg clang jdatasrc.c [arm]
-[ 35% 44273/123798] //external/libjpeg-turbo:libjpeg clang jdarith.c [arm]
-[ 35% 44274/123798] //external/libjpeg-turbo:libjpeg clang jchuff.c [arm]
-[ 35% 44275/123798] //external/libjpeg-turbo:libjpeg clang jddctmgr.c [arm]
-[ 35% 44276/123798] //external/libjpeg-turbo:libjpeg clang jdcoefct.c [arm]
-[ 35% 44277/123798] //external/libjpeg-turbo:libjpeg clang jdicc.c [arm]
-[ 35% 44278/123798] //external/libjpeg-turbo:libjpeg clang jdinput.c [arm]
-[ 35% 44279/123798] //external/libjpeg-turbo:libjpeg clang jdcolor.c [arm]
-[ 35% 44280/123798] //external/libjpeg-turbo:libjpeg clang jdhuff.c [arm]
-[ 35% 44281/123798] //external/libjpeg-turbo:libjpeg clang jdmainct.c [arm]
-[ 35% 44282/123798] //external/libjpeg-turbo:libjpeg clang jdmaster.c [arm]
-[ 35% 44283/123798] //external/libjpeg-turbo:libjpeg clang jdmarker.c [arm]
-[ 35% 44284/123798] //external/libjpeg-turbo:libjpeg clang jdphuff.c [arm]
-[ 35% 44285/123798] //external/libjpeg-turbo:libjpeg clang jdpostct.c [arm]
-[ 35% 44286/123798] //external/libjpeg-turbo:libjpeg clang jdmerge.c [arm]
-[ 35% 44287/123798] //external/libjpeg-turbo:libjpeg clang jdtrans.c [arm]
-[ 35% 44288/123798] //external/libjpeg-turbo:libjpeg clang jdsample.c [arm]
-[ 35% 44289/123798] //external/libjpeg-turbo:libjpeg clang jerror.c [arm]
-[ 35% 44290/123798] //external/libjpeg-turbo:libjpeg clang jfdctflt.c [arm]
-[ 35% 44291/123798] //external/libjpeg-turbo:libjpeg clang jfdctfst.c [arm]
-[ 35% 44292/123798] //external/libjpeg-turbo:libjpeg clang jfdctint.c [arm]
-[ 35% 44293/123798] //external/libjpeg-turbo:libjpeg clang jidctflt.c [arm]
-[ 35% 44294/123798] //external/libjpeg-turbo:libjpeg clang jidctfst.c [arm]
-[ 35% 44295/123798] //external/libjpeg-turbo:libjpeg clang jmemmgr.c [arm]
-[ 35% 44296/123798] //external/libjpeg-turbo:libjpeg clang jidctred.c [arm]
-[ 35% 44297/123798] //external/libjpeg-turbo:libjpeg clang jmemnobs.c [arm]
-[ 35% 44298/123798] //external/libjpeg-turbo:libjpeg clang jpeg_nbits_table.c [arm]
-[ 35% 44299/123798] //external/libjpeg-turbo:libjpeg clang jquant1.c [arm]
-[ 35% 44300/123798] //external/libjpeg-turbo:libjpeg clang jutils.c [arm]
-[ 35% 44301/123798] //external/libjpeg-turbo:libjpeg clang simd/arm/aarch32/jchuff-neon.c [arm]
-[ 35% 44302/123798] //external/libjpeg-turbo:libjpeg clang jidctint.c [arm]
-[ 35% 44303/123798] //external/libjpeg-turbo:libjpeg clang jquant2.c [arm]
-[ 35% 44304/123798] //external/libjpeg-turbo:libjpeg clang simd/arm/aarch32/jsimd.c [arm]
-[ 35% 44305/123798] //external/libjpeg-turbo:libjpeg clang simd/arm/jcphuff-neon.c [arm]
-[ 35% 44306/123798] //external/libjpeg-turbo:libjpeg clang simd/arm/jcgray-neon.c [arm]
-[ 35% 44307/123798] //external/libjpeg-turbo:libjpeg clang simd/arm/jccolor-neon.c [arm]
-[ 35% 44308/123798] //external/libjpeg-turbo:libjpeg clang simd/arm/jcsample-neon.c [arm]
-[ 35% 44309/123798] //external/libjpeg-turbo:libjpeg clang simd/arm/jdcolor-neon.c [arm]
-[ 35% 44310/123798] //external/libjpeg-turbo:libjpeg clang simd/arm/jfdctfst-neon.c [arm]
-[ 35% 44311/123798] //external/libjpeg-turbo:libjpeg clang simd/arm/jdsample-neon.c [arm]
-[ 35% 44312/123798] //external/libjpeg-turbo:libjpeg clang simd/arm/jdmerge-neon.c [arm]
-[ 35% 44313/123798] //external/libjpeg-turbo:libjpeg clang simd/arm/jfdctint-neon.c [arm]
-[ 35% 44314/123798] //external/libjpeg-turbo:libjpeg clang simd/arm/jidctfst-neon.c [arm]
-[ 35% 44315/123798] //external/libjpeg-turbo:libjpeg clang simd/arm/jidctred-neon.c [arm]
-[ 35% 44316/123798] //external/libjpeg-turbo:libjpeg clang simd/arm/jidctint-neon.c [arm]
-[ 35% 44317/123798] //external/libjpeg-turbo:libjpeg_static_ndk clang jaricom.c
-[ 35% 44318/123798] //external/libjpeg-turbo:libjpeg_static_ndk clang jcapistd.c
-[ 35% 44319/123798] //external/libjpeg-turbo:libjpeg clang simd/arm/jquanti-neon.c [arm]
-[ 35% 44320/123798] //external/libjpeg-turbo:libjpeg_static_ndk clang jcapimin.c
-[ 35% 44321/123798] //external/libjpeg-turbo:libjpeg_static_ndk clang jccoefct.c
-[ 35% 44322/123798] //external/libjpeg-turbo:libjpeg_static_ndk clang jcarith.c
-[ 35% 44323/123798] //external/libjpeg-turbo:libjpeg_static_ndk clang jccolor.c
-[ 35% 44324/123798] //external/libjpeg-turbo:libjpeg_static_ndk clang jcdctmgr.c
-[ 35% 44325/123798] //external/libjpeg-turbo:libjpeg_static_ndk clang jcicc.c
-[ 35% 44326/123798] //external/libjpeg-turbo:libjpeg_static_ndk clang jcinit.c
-[ 35% 44327/123798] //external/libjpeg-turbo:libjpeg_static_ndk clang jcmainct.c
-[ 35% 44328/123798] //external/libjpeg-turbo:libjpeg_static_ndk clang jcmaster.c
-[ 35% 44329/123798] //external/libjpeg-turbo:libjpeg_static_ndk clang jcmarker.c
-[ 35% 44330/123798] //external/libjpeg-turbo:libjpeg_static_ndk clang jcomapi.c
-[ 35% 44331/123798] //external/libjpeg-turbo:libjpeg_static_ndk clang jcparam.c
-[ 35% 44332/123798] //external/libjpeg-turbo:libjpeg_static_ndk clang jcprepct.c
-[ 35% 44333/123798] //external/libjpeg-turbo:libjpeg_static_ndk clang jcphuff.c
-[ 35% 44334/123798] //external/libjpeg-turbo:libjpeg_static_ndk clang jctrans.c
-[ 35% 44335/123798] //external/libjpeg-turbo:libjpeg_static_ndk clang jcsample.c
-[ 35% 44336/123798] //external/libjpeg-turbo:libjpeg_static_ndk clang jdapimin.c
-[ 35% 44337/123798] //external/libjpeg-turbo:libjpeg_static_ndk clang jdarith.c
-[ 35% 44338/123798] //external/libjpeg-turbo:libjpeg_static_ndk clang jdapistd.c
-[ 35% 44339/123798] //external/libjpeg-turbo:libjpeg_static_ndk clang jdatadst.c
-[ 35% 44340/123798] //external/libjpeg-turbo:libjpeg_static_ndk clang jdatasrc.c
-[ 35% 44341/123798] //external/libjpeg-turbo:libjpeg_static_ndk clang jdcoefct.c
-[ 35% 44342/123798] //external/libjpeg-turbo:libjpeg_static_ndk clang jchuff.c
-[ 35% 44343/123798] //external/libjpeg-turbo:libjpeg_static_ndk clang jddctmgr.c
-[ 35% 44344/123798] //external/libjpeg-turbo:libjpeg_static_ndk clang jdicc.c
-[ 35% 44345/123798] //external/libjpeg-turbo:libjpeg_static_ndk clang jdcolor.c
-[ 35% 44346/123798] //external/libjpeg-turbo:libjpeg_static_ndk clang jdinput.c
-[ 35% 44347/123798] //external/libjpeg-turbo:libjpeg_static_ndk clang jdhuff.c
-[ 35% 44348/123798] //external/libjpeg-turbo:libjpeg_static_ndk clang jdmainct.c
-[ 35% 44349/123798] //external/libjpeg-turbo:libjpeg_static_ndk clang jdmaster.c
-[ 35% 44350/123798] //external/libjpeg-turbo:libjpeg_static_ndk clang jdmarker.c
-[ 35% 44351/123798] //external/libjpeg-turbo:libjpeg_static_ndk clang jdpostct.c
-[ 35% 44352/123798] //external/libjpeg-turbo:libjpeg_static_ndk clang jdphuff.c
-[ 35% 44353/123798] //external/libjpeg-turbo:libjpeg_static_ndk clang jdtrans.c
-[ 35% 44354/123798] //external/libjpeg-turbo:libjpeg_static_ndk clang jdsample.c
-[ 35% 44355/123798] //external/libjpeg-turbo:libjpeg_static_ndk clang jdmerge.c
-[ 35% 44356/123798] //external/libjpeg-turbo:libjpeg_static_ndk clang jerror.c
-[ 35% 44357/123798] //external/libjpeg-turbo:libjpeg_static_ndk clang jfdctflt.c
-[ 35% 44358/123798] //external/libjpeg-turbo:libjpeg_static_ndk clang jfdctfst.c
-[ 35% 44359/123798] //external/libjpeg-turbo:libjpeg_static_ndk clang jfdctint.c
-[ 35% 44360/123798] //external/libjpeg-turbo:libjpeg_static_ndk clang jidctflt.c
-[ 35% 44361/123798] //external/libjpeg-turbo:libjpeg_static_ndk clang jidctfst.c
-[ 35% 44362/123798] //external/libjpeg-turbo:libjpeg_static_ndk clang jidctred.c
-[ 35% 44363/123798] //external/libjpeg-turbo:libjpeg_static_ndk clang jmemmgr.c
-[ 35% 44364/123798] //external/libjpeg-turbo:libjpeg_static_ndk clang jmemnobs.c
-[ 35% 44365/123798] //external/libjpeg-turbo:libjpeg_static_ndk clang jpeg_nbits_table.c
-[ 35% 44366/123798] //external/libjpeg-turbo:libjpeg_static_ndk clang jquant1.c
-[ 35% 44367/123798] //external/libjpeg-turbo:libjpeg_static_ndk clang jutils.c
-[ 35% 44368/123798] //external/libjpeg-turbo:libjpeg_static_ndk clang jidctint.c
-[ 35% 44369/123798] //external/libjpeg-turbo:libjpeg_static_ndk clang jquant2.c
-[ 35% 44370/123798] //external/libjpeg-turbo:libjpeg_static_ndk clang simd/arm/aarch64/jsimd.c
-[ 35% 44371/123798] //external/libjpeg-turbo:libjpeg_static_ndk clang simd/arm/aarch64/jchuff-neon.c
-[ 35% 44372/123798] //external/libjpeg-turbo:libjpeg_static_ndk clang simd/arm/jcgray-neon.c
-[ 35% 44373/123798] //external/libjpeg-turbo:libjpeg_static_ndk clang simd/arm/jcphuff-neon.c
-[ 35% 44374/123798] //external/libjpeg-turbo:libjpeg_static_ndk clang simd/arm/jcsample-neon.c
-[ 35% 44375/123798] //external/libjpeg-turbo:libjpeg_static_ndk clang simd/arm/jccolor-neon.c
-[ 35% 44376/123798] //external/libjpeg-turbo:libjpeg_static_ndk clang simd/arm/jdsample-neon.c
-[ 35% 44377/123798] //external/libjpeg-turbo:libjpeg_static_ndk clang simd/arm/jdcolor-neon.c
-[ 35% 44378/123798] //external/libjpeg-turbo:libjpeg_static_ndk clang simd/arm/jdmerge-neon.c
-[ 35% 44379/123798] //external/libjpeg-turbo:libjpeg_static_ndk clang simd/arm/jfdctint-neon.c
-[ 35% 44380/123798] //external/libjpeg-turbo:libjpeg_static_ndk clang simd/arm/jfdctfst-neon.c
-[ 35% 44381/123798] //external/libjpeg-turbo:libjpeg_static_ndk clang simd/arm/jidctfst-neon.c
-[ 35% 44382/123798] //external/libjpeg-turbo:libjpeg_static_ndk clang simd/arm/jquanti-neon.c
-[ 35% 44383/123798] //external/libjpeg-turbo:libjpeg_static_ndk clang simd/arm/jidctint-neon.c
-[ 35% 44384/123798] //external/libjpeg-turbo:libjpeg_static_ndk clang simd/arm/jidctred-neon.c
-[ 35% 44385/123798] //external/libjpeg-turbo:libjpeg_static_ndk static link libjpeg_static_ndk.a
-[ 35% 44386/123798] //external/jsmn:libjsmn clang jsmn.c
-[ 35% 44387/123798] //external/jsmn:libjsmn clang jsmn.c [arm]
-[ 35% 44388/123798] //external/jsmn:libjsmn static link libjsmn.a
-[ 35% 44389/123798] //external/jsmn:libjsmn static link libjsmn.a [arm]
-[ 35% 44390/123798] //external/jsoncpp:libjsoncpp clang++ src/lib_json/json_value.cpp
-[ 35% 44391/123798] //external/jsoncpp:libjsoncpp clang++ src/lib_json/json_writer.cpp
-[ 35% 44392/123798] //external/jsoncpp:libjsoncpp clang++ src/lib_json/json_reader.cpp
-[ 35% 44393/123798] //external/jsoncpp:libjsoncpp static link libjsoncpp.a
-[ 35% 44394/123798] //external/jsoncpp:libjsoncpp clang++ src/lib_json/json_writer.cpp [apex29]
-[ 35% 44395/123798] //external/jsoncpp:libjsoncpp clang++ src/lib_json/json_value.cpp [apex29]
-[ 35% 44396/123798] //external/jsoncpp:libjsoncpp clang++ src/lib_json/json_reader.cpp [apex29]
-[ 35% 44397/123798] //external/jsoncpp:libjsoncpp static link libjsoncpp.a [apex29]
-[ 35% 44398/123798] //external/jsoncpp:libjsoncpp clang++ src/lib_json/json_writer.cpp [apex30]
-[ 35% 44399/123798] //external/jsoncpp:libjsoncpp clang++ src/lib_json/json_value.cpp [apex30]
-[ 35% 44400/123798] //external/jsoncpp:libjsoncpp clang++ src/lib_json/json_reader.cpp [apex30]
-[ 35% 44401/123798] //external/jsoncpp:libjsoncpp header-abi-dumper src/lib_json/json_writer.cpp [apex30]
-[ 35% 44402/123798] //external/jsoncpp:libjsoncpp static link libjsoncpp.a [apex30]
-[ 35% 44403/123798] //external/jsoncpp:libjsoncpp header-abi-dumper src/lib_json/json_value.cpp [apex30]
-[ 35% 44404/123798] //external/jsoncpp:libjsoncpp header-abi-dumper src/lib_json/json_reader.cpp [apex30]
-[ 35% 44405/123798] //external/jsoncpp:libjsoncpp clang++ src/lib_json/json_value.cpp
-[ 35% 44406/123798] //external/jsoncpp:libjsoncpp clang++ src/lib_json/json_reader.cpp
-[ 35% 44407/123798] //external/jsoncpp:libjsoncpp clang++ src/lib_json/json_writer.cpp
-[ 35% 44408/123798] //external/jsoncpp:libjsoncpp static link libjsoncpp.a
-[ 35% 44409/123798] //external/jsoncpp:libjsoncpp clang++ src/lib_json/json_writer.cpp [apex29]
-[ 35% 44410/123798] //external/jsoncpp:libjsoncpp clang++ src/lib_json/json_value.cpp [apex29]
-[ 35% 44411/123798] //external/jsoncpp:libjsoncpp clang++ src/lib_json/json_reader.cpp [apex29]
-[ 35% 44412/123798] //external/jsoncpp:libjsoncpp static link libjsoncpp.a [apex29]
-[ 35% 44413/123798] //external/jsoncpp:libjsoncpp clang++ src/lib_json/json_reader.cpp [arm]
-[ 35% 44414/123798] //external/jsoncpp:libjsoncpp clang++ src/lib_json/json_writer.cpp [arm]
-[ 35% 44415/123798] //external/jsoncpp:libjsoncpp clang++ src/lib_json/json_value.cpp [arm]
-[ 35% 44416/123798] //external/jsoncpp:libjsoncpp static link libjsoncpp.a [arm]
-[ 35% 44417/123798] //external/jsoncpp:libjsoncpp clang++ src/lib_json/json_reader.cpp [arm apex29]
-[ 35% 44418/123798] //external/jsoncpp:libjsoncpp clang++ src/lib_json/json_writer.cpp [arm apex29]
-[ 35% 44419/123798] //external/jsoncpp:libjsoncpp clang++ src/lib_json/json_value.cpp [arm apex29]
-[ 35% 44420/123798] //external/jsoncpp:libjsoncpp static link libjsoncpp.a [arm apex29]
-[ 35% 44421/123798] //external/jsoncpp:libjsoncpp clang++ src/lib_json/json_writer.cpp [arm apex30]
-[ 35% 44422/123798] //external/jsoncpp:libjsoncpp clang++ src/lib_json/json_reader.cpp [arm apex30]
-[ 35% 44423/123798] //external/jsoncpp:libjsoncpp clang++ src/lib_json/json_value.cpp [arm apex30]
-[ 35% 44424/123798] //external/jsoncpp:libjsoncpp header-abi-dumper src/lib_json/json_writer.cpp [arm apex30]
-[ 35% 44425/123798] //external/jsoncpp:libjsoncpp static link libjsoncpp.a [arm apex30]
-[ 35% 44426/123798] //external/jsoncpp:libjsoncpp header-abi-dumper src/lib_json/json_reader.cpp [arm apex30]
-[ 35% 44427/123798] //external/jsoncpp:libjsoncpp header-abi-dumper src/lib_json/json_value.cpp [arm apex30]
-[ 35% 44428/123798] //external/jsoncpp:libjsoncpp clang++ src/lib_json/json_writer.cpp
-[ 35% 44429/123798] //external/jsoncpp:libjsoncpp clang++ src/lib_json/json_value.cpp
-[ 35% 44430/123798] //external/jsoncpp:libjsoncpp clang++ src/lib_json/json_reader.cpp
-[ 35% 44431/123798] //external/jsoncpp:libjsoncpp static link libjsoncpp.a
-[ 35% 44432/123798] //external/jsoncpp:libjsoncpp clang++ src/lib_json/json_value.cpp [linux_glibc]
-[ 35% 44433/123798] //external/jsoncpp:libjsoncpp clang++ src/lib_json/json_reader.cpp [linux_glibc]
-[ 35% 44434/123798] //external/jsoncpp:libjsoncpp clang++ src/lib_json/json_writer.cpp [linux_glibc]
-[ 35% 44435/123798] //external/jsoncpp:libjsoncpp link libjsoncpp.so [linux_glibc]
-[ 35% 44436/123798] //external/jsoncpp:libjsoncpp generate toc libjsoncpp.so [linux_glibc]
-[ 35% 44437/123798] //system/tools/hidl/metadata:hidl_metadata_parser link hidl_metadata_parser [linux_glibc]
-[ 35% 44438/123798] //external/jsoncpp:libjsoncpp static link libjsoncpp.a [linux_glibc]
-[ 35% 44439/123798] //system/extras/libjsonpb/parse:libjsonpbparse clang++ jsonpb.cpp
-[ 35% 44440/123798] //system/extras/libjsonpb/parse:libjsonpbparse static link libjsonpbparse.a
-[ 35% 44441/123798] //system/keymaster:libkeymaster_messages clang++ android_keymaster/android_keymaster_utils.cpp
-[ 35% 44442/123798] //system/extras/libjsonpb/parse:libjsonpbparse clang++ jsonpb.cpp [linux_glibc]
-[ 35% 44443/123798] //system/extras/libjsonpb/parse:libjsonpbparse static link libjsonpbparse.a [linux_glibc]
-[ 35% 44444/123798] //system/keymaster:libkeymaster_messages clang++ android_keymaster/android_keymaster_messages.cpp
-[ 35% 44445/123798] //system/keymaster:libkeymaster_messages clang++ android_keymaster/authorization_set.cpp
-[ 35% 44446/123798] //system/keymaster:libkeymaster_messages clang-tidy android_keymaster/android_keymaster_utils.cpp
-[ 35% 44447/123798] //system/keymaster:libkeymaster_messages clang++ android_keymaster/keymaster_tags.cpp
-[ 35% 44448/123798] //system/keymaster:libkeymaster_messages clang-tidy android_keymaster/keymaster_tags.cpp
-[ 35% 44449/123798] //system/keymaster:libkeymaster_messages clang++ android_keymaster/logger.cpp
-[ 35% 44450/123798] //system/keymaster:libkeymaster_messages clang-tidy android_keymaster/logger.cpp
-[ 35% 44451/123798] //system/keymaster:libkeymaster_messages clang-tidy android_keymaster/authorization_set.cpp
-[ 35% 44452/123798] //system/keymaster:libkeymaster_messages clang-tidy android_keymaster/android_keymaster_messages.cpp
-[ 35% 44453/123798] //system/keymaster:libkeymaster_messages clang++ android_keymaster/serializable.cpp
-[ 35% 44454/123798] //system/keymaster:libkeymaster_messages clang++ android_keymaster/android_keymaster_utils.cpp [arm]
-[ 35% 44455/123798] //system/keymaster:libkeymaster_messages clang-tidy android_keymaster/android_keymaster_utils.cpp [arm]
-[ 35% 44456/123798] //system/keymaster:libkeymaster_messages clang++ android_keymaster/android_keymaster_messages.cpp [arm]
-[ 35% 44457/123798] //system/keymaster:libkeymaster_messages clang-tidy android_keymaster/serializable.cpp
-[ 35% 44458/123798] //system/keymaster:libkeymaster_messages clang++ android_keymaster/authorization_set.cpp [arm]
-[ 35% 44459/123798] //system/keymaster:libkeymaster_messages clang++ android_keymaster/keymaster_tags.cpp [arm]
-[ 35% 44460/123798] //system/keymaster:libkeymaster_messages clang-tidy android_keymaster/keymaster_tags.cpp [arm]
-[ 35% 44461/123798] //system/keymaster:libkeymaster_messages clang++ android_keymaster/logger.cpp [arm]
-[ 35% 44462/123798] //system/keymaster:libkeymaster_messages clang-tidy android_keymaster/logger.cpp [arm]
-[ 35% 44463/123798] //system/keymaster:libkeymaster_messages clang++ android_keymaster/serializable.cpp [arm]
-[ 35% 44464/123798] //system/keymaster:libkeymaster_messages clang-tidy android_keymaster/android_keymaster_messages.cpp [arm]
-[ 35% 44465/123798] //system/keymaster:libkeymaster_messages clang-tidy android_keymaster/authorization_set.cpp [arm]
-[ 35% 44466/123798] //system/keymaster:libkeymaster_messages clang-tidy android_keymaster/serializable.cpp [arm]
-[ 35% 44467/123798] //system/keymaster:libkeymaster_portable clang++ android_keymaster/android_keymaster_messages.cpp
-[ 35% 44468/123798] //system/keymaster:libkeymaster_portable clang++ android_keymaster/android_keymaster_utils.cpp
-[ 35% 44469/123798] //system/keymaster:libkeymaster_portable clang-tidy android_keymaster/android_keymaster_utils.cpp
-[ 35% 44470/123798] //system/keymaster:libkeymaster_portable clang-tidy android_keymaster/android_keymaster_messages.cpp
-[ 35% 44471/123798] //system/keymaster:libkeymaster_portable clang++ android_keymaster/authorization_set.cpp
-[ 35% 44472/123798] //system/keymaster:libkeymaster_portable clang++ android_keymaster/keymaster_enforcement.cpp
-[ 35% 44473/123798] //system/keymaster:libkeymaster_portable clang-tidy android_keymaster/authorization_set.cpp
-[ 35% 44474/123798] //system/keymaster:libkeymaster_portable clang++ android_keymaster/keymaster_tags.cpp
-[ 35% 44475/123798] //system/keymaster:libkeymaster_portable clang-tidy android_keymaster/keymaster_tags.cpp
-[ 35% 44476/123798] //system/keymaster:libkeymaster_portable clang++ android_keymaster/logger.cpp
-[ 35% 44477/123798] //system/keymaster:libkeymaster_portable clang-tidy android_keymaster/logger.cpp
-[ 35% 44478/123798] //system/keymaster:libkeymaster_portable clang++ android_keymaster/android_keymaster.cpp
-[ 35% 44479/123798] //system/keymaster:libkeymaster_portable clang++ android_keymaster/operation.cpp
-[ 35% 44480/123798] //system/keymaster:libkeymaster_portable clang-tidy android_keymaster/keymaster_enforcement.cpp
-[ 35% 44481/123798] //system/keymaster:libkeymaster_portable clang++ android_keymaster/operation_table.cpp
-[ 35% 44482/123798] //system/keymaster:libkeymaster_portable clang-tidy android_keymaster/operation.cpp
-[ 35% 44483/123798] //system/keymaster:libkeymaster_portable clang-tidy android_keymaster/operation_table.cpp
-[ 35% 44484/123798] //system/keymaster:libkeymaster_portable clang++ android_keymaster/pure_soft_secure_key_storage.cpp
-[ 35% 44485/123798] //system/keymaster:libkeymaster_portable clang++ android_keymaster/remote_provisioning_utils.cpp
-[ 35% 44486/123798] //system/keymaster:libkeymaster_portable clang-tidy android_keymaster/pure_soft_secure_key_storage.cpp
-[ 35% 44487/123798] //system/keymaster:libkeymaster_portable clang++ android_keymaster/serializable.cpp
-[ 35% 44488/123798] //system/keymaster:libkeymaster_portable clang-tidy android_keymaster/serializable.cpp
-[ 35% 44489/123798] //system/keymaster:libkeymaster_portable clang++ key_blob_utils/auth_encrypted_key_blob.cpp
-[ 35% 44490/123798] //system/keymaster:libkeymaster_portable clang-tidy android_keymaster/android_keymaster.cpp
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/system/keymaster/include/keymaster/remote_provisioning_utils.h:38:5: warning: single-argument constructors must be marked explicit to avoid unintentional implicit conversions [google-explicit-constructor]
-    StatusOr(T val)
-    ^
-    explicit 
-[ 35% 44491/123798] //system/keymaster:libkeymaster_portable clang++ key_blob_utils/integrity_assured_key_blob.cpp
-[ 35% 44492/123798] //system/keymaster:libkeymaster_portable clang-tidy android_keymaster/remote_provisioning_utils.cpp
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/system/keymaster/android_keymaster/remote_provisioning_utils.cpp:129:55: warning: the parameter 'macFunction' is copied for each invocation but only used as a const reference; consider making it a const reference [performance-unnecessary-value-param]
-                          cppcose::HmacSha256Function macFunction) {
-                                                      ^
-                          const                      &
-system/keymaster/include/keymaster/remote_provisioning_utils.h:38:5: warning: single-argument constructors must be marked explicit to avoid unintentional implicit conversions [google-explicit-constructor]
-    StatusOr(T val)
-    ^
-    explicit 
-[ 35% 44493/123798] //system/keymaster:libkeymaster_portable clang key_blob_utils/ocb.c
-[ 35% 44494/123798] //system/keymaster:libkeymaster_portable clang-tidy key_blob_utils/auth_encrypted_key_blob.cpp
-[ 35% 44495/123798] //system/keymaster:libkeymaster_portable clang-tidy key_blob_utils/integrity_assured_key_blob.cpp
-[ 35% 44496/123798] //system/keymaster:libkeymaster_portable clang-tidy key_blob_utils/ocb.c
-[ 35% 44497/123798] //system/keymaster:libkeymaster_portable clang++ key_blob_utils/ocb_utils.cpp
-[ 35% 44498/123798] //system/keymaster:libkeymaster_portable clang++ km_openssl/aes_key.cpp
-[ 35% 44499/123798] //system/keymaster:libkeymaster_portable clang++ key_blob_utils/software_keyblobs.cpp
-[ 35% 44500/123798] //system/keymaster:libkeymaster_portable clang-tidy key_blob_utils/ocb_utils.cpp
-[ 35% 44501/123798] //system/keymaster:libkeymaster_portable clang++ km_openssl/aes_operation.cpp
-[ 35% 44502/123798] //system/keymaster:libkeymaster_portable clang-tidy km_openssl/aes_key.cpp
-[ 35% 44503/123798] //system/keymaster:libkeymaster_portable clang-tidy key_blob_utils/software_keyblobs.cpp
-[ 35% 44504/123798] //system/keymaster:libkeymaster_portable clang++ km_openssl/asymmetric_key_factory.cpp
-[ 35% 44505/123798] //system/keymaster:libkeymaster_portable clang-tidy km_openssl/aes_operation.cpp
-[ 35% 44506/123798] //system/keymaster:libkeymaster_portable clang++ km_openssl/asymmetric_key.cpp
-[ 35% 44507/123798] //system/keymaster:libkeymaster_portable clang-tidy km_openssl/asymmetric_key_factory.cpp
-[ 35% 44508/123798] //system/keymaster:libkeymaster_portable clang++ km_openssl/attestation_record.cpp
-[ 35% 44509/123798] //system/keymaster:libkeymaster_portable clang++ km_openssl/attestation_utils.cpp
-[ 35% 44510/123798] //system/keymaster:libkeymaster_portable clang-tidy km_openssl/asymmetric_key.cpp
-[ 35% 44511/123798] //system/keymaster:libkeymaster_portable clang++ km_openssl/block_cipher_operation.cpp
-[ 35% 44512/123798] //system/keymaster:libkeymaster_portable clang-tidy km_openssl/block_cipher_operation.cpp
-[ 35% 44513/123798] //system/keymaster:libkeymaster_portable clang++ km_openssl/certificate_utils.cpp
-[ 35% 44514/123798] //system/keymaster:libkeymaster_portable clang-tidy km_openssl/attestation_utils.cpp
-[ 35% 44515/123798] //system/keymaster:libkeymaster_portable clang++ km_openssl/ckdf.cpp
-[ 35% 44516/123798] //system/keymaster:libkeymaster_portable clang-tidy km_openssl/attestation_record.cpp
-[ 35% 44517/123798] //system/keymaster:libkeymaster_portable clang++ km_openssl/ec_key.cpp
-[ 35% 44518/123798] //system/keymaster:libkeymaster_portable clang-tidy km_openssl/certificate_utils.cpp
-[ 35% 44519/123798] //system/keymaster:libkeymaster_portable clang-tidy km_openssl/ec_key.cpp
-[ 35% 44520/123798] //system/keymaster:libkeymaster_portable clang-tidy km_openssl/ckdf.cpp
-[ 35% 44521/123798] //system/keymaster:libkeymaster_portable clang++ km_openssl/ec_key_factory.cpp
-[ 35% 44522/123798] //system/keymaster:libkeymaster_portable clang++ km_openssl/ecdh_operation.cpp
-[ 35% 44523/123798] //system/keymaster:libkeymaster_portable clang++ km_openssl/ecdsa_operation.cpp
-[ 35% 44524/123798] //system/keymaster:libkeymaster_portable clang-tidy km_openssl/ecdsa_operation.cpp
-[ 35% 44525/123798] //system/keymaster:libkeymaster_portable clang-tidy km_openssl/ecdh_operation.cpp
-[ 35% 44526/123798] //system/keymaster:libkeymaster_portable clang++ km_openssl/hkdf.cpp
-[ 35% 44527/123798] //system/keymaster:libkeymaster_portable clang++ km_openssl/ecies_kem.cpp
-[ 35% 44528/123798] //system/keymaster:libkeymaster_portable clang-tidy km_openssl/ec_key_factory.cpp
-[ 35% 44529/123798] //system/keymaster:libkeymaster_portable clang++ km_openssl/hmac.cpp
-[ 35% 44530/123798] //system/keymaster:libkeymaster_portable clang-tidy km_openssl/hkdf.cpp
-[ 35% 44531/123798] //system/keymaster:libkeymaster_portable clang++ km_openssl/hmac_key.cpp
-[ 35% 44532/123798] //system/keymaster:libkeymaster_portable clang-tidy km_openssl/hmac.cpp
-[ 35% 44533/123798] //system/keymaster:libkeymaster_portable clang++ km_openssl/hmac_operation.cpp
-[ 35% 44534/123798] //system/keymaster:libkeymaster_portable clang-tidy km_openssl/ecies_kem.cpp
-[ 35% 44535/123798] //system/keymaster:libkeymaster_portable clang-tidy km_openssl/hmac_key.cpp
-[ 35% 44536/123798] //system/keymaster:libkeymaster_portable clang++ km_openssl/iso18033kdf.cpp
-[ 35% 44537/123798] //system/keymaster:libkeymaster_portable clang++ km_openssl/kdf.cpp
-[ 35% 44538/123798] //system/keymaster:libkeymaster_portable clang-tidy km_openssl/kdf.cpp
-[ 35% 44539/123798] //system/keymaster:libkeymaster_portable clang-tidy km_openssl/hmac_operation.cpp
-[ 35% 44540/123798] //system/keymaster:libkeymaster_portable clang-tidy km_openssl/iso18033kdf.cpp
-[ 35% 44541/123798] //system/keymaster:libkeymaster_portable clang++ km_openssl/openssl_err.cpp
-[ 35% 44542/123798] //system/keymaster:libkeymaster_portable clang++ km_openssl/nist_curve_key_exchange.cpp
-[ 35% 44543/123798] //system/keymaster:libkeymaster_portable clang++ km_openssl/openssl_utils.cpp
-[ 35% 44544/123798] //system/keymaster:libkeymaster_portable clang-tidy km_openssl/openssl_utils.cpp
-[ 35% 44545/123798] //system/keymaster:libkeymaster_portable clang-tidy km_openssl/openssl_err.cpp
-[ 35% 44546/123798] //system/keymaster:libkeymaster_portable clang-tidy km_openssl/nist_curve_key_exchange.cpp
-[ 35% 44547/123798] //system/keymaster:libkeymaster_portable clang++ km_openssl/rsa_operation.cpp
-[ 35% 44548/123798] //system/keymaster:libkeymaster_portable clang++ km_openssl/rsa_key.cpp
-[ 35% 44549/123798] //system/keymaster:libkeymaster_portable clang++ km_openssl/rsa_key_factory.cpp
-[ 35% 44550/123798] //system/keymaster:libkeymaster_portable clang-tidy km_openssl/rsa_operation.cpp
-[ 35% 44551/123798] //system/keymaster:libkeymaster_portable clang++ km_openssl/software_random_source.cpp
-[ 35% 44552/123798] //system/keymaster:libkeymaster_portable clang-tidy km_openssl/software_random_source.cpp
-[ 35% 44553/123798] //system/keymaster:libkeymaster_portable clang++ km_openssl/symmetric_key.cpp
-[ 35% 44554/123798] //system/keymaster:libkeymaster_portable clang-tidy km_openssl/rsa_key_factory.cpp
-[ 35% 44555/123798] //system/keymaster:libkeymaster_portable clang-tidy km_openssl/rsa_key.cpp
-[ 35% 44556/123798] //system/keymaster:libkeymaster_portable clang++ km_openssl/triple_des_key.cpp
-[ 35% 44557/123798] //system/keymaster:libkeymaster_portable clang++ km_openssl/triple_des_operation.cpp
-[ 35% 44558/123798] //system/keymaster:libkeymaster_portable clang-tidy km_openssl/symmetric_key.cpp
-[ 35% 44559/123798] //system/keymaster:libkeymaster_portable clang-tidy km_openssl/triple_des_operation.cpp
-[ 35% 44560/123798] //system/keymaster:libkeymaster_portable clang-tidy km_openssl/triple_des_key.cpp
-[ 35% 44561/123798] //system/keymaster:libkeymaster_portable clang++ android_keymaster/android_keymaster_messages.cpp [arm]
-[ 35% 44562/123798] //system/keymaster:libkeymaster_portable clang++ km_openssl/wrapped_key.cpp
-[ 35% 44563/123798] //system/keymaster:libkeymaster_portable clang++ android_keymaster/android_keymaster.cpp [arm]
-[ 35% 44564/123798] //system/keymaster:libkeymaster_portable clang-tidy android_keymaster/android_keymaster_messages.cpp [arm]
-[ 35% 44565/123798] //system/keymaster:libkeymaster_portable clang++ android_keymaster/android_keymaster_utils.cpp [arm]
-[ 35% 44566/123798] //system/keymaster:libkeymaster_portable clang-tidy android_keymaster/android_keymaster_utils.cpp [arm]
-[ 35% 44567/123798] //system/keymaster:libkeymaster_portable clang++ android_keymaster/authorization_set.cpp [arm]
-[ 36% 44568/123798] //system/keymaster:libkeymaster_portable clang-tidy android_keymaster/authorization_set.cpp [arm]
-[ 36% 44569/123798] //system/keymaster:libkeymaster_portable clang-tidy km_openssl/wrapped_key.cpp
-[ 36% 44570/123798] //system/keymaster:libkeymaster_portable clang++ android_keymaster/keymaster_tags.cpp [arm]
-[ 36% 44571/123798] //system/keymaster:libkeymaster_portable clang-tidy android_keymaster/keymaster_tags.cpp [arm]
-[ 36% 44572/123798] //system/keymaster:libkeymaster_portable clang++ android_keymaster/logger.cpp [arm]
-[ 36% 44573/123798] //system/keymaster:libkeymaster_portable clang-tidy android_keymaster/logger.cpp [arm]
-[ 36% 44574/123798] //system/keymaster:libkeymaster_portable clang++ android_keymaster/keymaster_enforcement.cpp [arm]
-[ 36% 44575/123798] //system/keymaster:libkeymaster_portable clang++ android_keymaster/operation.cpp [arm]
-[ 36% 44576/123798] //system/keymaster:libkeymaster_portable clang-tidy android_keymaster/android_keymaster.cpp [arm]
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/system/keymaster/include/keymaster/remote_provisioning_utils.h:38:5: warning: single-argument constructors must be marked explicit to avoid unintentional implicit conversions [google-explicit-constructor]
-    StatusOr(T val)
-    ^
-    explicit 
-[ 36% 44577/123798] //system/keymaster:libkeymaster_portable clang-tidy android_keymaster/operation.cpp [arm]
-[ 36% 44578/123798] //system/keymaster:libkeymaster_portable clang-tidy android_keymaster/keymaster_enforcement.cpp [arm]
-[ 36% 44579/123798] //system/keymaster:libkeymaster_portable clang++ android_keymaster/operation_table.cpp [arm]
-[ 36% 44580/123798] //system/keymaster:libkeymaster_portable clang++ android_keymaster/pure_soft_secure_key_storage.cpp [arm]
-[ 36% 44581/123798] //system/keymaster:libkeymaster_portable clang-tidy android_keymaster/operation_table.cpp [arm]
-[ 36% 44582/123798] //system/keymaster:libkeymaster_portable clang-tidy android_keymaster/pure_soft_secure_key_storage.cpp [arm]
-[ 36% 44583/123798] //system/keymaster:libkeymaster_portable clang++ android_keymaster/serializable.cpp [arm]
-[ 36% 44584/123798] //system/keymaster:libkeymaster_portable clang++ key_blob_utils/auth_encrypted_key_blob.cpp [arm]
-[ 36% 44585/123798] //system/keymaster:libkeymaster_portable clang++ android_keymaster/remote_provisioning_utils.cpp [arm]
-[ 36% 44586/123798] //system/keymaster:libkeymaster_portable clang-tidy android_keymaster/serializable.cpp [arm]
-[ 36% 44587/123798] //system/keymaster:libkeymaster_portable clang++ key_blob_utils/integrity_assured_key_blob.cpp [arm]
-[ 36% 44588/123798] //system/keymaster:libkeymaster_portable clang-tidy key_blob_utils/auth_encrypted_key_blob.cpp [arm]
-[ 36% 44589/123798] //system/keymaster:libkeymaster_portable clang key_blob_utils/ocb.c [arm]
-[ 36% 44590/123798] //system/keymaster:libkeymaster_portable clang-tidy key_blob_utils/integrity_assured_key_blob.cpp [arm]
-[ 36% 44591/123798] //system/keymaster:libkeymaster_portable clang-tidy key_blob_utils/ocb.c [arm]
-[ 36% 44592/123798] //system/keymaster:libkeymaster_portable clang++ key_blob_utils/ocb_utils.cpp [arm]
-[ 36% 44593/123798] //system/keymaster:libkeymaster_portable clang++ key_blob_utils/software_keyblobs.cpp [arm]
-[ 36% 44594/123798] //system/keymaster:libkeymaster_portable clang-tidy key_blob_utils/ocb_utils.cpp [arm]
-[ 36% 44595/123798] //system/keymaster:libkeymaster_portable clang++ km_openssl/aes_key.cpp [arm]
-[ 36% 44596/123798] //system/keymaster:libkeymaster_portable clang-tidy android_keymaster/remote_provisioning_utils.cpp [arm]
-/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/system/keymaster/android_keymaster/remote_provisioning_utils.cpp:129:55: warning: the parameter 'macFunction' is copied for each invocation but only used as a const reference; consider making it a const reference [performance-unnecessary-value-param]
-                          cppcose::HmacSha256Function macFunction) {
-                                                      ^
-                          const                      &
-system/keymaster/include/keymaster/remote_provisioning_utils.h:38:5: warning: single-argument constructors must be marked explicit to avoid unintentional implicit conversions [google-explicit-constructor]
-    StatusOr(T val)
-    ^
-    explicit 
-[ 36% 44597/123798] //system/keymaster:libkeymaster_portable clang-tidy key_blob_utils/software_keyblobs.cpp [arm]
-[ 36% 44598/123798] //system/keymaster:libkeymaster_portable clang++ km_openssl/aes_operation.cpp [arm]
-[ 36% 44599/123798] //system/keymaster:libkeymaster_portable clang-tidy km_openssl/aes_key.cpp [arm]
-[ 36% 44600/123798] //system/keymaster:libkeymaster_portable clang-tidy km_openssl/aes_operation.cpp [arm]
-[ 36% 44601/123798] //system/keymaster:libkeymaster_portable clang++ km_openssl/asymmetric_key.cpp [arm]
-[ 36% 44602/123798] //system/keymaster:libkeymaster_portable clang++ km_openssl/asymmetric_key_factory.cpp [arm]
-[ 36% 44603/123798] //system/keymaster:libkeymaster_portable clang-tidy km_openssl/asymmetric_key_factory.cpp [arm]
-[ 36% 44604/123798] //system/keymaster:libkeymaster_portable clang++ km_openssl/attestation_record.cpp [arm]
-[ 36% 44605/123798] //system/keymaster:libkeymaster_portable clang++ km_openssl/attestation_utils.cpp [arm]
-[ 36% 44606/123798] //system/keymaster:libkeymaster_portable clang-tidy km_openssl/asymmetric_key.cpp [arm]
-[ 36% 44607/123798] //system/keymaster:libkeymaster_portable clang++ km_openssl/block_cipher_operation.cpp [arm]
-[ 36% 44608/123798] //system/keymaster:libkeymaster_portable clang-tidy km_openssl/attestation_utils.cpp [arm]
-[ 36% 44609/123798] //system/keymaster:libkeymaster_portable clang-tidy km_openssl/block_cipher_operation.cpp [arm]
-[ 36% 44610/123798] //system/keymaster:libkeymaster_portable clang++ km_openssl/certificate_utils.cpp [arm]
-[ 36% 44611/123798] //system/keymaster:libkeymaster_portable clang-tidy km_openssl/attestation_record.cpp [arm]
-[ 36% 44612/123798] //system/keymaster:libkeymaster_portable clang++ km_openssl/ec_key.cpp [arm]
-[ 36% 44613/123798] //system/keymaster:libkeymaster_portable clang++ km_openssl/ckdf.cpp [arm]
-[ 36% 44614/123798] //system/keymaster:libkeymaster_portable clang-tidy km_openssl/certificate_utils.cpp [arm]
-[ 36% 44615/123798] //system/keymaster:libkeymaster_portable clang-tidy km_openssl/ec_key.cpp [arm]
-[ 36% 44616/123798] //system/keymaster:libkeymaster_portable clang-tidy km_openssl/ckdf.cpp [arm]
-[ 36% 44617/123798] //system/keymaster:libkeymaster_portable clang++ km_openssl/ecdh_operation.cpp [arm]
-[ 36% 44618/123798] //system/keymaster:libkeymaster_portable clang++ km_openssl/ec_key_factory.cpp [arm]
-[ 36% 44619/123798] //system/keymaster:libkeymaster_portable clang++ km_openssl/ecdsa_operation.cpp [arm]
-[ 36% 44620/123798] //system/keymaster:libkeymaster_portable clang-tidy km_openssl/ecdsa_operation.cpp [arm]
-[ 36% 44621/123798] //system/keymaster:libkeymaster_portable clang++ km_openssl/ecies_kem.cpp [arm]
-[ 36% 44622/123798] //system/keymaster:libkeymaster_portable clang-tidy km_openssl/ecdh_operation.cpp [arm]
-[ 36% 44623/123798] //system/keymaster:libkeymaster_portable clang++ km_openssl/hkdf.cpp [arm]
-[ 36% 44624/123798] //system/keymaster:libkeymaster_portable clang-tidy km_openssl/hkdf.cpp [arm]
-[ 36% 44625/123798] //system/keymaster:libkeymaster_portable clang++ km_openssl/hmac.cpp [arm]
-[ 36% 44626/123798] //system/keymaster:libkeymaster_portable clang-tidy km_openssl/ecies_kem.cpp [arm]
-[ 36% 44627/123798] //system/keymaster:libkeymaster_portable clang++ km_openssl/hmac_key.cpp [arm]
-[ 36% 44628/123798] //system/keymaster:libkeymaster_portable clang-tidy km_openssl/ec_key_factory.cpp [arm]
-[ 36% 44629/123798] //system/keymaster:libkeymaster_portable clang-tidy km_openssl/hmac.cpp [arm]
-[ 36% 44630/123798] //system/keymaster:libkeymaster_portable clang-tidy km_openssl/hmac_key.cpp [arm]
-[ 36% 44631/123798] //system/keymaster:libkeymaster_portable clang++ km_openssl/iso18033kdf.cpp [arm]
-[ 36% 44632/123798] //system/keymaster:libkeymaster_portable clang++ km_openssl/hmac_operation.cpp [arm]
-[ 36% 44633/123798] //system/keymaster:libkeymaster_portable clang++ km_openssl/kdf.cpp [arm]
-[ 36% 44634/123798] //system/keymaster:libkeymaster_portable clang-tidy km_openssl/kdf.cpp [arm]
-[ 36% 44635/123798] //system/keymaster:libkeymaster_portable clang++ km_openssl/nist_curve_key_exchange.cpp [arm]
-[ 36% 44636/123798] //system/keymaster:libkeymaster_portable clang-tidy km_openssl/iso18033kdf.cpp [arm]
-[ 36% 44637/123798] //system/keymaster:libkeymaster_portable clang-tidy km_openssl/hmac_operation.cpp [arm]
-[ 36% 44638/123798] //system/keymaster:libkeymaster_portable clang++ km_openssl/openssl_utils.cpp [arm]
-[ 36% 44639/123798] //system/keymaster:libkeymaster_portable clang++ km_openssl/openssl_err.cpp [arm]
-[ 36% 44640/123798] //system/keymaster:libkeymaster_portable clang-tidy km_openssl/nist_curve_key_exchange.cpp [arm]
-[ 36% 44641/123798] //system/keymaster:libkeymaster_portable clang++ km_openssl/rsa_key.cpp [arm]
-[ 36% 44642/123798] //system/keymaster:libkeymaster_portable clang-tidy km_openssl/openssl_err.cpp [arm]
-[ 36% 44643/123798] //system/keymaster:libkeymaster_portable clang-tidy km_openssl/openssl_utils.cpp [arm]
-[ 36% 44644/123798] //system/keymaster:libkeymaster_portable clang++ km_openssl/rsa_operation.cpp [arm]
-[ 36% 44645/123798] //system/keymaster:libkeymaster_portable clang++ km_openssl/rsa_key_factory.cpp [arm]
-[ 36% 44646/123798] //system/keymaster:libkeymaster_portable clang-tidy km_openssl/rsa_key.cpp [arm]
-[ 36% 44647/123798] //system/keymaster:libkeymaster_portable clang-tidy km_openssl/rsa_operation.cpp [arm]
-[ 36% 44648/123798] //system/keymaster:libkeymaster_portable clang++ km_openssl/software_random_source.cpp [arm]
-[ 36% 44649/123798] //system/keymaster:libkeymaster_portable clang++ km_openssl/symmetric_key.cpp [arm]
-[ 36% 44650/123798] //system/keymaster:libkeymaster_portable clang-tidy km_openssl/software_random_source.cpp [arm]
-[ 36% 44651/123798] //system/keymaster:libkeymaster_portable clang++ km_openssl/triple_des_key.cpp [arm]
-[ 36% 44652/123798] //system/keymaster:libkeymaster_portable clang-tidy km_openssl/triple_des_key.cpp [arm]
-[ 36% 44653/123798] //system/keymaster:libkeymaster_portable clang++ km_openssl/triple_des_operation.cpp [arm]
-[ 36% 44654/123798] //system/keymaster:libkeymaster_portable clang-tidy km_openssl/rsa_key_factory.cpp [arm]
-[ 36% 44655/123798] //system/keymaster:libkeymaster_portable clang-tidy km_openssl/triple_des_operation.cpp [arm]
-[ 36% 44656/123798] //system/security/keystore:libkeystore-attestation-application-id write aidl.sbox.textproto
-[ 36% 44657/123798] //system/security/keystore2/aaid:libkeystore2_aaid clang++ aaid.cpp
-[ 36% 44658/123798] //system/keymaster:libkeymaster_portable clang++ km_openssl/wrapped_key.cpp [arm]
-[ 36% 44659/123798] //system/security/keystore2/src/crypto:libkeystore2_crypto clang++ crypto.cpp
-[ 36% 44660/123798] //system/keymaster:libkeymaster_portable clang-tidy km_openssl/symmetric_key.cpp [arm]
-[ 36% 44661/123798] //system/security/keystore2/src/crypto:libkeystore2_crypto clang++ certificate_utils.cpp
-[ 36% 44662/123798] //system/core/libkeyutils:libkeyutils clang++ keyutils.cpp
-[ 36% 44663/123798] //system/core/libkeyutils:libkeyutils static link libkeyutils.a
-[ 36% 44664/123798] target Prebuilt: libkeyutils (out/target/product/c7ltechn/obj/STATIC_LIBRARIES/libkeyutils_intermediates/libkeyutils.a)
-[ 36% 44665/123798] //system/core/libkeyutils:libkeyutils clang++ keyutils.cpp
-[ 36% 44666/123798] //system/security/keystore2/src/vintf:libkeystore2_vintf_cpp clang++ vintf.cpp
-[ 36% 44667/123798] //packages/modules/StatsD/lib/libkll/encoding:libkll-encoder clang++ varint.cpp
-[ 36% 44668/123798] //packages/modules/StatsD/lib/libkll/encoding:libkll-encoder clang++ encoder.cpp
-[ 36% 44669/123798] //packages/modules/StatsD/lib/libkll/encoding:libkll-encoder static link libkll-encoder.a
-[ 36% 44670/123798] //packages/modules/StatsD/lib/libkll/encoding:libkll-encoder clang++ varint.cpp [arm]
-[ 36% 44671/123798] //system/keymaster:libkeymaster_portable clang-tidy km_openssl/wrapped_key.cpp [arm]
-[ 36% 44672/123798] //packages/modules/StatsD/lib/libkll/encoding:libkll-encoder clang++ encoder.cpp [arm]
-[ 36% 44673/123798] //packages/modules/StatsD/lib/libkll/encoding:libkll-encoder static link libkll-encoder.a [arm]
-[ 36% 44674/123798] //packages/modules/Gki/libkver:libkver clang++ kmi_version.cpp
-[ 36% 44675/123798] //packages/modules/Gki/libkver:libkver clang++ kernel_release.cpp
-[ 36% 44676/123798] //packages/modules/Gki/libkver:libkver clang++ kernel_release.cpp [arm]
-[ 36% 44677/123798] //packages/modules/Gki/libkver:libkver clang++ utils.cpp
-[ 36% 44678/123798] //packages/modules/Gki/libkver:libkver static link libkver.a
-[ 36% 44679/123798] //packages/modules/Gki/libkver:libkver clang++ kmi_version.cpp [arm]
-[ 36% 44680/123798] //packages/modules/Gki/libkver:libkver clang++ utils.cpp [arm]
-[ 36% 44681/123798] //packages/modules/Gki/libkver:libkver static link libkver.a [arm]
-[ 36% 44682/123798] //packages/modules/Gki/libkver:libkver clang++ kernel_release.cpp
-[ 36% 44683/123798] //packages/modules/Gki/libkver:libkver clang++ kmi_version.cpp
-[ 36% 44684/123798] //packages/modules/Gki/libkver:libkver clang++ kmi_version.cpp [linux_glibc]
-[ 36% 44685/123798] //packages/modules/Gki/libkver:libkver clang++ kernel_release.cpp [linux_glibc]
-[ 36% 44686/123798] //packages/modules/Gki/libkver:libkver clang++ utils.cpp
-[ 36% 44687/123798] //external/rust/crates/lazy_static:liblazy_static rustc src/lib.rs [linux_glibc]
-[ 36% 44688/123798] //external/libldac:libldacBT_abr clang abr/src/ldacBT_abr.c
-[ 36% 44689/123798] //external/rust/crates/lazycell:liblazycell rustc src/lib.rs [linux_glibc]
-[ 36% 44690/123798] //external/libldac:libldacBT_abr clang abr/src/ldacBT_abr.c [arm]
-[ 36% 44691/123798] //external/libldac:libldacBT_enc clang src/ldacBT.c
-[ 36% 44692/123798] //packages/modules/Gki/libkver:libkver clang++ utils.cpp [linux_glibc]
-[ 36% 44693/123798] //packages/modules/Gki/libkver:libkver static link libkver.a [linux_glibc]
-[ 36% 44694/123798] //external/libldac:libldacBT_enc clang src/ldacBT.c [arm]
-[ 36% 44695/123798] //external/libldac:libldacBT_enc clang src/ldaclib.c [arm]
-[ 36% 44696/123798] //external/libldac:libldacBT_enc clang src/ldaclib.c
-[ 36% 44697/123798] //frameworks/av/media/libeffects/loudness:libldnhncr clang++ EffectLoudnessEnhancer.cpp
-[ 36% 44698/123798] //frameworks/av/media/libeffects/loudness:libldnhncr clang++ dsp/core/dynamic_range_compression.cpp
-[ 36% 44699/123798] //frameworks/av/media/libeffects/loudness:libldnhncr clang++ dsp/core/dynamic_range_compression.cpp [arm]
-[ 36% 44700/123798] //frameworks/av/media/libeffects/loudness:libldnhncr clang++ EffectLoudnessEnhancer.cpp [arm]
-[ 36% 44701/123798] //prebuilts/rust:liblibc.rust_sysroot rustc linux-x86/1.51.0/src/stdlibs/vendor/libc/src/lib.rs
-[ 36% 44702/123798] //prebuilts/rust:libbacktrace_sys.rust_sysroot rustc linux-x86/1.51.0/src/stdlibs/library/backtrace/crates/backtrace-sys/src/lib.rs
-[ 36% 44703/123798] //prebuilts/rust:liblibc.rust_sysroot rustc linux-x86/1.51.0/src/stdlibs/vendor/libc/src/lib.rs [arm]
-[ 36% 44704/123798] //prebuilts/rust:libbacktrace_sys.rust_sysroot rustc linux-x86/1.51.0/src/stdlibs/library/backtrace/crates/backtrace-sys/src/lib.rs [arm]
-[ 36% 44705/123798] //external/rust/crates/libloading:liblibloading rustc src/lib.rs [linux_glibc]
-[ 36% 44706/123798] //bionic/linker:liblinker_main clang++ linker_main.cpp
-[ 36% 44707/123798] //bionic/linker:liblinker_main static link liblinker_main.a
-[ 36% 44708/123798] //bionic/linker:liblinker_main clang++ linker_main.cpp [apex10000]
-[ 36% 44709/123798] //bionic/linker:liblinker_main static link liblinker_main.a [apex10000]
-[ 36% 44710/123798] //bionic/linker:liblinker_main clang++ linker_main.cpp [arm]
-[ 36% 44711/123798] //bionic/linker:liblinker_main static link liblinker_main.a [arm]
-[ 36% 44712/123798] //bionic/linker:liblinker_main clang++ linker_main.cpp [arm apex10000]
-[ 36% 44713/123798] //bionic/linker:liblinker_main static link liblinker_main.a [arm apex10000]
-[ 36% 44714/123798] //bionic/linker:liblinker_malloc clang++ linker_memory.cpp
-[ 36% 44715/123798] //bionic/linker:liblinker_malloc static link liblinker_malloc.a
-[ 36% 44716/123798] //bionic/linker:liblinker_malloc clang++ linker_memory.cpp [apex10000]
-[ 36% 44717/123798] //bionic/linker:liblinker_malloc static link liblinker_malloc.a [apex10000]
-[ 36% 44718/123798] //bionic/linker:liblinker_malloc clang++ linker_memory.cpp [arm]
-[ 36% 44719/123798] //bionic/linker:liblinker_malloc static link liblinker_malloc.a [arm]
-[ 36% 44720/123798] //bionic/linker:liblinker_main clang++ linker_main.cpp
-[ 36% 44721/123798] //bionic/linker:liblinker_main static link liblinker_main.a
-[ 36% 44722/123798] //bionic/linker:liblinker_malloc clang++ linker_memory.cpp [arm apex10000]
-[ 36% 44723/123798] //bionic/linker:liblinker_malloc static link liblinker_malloc.a [arm apex10000]
-[ 36% 44724/123798] //bionic/linker:liblinker_malloc clang++ linker_memory.cpp
-[ 36% 44725/123798] //bionic/linker:liblinker_malloc static link liblinker_malloc.a
-[ 36% 44726/123798] //system/memory/lmkd:liblmkd_utils clang++ liblmkd_utils.cpp
-[ 36% 44727/123798] //system/memory/lmkd:liblmkd_utils static link liblmkd_utils.a
-[ 36% 44728/123798] //external/rust/crates/libc:liblibc rustc src/lib.rs [linux_glibc]
-[ 36% 44729/123798] //system/memory/lmkd:liblmkd_utils clang++ liblmkd_utils.cpp
-[ 36% 44730/123798] //system/memory/lmkd:liblmkd_utils static link liblmkd_utils.a
-[ 36% 44731/123798] //system/logging/liblog:liblog clang++ log_event_list.cpp
-[ 36% 44732/123798] //system/logging/liblog:liblog header-abi-dumper log_event_list.cpp
-[ 36% 44733/123798] //system/logging/liblog:liblog clang++ log_event_write.cpp
-[ 36% 44734/123798] //system/logging/liblog:liblog header-abi-dumper log_event_write.cpp
-[ 36% 44735/123798] //system/logging/liblog:liblog clang++ logger_name.cpp
-[ 36% 44736/123798] //system/logging/liblog:liblog header-abi-dumper logger_name.cpp
-[ 36% 44737/123798] //system/logging/liblog:liblog clang++ logger_read.cpp
-[ 36% 44738/123798] //system/logging/liblog:liblog header-abi-dumper logger_read.cpp
-[ 36% 44739/123798] //system/logging/liblog:liblog clang++ logger_write.cpp
-[ 36% 44740/123798] //system/logging/liblog:liblog header-abi-dumper logger_write.cpp
-[ 36% 44741/123798] //frameworks/base/tools/lock_agent:liblockagent clang++ agent.cpp
-[ 36% 44742/123798] //system/core/llkd:libllkd clang++ libllkd.cpp
-[ 36% 44743/123798] //system/core/llkd:libllkd static link libllkd.a
-[ 36% 44744/123798] //system/logging/liblog:liblog clang++ properties.cpp
-[ 36% 44745/123798] //system/logging/liblog:liblog clang++ logprint.cpp
-[ 36% 44746/123798] //system/logging/liblog:liblog header-abi-dumper properties.cpp
-[ 36% 44747/123798] //system/logging/liblog:liblog clang++ log_time.cpp
-[ 36% 44748/123798] //system/logging/liblog:liblog clang++ event_tag_map.cpp
-[ 36% 44749/123798] //system/logging/liblog:liblog header-abi-dumper logprint.cpp
-[ 36% 44750/123798] //system/logging/liblog:liblog header-abi-dumper log_time.cpp
-[ 36% 44751/123798] //system/logging/liblog:liblog clang++ pmsg_writer.cpp
-[ 36% 44752/123798] //system/logging/liblog:liblog clang++ pmsg_reader.cpp
-[ 36% 44753/123798] //system/logging/liblog:liblog header-abi-dumper event_tag_map.cpp
-[ 36% 44754/123798] //system/logging/liblog:liblog header-abi-dumper pmsg_writer.cpp
-[ 36% 44755/123798] //system/logging/liblog:liblog clang++ logd_reader.cpp
-[ 36% 44756/123798] //system/logging/liblog:liblog header-abi-dumper pmsg_reader.cpp
-[ 36% 44757/123798] //system/logging/liblog:liblog clang++ log_event_list.cpp [apex10000]
-[ 36% 44758/123798] //system/logging/liblog:liblog clang++ logd_writer.cpp
-[ 36% 44759/123798] //system/logging/liblog:liblog header-abi-dumper logd_reader.cpp
-[ 36% 44760/123798] //system/logging/liblog:liblog static link liblog.a
-[ 36% 44761/123798] target Prebuilt: liblog (out/target/product/c7ltechn/obj/STATIC_LIBRARIES/liblog_intermediates/liblog.a)
-[ 36% 44762/123798] //system/logging/liblog:liblog clang++ log_event_write.cpp [apex10000]
-[ 36% 44763/123798] //system/logging/liblog:liblog clang++ logger_name.cpp [apex10000]
-[ 36% 44764/123798] //system/logging/liblog:liblog clang++ logger_read.cpp [apex10000]
-[ 36% 44765/123798] //system/logging/liblog:liblog header-abi-dumper logd_writer.cpp
-[ 36% 44766/123798] //system/logging/liblog:liblog clang++ logger_write.cpp [apex10000]
-[ 36% 44767/123798] //system/logging/liblog:liblog clang++ logprint.cpp [apex10000]
-[ 36% 44768/123798] //system/logging/liblog:liblog clang++ properties.cpp [apex10000]
-[ 36% 44769/123798] //system/logging/liblog:liblog clang++ log_time.cpp [apex10000]
-[ 36% 44770/123798] //system/logging/liblog:liblog clang++ pmsg_writer.cpp [apex10000]
-[ 36% 44771/123798] //system/logging/liblog:liblog clang++ pmsg_reader.cpp [apex10000]
-[ 36% 44772/123798] //system/logging/liblog:liblog clang++ logd_reader.cpp [apex10000]
-[ 36% 44773/123798] //system/logging/liblog:liblog clang++ event_tag_map.cpp [apex10000]
-[ 36% 44774/123798] //system/logging/liblog:liblog clang++ logd_writer.cpp [apex10000]
-[ 36% 44775/123798] //system/logging/liblog:liblog static link liblog.a [apex10000]
-[ 36% 44776/123798] //system/logging/liblog:liblog clang++ log_event_list.cpp
-[ 36% 44777/123798] //system/logging/liblog:liblog clang++ logger_name.cpp
-[ 36% 44778/123798] //system/logging/liblog:liblog clang++ logger_read.cpp
-[ 36% 44779/123798] //system/logging/liblog:liblog clang++ log_event_write.cpp
-[ 36% 44780/123798] //system/logging/liblog:liblog clang++ properties.cpp
-[ 36% 44781/123798] //system/logging/liblog:liblog clang++ logger_write.cpp
-[ 36% 44782/123798] //system/logging/liblog:liblog clang++ logprint.cpp
-[ 36% 44783/123798] //system/logging/liblog:liblog clang++ log_time.cpp
-[ 36% 44784/123798] //system/logging/liblog:liblog clang++ pmsg_reader.cpp
-[ 36% 44785/123798] //system/logging/liblog:liblog clang++ event_tag_map.cpp
-[ 36% 44786/123798] //system/logging/liblog:liblog clang++ pmsg_writer.cpp
-[ 36% 44787/123798] //system/logging/liblog:liblog clang++ logd_reader.cpp
-[ 36% 44788/123798] //system/logging/liblog:liblog clang++ logd_writer.cpp
-[ 36% 44789/123798] //system/logging/liblog:liblog static link liblog.a
-[ 36% 44790/123798] //system/logging/liblog:liblog clang++ log_event_write.cpp
-[ 36% 44791/123798] //system/logging/liblog:liblog clang++ logger_name.cpp
-[ 36% 44792/123798] //system/logging/liblog:liblog clang++ log_event_list.cpp
-[ 36% 44793/123798] //system/logging/liblog:liblog clang++ logger_read.cpp
-[ 36% 44794/123798] //system/logging/liblog:liblog clang++ logger_write.cpp
-[ 36% 44795/123798] //system/logging/liblog:liblog clang++ properties.cpp
-[ 36% 44796/123798] //system/logging/liblog:liblog clang++ logprint.cpp
-[ 36% 44797/123798] //system/logging/liblog:liblog clang++ log_time.cpp
-[ 36% 44798/123798] //system/logging/liblog:liblog clang++ pmsg_writer.cpp
-[ 36% 44799/123798] //system/logging/liblog:liblog clang++ pmsg_reader.cpp
-[ 36% 44800/123798] //system/logging/liblog:liblog clang++ event_tag_map.cpp
-[ 36% 44801/123798] //system/logging/liblog:liblog clang++ log_event_list.cpp [arm]
-[ 36% 44802/123798] //system/logging/liblog:liblog clang++ logd_writer.cpp
-[ 36% 44803/123798] //system/logging/liblog:liblog clang++ logd_reader.cpp
-[ 36% 44804/123798] //system/logging/liblog:liblog static link liblog.a
-[ 36% 44805/123798] //system/logging/liblog:liblog clang++ logger_name.cpp [arm]
-[ 36% 44806/123798] //system/logging/liblog:liblog header-abi-dumper log_event_list.cpp [arm]
-[ 36% 44807/123798] //system/logging/liblog:liblog clang++ log_event_write.cpp [arm]
-[ 36% 44808/123798] //system/logging/liblog:liblog header-abi-dumper logger_name.cpp [arm]
-[ 36% 44809/123798] //system/logging/liblog:liblog clang++ logger_read.cpp [arm]
-[ 36% 44810/123798] //system/logging/liblog:liblog header-abi-dumper logger_read.cpp [arm]
-[ 36% 44811/123798] //system/logging/liblog:liblog header-abi-dumper log_event_write.cpp [arm]
-[ 36% 44812/123798] //system/logging/liblog:liblog clang++ logger_write.cpp [arm]
-[ 36% 44813/123798] //system/logging/liblog:liblog header-abi-dumper logger_write.cpp [arm]
-[ 36% 44814/123798] //system/logging/liblog:liblog clang++ logprint.cpp [arm]
-[ 36% 44815/123798] //system/logging/liblog:liblog clang++ properties.cpp [arm]
-[ 36% 44816/123798] //system/logging/liblog:liblog header-abi-dumper logprint.cpp [arm]
-[ 36% 44817/123798] //system/logging/liblog:liblog header-abi-dumper properties.cpp [arm]
-[ 36% 44818/123798] //system/logging/liblog:liblog clang++ log_time.cpp [arm]
-[ 36% 44819/123798] //system/logging/liblog:liblog clang++ event_tag_map.cpp [arm]
-[ 36% 44820/123798] //system/logging/liblog:liblog header-abi-dumper log_time.cpp [arm]
-[ 36% 44821/123798] //system/logging/liblog:liblog clang++ pmsg_reader.cpp [arm]
-[ 36% 44822/123798] //system/logging/liblog:liblog clang++ pmsg_writer.cpp [arm]
-[ 36% 44823/123798] //system/logging/liblog:liblog header-abi-dumper pmsg_reader.cpp [arm]
-[ 36% 44824/123798] //system/logging/liblog:liblog header-abi-dumper event_tag_map.cpp [arm]
-[ 36% 44825/123798] //system/logging/liblog:liblog header-abi-dumper pmsg_writer.cpp [arm]
-[ 36% 44826/123798] //system/logging/liblog:liblog clang++ logd_writer.cpp [arm]
-[ 36% 44827/123798] //system/logging/liblog:liblog clang++ log_event_list.cpp [arm apex10000]
-[ 36% 44828/123798] //system/logging/liblog:liblog clang++ logd_reader.cpp [arm]
-[ 36% 44829/123798] //system/logging/liblog:liblog header-abi-dumper logd_writer.cpp [arm]
-[ 36% 44830/123798] //system/logging/liblog:liblog static link liblog.a [arm]
-[ 36% 44831/123798] //system/logging/liblog:liblog clang++ logger_name.cpp [arm apex10000]
-[ 36% 44832/123798] //system/logging/liblog:liblog clang++ logger_read.cpp [arm apex10000]
-[ 36% 44833/123798] //system/logging/liblog:liblog clang++ log_event_write.cpp [arm apex10000]
-[ 36% 44834/123798] //system/logging/liblog:liblog header-abi-dumper logd_reader.cpp [arm]
-[ 36% 44835/123798] //system/logging/liblog:liblog clang++ logger_write.cpp [arm apex10000]
-[ 36% 44836/123798] //system/logging/liblog:liblog clang++ properties.cpp [arm apex10000]
-[ 36% 44837/123798] //system/logging/liblog:liblog clang++ logprint.cpp [arm apex10000]
-[ 36% 44838/123798] //system/logging/liblog:liblog clang++ log_time.cpp [arm apex10000]
-[ 36% 44839/123798] //system/logging/liblog:liblog clang++ event_tag_map.cpp [arm apex10000]
-[ 36% 44840/123798] //system/logging/liblog:liblog clang++ pmsg_reader.cpp [arm apex10000]
-[ 36% 44841/123798] //system/logging/liblog:liblog clang++ pmsg_writer.cpp [arm apex10000]
-[ 36% 44842/123798] //system/logging/liblog:liblog clang++ logd_writer.cpp [arm apex10000]
-[ 36% 44843/123798] //system/logging/liblog:liblog clang++ logd_reader.cpp [arm apex10000]
-[ 36% 44844/123798] //system/logging/liblog:liblog static link liblog.a [arm apex10000]
-[ 36% 44845/123798] //system/logging/liblog:liblog clang++ logger_name.cpp
-[ 36% 44846/123798] //system/logging/liblog:liblog clang++ log_event_write.cpp
-[ 36% 44847/123798] //system/logging/liblog:liblog clang++ log_event_list.cpp
-[ 36% 44848/123798] //system/logging/liblog:liblog clang++ logger_read.cpp
-[ 36% 44849/123798] //system/logging/liblog:liblog clang++ properties.cpp
-[ 36% 44850/123798] //system/logging/liblog:liblog clang++ logger_write.cpp
-[ 36% 44851/123798] //system/logging/liblog:liblog clang++ logprint.cpp
-[ 36% 44852/123798] //system/logging/liblog:liblog clang++ log_time.cpp
-[ 36% 44853/123798] //system/logging/liblog:liblog clang++ event_tag_map.cpp
-[ 36% 44854/123798] //system/logging/liblog:liblog clang++ pmsg_reader.cpp
-[ 36% 44855/123798] //system/logging/liblog:liblog clang++ pmsg_writer.cpp
-[ 36% 44856/123798] //system/logging/liblog:liblog clang++ logd_reader.cpp
-[ 36% 44857/123798] //system/logging/liblog:liblog clang++ log_event_list.cpp [linux_glibc]
-[ 36% 44858/123798] //system/logging/liblog:liblog clang++ logd_writer.cpp
-[ 36% 44859/123798] //system/logging/liblog:liblog static link liblog.a
-[ 36% 44860/123798] //system/logging/liblog:liblog clang++ log_event_write.cpp [linux_glibc]
-[ 36% 44861/123798] //system/logging/liblog:liblog clang++ logger_name.cpp [linux_glibc]
-[ 36% 44862/123798] //system/logging/liblog:liblog clang++ logger_read.cpp [linux_glibc]
-[ 36% 44863/123798] //system/logging/liblog:liblog clang++ logger_write.cpp [linux_glibc]
-[ 36% 44864/123798] //system/logging/liblog:liblog clang++ properties.cpp [linux_glibc]
-[ 36% 44865/123798] //system/logging/liblog:liblog clang++ logprint.cpp [linux_glibc]
-[ 36% 44866/123798] //system/logging/liblog:liblog clang++ log_event_list.cpp [linux_glibc x86]
-[ 36% 44867/123798] //system/logging/liblog:liblog clang++ logger_name.cpp [linux_glibc x86]
-[ 36% 44868/123798] //system/logging/liblog:liblog clang++ event_tag_map.cpp [linux_glibc]
-[ 36% 44869/123798] //system/logging/liblog:liblog link liblog.so [linux_glibc]
-[ 36% 44870/123798] //system/logging/liblog:liblog clang++ log_event_write.cpp [linux_glibc x86]
-[ 36% 44871/123798] //system/logging/liblog:liblog install liblog.so [linux_glibc]
-[ 36% 44872/123798] host Prebuilt: liblog (out/host/linux-x86/obj/SHARED_LIBRARIES/liblog_intermediates/liblog.so)
-[ 36% 44873/123798] //system/logging/liblog:liblog generate toc liblog.so [linux_glibc]
-[ 36% 44874/123798] Install: out/host/linux-x86/lib64/liblog.so
-[ 36% 44875/123798] //system/logging/liblog:liblog clang++ logger_read.cpp [linux_glibc x86]
-[ 36% 44876/123798] //system/logging/liblog:liblog static link liblog.a [linux_glibc]
-[ 36% 44877/123798] //libcore:libandroidio link libandroidio.so [linux_glibc]
-[ 36% 44878/123798] //system/libbase:libbase link libbase.so [linux_glibc]
-[ 36% 44879/123798] //libcore:libandroidio install libandroidio.so [linux_glibc]
-[ 36% 44880/123798] //libcore:libandroidio generate toc libandroidio.so [linux_glibc]
-[ 36% 44881/123798] host Prebuilt: libandroidio (out/host/linux-x86/obj/SHARED_LIBRARIES/libandroidio_intermediates/libandroidio.so)
-[ 36% 44882/123798] Install: out/host/linux-x86/lib64/libandroidio.so
-[ 36% 44883/123798] //system/libbase:libbase generate toc libbase.so [linux_glibc]
-[ 36% 44884/123798] //system/libbase:libbase install libbase.so [linux_glibc]
-[ 36% 44885/123798] host Prebuilt: libbase (out/host/linux-x86/obj/SHARED_LIBRARIES/libbase_intermediates/libbase.so)
-[ 36% 44886/123798] //art/libartpalette:libartpalette link libartpalette.so [linux_glibc]
-[ 36% 44887/123798] Install: out/host/linux-x86/lib64/libbase.so
-[ 36% 44888/123798] //art/libartpalette:libartpalette install libartpalette.so [linux_glibc]
-[ 36% 44889/123798] host Prebuilt: libartpalette (out/host/linux-x86/obj/SHARED_LIBRARIES/libartpalette_intermediates/libartpalette.so)
-[ 36% 44890/123798] //art/libartpalette:libartpalette generate toc libartpalette.so [linux_glibc]
-[ 36% 44891/123798] Install: out/host/linux-x86/lib64/libartpalette.so
-[ 36% 44892/123798] //system/core/libprocessgroup/cgrouprc:libcgrouprc link libcgrouprc.so [linux_glibc]
-[ 36% 44893/123798] //system/core/libcutils:libcutils link libcutils.so [linux_glibc]
-[ 36% 44894/123798] //system/core/libprocessgroup/cgrouprc:libcgrouprc install libcgrouprc.so [linux_glibc]
-[ 36% 44895/123798] host Prebuilt: libcgrouprc (out/host/linux-x86/obj/SHARED_LIBRARIES/libcgrouprc_intermediates/libcgrouprc.so)
-[ 36% 44896/123798] //system/core/libprocessgroup/cgrouprc:libcgrouprc generate toc libcgrouprc.so [linux_glibc]
-[ 36% 44897/123798] Install: out/host/linux-x86/lib64/libcgrouprc.so
-[ 36% 44898/123798] //system/core/libcutils:libcutils install libcutils.so [linux_glibc]
-[ 36% 44899/123798] host Prebuilt: libcutils (out/host/linux-x86/obj/SHARED_LIBRARIES/libcutils_intermediates/libcutils.so)
-[ 36% 44900/123798] //system/core/libcutils:libcutils generate toc libcutils.so [linux_glibc]
-[ 36% 44901/123798] Install: out/host/linux-x86/lib64/libcutils.so
-[ 36% 44902/123798] //system/tools/hidl/utils:libhidl-gen-utils link libhidl-gen-utils.so [linux_glibc]
-[ 36% 44903/123798] //system/extras/ext4_utils:blk_alloc_to_base_fs link blk_alloc_to_base_fs [linux_glibc]
-[ 36% 44904/123798] //system/extras/ext4_utils:blk_alloc_to_base_fs install blk_alloc_to_base_fs [linux_glibc]
-[ 36% 44905/123798] host Prebuilt: blk_alloc_to_base_fs (out/host/linux-x86/obj/EXECUTABLES/blk_alloc_to_base_fs_intermediates/blk_alloc_to_base_fs)
-[ 36% 44906/123798] Install: out/host/linux-x86/bin/blk_alloc_to_base_fs
-[ 36% 44907/123798] //system/tools/hidl/utils:libhidl-gen-utils generate toc libhidl-gen-utils.so [linux_glibc]
-[ 36% 44908/123798] //system/tools/hidl/utils:libhidl-gen-utils install libhidl-gen-utils.so [linux_glibc]
-[ 36% 44909/123798] //system/logging/liblog:liblog clang++ logger_write.cpp [linux_glibc x86]
-[ 36% 44910/123798] host Prebuilt: libhidl-gen-utils (out/host/linux-x86/obj/SHARED_LIBRARIES/libhidl-gen-utils_intermediates/libhidl-gen-utils.so)
-[ 36% 44911/123798] Install: out/host/linux-x86/lib64/libhidl-gen-utils.so
-[ 36% 44912/123798] //system/logging/liblog:liblog clang++ properties.cpp [linux_glibc x86]
-[ 36% 44913/123798] //system/logging/liblog:liblog_ndk_headers install log.h
-[ 36% 44914/123798] //system/logging/liblog:liblog clang++ logprint.cpp [linux_glibc x86]
-[ 36% 44915/123798] //external/rust/crates/log:liblog_rust rustc src/lib.rs [linux_glibc]
-[ 36% 44916/123798] //system/logging/liblog:liblog clang++ event_tag_map.cpp [linux_glibc x86]
-[ 36% 44917/123798] //system/logging/liblog:liblog static link liblog.a [linux_glibc x86]
-[ 36% 44918/123798] //system/logging/logd:liblogd clang++ ChattyLogBuffer.cpp
-[ 36% 44919/123798] //system/logging/logd:liblogd clang++ CompressionEngine.cpp
-[ 36% 44920/123798] //system/logging/logd:liblogd clang++ LogReaderList.cpp
-[ 36% 44921/123798] //system/logging/logd:liblogd clang++ LogBufferElement.cpp
-[ 36% 44922/123798] //system/logging/logd:liblogd clang++ LogSize.cpp
-[ 36% 44923/123798] //system/logging/logd:liblogd clang++ LogReaderThread.cpp
-[ 36% 44924/123798] //external/rust/crates/env_logger:libenv_logger rustc src/lib.rs [linux_glibc]
-[ 36% 44925/123798] //system/logging/logd:liblogd clang++ LogdLock.cpp
-[ 36% 44926/123798] //system/logging/logd:liblogd clang++ LogTags.cpp
-[ 36% 44927/123798] //system/logging/logd:liblogd clang++ LogStatistics.cpp
-[ 36% 44928/123798] //system/logging/logd:liblogd clang++ SerializedFlushToState.cpp
-[ 36% 44929/123798] //system/logging/logd:liblogd clang++ PruneList.cpp
-[ 36% 44930/123798] //system/logging/logd:liblogd clang++ SerializedLogChunk.cpp
-[ 36% 44931/123798] //system/logging/logwrapper:liblogwrap clang++ logwrap.cpp
-[ 36% 44932/123798] //system/core/fs_mgr:libfs_mgr static link libfs_mgr.a
-[ 36% 44933/123798] target Prebuilt: libfs_mgr (out/target/product/c7ltechn/obj/STATIC_LIBRARIES/libfs_mgr_intermediates/libfs_mgr.a)
-[ 36% 44934/123798] //system/logging/logwrapper:liblogwrap static link liblogwrap.a
-[ 36% 44935/123798] target Prebuilt: liblogwrap (out/target/product/c7ltechn/obj/STATIC_LIBRARIES/liblogwrap_intermediates/liblogwrap.a)
-[ 36% 44936/123798] //system/logging/logd:liblogd clang++ SerializedLogBuffer.cpp
-[ 36% 44937/123798] //system/logging/logwrapper:liblogwrap clang++ logwrap.cpp
-[ 36% 44938/123798] //system/logging/logd:liblogd clang++ SimpleLogBuffer.cpp
-[ 36% 44939/123798] //system/core/fs_mgr:libfs_mgr static link libfs_mgr.a
-[ 36% 44940/123798] //system/logging/logd:liblogd static link liblogd.a
-[ 36% 44941/123798] //system/logging/logwrapper:liblogwrap static link liblogwrap.a
-[ 36% 44942/123798] //system/core/fs_mgr/liblp:liblp clang++ partition_opener.cpp
-[ 36% 44943/123798] //system/core/fs_mgr/liblp:liblp clang++ images.cpp
-[ 36% 44944/123798] //system/core/fs_mgr/liblp:liblp clang++ property_fetcher.cpp
-[ 36% 44945/123798] //system/core/fs_mgr/liblp:liblp clang++ utility.cpp
-[ 36% 44946/123798] //system/core/fs_mgr/liblp:liblp clang++ reader.cpp
-[ 36% 44947/123798] //system/core/fs_mgr/liblp:liblp clang++ writer.cpp
-[ 36% 44948/123798] //system/core/fs_mgr/liblp:liblp clang++ builder.cpp
-[ 36% 44949/123798] //system/core/fs_mgr/liblp:liblp static link liblp.a
-[ 36% 44950/123798] target Prebuilt: liblp (out/target/product/c7ltechn/obj/STATIC_LIBRARIES/liblp_intermediates/liblp.a)
-[ 36% 44951/123798] //system/core/fs_mgr/liblp:liblp clang++ partition_opener.cpp
-[ 36% 44952/123798] //system/core/fs_mgr/liblp:liblp clang++ images.cpp
-[ 36% 44953/123798] //system/core/fs_mgr/liblp:liblp clang++ property_fetcher.cpp
-[ 36% 44954/123798] //system/core/fs_mgr/liblp:liblp clang++ reader.cpp
-[ 36% 44955/123798] //system/core/fs_mgr/liblp:liblp clang++ builder.cpp
-[ 36% 44956/123798] //system/core/fs_mgr/liblp:liblp clang++ utility.cpp
-[ 36% 44957/123798] //system/core/fs_mgr/liblp:liblp clang++ writer.cpp
-[ 36% 44958/123798] //system/core/fs_mgr/liblp:liblp clang++ partition_opener.cpp [linux_glibc]
-[ 36% 44959/123798] //system/core/fs_mgr/liblp:liblp clang++ property_fetcher.cpp [linux_glibc]
-[ 36% 44960/123798] //system/core/fs_mgr/liblp:liblp clang++ images.cpp [linux_glibc]
-[ 36% 44961/123798] //system/core/fs_mgr/liblp:liblp clang++ reader.cpp [linux_glibc]
-[ 36% 44962/123798] //system/core/fs_mgr/liblp:liblp clang++ utility.cpp [linux_glibc]
-[ 36% 44963/123798] create out/soong/.intermediates/system/extras/partition_tools/aidl/liblpdump_interface-cpp-source/gen/timestamp
-[ 36% 44964/123798] //system/core/fs_mgr/liblp:liblp clang++ writer.cpp [linux_glibc]
-[ 36% 44965/123798] //system/core/fs_mgr/liblp:liblp clang++ builder.cpp [linux_glibc]
-[ 36% 44966/123798] //system/core/fs_mgr/liblp:liblp static link liblp.a [linux_glibc]
-[ 36% 44967/123798] //external/lz4/lib:liblz4 clang lz4frame.c
-[ 36% 44968/123798] //external/lz4/lib:liblz4 clang xxhash.c
-[ 36% 44969/123798] //external/lz4/lib:liblz4 clang lz4.c
-[ 36% 44970/123798] //external/lz4/lib:liblz4 clang lz4.c [apex10000]
-[ 36% 44971/123798] //external/lz4/lib:liblz4 clang lz4frame.c [apex10000]
-[ 36% 44972/123798] //external/lz4/lib:liblz4 clang xxhash.c [apex10000]
-[ 36% 44973/123798] //external/lz4/lib:liblz4 clang lz4hc.c
-[ 36% 44974/123798] //external/lz4/lib:liblz4 clang lz4.c [apex31]
-[ 36% 44975/123798] //external/lz4/lib:liblz4 clang lz4frame.c [apex31]
-[ 36% 44976/123798] //external/lz4/lib:liblz4 clang xxhash.c [apex31]
-[ 36% 44977/123798] //external/lz4/lib:liblz4 clang lz4hc.c [apex10000]
-[ 36% 44978/123798] //external/lz4/lib:liblz4 static link liblz4.a [apex10000]
-[ 36% 44979/123798] //external/lz4/lib:liblz4 clang lz4hc.c [apex31]
-[ 36% 44980/123798] //external/lz4/lib:liblz4 clang lz4frame.c [arm]
-[ 36% 44981/123798] //external/lz4/lib:liblz4 clang xxhash.c [arm]
-[ 36% 44982/123798] //external/lz4/lib:liblz4 clang lz4.c [arm]
-[ 36% 44983/123798] //external/lz4/lib:liblz4 clang lz4.c [arm apex31]
-[ 36% 44984/123798] //external/lz4/lib:liblz4 clang lz4frame.c [arm apex31]
-[ 36% 44985/123798] //external/lz4/lib:liblz4 clang xxhash.c [arm apex31]
-[ 36% 44986/123798] //external/lz4/lib:liblz4 clang lz4hc.c [arm]
-[ 36% 44987/123798] //external/lz4/lib:liblz4 clang lz4.c
-[ 36% 44988/123798] //external/lz4/lib:liblz4 clang lz4hc.c [arm apex31]
-[ 36% 44989/123798] //external/lz4/lib:liblz4 clang lz4frame.c
-[ 36% 44990/123798] //external/lz4/lib:liblz4 clang xxhash.c
-[ 36% 44991/123798] //external/lz4/lib:liblz4 clang lz4.c [linux_glibc]
-[ 36% 44992/123798] //external/lz4/lib:liblz4 clang lz4hc.c
-[ 36% 44993/123798] //external/lz4/lib:liblz4 static link liblz4.a
-[ 36% 44994/123798] //external/lz4/lib:liblz4 clang lz4frame.c [linux_glibc]
-[ 36% 44995/123798] //external/lzma/C:liblzma clang 7zAlloc.c
-[ 36% 44996/123798] //external/lz4/lib:liblz4 clang xxhash.c [linux_glibc]
-[ 36% 44997/123798] //external/lzma/C:liblzma clang 7zBuf2.c
-[ 36% 44998/123798] //external/lzma/C:liblzma clang 7zBuf.c
-[ 36% 44999/123798] //external/lzma/C:liblzma clang 7zCrc.c
-[ 36% 45000/123798] //external/lzma/C:liblzma clang 7zCrcOpt.c
-[ 36% 45001/123798] //external/lzma/C:liblzma clang 7zDec.c
-[ 36% 45002/123798] //external/lzma/C:liblzma clang 7zFile.c
-[ 36% 45003/123798] //external/lzma/C:liblzma clang 7zStream.c
-[ 36% 45004/123798] //external/lzma/C:liblzma clang 7zArcIn.c
-[ 36% 45005/123798] //external/lzma/C:liblzma clang AesOpt.c
-[ 36% 45006/123798] //external/lzma/C:liblzma clang Alloc.c
-[ 36% 45007/123798] //external/lzma/C:liblzma clang Bcj2.c
-[ 36% 45008/123798] //external/lzma/C:liblzma clang Aes.c
-[ 36% 45009/123798] //external/lzma/C:liblzma clang Bra86.c
-[ 36% 45010/123798] //external/lzma/C:liblzma clang BraIA64.c
-[ 36% 45011/123798] //external/lzma/C:liblzma clang Bra.c
-[ 36% 45012/123798] //external/lzma/C:liblzma clang CpuArch.c
-[ 36% 45013/123798] //external/lzma/C:liblzma clang Delta.c
-[ 36% 45014/123798] //external/lzma/C:liblzma clang Lzma2Dec.c
-[ 36% 45015/123798] //external/lzma/C:liblzma clang Lzma2Enc.c
-[ 36% 45016/123798] //external/lzma/C:liblzma clang LzFind.c
-[ 36% 45017/123798] //external/lzma/C:liblzma clang Lzma86Dec.c
-[ 36% 45018/123798] //external/lzma/C:liblzma clang Lzma86Enc.c
-[ 36% 45019/123798] //external/lz4/lib:liblz4 clang lz4hc.c [linux_glibc]
-[ 36% 45020/123798] //external/lz4/lib:liblz4 link liblz4.so [linux_glibc]
-[ 36% 45021/123798] //external/lz4/lib:liblz4 generate toc liblz4.so [linux_glibc]
-[ 36% 45022/123798] //external/lz4/lib:liblz4 install liblz4.so [linux_glibc]
-[ 36% 45023/123798] host Prebuilt: liblz4 (out/host/linux-x86/obj/SHARED_LIBRARIES/liblz4_intermediates/liblz4.so)
-[ 36% 45024/123798] Install: out/host/linux-x86/lib64/liblz4.so
-[ 36% 45025/123798] //external/lz4/lib:liblz4 static link liblz4.a [linux_glibc]
-[ 36% 45026/123798] //external/lzma/C:liblzma clang LzmaDec.c
-[ 36% 45027/123798] //external/lzma/C:liblzma clang LzmaLib.c
-[ 36% 45028/123798] //external/lzma/C:liblzma clang Ppmd7Dec.c
-[ 36% 45029/123798] //external/lzma/C:liblzma clang Ppmd7Enc.c
-[ 36% 45030/123798] //external/lzma/C:liblzma clang Ppmd7.c
-[ 36% 45031/123798] //external/lzma/C:liblzma clang Sort.c
-[ 36% 45032/123798] //external/lzma/C:liblzma clang Sha256.c
-[ 36% 45033/123798] //external/lzma/C:liblzma clang Xz.c
-[ 36% 45034/123798] //external/lzma/C:liblzma clang XzCrc64Opt.c
-[ 36% 45035/123798] //external/lzma/C:liblzma clang XzCrc64.c
-[ 36% 45036/123798] //external/lzma/C:liblzma clang LzmaEnc.c
-[ 36% 45037/123798] //external/lzma/C:liblzma clang XzEnc.c
-[ 36% 45038/123798] //external/lzma/C:liblzma clang 7zAlloc.c [apex10000]
-[ 36% 45039/123798] //external/lzma/C:liblzma clang XzIn.c
-[ 36% 45040/123798] //external/lzma/C:liblzma clang 7zBuf2.c [apex10000]
-[ 36% 45041/123798] //external/lzma/C:liblzma clang XzDec.c
-[ 36% 45042/123798] //external/lzma/C:liblzma clang 7zBuf.c [apex10000]
-[ 36% 45043/123798] //external/lzma/C:liblzma static link liblzma.a
-[ 36% 45044/123798] target Prebuilt: liblzma (out/target/product/c7ltechn/obj/STATIC_LIBRARIES/liblzma_intermediates/liblzma.a)
-[ 36% 45045/123798] //external/lzma/C:liblzma clang 7zCrc.c [apex10000]
-[ 36% 45046/123798] //external/lzma/C:liblzma clang 7zCrcOpt.c [apex10000]
-[ 36% 45047/123798] //external/lzma/C:liblzma clang 7zFile.c [apex10000]
-[ 36% 45048/123798] //external/lzma/C:liblzma clang 7zDec.c [apex10000]
-[ 36% 45049/123798] //external/lzma/C:liblzma clang 7zStream.c [apex10000]
-[ 36% 45050/123798] //external/lzma/C:liblzma clang AesOpt.c [apex10000]
-[ 36% 45051/123798] //external/lzma/C:liblzma clang Alloc.c [apex10000]
-[ 36% 45052/123798] //external/lzma/C:liblzma clang Aes.c [apex10000]
-[ 36% 45053/123798] //external/lzma/C:liblzma clang Bcj2.c [apex10000]
-[ 36% 45054/123798] //external/lzma/C:liblzma clang Bra86.c [apex10000]
-[ 36% 45055/123798] //external/lzma/C:liblzma clang 7zArcIn.c [apex10000]
-[ 36% 45056/123798] //external/lzma/C:liblzma clang Bra.c [apex10000]
-[ 36% 45057/123798] //external/lzma/C:liblzma clang CpuArch.c [apex10000]
-[ 36% 45058/123798] //external/lzma/C:liblzma clang BraIA64.c [apex10000]
-[ 36% 45059/123798] //external/lzma/C:liblzma clang Delta.c [apex10000]
-[ 36% 45060/123798] //external/lzma/C:liblzma clang Lzma2Dec.c [apex10000]
-[ 36% 45061/123798] //external/lzma/C:liblzma clang Lzma86Dec.c [apex10000]
-[ 36% 45062/123798] //external/lzma/C:liblzma clang Lzma2Enc.c [apex10000]
-[ 36% 45063/123798] //external/lzma/C:liblzma clang Lzma86Enc.c [apex10000]
-[ 36% 45064/123798] //external/lzma/C:liblzma clang LzFind.c [apex10000]
-[ 36% 45065/123798] //external/lzma/C:liblzma clang LzmaLib.c [apex10000]
-[ 36% 45066/123798] //external/lzma/C:liblzma clang LzmaDec.c [apex10000]
-[ 36% 45067/123798] //external/lzma/C:liblzma clang Ppmd7.c [apex10000]
-[ 36% 45068/123798] //external/lzma/C:liblzma clang Ppmd7Dec.c [apex10000]
-[ 36% 45069/123798] //external/lzma/C:liblzma clang Sha256.c [apex10000]
-[ 36% 45070/123798] //external/lzma/C:liblzma clang Ppmd7Enc.c [apex10000]
-[ 36% 45071/123798] //external/lzma/C:liblzma clang Sort.c [apex10000]
-[ 36% 45072/123798] //external/lzma/C:liblzma clang Xz.c [apex10000]
-[ 36% 45073/123798] //external/lzma/C:liblzma clang XzCrc64.c [apex10000]
-[ 36% 45074/123798] //external/lzma/C:liblzma clang XzCrc64Opt.c [apex10000]
-[ 36% 45075/123798] //external/lzma/C:liblzma clang XzEnc.c [apex10000]
-[ 36% 45076/123798] //external/lzma/C:liblzma clang XzDec.c [apex10000]
-[ 36% 45077/123798] //external/lzma/C:liblzma clang LzmaEnc.c [apex10000]
-[ 36% 45078/123798] //external/lzma/C:liblzma clang 7zAlloc.c [apex31]
-[ 36% 45079/123798] //external/lzma/C:liblzma clang 7zBuf2.c [apex31]
-[ 36% 45080/123798] //external/lzma/C:liblzma clang XzIn.c [apex10000]
-[ 36% 45081/123798] //external/lzma/C:liblzma clang 7zBuf.c [apex31]
-[ 36% 45082/123798] //external/lzma/C:liblzma clang 7zCrc.c [apex31]
-[ 36% 45083/123798] //external/lzma/C:liblzma clang 7zCrcOpt.c [apex31]
-[ 36% 45084/123798] //external/lzma/C:liblzma clang 7zFile.c [apex31]
-[ 36% 45085/123798] //external/lzma/C:liblzma clang 7zDec.c [apex31]
-[ 36% 45086/123798] //external/lzma/C:liblzma clang 7zStream.c [apex31]
-[ 36% 45087/123798] //external/lzma/C:liblzma clang AesOpt.c [apex31]
-[ 36% 45088/123798] //external/lzma/C:liblzma clang Alloc.c [apex31]
+798] //external/lzma/C:liblzma clang Alloc.c [apex31]
 [ 36% 45089/123798] //external/lzma/C:liblzma clang Aes.c [apex31]
 [ 36% 45090/123798] //external/lzma/C:liblzma clang Bcj2.c [apex31]
 [ 36% 45091/123798] //external/lzma/C:liblzma clang Bra86.c [apex31]
@@ -3263,3 +2309,949 @@ system/keymaster/include/keymaster/remote_provisioning_utils.h:38:5: warning: si
 [ 38% 47396/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ Bundle/src/LVM_Process.cpp
 [ 38% 47397/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ SpectrumAnalyzer/src/LVPSA_Init.cpp
 [ 38% 47398/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ SpectrumAnalyzer/src/LVPSA_Process.cpp
+[ 38% 47399/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ SpectrumAnalyzer/src/LVPSA_Control.cpp
+[ 38% 47400/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ SpectrumAnalyzer/src/LVPSA_QPD_Init.cpp
+[ 38% 47401/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ Bundle/src/LVM_Control.cpp
+[ 38% 47402/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ SpectrumAnalyzer/src/LVPSA_QPD_Process.cpp
+[ 38% 47403/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ SpectrumAnalyzer/src/LVPSA_Tables.cpp
+[ 38% 47404/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ Eq/src/LVEQNB_CalcCoef.cpp
+[ 38% 47405/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ Eq/src/LVEQNB_Init.cpp
+[ 38% 47406/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ Eq/src/LVEQNB_Tables.cpp
+[ 38% 47407/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ Eq/src/LVEQNB_Process.cpp
+[ 38% 47408/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ Common/src/DC_2I_D16_TRC_WRA_01.cpp
+[ 38% 47409/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ Eq/src/LVEQNB_Control.cpp
+[ 38% 47410/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ Common/src/DC_2I_D16_TRC_WRA_01_Init.cpp
+[ 38% 47411/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ Common/src/Copy_16.cpp
+[ 38% 47412/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ Common/src/MonoTo2I_32.cpp
+[ 38% 47413/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ Common/src/dB_to_Lin32.cpp
+[ 38% 47414/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ Common/src/Shift_Sat_v16xv16.cpp
+[ 38% 47415/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ Common/src/Shift_Sat_v32xv32.cpp
+[ 38% 47416/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ Common/src/From2iToMono_32.cpp
+[ 38% 47417/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ Common/src/Mult3s_32x16.cpp
+[ 38% 47418/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ Common/src/NonLinComp_D16.cpp
+[ 38% 47419/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ Common/src/DelayMix_16x16.cpp
+[ 38% 47420/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ Common/src/Mac3s_Sat_32x16.cpp
+[ 38% 47421/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ Common/src/MSTo2i_Sat_16x16.cpp
+[ 38% 47422/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ Common/src/From2iToMS_16x16.cpp
+[ 38% 47423/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ Common/src/Add2_Sat_32x32.cpp
+[ 38% 47424/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ Common/src/LVC_MixSoft_1St_2i_D16C31_SAT.cpp
+[ 38% 47425/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ Common/src/LVC_Mixer_VarSlope_SetTimeConstant.cpp
+[ 38% 47426/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ Common/src/LVC_MixSoft_1St_D16C31_SAT.cpp
+[ 38% 47427/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ Common/src/LVC_Mixer_SetTimeConstant.cpp
+[ 38% 47428/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ Common/src/LVC_Mixer_SetTarget.cpp
+[ 38% 47429/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ Common/src/LVC_Mixer_GetTarget.cpp
+[ 38% 47430/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ Common/src/LVC_Mixer_Init.cpp
+[ 38% 47431/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ Common/src/LVC_Core_MixHard_1St_2i_D16C31_SAT.cpp
+[ 38% 47432/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ Common/src/LVC_Core_MixSoft_1St_2i_D16C31_WRA.cpp
+[ 38% 47433/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ Common/src/LVC_Core_MixInSoft_D16C31_SAT.cpp
+[ 38% 47434/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ Common/src/LVC_Mixer_GetCurrent.cpp
+[ 38% 47435/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ Common/src/LVC_MixSoft_2St_D16C31_SAT.cpp
+[ 38% 47436/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ Common/src/LVC_Core_MixSoft_1St_D16C31_WRA.cpp
+[ 38% 47437/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ Common/src/LVC_MixInSoft_D16C31_SAT.cpp
+[ 38% 47438/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ Common/src/LVC_Core_MixHard_2St_D16C31_SAT.cpp
+[ 38% 47439/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ Common/src/LVM_Timer.cpp
+[ 38% 47440/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ Common/src/AGC_MIX_VOL_2St1Mon_D32_WRA.cpp
+[ 38% 47441/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ Common/src/LVM_Timer_Init.cpp
+[ 38% 47442/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle static link libmusicbundle.a
+[ 38% 47443/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ StereoWidening/src/LVCS_BypassMix.cpp [arm]
+[ 38% 47444/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ StereoWidening/src/LVCS_Control.cpp [arm]
+[ 38% 47445/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ StereoWidening/src/LVCS_Init.cpp [arm]
+[ 38% 47446/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ StereoWidening/src/LVCS_Process.cpp [arm]
+[ 38% 47447/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ StereoWidening/src/LVCS_ReverbGenerator.cpp [arm]
+[ 38% 47448/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ StereoWidening/src/LVCS_Equaliser.cpp [arm]
+[ 38% 47449/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ StereoWidening/src/LVCS_Tables.cpp [arm]
+[ 38% 47450/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ StereoWidening/src/LVCS_StereoEnhancer.cpp [arm]
+[ 38% 47451/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ Bass/src/LVDBE_Process.cpp [arm]
+[ 38% 47452/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ Bass/src/LVDBE_Init.cpp [arm]
+[ 38% 47453/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ Bass/src/LVDBE_Tables.cpp [arm]
+[ 38% 47454/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ Bass/src/LVDBE_Control.cpp [arm]
+[ 38% 47455/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ Bundle/src/LVM_API_Specials.cpp [arm]
+[ 38% 47456/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ Bundle/src/LVM_Buffers.cpp [arm]
+[ 38% 47457/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ Bundle/src/LVM_Process.cpp [arm]
+[ 38% 47458/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ Bundle/src/LVM_Tables.cpp [arm]
+[ 38% 47459/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ Bundle/src/LVM_Init.cpp [arm]
+[ 38% 47460/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ SpectrumAnalyzer/src/LVPSA_Init.cpp [arm]
+[ 38% 47461/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ SpectrumAnalyzer/src/LVPSA_Process.cpp [arm]
+[ 38% 47462/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ SpectrumAnalyzer/src/LVPSA_Control.cpp [arm]
+[ 38% 47463/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ SpectrumAnalyzer/src/LVPSA_QPD_Init.cpp [arm]
+[ 38% 47464/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ SpectrumAnalyzer/src/LVPSA_QPD_Process.cpp [arm]
+[ 38% 47465/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ Eq/src/LVEQNB_CalcCoef.cpp [arm]
+[ 38% 47466/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ SpectrumAnalyzer/src/LVPSA_Tables.cpp [arm]
+[ 38% 47467/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ Bundle/src/LVM_Control.cpp [arm]
+[ 38% 47468/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ Eq/src/LVEQNB_Init.cpp [arm]
+[ 38% 47469/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ Eq/src/LVEQNB_Process.cpp [arm]
+[ 38% 47470/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ Eq/src/LVEQNB_Tables.cpp [arm]
+[ 38% 47471/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ Common/src/DC_2I_D16_TRC_WRA_01_Init.cpp [arm]
+[ 38% 47472/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ Common/src/DC_2I_D16_TRC_WRA_01.cpp [arm]
+[ 38% 47473/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ Common/src/Copy_16.cpp [arm]
+[ 38% 47474/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ Common/src/MonoTo2I_32.cpp [arm]
+[ 38% 47475/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ Common/src/Shift_Sat_v16xv16.cpp [arm]
+[ 38% 47476/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ Common/src/dB_to_Lin32.cpp [arm]
+[ 38% 47477/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ Common/src/Shift_Sat_v32xv32.cpp [arm]
+[ 38% 47478/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ Common/src/From2iToMono_32.cpp [arm]
+[ 38% 47479/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ Eq/src/LVEQNB_Control.cpp [arm]
+[ 38% 47480/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ Common/src/Mult3s_32x16.cpp [arm]
+[ 38% 47481/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ Common/src/DelayMix_16x16.cpp [arm]
+[ 38% 47482/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ Common/src/NonLinComp_D16.cpp [arm]
+[ 38% 47483/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ Common/src/MSTo2i_Sat_16x16.cpp [arm]
+[ 38% 47484/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ Common/src/From2iToMS_16x16.cpp [arm]
+[ 38% 47485/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ Common/src/Mac3s_Sat_32x16.cpp [arm]
+[ 38% 47486/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ Common/src/Add2_Sat_32x32.cpp [arm]
+[ 38% 47487/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ Common/src/LVC_MixSoft_1St_2i_D16C31_SAT.cpp [arm]
+[ 38% 47488/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ Common/src/LVC_Mixer_VarSlope_SetTimeConstant.cpp [arm]
+[ 38% 47489/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ Common/src/LVC_MixSoft_1St_D16C31_SAT.cpp [arm]
+[ 38% 47490/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ Common/src/LVC_Mixer_SetTimeConstant.cpp [arm]
+[ 38% 47491/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ Common/src/LVC_Mixer_GetTarget.cpp [arm]
+[ 38% 47492/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ Common/src/LVC_Mixer_SetTarget.cpp [arm]
+[ 38% 47493/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ Common/src/LVC_Mixer_Init.cpp [arm]
+[ 38% 47494/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ Common/src/LVC_Core_MixHard_1St_2i_D16C31_SAT.cpp [arm]
+[ 38% 47495/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ Common/src/LVC_Core_MixInSoft_D16C31_SAT.cpp [arm]
+[ 38% 47496/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ Common/src/LVC_Core_MixSoft_1St_2i_D16C31_WRA.cpp [arm]
+[ 38% 47497/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ Common/src/LVC_Mixer_GetCurrent.cpp [arm]
+[ 38% 47498/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ Common/src/LVC_MixSoft_2St_D16C31_SAT.cpp [arm]
+[ 38% 47499/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ Common/src/LVC_Core_MixSoft_1St_D16C31_WRA.cpp [arm]
+[ 38% 47500/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ Common/src/LVC_MixInSoft_D16C31_SAT.cpp [arm]
+[ 38% 47501/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ Common/src/LVC_Core_MixHard_2St_D16C31_SAT.cpp [arm]
+[ 38% 47502/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ Common/src/AGC_MIX_VOL_2St1Mon_D32_WRA.cpp [arm]
+[ 38% 47503/123798] //art/libnativebridge:libnativebridge clang++ native_bridge.cc [apex31]
+[ 38% 47504/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ Common/src/LVM_Timer_Init.cpp [arm]
+[ 38% 47505/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle clang++ Common/src/LVM_Timer.cpp [arm]
+[ 38% 47506/123798] //frameworks/av/media/libeffects/lvm/lib:libmusicbundle static link libmusicbundle.a [arm]
+[ 38% 47507/123798] //art/libnativebridge:libnativebridge header-abi-dumper native_bridge.cc [apex31]
+[ 38% 47508/123798] //art/libnativebridge:libnativebridge_lazy clang++ native_bridge_lazy.cc
+[ 38% 47509/123798] //art/libnativebridge:libnativebridge_lazy clang++ native_bridge_lazy.cc [arm]
+[ 38% 47510/123798] //libnativehelper:libnativehelper clang DlHelp.c [apex31]
+[ 38% 47511/123798] //libnativehelper:libnativehelper header-abi-dumper DlHelp.c [apex31]
+[ 38% 47512/123798] //art/libnativebridge:libnativebridge clang++ native_bridge.cc [arm apex31]
+[ 38% 47513/123798] //art/libnativebridge:libnativebridge clang++ native_bridge.cc [linux_glibc]
+[ 38% 47514/123798] //libnativehelper:libnativehelper clang ExpandableString.c [apex31]
+[ 38% 47515/123798] //art/libnativebridge:libnativebridge link libnativebridge.so [linux_glibc]
+[ 38% 47516/123798] //art/libnativebridge:libnativebridge generate toc libnativebridge.so [linux_glibc]
+[ 38% 47517/123798] //art/libnativebridge:libnativebridge install libnativebridge.so [linux_glibc]
+[ 38% 47518/123798] //libnativehelper:libnativehelper header-abi-dumper ExpandableString.c [apex31]
+[ 38% 47519/123798] host Prebuilt: libnativebridge (out/host/linux-x86/obj/SHARED_LIBRARIES/libnativebridge_intermediates/libnativebridge.so)
+[ 38% 47520/123798] Install: out/host/linux-x86/lib64/libnativebridge.so
+[ 38% 47521/123798] //libnativehelper:libnativehelper clang JNIPlatformHelp.c [apex31]
+[ 38% 47522/123798] //art/libnativebridge:libnativebridge header-abi-dumper native_bridge.cc [arm apex31]
+[ 38% 47523/123798] //libnativehelper:libnativehelper clang JNIHelp.c [apex31]
+[ 38% 47524/123798] //libnativehelper:libnativehelper clang JniConstants.c [apex31]
+[ 38% 47525/123798] //libnativehelper:libnativehelper header-abi-dumper JNIHelp.c [apex31]
+[ 38% 47526/123798] //libnativehelper:libnativehelper header-abi-dumper JNIPlatformHelp.c [apex31]
+[ 38% 47527/123798] //libnativehelper:libnativehelper clang file_descriptor_jni.c [apex31]
+[ 38% 47528/123798] //libnativehelper:libnativehelper clang JniInvocation.c [apex31]
+[ 38% 47529/123798] //libnativehelper:libnativehelper header-abi-dumper JniConstants.c [apex31]
+[ 38% 47530/123798] //libnativehelper:libnativehelper header-abi-dumper file_descriptor_jni.c [apex31]
+[ 38% 47531/123798] //libnativehelper:libnativehelper clang DlHelp.c [arm apex31]
+[ 38% 47532/123798] //libnativehelper:libnativehelper header-abi-dumper JniInvocation.c [apex31]
+[ 38% 47533/123798] //libnativehelper:libnativehelper clang ExpandableString.c [arm apex31]
+[ 38% 47534/123798] //libnativehelper:libnativehelper header-abi-dumper DlHelp.c [arm apex31]
+[ 38% 47535/123798] //libnativehelper:libnativehelper header-abi-dumper ExpandableString.c [arm apex31]
+[ 38% 47536/123798] //libnativehelper:libnativehelper clang JNIPlatformHelp.c [arm apex31]
+[ 38% 47537/123798] //libnativehelper:libnativehelper clang JNIHelp.c [arm apex31]
+[ 38% 47538/123798] //libnativehelper:libnativehelper clang JniConstants.c [arm apex31]
+[ 38% 47539/123798] //libnativehelper:libnativehelper header-abi-dumper JNIPlatformHelp.c [arm apex31]
+[ 38% 47540/123798] //libnativehelper:libnativehelper header-abi-dumper JNIHelp.c [arm apex31]
+[ 38% 47541/123798] //libnativehelper:libnativehelper clang JniInvocation.c [arm apex31]
+[ 38% 47542/123798] //libnativehelper:libnativehelper header-abi-dumper JniConstants.c [arm apex31]
+[ 38% 47543/123798] //libnativehelper:libnativehelper clang file_descriptor_jni.c [arm apex31]
+[ 38% 47544/123798] //libnativehelper:libnativehelper clang DlHelp.c [linux_glibc]
+[ 38% 47545/123798] //libnativehelper:libnativehelper header-abi-dumper JniInvocation.c [arm apex31]
+[ 38% 47546/123798] //libnativehelper:libnativehelper header-abi-dumper file_descriptor_jni.c [arm apex31]
+[ 38% 47547/123798] //libnativehelper:libnativehelper clang ExpandableString.c [linux_glibc]
+[ 38% 47548/123798] //libnativehelper:libnativehelper clang JniConstants.c [linux_glibc]
+[ 38% 47549/123798] //libnativehelper:libnativehelper clang JNIPlatformHelp.c [linux_glibc]
+[ 38% 47550/123798] //libnativehelper:libnativehelper clang JNIHelp.c [linux_glibc]
+[ 38% 47551/123798] //libnativehelper:libnativehelper clang file_descriptor_jni.c [linux_glibc]
+[ 38% 47552/123798] //libnativehelper:libnativehelper clang JniInvocation.c [linux_glibc]
+[ 38% 47553/123798] //libnativehelper:libnativehelper_compat_libc++ clang ExpandableString.c [apex31]
+[ 38% 47554/123798] //libnativehelper:libnativehelper link libnativehelper.so [linux_glibc]
+[ 38% 47555/123798] //libnativehelper:libnativehelper generate toc libnativehelper.so [linux_glibc]
+[ 38% 47556/123798] //libnativehelper:libnativehelper install libnativehelper.so [linux_glibc]
+[ 38% 47557/123798] //libnativehelper:libnativehelper_compat_libc++ clang ExpandableString.c [arm apex31]
+[ 38% 47558/123798] host Prebuilt: libnativehelper (out/host/linux-x86/obj/SHARED_LIBRARIES/libnativehelper_intermediates/libnativehelper.so)
+[ 38% 47559/123798] Install: out/host/linux-x86/lib64/libnativehelper.so
+[ 38% 47560/123798] //libnativehelper:libnativehelper_compat_libc++ clang JNIHelp.c [apex31]
+[ 38% 47561/123798] //libnativehelper:libnativehelper_compat_libc++ clang ExpandableString.c [linux_glibc]
+[ 38% 47562/123798] //libnativehelper:libnativehelper_compat_libc++ static link libnativehelper_compat_libc++.a [apex31]
+[ 38% 47563/123798] //libnativehelper:libnativehelper_compat_libc++ clang JNIHelp.c [arm apex31]
+[ 38% 47564/123798] //libnativehelper:libnativehelper_compat_libc++ clang JNIHelp.c [linux_glibc]
+[ 38% 47565/123798] //libnativehelper:libnativehelper_lazy clang libnativehelper_lazy.c
+[ 38% 47566/123798] //libnativehelper:libnativehelper_compat_libc++ static link libnativehelper_compat_libc++.a [arm apex31]
+[ 38% 47567/123798] //libnativehelper:libnativehelper_compat_libc++ static link libnativehelper_compat_libc++.a [linux_glibc]
+[ 38% 47568/123798] //libnativehelper:libnativehelper_lazy static link libnativehelper_lazy.a
+[ 38% 47569/123798] //libnativehelper:libnativehelper_lazy clang libnativehelper_lazy.c
+[ 38% 47570/123798] //libnativehelper:libnativehelper_lazy clang libnativehelper_lazy.c
+[ 38% 47571/123798] //libnativehelper:libnativehelper_lazy static link libnativehelper_lazy.a
+[ 38% 47572/123798] //libnativehelper:libnativehelper_lazy static link libnativehelper_lazy.a
+[ 38% 47573/123798] //libnativehelper:libnativehelper_lazy clang libnativehelper_lazy.c [arm]
+[ 38% 47574/123798] //libnativehelper:libnativehelper_lazy clang libnativehelper_lazy.c [arm]
+[ 38% 47575/123798] //libnativehelper:libnativehelper_lazy static link libnativehelper_lazy.a [arm]
+[ 38% 47576/123798] //libnativehelper:libnativehelper_lazy static link libnativehelper_lazy.a [arm]
+[ 38% 47577/123798] //system/extras/module_ndk_libs/libnativehelper:libnativehelper_ndk_headers install file_descriptor_jni.h
+[ 38% 47578/123798] //libnativehelper:libnativehelper_lazy header-abi-dumper libnativehelper_lazy.c
+[ 38% 47579/123798] //libnativehelper:libnativehelper_lazy header-abi-dumper libnativehelper_lazy.c [arm]
+[ 38% 47580/123798] //art/libnativeloader:libnativeloader_lazy clang++ native_loader_lazy.cpp [arm]
+[ 38% 47581/123798] //frameworks/native/libs/nativewindow:libnativewindow_ndk_headers install data_space.h
+[ 38% 47582/123798] //art/libnativeloader:libnativeloader_lazy clang++ native_loader_lazy.cpp
+[ 38% 47583/123798] //frameworks/native/libs/nativewindow:libnativewindow_ndk_headers install hardware_buffer.h
+[ 38% 47584/123798] //frameworks/native/libs/nativewindow:libnativewindow_ndk_headers install hdr_metadata.h
+[ 38% 47585/123798] //frameworks/native/libs/nativewindow:libnativewindow_ndk_headers install native_window.h
+[ 38% 47586/123798] //system/netd/client:libnetd_client clang++ FwmarkClient.cpp
+[ 38% 47587/123798] //system/netd/client:libnetd_client clang++ NetdClient.cpp
+[ 38% 47588/123798] //art/libnativeloader:libnativeloader clang++ native_loader.cpp [linux_glibc]
+[ 38% 47589/123798] //art/libnativeloader:libnativeloader link libnativeloader.so [linux_glibc]
+[ 38% 47590/123798] //art/libnativeloader:libnativeloader generate toc libnativeloader.so [linux_glibc]
+[ 38% 47591/123798] //art/libnativeloader:libnativeloader install libnativeloader.so [linux_glibc]
+[ 38% 47592/123798] host Prebuilt: libnativeloader (out/host/linux-x86/obj/SHARED_LIBRARIES/libnativeloader_intermediates/libnativeloader.so)
+[ 38% 47593/123798] Install: out/host/linux-x86/lib64/libnativeloader.so
+[ 38% 47594/123798] //system/netd/client:libnetd_client clang++ FwmarkClient.cpp [arm]
+[ 38% 47595/123798] //system/netd/client:libnetd_client clang-tidy FwmarkClient.cpp
+[ 38% 47596/123798] //system/netd/client:libnetd_client clang++ NetdClient.cpp [arm]
+[ 38% 47597/123798] //system/netd/client:libnetd_client clang-tidy FwmarkClient.cpp [arm]
+[ 38% 47598/123798] //system/netd/libnetdbpf:libnetdbpf clang++ BpfNetworkStats.cpp
+[ 38% 47599/123798] //system/netd/client:libnetd_client clang-tidy NetdClient.cpp
+[ 38% 47600/123798] //system/netd/client:libnetd_client clang-tidy NetdClient.cpp [arm]
+[ 38% 47601/123798] //system/netd/libnetdutils:libnetdutils clang++ DumpWriter.cpp
+[ 38% 47602/123798] //system/netd/libnetdutils:libnetdutils clang-tidy DumpWriter.cpp
+[ 38% 47603/123798] //system/netd/libnetdbpf:libnetdbpf clang++ BpfNetworkStats.cpp [arm]
+[ 38% 47604/123798] //system/netd/libnetdutils:libnetdutils clang++ Fd.cpp
+[ 38% 47605/123798] //system/netd/libnetdutils:libnetdutils clang-tidy Fd.cpp
+[ 38% 47606/123798] //system/netd/libnetdutils:libnetdutils clang++ InternetAddresses.cpp
+[ 38% 47607/123798] //system/netd/libnetdutils:libnetdutils clang-tidy InternetAddresses.cpp
+[ 38% 47608/123798] //system/netd/libnetdutils:libnetdutils clang++ Log.cpp
+[ 38% 47609/123798] //system/netd/libnetdutils:libnetdutils clang-tidy Log.cpp
+[ 38% 47610/123798] //system/netd/libnetdbpf:libnetdbpf clang-tidy BpfNetworkStats.cpp [arm]
+[ 38% 47611/123798] //system/netd/libnetdutils:libnetdutils clang++ Netfilter.cpp
+[ 38% 47612/123798] //system/netd/libnetdbpf:libnetdbpf clang-tidy BpfNetworkStats.cpp
+[ 38% 47613/123798] //system/netd/libnetdutils:libnetdutils clang++ Netlink.cpp
+[ 38% 47614/123798] //system/netd/libnetdutils:libnetdutils clang++ Slice.cpp
+[ 38% 47615/123798] //system/netd/libnetdutils:libnetdutils clang-tidy Netfilter.cpp
+[ 38% 47616/123798] //system/netd/libnetdutils:libnetdutils clang++ Socket.cpp
+[ 38% 47617/123798] //system/netd/libnetdutils:libnetdutils clang-tidy Slice.cpp
+[ 38% 47618/123798] //system/netd/libnetdutils:libnetdutils clang++ SocketOption.cpp
+[ 38% 47619/123798] //system/netd/libnetdutils:libnetdutils clang-tidy Socket.cpp
+[ 38% 47620/123798] //system/netd/libnetdutils:libnetdutils clang-tidy SocketOption.cpp
+[ 38% 47621/123798] //system/netd/libnetdutils:libnetdutils clang++ Syscalls.cpp
+[ 38% 47622/123798] //system/netd/libnetdutils:libnetdutils clang++ Status.cpp
+[ 38% 47623/123798] //system/netd/libnetdutils:libnetdutils clang-tidy Netlink.cpp
+[ 38% 47624/123798] //system/netd/libnetdutils:libnetdutils clang++ UniqueFd.cpp
+[ 38% 47625/123798] //system/netd/libnetdutils:libnetdutils clang-tidy Syscalls.cpp
+[ 38% 47626/123798] //system/netd/libnetdutils:libnetdutils clang++ UniqueFile.cpp
+[ 38% 47627/123798] //system/netd/libnetdutils:libnetdutils clang-tidy Status.cpp
+[ 38% 47628/123798] //system/netd/libnetdutils:libnetdutils clang++ DumpWriter.cpp [apex29]
+[ 38% 47629/123798] //system/netd/libnetdutils:libnetdutils clang-tidy UniqueFd.cpp
+[ 38% 47630/123798] //system/netd/libnetdutils:libnetdutils header-abi-dumper DumpWriter.cpp [apex29]
+[ 38% 47631/123798] //system/netd/libnetdutils:libnetdutils clang-tidy UniqueFile.cpp
+[ 38% 47632/123798] //system/netd/libnetdutils:libnetdutils clang++ InternetAddresses.cpp [apex29]
+[ 38% 47633/123798] //system/netd/libnetdutils:libnetdutils clang++ Fd.cpp [apex29]
+[ 38% 47634/123798] //system/netd/libnetdutils:libnetdutils clang-tidy InternetAddresses.cpp [apex29]
+[ 38% 47635/123798] //system/netd/libnetdutils:libnetdutils clang-tidy DumpWriter.cpp [apex29]
+[ 38% 47636/123798] //system/netd/libnetdutils:libnetdutils header-abi-dumper InternetAddresses.cpp [apex29]
+[ 38% 47637/123798] //system/netd/libnetdutils:libnetdutils header-abi-dumper Fd.cpp [apex29]
+[ 38% 47638/123798] //system/netd/libnetdutils:libnetdutils clang++ Netfilter.cpp [apex29]
+[ 38% 47639/123798] //system/netd/libnetdutils:libnetdutils clang++ Log.cpp [apex29]
+[ 38% 47640/123798] //system/netd/libnetdutils:libnetdutils clang-tidy Fd.cpp [apex29]
+[ 38% 47641/123798] //system/netd/libnetdutils:libnetdutils header-abi-dumper Log.cpp [apex29]
+[ 38% 47642/123798] //system/netd/libnetdutils:libnetdutils header-abi-dumper Netfilter.cpp [apex29]
+[ 38% 47643/123798] //system/netd/libnetdutils:libnetdutils clang++ Netlink.cpp [apex29]
+[ 38% 47644/123798] //system/netd/libnetdutils:libnetdutils clang-tidy Netfilter.cpp [apex29]
+[ 38% 47645/123798] //system/netd/libnetdutils:libnetdutils header-abi-dumper Netlink.cpp [apex29]
+[ 38% 47646/123798] //system/netd/libnetdutils:libnetdutils clang++ Slice.cpp [apex29]
+[ 38% 47647/123798] //system/netd/libnetdutils:libnetdutils clang-tidy Log.cpp [apex29]
+[ 38% 47648/123798] //system/netd/libnetdutils:libnetdutils header-abi-dumper Slice.cpp [apex29]
+[ 38% 47649/123798] //system/netd/libnetdutils:libnetdutils clang++ Socket.cpp [apex29]
+[ 38% 47650/123798] //system/netd/libnetdutils:libnetdutils clang-tidy Netlink.cpp [apex29]
+[ 38% 47651/123798] //system/netd/libnetdutils:libnetdutils header-abi-dumper Socket.cpp [apex29]
+[ 38% 47652/123798] //system/netd/libnetdutils:libnetdutils clang++ SocketOption.cpp [apex29]
+[ 38% 47653/123798] //system/netd/libnetdutils:libnetdutils clang-tidy Slice.cpp [apex29]
+[ 38% 47654/123798] //system/netd/libnetdutils:libnetdutils header-abi-dumper SocketOption.cpp [apex29]
+[ 38% 47655/123798] //system/netd/libnetdutils:libnetdutils clang-tidy SocketOption.cpp [apex29]
+[ 38% 47656/123798] //system/netd/libnetdutils:libnetdutils clang-tidy Socket.cpp [apex29]
+[ 38% 47657/123798] //system/netd/libnetdutils:libnetdutils clang++ Status.cpp [apex29]
+[ 38% 47658/123798] //system/netd/libnetdutils:libnetdutils clang++ UniqueFd.cpp [apex29]
+[ 38% 47659/123798] //system/netd/libnetdutils:libnetdutils clang++ Syscalls.cpp [apex29]
+[ 38% 47660/123798] //system/netd/libnetdutils:libnetdutils header-abi-dumper Status.cpp [apex29]
+[ 38% 47661/123798] //system/netd/libnetdutils:libnetdutils header-abi-dumper Syscalls.cpp [apex29]
+[ 38% 47662/123798] //system/netd/libnetdutils:libnetdutils clang-tidy Status.cpp [apex29]
+[ 38% 47663/123798] //system/netd/libnetdutils:libnetdutils clang-tidy UniqueFd.cpp [apex29]
+[ 38% 47664/123798] //system/netd/libnetdutils:libnetdutils clang-tidy Syscalls.cpp [apex29]
+[ 38% 47665/123798] //system/netd/libnetdutils:libnetdutils clang++ UniqueFile.cpp [apex29]
+[ 38% 47666/123798] //system/netd/libnetdutils:libnetdutils header-abi-dumper UniqueFd.cpp [apex29]
+[ 38% 47667/123798] //system/netd/libnetdutils:libnetdutils clang++ DumpWriter.cpp [arm]
+[ 38% 47668/123798] //system/netd/libnetdutils:libnetdutils header-abi-dumper UniqueFile.cpp [apex29]
+[ 38% 47669/123798] //system/netd/libnetdutils:libnetdutils clang++ Fd.cpp [arm]
+[ 38% 47670/123798] //system/netd/libnetdutils:libnetdutils clang-tidy DumpWriter.cpp [arm]
+[ 38% 47671/123798] //system/netd/libnetdutils:libnetdutils clang++ InternetAddresses.cpp [arm]
+[ 38% 47672/123798] //system/netd/libnetdutils:libnetdutils clang-tidy UniqueFile.cpp [apex29]
+[ 38% 47673/123798] //system/netd/libnetdutils:libnetdutils static link libnetdutils.a [apex29]
+[ 38% 47674/123798] //system/netd/libnetdutils:libnetdutils clang-tidy InternetAddresses.cpp [arm]
+[ 38% 47675/123798] //system/netd/libnetdutils:libnetdutils clang++ Netfilter.cpp [arm]
+[ 38% 47676/123798] //system/netd/libnetdutils:libnetdutils clang-tidy Fd.cpp [arm]
+[ 38% 47677/123798] //system/netd/libnetdutils:libnetdutils clang++ Log.cpp [arm]
+[ 38% 47678/123798] //system/netd/libnetdutils:libnetdutils clang++ Netlink.cpp [arm]
+[ 38% 47679/123798] //system/netd/libnetdutils:libnetdutils clang-tidy Netfilter.cpp [arm]
+[ 38% 47680/123798] //system/netd/libnetdutils:libnetdutils clang++ Slice.cpp [arm]
+[ 38% 47681/123798] //system/netd/libnetdutils:libnetdutils clang-tidy Slice.cpp [arm]
+[ 38% 47682/123798] //system/netd/libnetdutils:libnetdutils clang++ Socket.cpp [arm]
+[ 38% 47683/123798] //system/netd/libnetdutils:libnetdutils clang-tidy Log.cpp [arm]
+[ 38% 47684/123798] //system/netd/libnetdutils:libnetdutils clang++ SocketOption.cpp [arm]
+[ 38% 47685/123798] //system/netd/libnetdutils:libnetdutils clang-tidy Netlink.cpp [arm]
+[ 38% 47686/123798] //system/netd/libnetdutils:libnetdutils clang-tidy Socket.cpp [arm]
+[ 38% 47687/123798] //system/netd/libnetdutils:libnetdutils clang++ Status.cpp [arm]
+[ 38% 47688/123798] //system/netd/libnetdutils:libnetdutils clang++ Syscalls.cpp [arm]
+[ 38% 47689/123798] //system/netd/libnetdutils:libnetdutils clang-tidy SocketOption.cpp [arm]
+[ 38% 47690/123798] //system/netd/libnetdutils:libnetdutils clang++ UniqueFd.cpp [arm]
+[ 38% 47691/123798] //system/netd/libnetdutils:libnetdutils clang-tidy Syscalls.cpp [arm]
+[ 38% 47692/123798] //system/netd/libnetdutils:libnetdutils clang-tidy Status.cpp [arm]
+[ 38% 47693/123798] //system/netd/libnetdutils:libnetdutils clang++ UniqueFile.cpp [arm]
+[ 38% 47694/123798] //external/iproute2/lib:libnetlink clang ll_map.c
+[ 38% 47695/123798] //external/iproute2/lib:libnetlink clang libnetlink.c
+[ 38% 47696/123798] //external/iproute2/lib:libnetlink clang ll_map.c [arm]
+[ 38% 47697/123798] //external/iproute2/lib:libnetlink clang libnetlink.c [arm]
+[ 38% 47698/123798] //system/core/libnetutils:libnetutils clang checksum.c
+[ 38% 47699/123798] //system/core/libnetutils:libnetutils clang dhcpclient.c
+[ 38% 47700/123798] //system/core/libnetutils:libnetutils clang dhcpmsg.c
+[ 38% 47701/123798] //system/core/libnetutils:libnetutils clang ifc_utils.c
+[ 38% 47702/123798] //system/core/libnetutils:libnetutils clang packet.c
+[ 38% 47703/123798] //system/core/libnetutils:libnetutils clang checksum.c [arm]
+[ 38% 47704/123798] //system/core/libnetutils:libnetutils clang dhcpclient.c [arm]
+[ 38% 47705/123798] //system/core/libnetutils:libnetutils clang dhcpmsg.c [arm]
+[ 38% 47706/123798] //system/core/libnetutils:libnetutils clang ifc_utils.c [arm]
+[ 38% 47707/123798] //system/core/libnetutils:libnetutils clang packet.c [arm]
+[ 38% 47708/123798] //packages/modules/NeuralNetworks/runtime:libneuralnetworks_ndk_headers install NeuralNetworks.h
+[ 38% 47709/123798] //packages/modules/NeuralNetworks/runtime:libneuralnetworks_ndk_headers install NeuralNetworksTypes.h
+[ 38% 47710/123798] cp out/soong/.intermediates/system/nfc/conf/libnfc-nci.conf-default/android_arm64_armv8-a_cortex-a53/libnfc-nci.conf
+[ 38% 47711/123798] target Prebuilt: libnfc-nci.conf-default (out/target/product/c7ltechn/obj/ETC/libnfc-nci.conf-default_intermediates/libnfc-nci.conf-default)
+[ 38% 47712/123798] Install: out/target/product/c7ltechn/system/etc/libnfc-nci.conf
+[ 38% 47713/123798] //system/netd/libnetdutils:libnetdutils clang-tidy UniqueFd.cpp [arm]
+[ 38% 47714/123798] //system/nfc/utils:libnfcutils clang++ config.cc
+[ 38% 47715/123798] //system/nfc/utils:libnfcutils clang++ ringbuffer.cc
+[ 38% 47716/123798] //system/nfc/utils:libnfcutils static link libnfcutils.a
+[ 38% 47717/123798] //external/libnl:libnl clang lib/addr.c
+[ 38% 47718/123798] //external/libnl:libnl clang lib/attr.c
+[ 38% 47719/123798] //external/libnl:libnl clang lib/cache.c
+[ 38% 47720/123798] //external/libnl:libnl clang lib/cache_mngr.c
+[ 38% 47721/123798] //external/libnl:libnl clang lib/cache_mngt.c
+[ 38% 47722/123798] //external/libnl:libnl clang lib/data.c
+[ 38% 47723/123798] //external/libnl:libnl clang lib/error.c
+[ 38% 47724/123798] //external/libnl:libnl clang lib/hash.c
+[ 38% 47725/123798] //external/libnl:libnl clang lib/handlers.c
+[ 38% 47726/123798] //external/libnl:libnl clang lib/mpls.c
+[ 38% 47727/123798] //external/libnl:libnl clang lib/hashtable.c
+[ 38% 47728/123798] //external/libnl:libnl clang lib/msg.c
+[ 38% 47729/123798] //external/libnl:libnl clang lib/nl.c
+[ 38% 47730/123798] //external/libnl:libnl clang lib/object.c
+[ 38% 47731/123798] //external/libnl:libnl clang lib/socket.c
+[ 38% 47732/123798] //external/libnl:libnl clang lib/version.c
+[ 38% 47733/123798] //external/libnl:libnl clang lib/utils.c
+[ 38% 47734/123798] //external/libnl:libnl clang lib/fib_lookup/request.c
+[ 38% 47735/123798] //external/libnl:libnl clang lib/fib_lookup/lookup.c
+[ 38% 47736/123798] //external/libnl:libnl clang lib/genl/ctrl.c
+[ 38% 47737/123798] //external/libnl:libnl clang lib/genl/family.c
+[ 38% 47738/123798] //external/libnl:libnl clang lib/genl/genl.c
+[ 38% 47739/123798] //external/libnl:libnl clang lib/netfilter/nfnl.c
+[ 38% 47740/123798] //system/netd/libnetdutils:libnetdutils clang-tidy UniqueFile.cpp [arm]
+[ 38% 47741/123798] //external/libnl:libnl clang lib/genl/mngt.c
+[ 38% 47742/123798] //external/libnl:libnl clang lib/route/route_utils.c
+[ 38% 47743/123798] //external/libnl:libnl clang lib/route/rtnl.c
+[ 38% 47744/123798] //external/libnl:libnl static link libnl.a
+[ 38% 47745/123798] //external/libnl:libnl clang lib/addr.c [arm]
+[ 38% 47746/123798] //external/libnl:libnl clang lib/attr.c [arm]
+[ 38% 47747/123798] //external/libnl:libnl clang lib/cache.c [arm]
+[ 38% 47748/123798] //external/libnl:libnl clang lib/cache_mngr.c [arm]
+[ 38% 47749/123798] //external/libnl:libnl clang lib/error.c [arm]
+[ 38% 47750/123798] //external/libnl:libnl clang lib/data.c [arm]
+[ 38% 47751/123798] //external/libnl:libnl clang lib/cache_mngt.c [arm]
+[ 38% 47752/123798] //external/libnl:libnl clang lib/hashtable.c [arm]
+[ 38% 47753/123798] //external/libnl:libnl clang lib/hash.c [arm]
+[ 38% 47754/123798] //external/libnl:libnl clang lib/mpls.c [arm]
+[ 38% 47755/123798] //external/libnl:libnl clang lib/handlers.c [arm]
+[ 38% 47756/123798] //external/libnl:libnl clang lib/msg.c [arm]
+[ 38% 47757/123798] //external/libnl:libnl clang lib/object.c [arm]
+[ 38% 47758/123798] //external/libnl:libnl clang lib/nl.c [arm]
+[ 38% 47759/123798] //external/libnl:libnl clang lib/version.c [arm]
+[ 38% 47760/123798] //external/libnl:libnl clang lib/socket.c [arm]
+[ 38% 47761/123798] //external/libnl:libnl clang lib/fib_lookup/lookup.c [arm]
+[ 38% 47762/123798] //external/libnl:libnl clang lib/utils.c [arm]
+[ 38% 47763/123798] //external/libnl:libnl clang lib/fib_lookup/request.c [arm]
+[ 38% 47764/123798] //external/libnl:libnl clang lib/genl/genl.c [arm]
+[ 38% 47765/123798] //external/libnl:libnl clang lib/genl/ctrl.c [arm]
+[ 38% 47766/123798] //external/libnl:libnl clang lib/genl/family.c [arm]
+[ 38% 47767/123798] //external/libnl:libnl clang lib/route/route_utils.c [arm]
+[ 38% 47768/123798] //external/libnl:libnl clang lib/netfilter/nfnl.c [arm]
+[ 38% 47769/123798] //external/libnl:libnl clang lib/genl/mngt.c [arm]
+[ 38% 47770/123798] //external/libnl:libnl clang lib/route/rtnl.c [arm]
+[ 38% 47771/123798] //external/oj-libjdwp:libnpt clang src/share/npt/npt.c [apex31]
+[ 38% 47772/123798] //external/oj-libjdwp:libnpt clang src/solaris/npt/utf_md.c [apex31]
+[ 38% 47773/123798] //external/oj-libjdwp:libnpt clang src/share/npt/utf.c [apex31]
+[ 38% 47774/123798] //external/oj-libjdwp:libnpt clang src/share/npt/npt.c [arm apex31]
+[ 38% 47775/123798] //external/oj-libjdwp:libnpt clang src/solaris/npt/utf_md.c [arm apex31]
+[ 38% 47776/123798] //external/oj-libjdwp:libnpt clang src/share/npt/utf.c [arm apex31]
+[ 38% 47777/123798] //external/ntfs-3g:libntfs-3g clang libntfs-3g/acls.c
+[ 38% 47778/123798] //external/ntfs-3g:libntfs-3g clang libntfs-3g/attrlist.c
+[ 38% 47779/123798] //external/ntfs-3g:libntfs-3g clang libntfs-3g/bitmap.c
+[ 38% 47780/123798] //external/ntfs-3g:libntfs-3g clang libntfs-3g/bootsect.c
+[ 38% 47781/123798] //external/ntfs-3g:libntfs-3g clang libntfs-3g/cache.c
+[ 38% 47782/123798] //external/ntfs-3g:libntfs-3g clang libntfs-3g/collate.c
+[ 38% 47783/123798] //external/ntfs-3g:libntfs-3g clang libntfs-3g/compat.c
+[ 38% 47784/123798] //external/ntfs-3g:libntfs-3g clang libntfs-3g/attrib.c
+[ 38% 47785/123798] //external/ntfs-3g:libntfs-3g clang libntfs-3g/debug.c
+[ 38% 47786/123798] //external/ntfs-3g:libntfs-3g clang libntfs-3g/compress.c
+[ 38% 47787/123798] //external/ntfs-3g:libntfs-3g clang libntfs-3g/device.c
+[ 38% 47788/123798] //external/ntfs-3g:libntfs-3g clang libntfs-3g/ea.c
+[ 38% 47789/123798] //external/ntfs-3g:libntfs-3g clang libntfs-3g/efs.c
+[ 38% 47790/123798] //external/ntfs-3g:libntfs-3g clang libntfs-3g/dir.c
+[ 38% 47791/123798] //external/ntfs-3g:libntfs-3g clang libntfs-3g/inode.c
+[ 38% 47792/123798] //external/ntfs-3g:libntfs-3g clang libntfs-3g/index.c
+[ 38% 47793/123798] //external/ntfs-3g:libntfs-3g clang libntfs-3g/ioctl.c
+[ 38% 47794/123798] //external/ntfs-3g:libntfs-3g clang libntfs-3g/lcnalloc.c
+[ 38% 47795/123798] //external/ntfs-3g:libntfs-3g clang libntfs-3g/logging.c
+[ 38% 47796/123798] //external/ntfs-3g:libntfs-3g clang libntfs-3g/logfile.c
+[ 38% 47797/123798] //external/ntfs-3g:libntfs-3g clang libntfs-3g/misc.c
+[ 38% 47798/123798] //external/ntfs-3g:libntfs-3g clang libntfs-3g/mst.c
+[ 38% 47799/123798] //external/ntfs-3g:libntfs-3g clang libntfs-3g/mft.c
+[ 38% 47800/123798] //external/ntfs-3g:libntfs-3g clang libntfs-3g/realpath.c
+[ 38% 47801/123798] //external/ntfs-3g:libntfs-3g clang libntfs-3g/object_id.c
+[ 38% 47802/123798] //external/ntfs-3g:libntfs-3g clang libntfs-3g/reparse.c
+[ 38% 47803/123798] //external/ntfs-3g:libntfs-3g clang libntfs-3g/runlist.c
+[ 38% 47804/123798] //external/ntfs-3g:libntfs-3g clang libntfs-3g/security.c
+[ 38% 47805/123798] //external/ntfs-3g:libntfs-3g clang libntfs-3g/unistr.c
+[ 38% 47806/123798] //external/ntfs-3g:libntfs-3g clang libntfs-3g/unix_io.c
+[ 38% 47807/123798] //external/ntfs-3g:libntfs-3g clang libntfs-3g/xattrs.c
+[ 38% 47808/123798] //art/odrefresh:libodrstatslog clang++ odr_statslog_host.cc [linux_glibc]
+[ 38% 47809/123798] //art/odrefresh:libodrstatslog static link libodrstatslog.a [linux_glibc]
+[ 38% 47810/123798] //external/libogg:libogg clang src/bitwise.c
+[ 38% 47811/123798] //external/ntfs-3g:libntfs-3g clang libntfs-3g/volume.c
+[ 38% 47812/123798] //external/libogg:libogg clang src/framing.c
+[ 38% 47813/123798] //external/libogg:libogg static link libogg.a
+[ 38% 47814/123798] //external/libogg:libogg clang src/bitwise.c [arm]
+[ 38% 47815/123798] //external/libogg:libogg clang src/framing.c [arm]
+[ 38% 47816/123798] //external/libogg:libogg static link libogg.a [arm]
+[ 38% 47817/123798] //external/OpenCSD:libopencsd_decoder clang++ decoder/source/ocsd_code_follower.cpp
+[ 38% 47818/123798] //external/rust/crates/nom:libnom rustc src/lib.rs [linux_glibc]
+[ 38% 47819/123798] //external/OpenCSD:libopencsd_decoder clang++ decoder/source/ocsd_error.cpp
+[ 38% 47820/123798] //external/OpenCSD:libopencsd_decoder clang++ decoder/source/ocsd_dcd_tree.cpp
+[ 38% 47821/123798] //external/OpenCSD:libopencsd_decoder clang++ decoder/source/ocsd_gen_elem_list.cpp
+[ 38% 47822/123798] //external/OpenCSD:libopencsd_decoder clang++ decoder/source/ocsd_error_logger.cpp
+[ 38% 47823/123798] //external/OpenCSD:libopencsd_decoder clang++ decoder/source/ocsd_gen_elem_stack.cpp
+[ 38% 47824/123798] //external/OpenCSD:libopencsd_decoder clang++ decoder/source/ocsd_lib_dcd_register.cpp
+[ 38% 47825/123798] //external/OpenCSD:libopencsd_decoder clang++ decoder/source/ocsd_version.cpp
+[ 38% 47826/123798] //external/OpenCSD:libopencsd_decoder clang++ decoder/source/ocsd_msg_logger.cpp
+[ 38% 47827/123798] //external/OpenCSD:libopencsd_decoder clang++ decoder/source/trc_component.cpp
+[ 38% 47828/123798] //external/OpenCSD:libopencsd_decoder clang++ decoder/source/trc_core_arch_map.cpp
+[ 38% 47829/123798] //external/OpenCSD:libopencsd_decoder clang++ decoder/source/trc_gen_elem.cpp
+[ 38% 47830/123798] //external/OpenCSD:libopencsd_decoder clang++ decoder/source/trc_frame_deformatter.cpp
+[ 38% 47831/123798] //external/OpenCSD:libopencsd_decoder clang++ decoder/source/trc_ret_stack.cpp
+[ 38% 47832/123798] //external/OpenCSD:libopencsd_decoder clang++ decoder/source/etmv3/trc_cmp_cfg_etmv3.cpp
+[ 38% 47833/123798] //external/OpenCSD:libopencsd_decoder clang++ decoder/source/trc_printable_elem.cpp
+[ 38% 47834/123798] //external/OpenCSD:libopencsd_decoder clang++ decoder/source/etmv3/trc_pkt_decode_etmv3.cpp
+[ 38% 47835/123798] //external/OpenCSD:libopencsd_decoder clang++ decoder/source/etmv3/trc_pkt_proc_etmv3.cpp
+[ 38% 47836/123798] //external/OpenCSD:libopencsd_decoder clang++ decoder/source/etmv3/trc_pkt_elem_etmv3.cpp
+[ 38% 47837/123798] //external/OpenCSD:libopencsd_decoder clang++ decoder/source/etmv4/trc_cmp_cfg_etmv4.cpp
+[ 38% 47838/123798] //external/OpenCSD:libopencsd_decoder clang++ decoder/source/etmv3/trc_pkt_proc_etmv3_impl.cpp
+[ 38% 47839/123798] //external/OpenCSD:libopencsd_decoder clang++ decoder/source/etmv4/trc_etmv4_stack_elem.cpp
+[ 38% 47840/123798] //external/OpenCSD:libopencsd_decoder clang++ decoder/source/etmv4/trc_pkt_elem_etmv4i.cpp
+[ 38% 47841/123798] //external/rust/crates/cexpr:libcexpr rustc src/lib.rs [linux_glibc]
+[ 38% 47842/123798] //external/OpenCSD:libopencsd_decoder clang++ decoder/source/etmv4/trc_pkt_proc_etmv4i.cpp
+[ 38% 47843/123798] //external/OpenCSD:libopencsd_decoder clang++ decoder/source/i_dec/trc_i_decode.cpp
+[ 38% 47844/123798] //external/OpenCSD:libopencsd_decoder clang++ decoder/source/etmv4/trc_pkt_decode_etmv4i.cpp
+[ 38% 47845/123798] //external/OpenCSD:libopencsd_decoder clang++ decoder/source/i_dec/trc_idec_arminst.cpp
+[ 38% 47846/123798] //external/OpenCSD:libopencsd_decoder clang++ decoder/source/mem_acc/trc_mem_acc_bufptr.cpp
+[ 38% 47847/123798] //external/OpenCSD:libopencsd_decoder clang++ decoder/source/mem_acc/trc_mem_acc_cache.cpp
+[ 38% 47848/123798] //external/OpenCSD:libopencsd_decoder clang++ decoder/source/mem_acc/trc_mem_acc_cb.cpp
+[ 38% 47849/123798] //external/OpenCSD:libopencsd_decoder clang++ decoder/source/mem_acc/trc_mem_acc_base.cpp
+[ 38% 47850/123798] //external/OpenCSD:libopencsd_decoder clang++ decoder/source/mem_acc/trc_mem_acc_file.cpp
+[ 38% 47851/123798] //external/OpenCSD:libopencsd_decoder clang++ decoder/source/mem_acc/trc_mem_acc_mapper.cpp
+[ 38% 47852/123798] //external/OpenCSD:libopencsd_decoder clang++ decoder/source/ptm/trc_cmp_cfg_ptm.cpp
+[ 38% 47853/123798] //external/OpenCSD:libopencsd_decoder clang++ decoder/source/pkt_printers/raw_frame_printer.cpp
+[ 38% 47854/123798] //external/OpenCSD:libopencsd_decoder clang++ decoder/source/pkt_printers/trc_print_fact.cpp
+[ 38% 47855/123798] //external/OpenCSD:libopencsd_decoder clang++ decoder/source/ptm/trc_pkt_decode_ptm.cpp
+[ 38% 47856/123798] //external/OpenCSD:libopencsd_decoder clang++ decoder/source/ptm/trc_pkt_proc_ptm.cpp
+[ 38% 47857/123798] //external/OpenCSD:libopencsd_decoder clang++ decoder/source/ptm/trc_pkt_elem_ptm.cpp
+[ 38% 47858/123798] //external/OpenCSD:libopencsd_decoder clang++ decoder/source/stm/trc_pkt_decode_stm.cpp
+[ 38% 47859/123798] //libcore:libopenjdk clang ZipFile.c [apex31]
+[ 38% 47860/123798] //libcore:libopenjdk clang Inflater.c [apex31]
+[ 38% 47861/123798] //libcore:libopenjdk clang Deflater.c [apex31]
+[ 38% 47862/123798] //libcore:libopenjdk clang CRC32.c [apex31]
+[ 38% 47863/123798] //external/OpenCSD:libopencsd_decoder clang++ decoder/source/stm/trc_pkt_elem_stm.cpp
+[ 38% 47864/123798] //libcore:libopenjdk clang Adler32.c [apex31]
+[ 38% 47865/123798] //libcore:libopenjdk clang jni_util.c [apex31]
+[ 38% 47866/123798] //libcore:libopenjdk clang jni_util_md.c [apex31]
+[ 38% 47867/123798] //libcore:libopenjdk clang io_util.c [apex31]
+[ 38% 47868/123798] //libcore:libopenjdk clang canonicalize_md.c [apex31]
+[ 38% 47869/123798] //libcore:libopenjdk clang FileDescriptor_md.c [apex31]
+[ 38% 47870/123798] //libcore:libopenjdk clang zip_util.c [apex31]
+[ 38% 47871/123798] //libcore:libopenjdk clang DatagramDispatcher.c [apex31]
+[ 38% 47872/123798] //libcore:libopenjdk clang DatagramChannelImpl.c [apex31]
+[ 38% 47873/123798] //external/OpenCSD:libopencsd_decoder clang++ decoder/source/stm/trc_pkt_proc_stm.cpp
+[ 38% 47874/123798] //libcore:libopenjdk clang Console_md.c [apex31]
+[ 38% 47875/123798] //external/OpenCSD:libopencsd_decoder static link libopencsd_decoder.a
+[ 38% 47876/123798] //libcore:libopenjdk clang IOUtil.c [apex31]
+[ 38% 47877/123798] //libcore:libopenjdk clang PollArrayWrapper.c [apex31]
+[ 38% 47878/123798] //libcore:libopenjdk clang SocketChannelImpl.c [apex31]
+[ 38% 47879/123798] //libcore:libopenjdk clang FileChannelImpl.c [apex31]
+[ 38% 47880/123798] //libcore:libopenjdk clang FileInputStream.c [apex31]
+[ 38% 47881/123798] //libcore:libopenjdk clang FileDispatcherImpl.c [apex31]
+[ 38% 47882/123798] //libcore:libopenjdk clang FileSystemPreferences.c [apex31]
+[ 38% 47883/123798] //libcore:libopenjdk clang EPoll.c [apex31]
+[ 38% 47884/123798] //libcore:libopenjdk clang UnixAsynchronousServerSocketChannelImpl.c [apex31]
+[ 38% 47885/123798] //libcore:libopenjdk clang EPollPort.c [apex31]
+[ 38% 47886/123798] //libcore:libopenjdk clang UnixAsynchronousSocketChannelImpl.c [apex31]
+[ 38% 47887/123798] //libcore:libopenjdk clang io_util_md.c [apex31]
+[ 38% 47888/123798] //libcore:libopenjdk clang FileKey.c [apex31]
+[ 38% 47889/123798] //libcore:libopenjdk clang NativeThread.c [apex31]
+[ 38% 47890/123798] //libcore:libopenjdk clang ObjectStreamClass.c [apex31]
+[ 38% 47891/123798] //libcore:libopenjdk clang ObjectOutputStream.c [apex31]
+[ 38% 47892/123798] //libcore:libopenjdk clang ObjectInputStream.c [apex31]
+[ 38% 47893/123798] //libcore:libopenjdk clang UnixFileSystem_md.c [apex31]
+[ 38% 47894/123798] //libcore:libopenjdk clang LinuxWatchService.c [apex31]
+[ 38% 47895/123798] //libcore:libopenjdk clang UnixCopyFile.c [apex31]
+[ 38% 47896/123798] //libcore:libopenjdk clang LinuxNativeDispatcher.c [apex31]
+[ 38% 47897/123798] //libcore:libopenjdk clang InetAddress.c [apex31]
+[ 38% 47898/123798] //libcore:libopenjdk clang net_util.c [apex31]
+[ 38% 47899/123798] //libcore:libopenjdk clang UnixNativeDispatcher.c [apex31]
+[ 38% 47900/123798] //libcore:libopenjdk clang net_util_md.c [apex31]
+[ 38% 47901/123798] //libcore:libopenjdk clang MappedByteBuffer.c [apex31]
+[ 38% 47902/123798] //libcore:libopenjdk clang Net.c [apex31]
+[ 38% 47903/123798] //libcore:libopenjdk clang Inet6Address.c [apex31]
+[ 38% 47904/123798] //libcore:libopenjdk clang Inet4Address.c [apex31]
+[ 38% 47905/123798] //libcore:libopenjdk clang++ linux_close.cpp [apex31]
+[ 38% 47906/123798] //libcore:libopenjdk clang ServerSocketChannelImpl.c [apex31]
+[ 38% 47907/123798] //libcore:libopenjdk clang SocketInputStream.c [apex31]
+[ 38% 47908/123798] //libcore:libopenjdk clang Float.c [apex31]
+[ 38% 47909/123798] //libcore:libopenjdk clang SocketOutputStream.c [apex31]
+[ 38% 47910/123798] //libcore:libopenjdk clang Double.c [apex31]
+[ 38% 47911/123798] //libcore:libopenjdk clang Math.c [apex31]
+[ 38% 47912/123798] //libcore:libopenjdk clang StrictMath.c [apex31]
+[ 38% 47913/123798] //libcore:libopenjdk clang ProcessEnvironment_md.c [apex31]
+[ 38% 47914/123798] //libcore:libopenjdk clang Runtime.c [apex31]
+[ 38% 47915/123798] //libcore:libopenjdk clang System.c [apex31]
+[ 38% 47916/123798] //libcore:libopenjdk clang++ socket_tagger_util.cpp [apex31]
+[ 38% 47917/123798] //libcore:libopenjdk clang UNIXProcess_md.c [apex31]
+[ 38% 47918/123798] //libcore:libopenjdk clang++ JniConstants.cpp [apex31]
+[ 38% 47919/123798] //libcore:libopenjdk clang ZipFile.c [arm apex31]
+[ 38% 47920/123798] //libcore:libopenjdk clang Inflater.c [arm apex31]
+[ 38% 47921/123798] //libcore:libopenjdk clang Deflater.c [arm apex31]
+[ 38% 47922/123798] //libcore:libopenjdk clang CRC32.c [arm apex31]
+[ 38% 47923/123798] //libcore:libopenjdk clang++ Character.cpp [apex31]
+[ 38% 47924/123798] //libcore:libopenjdk clang Adler32.c [arm apex31]
+[ 38% 47925/123798] //libcore:libopenjdk clang++ OnLoad.cpp [apex31]
+[ 38% 47926/123798] //libcore:libopenjdk clang jni_util_md.c [arm apex31]
+[ 38% 47927/123798] //libcore:libopenjdk clang io_util.c [arm apex31]
+[ 38% 47928/123798] //libcore:libopenjdk clang canonicalize_md.c [arm apex31]
+[ 38% 47929/123798] //libcore:libopenjdk clang jni_util.c [arm apex31]
+[ 38% 47930/123798] //libcore:libopenjdk clang FileDescriptor_md.c [arm apex31]
+[ 38% 47931/123798] //libcore:libopenjdk clang zip_util.c [arm apex31]
+[ 38% 47932/123798] //libcore:libopenjdk clang DatagramDispatcher.c [arm apex31]
+[ 38% 47933/123798] //libcore:libopenjdk clang DatagramChannelImpl.c [arm apex31]
+[ 38% 47934/123798] //libcore:libopenjdk clang Console_md.c [arm apex31]
+[ 38% 47935/123798] //libcore:libopenjdk clang PollArrayWrapper.c [arm apex31]
+[ 38% 47936/123798] //libcore:libopenjdk clang IOUtil.c [arm apex31]
+[ 38% 47937/123798] //libcore:libopenjdk clang SocketChannelImpl.c [arm apex31]
+[ 38% 47938/123798] //libcore:libopenjdk clang FileChannelImpl.c [arm apex31]
+[ 38% 47939/123798] //libcore:libopenjdk clang FileInputStream.c [arm apex31]
+[ 38% 47940/123798] //libcore:libopenjdk clang FileDispatcherImpl.c [arm apex31]
+[ 38% 47941/123798] //libcore:libopenjdk clang FileSystemPreferences.c [arm apex31]
+[ 38% 47942/123798] //libcore:libopenjdk clang UnixAsynchronousServerSocketChannelImpl.c [arm apex31]
+[ 38% 47943/123798] //libcore:libopenjdk clang EPoll.c [arm apex31]
+[ 38% 47944/123798] //libcore:libopenjdk clang EPollPort.c [arm apex31]
+[ 38% 47945/123798] //libcore:libopenjdk clang UnixAsynchronousSocketChannelImpl.c [arm apex31]
+[ 38% 47946/123798] //libcore:libopenjdk clang io_util_md.c [arm apex31]
+[ 38% 47947/123798] //libcore:libopenjdk clang NativeThread.c [arm apex31]
+[ 38% 47948/123798] //libcore:libopenjdk clang FileKey.c [arm apex31]
+[ 38% 47949/123798] //libcore:libopenjdk clang ObjectStreamClass.c [arm apex31]
+[ 38% 47950/123798] //libcore:libopenjdk clang UnixFileSystem_md.c [arm apex31]
+[ 38% 47951/123798] //libcore:libopenjdk clang ObjectOutputStream.c [arm apex31]
+[ 38% 47952/123798] //libcore:libopenjdk clang LinuxNativeDispatcher.c [arm apex31]
+[ 38% 47953/123798] //libcore:libopenjdk clang ObjectInputStream.c [arm apex31]
+[ 38% 47954/123798] //libcore:libopenjdk clang LinuxWatchService.c [arm apex31]
+[ 38% 47955/123798] //libcore:libopenjdk clang UnixCopyFile.c [arm apex31]
+[ 38% 47956/123798] //libcore:libopenjdk clang InetAddress.c [arm apex31]
+[ 38% 47957/123798] //libcore:libopenjdk clang net_util_md.c [arm apex31]
+[ 38% 47958/123798] //libcore:libopenjdk clang net_util.c [arm apex31]
+[ 38% 47959/123798] //libcore:libopenjdk clang UnixNativeDispatcher.c [arm apex31]
+[ 38% 47960/123798] //libcore:libopenjdk clang MappedByteBuffer.c [arm apex31]
+[ 38% 47961/123798] //libcore:libopenjdk clang Net.c [arm apex31]
+[ 38% 47962/123798] //libcore:libopenjdk clang Inet6Address.c [arm apex31]
+[ 38% 47963/123798] //libcore:libopenjdk clang Inet4Address.c [arm apex31]
+[ 38% 47964/123798] //libcore:libopenjdk clang++ linux_close.cpp [arm apex31]
+[ 38% 47965/123798] //libcore:libopenjdk clang ServerSocketChannelImpl.c [arm apex31]
+[ 38% 47966/123798] //libcore:libopenjdk clang SocketInputStream.c [arm apex31]
+[ 38% 47967/123798] //libcore:libopenjdk clang Double.c [arm apex31]
+[ 38% 47968/123798] //libcore:libopenjdk clang Float.c [arm apex31]
+[ 38% 47969/123798] //libcore:libopenjdk clang SocketOutputStream.c [arm apex31]
+[ 38% 47970/123798] //libcore:libopenjdk clang Math.c [arm apex31]
+[ 38% 47971/123798] //libcore:libopenjdk clang StrictMath.c [arm apex31]
+[ 38% 47972/123798] //libcore:libopenjdk clang ProcessEnvironment_md.c [arm apex31]
+[ 38% 47973/123798] //libcore:libopenjdk clang Runtime.c [arm apex31]
+[ 38% 47974/123798] //libcore:libopenjdk clang System.c [arm apex31]
+[ 38% 47975/123798] //libcore:libopenjdk clang UNIXProcess_md.c [arm apex31]
+[ 38% 47976/123798] //libcore:libopenjdk clang++ socket_tagger_util.cpp [arm apex31]
+[ 38% 47977/123798] //libcore:libopenjdk clang++ OnLoad.cpp [arm apex31]
+[ 38% 47978/123798] //libcore:libopenjdk clang++ JniConstants.cpp [arm apex31]
+[ 38% 47979/123798] //libcore:libopenjdk clang++ Character.cpp [arm apex31]
+[ 38% 47980/123798] //external/openscreen:libopenscreen-discovery clang++ platform/api/udp_socket.cc [linux_glibc]
+[ 38% 47981/123798] //external/openscreen:libopenscreen-discovery clang++ platform/base/error.cc [linux_glibc]
+[ 38% 47982/123798] //external/openscreen:libopenscreen-discovery clang++ platform/base/interface_info.cc [linux_glibc]
+[ 38% 47983/123798] //external/openscreen:libopenscreen-discovery clang++ util/alarm.cc [linux_glibc]
+[ 38% 47984/123798] //external/openscreen:libopenscreen-discovery clang++ platform/base/ip_address.cc [linux_glibc]
+[ 38% 47985/123798] //external/openscreen:libopenscreen-discovery clang++ util/big_endian.cc [linux_glibc]
+[ 38% 47986/123798] //external/openscreen:libopenscreen-discovery clang++ platform/base/udp_packet.cc [linux_glibc]
+[ 38% 47987/123798] //external/openscreen:libopenscreen-discovery clang++ discovery/dnssd/impl/instance_key.cc [linux_glibc]
+[ 38% 47988/123798] //external/openscreen:libopenscreen-discovery clang++ discovery/dnssd/impl/network_interface_config.cc [linux_glibc]
+[ 38% 47989/123798] //external/openscreen:libopenscreen-discovery clang++ discovery/dnssd/impl/conversion_layer.cc [linux_glibc]
+[ 38% 47990/123798] //external/openscreen:libopenscreen-discovery clang++ discovery/dnssd/impl/dns_data_graph.cc [linux_glibc]
+[ 38% 47991/123798] //external/openscreen:libopenscreen-discovery clang++ discovery/dnssd/impl/publisher_impl.cc [linux_glibc]
+[ 38% 47992/123798] //external/openscreen:libopenscreen-discovery clang++ discovery/dnssd/impl/service_dispatcher.cc [linux_glibc]
+[ 38% 47993/123798] //external/openscreen:libopenscreen-discovery clang++ discovery/dnssd/impl/service_instance.cc [linux_glibc]
+[ 38% 47994/123798] //external/openscreen:libopenscreen-discovery clang++ discovery/dnssd/impl/service_key.cc [linux_glibc]
+[ 38% 47995/123798] //external/openscreen:libopenscreen-discovery clang++ discovery/dnssd/public/dns_sd_instance_endpoint.cc [linux_glibc]
+[ 38% 47996/123798] //external/openscreen:libopenscreen-discovery clang++ discovery/dnssd/impl/querier_impl.cc [linux_glibc]
+[ 38% 47997/123798] //external/openscreen:libopenscreen-discovery clang++ discovery/dnssd/public/dns_sd_instance.cc [linux_glibc]
+[ 38% 47998/123798] //external/openscreen:libopenscreen-discovery clang++ discovery/dnssd/public/dns_sd_txt_record.cc [linux_glibc]
+[ 38% 47999/123798] //external/openscreen:libopenscreen-discovery clang++ discovery/mdns/mdns_probe.cc [linux_glibc]
+[ 38% 48000/123798] //external/openscreen:libopenscreen-discovery clang++ discovery/mdns/mdns_probe_manager.cc [linux_glibc]
+[ 38% 48001/123798] //external/openscreen:libopenscreen-discovery clang++ discovery/mdns/mdns_publisher.cc [linux_glibc]
+[ 38% 48002/123798] //external/openscreen:libopenscreen-discovery clang++ discovery/mdns/mdns_reader.cc [linux_glibc]
+[ 38% 48003/123798] //external/openscreen:libopenscreen-discovery clang++ discovery/mdns/mdns_receiver.cc [linux_glibc]
+[ 38% 48004/123798] //external/openscreen:libopenscreen-discovery clang++ discovery/mdns/mdns_querier.cc [linux_glibc]
+[ 38% 48005/123798] //external/openscreen:libopenscreen-discovery clang++ discovery/mdns/mdns_responder.cc [linux_glibc]
+[ 38% 48006/123798] //external/openscreen:libopenscreen-discovery clang++ discovery/mdns/mdns_sender.cc [linux_glibc]
+[ 38% 48007/123798] //external/openscreen:libopenscreen-discovery clang++ discovery/mdns/mdns_service_impl.cc [linux_glibc]
+[ 38% 48008/123798] //external/openscreen:libopenscreen-discovery clang++ discovery/mdns/mdns_records.cc [linux_glibc]
+[ 38% 48009/123798] //external/openscreen:libopenscreen-discovery clang++ discovery/mdns/mdns_writer.cc [linux_glibc]
+[ 38% 48010/123798] //external/openscreen:libopenscreen-discovery clang++ discovery/mdns/public/mdns_service.cc [linux_glibc]
+[ 38% 48011/123798] //external/openscreen:libopenscreen-platform-impl clang++ platform/impl/time.cc [linux_glibc]
+[ 38% 48012/123798] //external/openscreen:libopenscreen-discovery clang++ discovery/mdns/mdns_trackers.cc [linux_glibc]
+[ 38% 48013/123798] //external/openscreen:libopenscreen-platform-impl clang++ platform/impl/network_interface.cc [linux_glibc]
+[ 38% 48014/123798] //external/openscreen/third_party/abseil:libopenscreen_absl clang++ src/absl/base/internal/throw_delegate.cc [linux_glibc]
+[ 38% 48015/123798] //external/openscreen/third_party/abseil:libopenscreen_absl clang++ src/absl/base/internal/raw_logging.cc [linux_glibc]
+[ 38% 48016/123798] //external/openscreen/third_party/abseil:libopenscreen_absl clang++ src/absl/hash/internal/city.cc [linux_glibc]
+[ 38% 48017/123798] //external/openscreen:libopenscreen-platform-impl clang++ platform/impl/network_interface_linux.cc [linux_glibc]
+[ 38% 48018/123798] //external/openscreen:libopenscreen-platform-impl static link libopenscreen-platform-impl.a [linux_glibc]
+[ 38% 48019/123798] //external/openscreen/third_party/abseil:libopenscreen_absl clang++ src/absl/hash/internal/hash.cc [linux_glibc]
+[ 38% 48020/123798] //external/openscreen/third_party/abseil:libopenscreen_absl clang++ src/absl/strings/ascii.cc [linux_glibc]
+[ 38% 48021/123798] //external/openscreen/third_party/abseil:libopenscreen_absl clang++ src/absl/numeric/int128.cc [linux_glibc]
+[ 38% 48022/123798] //external/openscreen/third_party/abseil:libopenscreen_absl clang++ src/absl/strings/charconv.cc [linux_glibc]
+[ 38% 48023/123798] //external/openscreen/third_party/abseil:libopenscreen_absl clang++ src/absl/strings/escaping.cc [linux_glibc]
+[ 38% 48024/123798] //external/openscreen/third_party/abseil:libopenscreen_absl clang++ src/absl/strings/internal/charconv_parse.cc [linux_glibc]
+[ 38% 48025/123798] //external/openscreen/third_party/abseil:libopenscreen_absl clang++ src/absl/strings/internal/charconv_bigint.cc [linux_glibc]
+[ 38% 48026/123798] //external/openscreen/third_party/abseil:libopenscreen_absl clang++ src/absl/strings/internal/utf8.cc [linux_glibc]
+[ 38% 48027/123798] //external/openscreen/third_party/abseil:libopenscreen_absl clang++ src/absl/strings/internal/memutil.cc [linux_glibc]
+[ 38% 48028/123798] //external/openscreen/third_party/abseil:libopenscreen_absl clang++ src/absl/strings/internal/escaping.cc [linux_glibc]
+[ 38% 48029/123798] //external/openscreen/third_party/abseil:libopenscreen_absl clang++ src/absl/strings/match.cc [linux_glibc]
+[ 38% 48030/123798] //external/openscreen/third_party/abseil:libopenscreen_absl clang++ src/absl/strings/numbers.cc [linux_glibc]
+[ 38% 48031/123798] //external/openscreen/third_party/abseil:libopenscreen_absl clang++ src/absl/strings/str_cat.cc [linux_glibc]
+[ 38% 48032/123798] //external/openscreen/third_party/abseil:libopenscreen_absl clang++ src/absl/strings/str_replace.cc [linux_glibc]
+[ 38% 48033/123798] //external/openscreen/third_party/abseil:libopenscreen_absl clang++ src/absl/strings/string_view.cc [linux_glibc]
+[ 38% 48034/123798] //external/openscreen/third_party/abseil:libopenscreen_absl clang++ src/absl/strings/str_split.cc [linux_glibc]
+[ 38% 48035/123798] //external/openscreen/third_party/abseil:libopenscreen_absl clang++ src/absl/types/bad_optional_access.cc [linux_glibc]
+[ 38% 48036/123798] //external/openscreen/third_party/abseil:libopenscreen_absl clang++ src/absl/strings/substitute.cc [linux_glibc]
+[ 38% 48037/123798] //frameworks/wilhelm/src:libopensles_helper clang++ assert.cpp
+[ 38% 48038/123798] //frameworks/wilhelm/src:libopensles_helper clang MPH_to.c
+[ 38% 48039/123798] //frameworks/wilhelm/src:libopensles_helper clang handlers.c
+[ 38% 48040/123798] //frameworks/wilhelm/src:libopensles_helper static link libopensles_helper.a
+[ 38% 48041/123798] //external/openscreen/third_party/abseil:libopenscreen_absl clang++ src/absl/types/bad_variant_access.cc [linux_glibc]
+[ 38% 48042/123798] //frameworks/wilhelm/src:libopensles_helper clang++ assert.cpp [arm]
+[ 38% 48043/123798] //frameworks/wilhelm/src:libopensles_helper clang MPH_to.c [arm]
+[ 38% 48044/123798] //frameworks/wilhelm/src:libopensles_helper clang handlers.c [arm]
+[ 38% 48045/123798] //frameworks/wilhelm/src:libopensles_helper static link libopensles_helper.a [arm]
+[ 38% 48046/123798] //external/openscreen:libopenscreen-discovery static link libopenscreen-discovery.a [linux_glibc]
+[ 38% 48047/123798] //external/libopus:libopus clang celt/celt.c
+[ 38% 48048/123798] //external/libopus:libopus clang celt/celt_decoder.c
+[ 38% 48049/123798] //external/libopus:libopus clang celt/cwrs.c
+[ 38% 48050/123798] //external/libopus:libopus clang celt/entcode.c
+[ 38% 48051/123798] //external/libopus:libopus clang celt/entdec.c
+[ 38% 48052/123798] //external/libopus:libopus clang celt/bands.c
+[ 38% 48053/123798] //external/libopus:libopus clang celt/entenc.c
+[ 38% 48054/123798] //external/libopus:libopus clang celt/laplace.c
+[ 38% 48055/123798] //external/libopus:libopus clang celt/mathops.c
+[ 38% 48056/123798] //external/libopus:libopus clang celt/kiss_fft.c
+[ 38% 48057/123798] //external/libopus:libopus clang celt/mdct.c
+[ 38% 48058/123798] //external/libopus:libopus clang celt/modes.c
+[ 38% 48059/123798] //external/libopus:libopus clang celt/celt_encoder.c
+[ 38% 48060/123798] //external/libopus:libopus clang celt/pitch.c
+[ 38% 48061/123798] //external/libopus:libopus clang celt/celt_lpc.c
+[ 38% 48062/123798] //external/libopus:libopus clang celt/quant_bands.c
+[ 38% 48063/123798] //external/libopus:libopus clang celt/vq.c
+[ 38% 48064/123798] //external/libopus:libopus clang silk/code_signs.c
+[ 38% 48065/123798] //external/libopus:libopus clang celt/rate.c
+[ 38% 48066/123798] //external/libopus:libopus clang silk/CNG.c
+[ 38% 48067/123798] //external/libopus:libopus clang silk/init_decoder.c
+[ 38% 48068/123798] //external/libopus:libopus clang silk/decode_frame.c
+[ 38% 48069/123798] //external/libopus:libopus clang silk/decode_parameters.c
+[ 38% 48070/123798] //external/libopus:libopus clang silk/decode_core.c
+[ 38% 48071/123798] //external/libopus:libopus clang silk/decode_indices.c
+[ 38% 48072/123798] //external/libopus:libopus clang silk/decode_pulses.c
+[ 38% 48073/123798] //external/libopus:libopus clang silk/decoder_set_fs.c
+[ 38% 48074/123798] //external/libopus:libopus clang silk/encode_indices.c
+[ 38% 48075/123798] //external/libopus:libopus clang silk/dec_API.c
+[ 38% 48076/123798] //external/libopus:libopus clang silk/gain_quant.c
+[ 38% 48077/123798] //external/libopus:libopus clang silk/interpolate.c
+[ 38% 48078/123798] //external/libopus:libopus clang silk/LP_variable_cutoff.c
+[ 38% 48079/123798] //external/libopus:libopus clang silk/encode_pulses.c
+[ 38% 48080/123798] //external/libopus:libopus clang silk/enc_API.c
+[ 38% 48081/123798] //external/libopus:libopus clang silk/NLSF_decode.c
+[ 38% 48082/123798] //external/libopus:libopus clang silk/NSQ.c
+[ 38% 48083/123798] //external/libopus:libopus clang silk/PLC.c
+[ 38% 48084/123798] //external/libopus:libopus clang silk/tables_gain.c
+[ 38% 48085/123798] //external/libopus:libopus clang silk/NSQ_del_dec.c
+[ 38% 48086/123798] //external/libopus:libopus clang silk/shell_coder.c
+[ 38% 48087/123798] //external/libopus:libopus clang silk/tables_LTP.c
+[ 38% 48088/123798] //external/libopus:libopus clang silk/tables_NLSF_CB_WB.c
+[ 38% 48089/123798] //external/libopus:libopus clang silk/tables_NLSF_CB_NB_MB.c
+[ 38% 48090/123798] //external/libopus:libopus clang silk/tables_other.c
+[ 38% 48091/123798] //external/libopus:libopus clang silk/tables_pitch_lag.c
+[ 38% 48092/123798] //external/libopus:libopus clang silk/tables_pulses_per_block.c
+[ 38% 48093/123798] //external/libopus:libopus clang silk/quant_LTP_gains.c
+[ 38% 48094/123798] //external/libopus:libopus clang silk/control_audio_bandwidth.c
+[ 38% 48095/123798] //external/libopus:libopus clang silk/VAD.c
+[ 38% 48096/123798] //external/libopus:libopus clang silk/HP_variable_cutoff.c
+[ 38% 48097/123798] //external/libopus:libopus clang silk/VQ_WMat_EC.c
+[ 38% 48098/123798] //external/libopus:libopus clang silk/NLSF_VQ.c
+[ 38% 48099/123798] //external/libopus:libopus clang silk/NLSF_unpack.c
+[ 38% 48100/123798] //external/libopus:libopus clang silk/NLSF_encode.c
+[ 38% 48101/123798] //external/libopus:libopus clang silk/NLSF_del_dec_quant.c
+[ 38% 48102/123798] //external/libopus:libopus clang silk/process_NLSFs.c
+[ 38% 48103/123798] //external/libopus:libopus clang silk/check_control_input.c
+[ 38% 48104/123798] //external/libopus:libopus clang silk/stereo_MS_to_LR.c
+[ 38% 48105/123798] //external/libopus:libopus clang silk/control_SNR.c
+[ 38% 48106/123798] //external/libopus:libopus clang silk/init_encoder.c
+[ 38% 48107/123798] //external/libopus:libopus clang silk/stereo_LR_to_MS.c
+[ 38% 48108/123798] //external/libopus:libopus clang silk/control_codec.c
+[ 38% 48109/123798] //external/libopus:libopus clang silk/ana_filt_bank_1.c
+[ 38% 48110/123798] //external/libopus:libopus clang silk/A2NLSF.c
+[ 38% 48111/123798] //external/libopus:libopus clang silk/bwexpander_32.c
+[ 38% 48112/123798] //external/libopus:libopus clang silk/bwexpander.c
+[ 38% 48113/123798] //external/libopus:libopus clang silk/biquad_alt.c
+[ 38% 48114/123798] //external/libopus:libopus clang silk/debug.c
+[ 38% 48115/123798] //external/libopus:libopus clang silk/decode_pitch.c
+[ 38% 48116/123798] //external/libopus:libopus clang silk/inner_prod_aligned.c
+[ 38% 48117/123798] //external/libopus:libopus clang silk/lin2log.c
+[ 38% 48118/123798] //external/libopus:libopus clang silk/log2lin.c
+[ 38% 48119/123798] //external/libopus:libopus clang silk/LPC_fit.c
+[ 38% 48120/123798] //external/libopus:libopus clang silk/LPC_analysis_filter.c
+[ 38% 48121/123798] //external/libopus:libopus clang silk/table_LSF_cos.c
+[ 38% 48122/123798] //external/libopus:libopus clang silk/LPC_inv_pred_gain.c
+[ 38% 48123/123798] //external/libopus:libopus clang silk/NLSF_stabilize.c
+[ 38% 48124/123798] //external/libopus:libopus clang silk/NLSF2A.c
+[ 38% 48125/123798] //external/libopus:libopus clang silk/pitch_est_tables.c
+[ 38% 48126/123798] //external/libopus:libopus clang silk/NLSF_VQ_weights_laroia.c
+[ 38% 48127/123798] //external/libopus:libopus clang silk/resampler_down2_3.c
+[ 38% 48128/123798] //external/libopus:libopus clang silk/resampler.c
+[ 38% 48129/123798] //external/libopus:libopus clang silk/resampler_down2.c
+[ 38% 48130/123798] //external/libopus:libopus clang silk/resampler_private_AR2.c
+[ 38% 48131/123798] //external/libopus:libopus clang silk/resampler_private_IIR_FIR.c
+[ 38% 48132/123798] //external/libopus:libopus clang silk/resampler_private_up2_HQ.c
+[ 38% 48133/123798] //external/libopus:libopus clang silk/resampler_rom.c
+[ 38% 48134/123798] //external/libopus:libopus clang silk/sigm_Q15.c
+[ 38% 48135/123798] //external/libopus:libopus clang silk/resampler_private_down_FIR.c
+[ 38% 48136/123798] //external/libopus:libopus clang silk/sort.c
+[ 38% 48137/123798] //external/libopus:libopus clang silk/sum_sqr_shift.c
+[ 38% 48138/123798] //external/libopus:libopus clang silk/stereo_decode_pred.c
+[ 38% 48139/123798] //external/libopus:libopus clang silk/stereo_encode_pred.c
+[ 38% 48140/123798] //external/libopus:libopus clang silk/stereo_find_predictor.c
+[ 38% 48141/123798] //external/libopus:libopus clang silk/stereo_quant_pred.c
+[ 38% 48142/123798] //external/libopus:libopus clang silk/fixed/LTP_scale_ctrl_FIX.c
+[ 38% 48143/123798] //external/libopus:libopus clang silk/fixed/LTP_analysis_filter_FIX.c
+[ 38% 48144/123798] //external/libopus:libopus clang silk/fixed/corrMatrix_FIX.c
+[ 38% 48145/123798] //external/libopus:libopus clang silk/fixed/find_LPC_FIX.c
+[ 38% 48146/123798] //external/libopus:libopus clang silk/fixed/encode_frame_FIX.c
+[ 38% 48147/123798] //external/libopus:libopus clang silk/fixed/find_pitch_lags_FIX.c
+[ 38% 48148/123798] //external/libopus:libopus clang silk/fixed/find_LTP_FIX.c
+[ 38% 48149/123798] //external/libopus:libopus clang silk/fixed/process_gains_FIX.c
+[ 38% 48150/123798] //external/libopus:libopus clang silk/fixed/find_pred_coefs_FIX.c
+[ 38% 48151/123798] //external/libopus:libopus clang silk/fixed/regularize_correlations_FIX.c
+[ 38% 48152/123798] //external/libopus:libopus clang silk/fixed/residual_energy_FIX.c
+[ 38% 48153/123798] //external/libopus:libopus clang silk/fixed/residual_energy16_FIX.c
+[ 38% 48154/123798] //external/libopus:libopus clang silk/fixed/noise_shape_analysis_FIX.c
+[ 38% 48155/123798] //external/libopus:libopus clang silk/fixed/apply_sine_window_FIX.c
+[ 38% 48156/123798] //external/libopus:libopus clang silk/fixed/autocorr_FIX.c
+[ 38% 48157/123798] //external/libopus:libopus clang silk/fixed/warped_autocorrelation_FIX.c
+[ 38% 48158/123798] //external/libopus:libopus clang silk/fixed/k2a_Q16_FIX.c
+[ 38% 48159/123798] //external/libopus:libopus clang silk/fixed/k2a_FIX.c
+[ 38% 48160/123798] //external/libopus:libopus clang silk/fixed/vector_ops_FIX.c
+[ 38% 48161/123798] //external/libopus:libopus clang silk/fixed/burg_modified_FIX.c
+[ 38% 48162/123798] //external/libopus:libopus clang silk/fixed/schur_FIX.c
+[ 38% 48163/123798] //external/libopus:libopus clang silk/fixed/schur64_FIX.c
+[ 38% 48164/123798] //external/libopus:libopus clang src/mapping_matrix.c
+[ 38% 48165/123798] //external/libopus:libopus clang src/opus.c
+[ 38% 48166/123798] //external/libopus:libopus clang silk/fixed/pitch_analysis_core_FIX.c
+[ 38% 48167/123798] //external/libopus:libopus clang src/opus_multistream.c
+[ 38% 48168/123798] //external/libopus:libopus clang src/opus_decoder.c
+[ 38% 48169/123798] //external/libopus:libopus clang src/opus_multistream_decoder.c
+[ 38% 48170/123798] //external/libopus:libopus clang src/opus_projection_encoder.c
+[ 38% 48171/123798] //external/libopus:libopus clang src/opus_encoder.c
+[ 38% 48172/123798] //external/libopus:libopus clang src/opus_multistream_encoder.c
+[ 38% 48173/123798] //external/libopus:libopus clang src/opus_projection_decoder.c
+[ 38% 48174/123798] //external/libopus:libopus clang src/repacketizer.c
+[ 38% 48175/123798] //external/libopus:libopus clang src/mlp_data.c
+[ 38% 48176/123798] //external/libopus:libopus clang src/mlp.c
+[ 38% 48177/123798] //external/libopus:libopus clang celt/celt.c [arm]
+[ 38% 48178/123798] //external/libopus:libopus clang src/analysis.c
+[ 38% 48179/123798] //external/libopus:libopus clang celt/bands.c [arm]
+[ 38% 48180/123798] //external/libopus:libopus clang celt/cwrs.c [arm]
+[ 38% 48181/123798] //external/libopus:libopus clang celt/entcode.c [arm]
+[ 38% 48182/123798] //external/libopus:libopus clang celt/entdec.c [arm]
+[ 38% 48183/123798] //external/libopus:libopus clang celt/celt_decoder.c [arm]
+[ 38% 48184/123798] //external/libopus:libopus clang celt/entenc.c [arm]
+[ 38% 48185/123798] //external/libopus:libopus clang celt/kiss_fft.c [arm]
+[ 38% 48186/123798] //external/libopus:libopus clang celt/laplace.c [arm]
+[ 38% 48187/123798] //external/libopus:libopus clang celt/mdct.c [arm]
+[ 38% 48188/123798] //external/libopus:libopus clang celt/mathops.c [arm]
+[ 38% 48189/123798] //external/libopus:libopus clang celt/celt_encoder.c [arm]
+[ 38% 48190/123798] //external/libopus:libopus clang celt/modes.c [arm]
+[ 38% 48191/123798] //external/libopus:libopus clang celt/celt_lpc.c [arm]
+[ 38% 48192/123798] //external/libopus:libopus clang celt/pitch.c [arm]
+[ 38% 48193/123798] //external/libopus:libopus clang celt/quant_bands.c [arm]
+[ 38% 48194/123798] //external/libopus:libopus clang celt/rate.c [arm]
+[ 38% 48195/123798] //external/libopus:libopus clang celt/vq.c [arm]
+[ 38% 48196/123798] //external/libopus:libopus clang silk/code_signs.c [arm]
+[ 38% 48197/123798] //external/libopus:libopus clang silk/init_decoder.c [arm]
+[ 38% 48198/123798] //external/libopus:libopus clang silk/CNG.c [arm]
+[ 38% 48199/123798] //external/libopus:libopus clang silk/decode_parameters.c [arm]
+[ 38% 48200/123798] //external/libopus:libopus clang silk/decode_frame.c [arm]
+[ 38% 48201/123798] //external/libopus:libopus clang silk/decode_core.c [arm]
+[ 38% 48202/123798] //external/libopus:libopus clang silk/decode_indices.c [arm]
+[ 38% 48203/123798] //external/libopus:libopus clang silk/decode_pulses.c [arm]
+[ 38% 48204/123798] //external/libopus:libopus clang silk/decoder_set_fs.c [arm]
+[ 38% 48205/123798] //external/libopus:libopus clang silk/encode_indices.c [arm]
+[ 38% 48206/123798] //external/libopus:libopus clang silk/dec_API.c [arm]
+[ 38% 48207/123798] //external/libopus:libopus clang silk/enc_API.c [arm]
+[ 38% 48208/123798] //external/libopus:libopus clang silk/encode_pulses.c [arm]
+[ 38% 48209/123798] //external/libopus:libopus clang silk/LP_variable_cutoff.c [arm]
+[ 38% 48210/123798] //external/libopus:libopus clang silk/interpolate.c [arm]
+[ 38% 48211/123798] //external/libopus:libopus clang silk/gain_quant.c [arm]
+[ 38% 48212/123798] //external/libopus:libopus clang silk/NLSF_decode.c [arm]
+[ 38% 48213/123798] //external/libopus:libopus clang silk/NSQ.c [arm]
+[ 38% 48214/123798] //external/libopus:libopus clang silk/shell_coder.c [arm]
+[ 38% 48215/123798] //external/libopus:libopus clang silk/tables_gain.c [arm]
+[ 38% 48216/123798] //external/libopus:libopus clang silk/tables_LTP.c [arm]
+[ 38% 48217/123798] //external/libopus:libopus clang silk/PLC.c [arm]
+[ 38% 48218/123798] //external/libopus:libopus clang silk/tables_NLSF_CB_NB_MB.c [arm]
+[ 38% 48219/123798] //external/libopus:libopus clang silk/tables_NLSF_CB_WB.c [arm]
+[ 38% 48220/123798] //external/libopus:libopus clang silk/tables_other.c [arm]
+[ 38% 48221/123798] //external/libopus:libopus clang silk/NSQ_del_dec.c [arm]
+[ 38% 48222/123798] //external/libopus:libopus clang silk/tables_pitch_lag.c [arm]
+[ 38% 48223/123798] //external/libopus:libopus clang silk/tables_pulses_per_block.c [arm]
+[ 38% 48224/123798] //external/libopus:libopus clang silk/control_audio_bandwidth.c [arm]
+[ 38% 48225/123798] //external/libopus:libopus clang silk/VQ_WMat_EC.c [arm]
+[ 38% 48226/123798] //external/libopus:libopus clang silk/quant_LTP_gains.c [arm]
+[ 38% 48227/123798] //external/libopus:libopus clang silk/VAD.c [arm]
+[ 38% 48228/123798] //external/libopus:libopus clang silk/HP_variable_cutoff.c [arm]
+[ 38% 48229/123798] //external/libopus:libopus clang silk/NLSF_VQ.c [arm]
+[ 38% 48230/123798] //external/libopus:libopus clang silk/NLSF_encode.c [arm]
+[ 38% 48231/123798] //external/libopus:libopus clang silk/NLSF_unpack.c [arm]
+[ 38% 48232/123798] //external/libopus:libopus clang silk/process_NLSFs.c [arm]
+[ 38% 48233/123798] //external/libopus:libopus clang silk/NLSF_del_dec_quant.c [arm]
+[ 38% 48234/123798] //external/libopus:libopus clang silk/check_control_input.c [arm]
+[ 38% 48235/123798] //external/libopus:libopus clang silk/stereo_LR_to_MS.c [arm]
+[ 38% 48236/123798] //external/libopus:libopus clang silk/stereo_MS_to_LR.c [arm]
+[ 38% 48237/123798] //external/libopus:libopus clang silk/control_SNR.c [arm]
+[ 38% 48238/123798] //external/libopus:libopus clang silk/init_encoder.c [arm]
+[ 38% 48239/123798] //external/libopus:libopus clang silk/ana_filt_bank_1.c [arm]
+[ 38% 48240/123798] //external/libopus:libopus clang silk/control_codec.c [arm]
+[ 38% 48241/123798] //external/libopus:libopus clang silk/A2NLSF.c [arm]
+[ 38% 48242/123798] //external/libopus:libopus clang silk/biquad_alt.c [arm]
+[ 38% 48243/123798] //external/libopus:libopus clang silk/bwexpander.c [arm]
+[ 38% 48244/123798] //external/libopus:libopus clang silk/bwexpander_32.c [arm]
+[ 38% 48245/123798] //external/libopus:libopus clang silk/debug.c [arm]
+[ 38% 48246/123798] //external/libopus:libopus clang silk/lin2log.c [arm]
+[ 38% 48247/123798] //external/libopus:libopus clang silk/inner_prod_aligned.c [arm]
+[ 38% 48248/123798] //external/libopus:libopus clang silk/decode_pitch.c [arm]
+[ 38% 48249/123798] //external/libopus:libopus clang silk/log2lin.c [arm]
+[ 38% 48250/123798] //external/libopus:libopus clang silk/LPC_analysis_filter.c [arm]
+[ 38% 48251/123798] //external/libopus:libopus clang silk/LPC_fit.c [arm]
+[ 38% 48252/123798] //external/libopus:libopus clang silk/table_LSF_cos.c [arm]
+[ 38% 48253/123798] //external/libopus:libopus clang silk/NLSF2A.c [arm]
+[ 38% 48254/123798] //external/libopus:libopus clang silk/LPC_inv_pred_gain.c [arm]
+[ 38% 48255/123798] //external/libopus:libopus clang silk/NLSF_stabilize.c [arm]
+[ 38% 48256/123798] //external/libopus:libopus clang silk/NLSF_VQ_weights_laroia.c [arm]
+[ 38% 48257/123798] //external/libopus:libopus clang silk/pitch_est_tables.c [arm]
+[ 38% 48258/123798] //external/libopus:libopus clang silk/resampler.c [arm]
+[ 38% 48259/123798] //external/libopus:libopus clang silk/resampler_down2_3.c [arm]
+[ 38% 48260/123798] //external/libopus:libopus clang silk/resampler_down2.c [arm]
+[ 38% 48261/123798] //external/libopus:libopus clang silk/resampler_private_AR2.c [arm]
+[ 38% 48262/123798] //external/libopus:libopus clang silk/resampler_private_IIR_FIR.c [arm]
+[ 38% 48263/123798] //external/libopus:libopus clang silk/resampler_private_down_FIR.c [arm]
+[ 38% 48264/123798] //external/libopus:libopus clang silk/resampler_rom.c [arm]
+[ 38% 48265/123798] //external/libopus:libopus clang silk/resampler_private_up2_HQ.c [arm]
+[ 38% 48266/123798] //external/libopus:libopus clang silk/sigm_Q15.c [arm]
+[ 38% 48267/123798] //external/libopus:libopus clang silk/stereo_decode_pred.c [arm]
+[ 38% 48268/123798] //external/libopus:libopus clang silk/sum_sqr_shift.c [arm]
+[ 38% 48269/123798] //external/libopus:libopus clang silk/sort.c [arm]
+[ 38% 48270/123798] //external/libopus:libopus clang silk/stereo_encode_pred.c [arm]
+[ 38% 48271/123798] //external/libopus:libopus clang silk/stereo_quant_pred.c [arm]
+[ 38% 48272/123798] //external/libopus:libopus clang silk/stereo_find_predictor.c [arm]
+[ 38% 48273/123798] //external/libopus:libopus clang silk/fixed/LTP_scale_ctrl_FIX.c [arm]
+[ 38% 48274/123798] //external/libopus:libopus clang silk/fixed/LTP_analysis_filter_FIX.c [arm]
+[ 38% 48275/123798] //external/libopus:libopus clang silk/fixed/find_LPC_FIX.c [arm]
+[ 38% 48276/123798] //external/libopus:libopus clang silk/fixed/corrMatrix_FIX.c [arm]
+[ 38% 48277/123798] //external/libopus:libopus clang silk/fixed/find_LTP_FIX.c [arm]
+[ 38% 48278/123798] //external/libopus:libopus clang silk/fixed/encode_frame_FIX.c [arm]
+[ 38% 48279/123798] //external/libopus:libopus clang silk/fixed/find_pitch_lags_FIX.c [arm]
+[ 38% 48280/123798] //external/libopus:libopus clang silk/fixed/find_pred_coefs_FIX.c [arm]
+[ 38% 48281/123798] //external/libopus:libopus clang silk/fixed/process_gains_FIX.c [arm]
+[ 39% 48282/123798] //external/libopus:libopus clang silk/fixed/regularize_correlations_FIX.c [arm]
+[ 39% 48283/123798] //external/libopus:libopus clang silk/fixed/residual_energy_FIX.c [arm]
+[ 39% 48284/123798] //external/libopus:libopus clang silk/fixed/noise_shape_analysis_FIX.c [arm]
+[ 39% 48285/123798] //external/libopus:libopus clang silk/fixed/residual_energy16_FIX.c [arm]
+[ 39% 48286/123798] //external/libopus:libopus clang silk/fixed/apply_sine_window_FIX.c [arm]
+[ 39% 48287/123798] //external/libopus:libopus clang silk/fixed/autocorr_FIX.c [arm]
+[ 39% 48288/123798] //external/libopus:libopus clang silk/fixed/warped_autocorrelation_FIX.c [arm]
+[ 39% 48289/123798] //external/libopus:libopus clang silk/fixed/k2a_FIX.c [arm]
+[ 39% 48290/123798] //external/libopus:libopus clang silk/fixed/k2a_Q16_FIX.c [arm]
+[ 39% 48291/123798] //external/libopus:libopus clang silk/fixed/vector_ops_FIX.c [arm]
+[ 39% 48292/123798] //external/libopus:libopus clang silk/fixed/burg_modified_FIX.c [arm]
+[ 39% 48293/123798] //external/libopus:libopus clang silk/fixed/schur_FIX.c [arm]
+[ 39% 48294/123798] //external/libopus:libopus clang silk/fixed/schur64_FIX.c [arm]
+[ 39% 48295/123798] //external/libopus:libopus clang src/opus.c [arm]
+[ 39% 48296/123798] //external/libopus:libopus clang src/mapping_matrix.c [arm]
+[ 39% 48297/123798] //external/libopus:libopus clang silk/fixed/pitch_analysis_core_FIX.c [arm]
+[ 39% 48298/123798] //external/libopus:libopus clang src/opus_multistream.c [arm]
+[ 39% 48299/123798] //external/libopus:libopus clang src/opus_decoder.c [arm]
+[ 39% 48300/123798] //external/libopus:libopus clang src/opus_multistream_encoder.c [arm]
+[ 39% 48301/123798] //external/libopus:libopus clang src/opus_multistream_decoder.c [arm]
+[ 39% 48302/123798] //external/libopus:libopus clang src/opus_projection_encoder.c [arm]
+[ 39% 48303/123798] //external/libopus:libopus clang src/opus_projection_decoder.c [arm]
+[ 39% 48304/123798] //external/libopus:libopus clang src/repacketizer.c [arm]
+[ 39% 48305/123798] //external/libopus:libopus clang src/mlp.c [arm]
+[ 39% 48306/123798] //external/libopus:libopus clang src/mlp_data.c [arm]
+[ 39% 48307/123798] //external/libopus:libopus clang src/opus_encoder.c [arm]
+[ 39% 48308/123798] //external/libopus:libopus clang celt/arm/armcpu.c [arm]
+[ 39% 48309/123798] //external/libopus:libopus clang celt/arm/celt_pitch_xcorr_arm_gnu.s [arm]
+[ 39% 48310/123798] //external/libopus:libopus clang celt/arm/armopts_gnu.s [arm]
+[ 39% 48311/123798] //external/libopus:libopus clang celt/arm/arm_celt_map.c [arm]
+[ 39% 48312/123798] //external/libopus:libopus clang src/analysis.c [arm]
+[ 39% 48313/123798] //external/libopus:libopus clang silk/arm/arm_silk_map.c [arm]
+[ 39% 48314/123798] //external/libopus:libopus clang celt/arm/celt_neon_intr.c [arm]
+[ 39% 48315/123798] //external/libopus:libopus clang celt/arm/pitch_neon_intr.c [arm]
+[ 39% 48316/123798] //external/libopus:libopus clang silk/arm/biquad_alt_neon_intr.c [arm]
+[ 39% 48317/123798] //external/libopus:libopus clang silk/arm/NSQ_neon.c [arm]
+[ 39% 48318/123798] //external/libopus:libopus clang silk/arm/LPC_inv_pred_gain_neon_intr.c [arm]
+[ 39% 48319/123798] //external/libopus:libopus clang silk/fixed/arm/warped_autocorrelation_FIX_neon_intr.c [arm]
+[ 39% 48320/123798] //bootable/recovery/otautil:libotautil clang++ dirutil.cpp
+[ 39% 48321/123798] //external/libopus:libopus clang silk/arm/NSQ_del_dec_neon_intr.c [arm]
+[ 39% 48322/123798] //bootable/recovery/otautil:libotautil clang++ paths.cpp
+[ 39% 48323/123798] //bootable/recovery/otautil:libotautil clang++ ziputil.cpp
+[ 39% 48324/123798] //bootable/recovery/otautil:libotautil clang++ dirutil.cpp
+[ 39% 48325/123798] //bootable/recovery/otautil:libotautil clang++ rangeset.cpp
+[ 39% 48326/123798] //bootable/recovery/otautil:libotautil clang++ paths.cpp
+[ 39% 48327/123798] //bootable/recovery/otautil:libotautil clang++ sysutil.cpp
+[ 39% 48328/123798] //bootable/recovery/otautil:libotautil static link libotautil.a
+[ 39% 48329/123798] //bootable/recovery/otautil:libotautil clang++ ziputil.cpp
+[ 39% 48330/123798] //bootable/recovery/otautil:libotautil clang++ dirutil.cpp [linux_glibc]
+[ 39% 48331/123798] //bootable/recovery/otautil:libotautil clang++ rangeset.cpp
+[ 39% 48332/123798] //bootable/recovery/otautil:libotautil clang++ sysutil.cpp
+[ 39% 48333/123798] //bootable/recovery/otautil:libotautil clang++ paths.cpp [linux_glibc]
+[ 39% 48334/123798] //bootable/recovery/otautil:libotautil static link libotautil.a
+[ 39% 48335/123798] //bootable/recovery/otautil:libotautil clang++ ziputil.cpp [linux_glibc]
+[ 39% 48336/123798] //bootable/recovery/otautil:libotautil clang++ rangeset.cpp [linux_glibc]
+[ 39% 48337/123798] //system/core/libpackagelistparser:libpackagelistparser clang++ packagelistparser.cpp [arm]
+[ 39% 48338/123798] //system/core/libpackagelistparser:libpackagelistparser clang++ packagelistparser.cpp
+[ 39% 48339/123798] //bootable/recovery/otautil:libotautil clang++ sysutil.cpp [linux_glibc]
+[ 39% 48340/123798] //bootable/recovery/otautil:libotautil static link libotautil.a [linux_glibc]
+[ 39% 48341/123798] //prebuilts/rust:libpanic_abort.rust_sysroot rustc linux-x86/1.51.0/src/stdlibs/library/panic_abort/src/lib.rs
+[ 39% 48342/123798] //system/core/libpackagelistparser:libpackagelistparser clang++ packagelistparser.cpp
+[ 39% 48343/123798] //prebuilts/rust:libpanic_abort.rust_sysroot rustc linux-x86/1.51.0/src/stdlibs/library/panic_abort/src/lib.rs [arm]
+[ 39% 48344/123798] //external/libpcap:libpcap clang pcap-usb-linux.c
