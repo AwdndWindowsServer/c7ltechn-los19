@@ -5,7 +5,7 @@ on:
     inputs:
       release_name:
         description: 'release tag suffix'
-        default: 'v10'
+        default: 'v11'
       publish:
         description: 'publish release (1/0)'
         default: '1'
@@ -57,7 +57,7 @@ jobs:
           APT_OPTS="-o Acquire::http::Timeout=30 -o Acquire::https::Timeout=30 -o Acquire::Retries=3 -o Acquire::ForceIPv4=true"
           # A hung apt mirror must never consume the whole job; keep cached lists if update times out.
           timeout 240 sudo apt-get $APT_OPTS update -qq || echo "WARN: apt-get update failed or timed out (continuing)"
-          PKGS="git-core gnupg flex bison build-essential zip curl zlib1g-dev libc6-dev-i386 lib32ncurses5-dev x11proto-core-dev libx11-dev lib32z-dev libgl1-mesa-dev libxml2-utils xsltproc unzip fontconfig python3 lz4 rsync ccache cpio gzip brotli android-sdk-libsparse-utils"
+          PKGS="git-core git-lfs gnupg flex bison build-essential zip curl zlib1g-dev libc6-dev-i386 lib32ncurses5-dev x11proto-core-dev libx11-dev lib32z-dev libgl1-mesa-dev libxml2-utils xsltproc unzip fontconfig python3 lz4 rsync ccache cpio gzip brotli android-sdk-libsparse-utils"
           ok=0
           for i in 1 2; do
             if timeout 600 sudo apt-get $APT_OPTS install -y -qq $PKGS > /tmp/apt-main.log 2>&1; then ok=1; break; fi
@@ -103,6 +103,32 @@ jobs:
           cd $GITHUB_WORKSPACE/src
           repo sync -c -j8 --force-sync --no-clone-bundle --no-tags 2>&1 | tail -30
           df -h
+
+      - name: Fetch and verify arm64 WebView before compiling
+        timeout-minutes: 15
+        working-directory: src/external/chromium-webview/prebuilt/arm64
+        run: |
+          set -euo pipefail
+          git show HEAD:webview.apk > "$RUNNER_TEMP/webview.pointer"
+          if grep -aqx 'version https://git-lfs.github.com/spec/v1' "$RUNNER_TEMP/webview.pointer"; then
+            hash=$(sed -n 's/^oid sha256://p' "$RUNNER_TEMP/webview.pointer")
+            bytes=$(sed -n 's/^size //p' "$RUNNER_TEMP/webview.pointer")
+            [[ $hash =~ ^[0-9a-f]{64}$ && $bytes =~ ^[0-9]+$ ]]
+            check() {
+              [[ $(stat -c %s webview.apk) == "$bytes" ]] && echo "$hash  webview.apk" | sha256sum -c -
+            }
+            if ! check; then
+              remote=$(git remote | head -1)
+              timeout 360 git lfs pull --include=webview.apk --exclude='' "$remote" || echo 'Trying verified GitHub mirror if needed'
+              if ! check; then
+                curl -fLSs --retry 2 --max-time 140 "https://media.githubusercontent.com/media/LineageOS/android_external_chromium-webview_prebuilt_arm64/$(git rev-parse HEAD)/webview.apk" -o webview.apk
+              fi
+              check
+            fi
+          fi
+          unzip -tq webview.apk
+          unzip -Z1 webview.apk | grep -x AndroidManifest.xml
+          stat -c '%n %s bytes' webview.apk
 
       - name: Download kernel source
         run: |
