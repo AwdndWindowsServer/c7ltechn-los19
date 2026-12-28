@@ -1,310 +1,4 @@
-SegmentedByteString.kt:174:7: warning: name shadowed: otherOffset
-  var otherOffset = otherOffset
-      ^
-external/okio/okio/src/commonMain/kotlin/okio/internal/SegmentedByteString.kt:175:54: warning: name shadowed: offset
-  forEachSegment(offset, offset + byteCount) { data, offset, byteCount ->
-                                                     ^
-external/okio/okio/src/commonMain/kotlin/okio/internal/SegmentedByteString.kt:175:62: warning: name shadowed: byteCount
-  forEachSegment(offset, offset + byteCount) { data, offset, byteCount ->
-                                                             ^
-external/okio/okio/src/commonMain/kotlin/okio/internal/SegmentedByteString.kt:194:7: warning: name shadowed: otherOffset
-  var otherOffset = otherOffset
-      ^
-external/okio/okio/src/commonMain/kotlin/okio/internal/SegmentedByteString.kt:195:54: warning: name shadowed: offset
-  forEachSegment(offset, offset + byteCount) { data, offset, byteCount ->
-                                                     ^
-external/okio/okio/src/commonMain/kotlin/okio/internal/SegmentedByteString.kt:195:62: warning: name shadowed: byteCount
-  forEachSegment(offset, offset + byteCount) { data, offset, byteCount ->
-                                                             ^
-external/okio/okio/src/jvmMain/kotlin/okio/-DeprecatedUpgrade.kt:19:12: warning: '`-DeprecatedOkio`' is deprecated. changed in Okio 2.x
-val Okio = `-DeprecatedOkio`
-           ^
-external/okio/okio/src/jvmMain/kotlin/okio/-DeprecatedUpgrade.kt:20:12: warning: '`-DeprecatedUtf8`' is deprecated. changed in Okio 2.x
-val Utf8 = `-DeprecatedUtf8`
-           ^
-external/okio/okio/src/jvmMain/kotlin/okio/AsyncTimeout.kt:256:44: warning: this class shouldn't be used in Kotlin. Use kotlin.Any instead.
-              (AsyncTimeout::class.java as Object).notify()
-                                           ^
-external/okio/okio/src/jvmMain/kotlin/okio/AsyncTimeout.kt:302:38: warning: this class shouldn't be used in Kotlin. Use kotlin.Any instead.
-        (AsyncTimeout::class.java as Object).wait(IDLE_TIMEOUT_MILLIS)
-                                     ^
-external/okio/okio/src/jvmMain/kotlin/okio/AsyncTimeout.kt:318:38: warning: this class shouldn't be used in Kotlin. Use kotlin.Any instead.
-        (AsyncTimeout::class.java as Object).wait(waitMillis, waitNanos.toInt())
-                                     ^
-external/okio/okio/src/jvmMain/kotlin/okio/Buffer.kt:152:9: warning: name shadowed: offset
-    var offset = offset
-        ^
-external/okio/okio/src/jvmMain/kotlin/okio/Buffer.kt:153:9: warning: name shadowed: byteCount
-    var byteCount = byteCount
-        ^
-external/okio/okio/src/jvmMain/kotlin/okio/Buffer.kt:192:9: warning: name shadowed: byteCount
-    var byteCount = byteCount
-        ^
-external/okio/okio/src/jvmMain/kotlin/okio/Buffer.kt:232:9: warning: name shadowed: byteCount
-    var byteCount = byteCount
-        ^
-external/okio/okio/src/jvmMain/kotlin/okio/GzipSource.kt:175:9: warning: name shadowed: offset
-    var offset = offset
-        ^
-external/okio/okio/src/jvmMain/kotlin/okio/GzipSource.kt:176:9: warning: name shadowed: byteCount
-    var byteCount = byteCount
-        ^
-external/okio/okio/src/jvmMain/kotlin/okio/Pipe.kt:52:11: warning: name shadowed: byteCount
-      var byteCount = byteCount
-          ^
-external/okio/okio/src/jvmMain/kotlin/okio/Pipe.kt:76:22: warning: this class shouldn't be used in Kotlin. Use kotlin.Any instead.
-          (buffer as Object).notifyAll() // Notify the source that it can resume reading.
-                     ^
-external/okio/okio/src/jvmMain/kotlin/okio/Pipe.kt:114:20: warning: this class shouldn't be used in Kotlin. Use kotlin.Any instead.
-        (buffer as Object).notifyAll() // Notify the source that no more bytes are coming.
-                   ^
-external/okio/okio/src/jvmMain/kotlin/okio/Pipe.kt:139:20: warning: this class shouldn't be used in Kotlin. Use kotlin.Any instead.
-        (buffer as Object).notifyAll() // Notify the sink that it can resume writing.
-                   ^
-external/okio/okio/src/jvmMain/kotlin/okio/Pipe.kt:147:20: warning: this class shouldn't be used in Kotlin. Use kotlin.Any instead.
-        (buffer as Object).notifyAll() // Notify the sink that no more bytes are desired.
-                   ^
-external/okio/okio/src/jvmMain/kotlin/okio/Pipe.kt:186:20: warning: this class shouldn't be used in Kotlin. Use kotlin.Any instead.
-        (buffer as Object).notifyAll() // Notify the sink that it can resume writing.
-                   ^
-external/okio/okio/src/jvmMain/kotlin/okio/Pipe.kt:202:24: warning: this class shouldn't be used in Kotlin. Use kotlin.Any instead.
-            (buffer as Object).notifyAll() // Notify the sink that it can resume writing.
-                       ^
-external/okio/okio/src/jvmMain/kotlin/okio/Pipe.kt:246:18: warning: this class shouldn't be used in Kotlin. Use kotlin.Any instead.
-      (buffer as Object).notifyAll() // Notify the source and sink that they're canceled.
-                 ^
-external/okio/okio/src/jvmMain/kotlin/okio/Throttler.kt:66:16: warning: this class shouldn't be used in Kotlin. Use kotlin.Any instead.
-      (this as Object).notifyAll()
-               ^
-external/okio/okio/src/jvmMain/kotlin/okio/Throttler.kt:131:14: warning: this class shouldn't be used in Kotlin. Use kotlin.Any instead.
-    (this as Object).wait(millisToWait, remainderNanos.toInt())
-             ^
-external/okio/okio/src/jvmMain/kotlin/okio/Timeout.kt:148:21: warning: this class shouldn't be used in Kotlin. Use kotlin.Any instead.
-        (monitor as Object).wait() // There is no timeout: wait forever.
-                    ^
-external/okio/okio/src/jvmMain/kotlin/okio/Timeout.kt:167:21: warning: this class shouldn't be used in Kotlin. Use kotlin.Any instead.
-        (monitor as Object).wait(waitMillis, (waitNanos - waitMillis * 1000000L).toInt())
-                    ^
-[ 98% 121451/123798] //external/libtextclassifier/java:TextClassifierServiceLibNoManifest turbine [common apex30]
-[ 98% 121452/123798] //external/libtextclassifier/java:TextClassifierServiceLibNoManifest for turbine [common apex30]
-[ 98% 121453/123798] //packages/modules/ExtServices:ExtServices-core turbine [common apex30]
-[ 98% 121454/123798] //packages/modules/ExtServices:ExtServices-core for turbine [common apex30]
-[ 98% 121455/123798] //external/libtextclassifier/java:TextClassifierServiceLibNoManifest javac [common apex30]
-[ 98% 121456/123798] //packages/modules/ExtServices:ExtServices javac [common apex30]
-[ 98% 121457/123798] //external/okio:okio-lib for turbine [common]
-[ 98% 121458/123798] //packages/modules/ExtServices:ExtServices-core javac [common apex30]
-[ 98% 121459/123798] //external/lottie:lottie turbine [common]
-[ 98% 121460/123798] //external/lottie:lottie for turbine [common]
-[ 98% 121461/123798] //frameworks/base/packages/SettingsLib/IllustrationPreference:SettingsLibIllustrationPreference turbine [common]
-[ 98% 121462/123798] //frameworks/base/packages/SettingsLib/IllustrationPreference:SettingsLibIllustrationPreference for turbine [common]
-[ 98% 121463/123798] //external/lottie:lottie javac [common]
-[ 98% 121464/123798] //external/okio:okio-lib for javac [common]
-[ 98% 121465/123798] //external/lottie:lottie for javac [common]
-[ 98% 121466/123798] //external/libtextclassifier/java:textclassifier-statsd javac [common apex30]
-[ 98% 121467/123798] //frameworks/base/packages/SettingsLib/IllustrationPreference:SettingsLibIllustrationPreference javac [common]
-[ 98% 121468/123798] //external/libtextclassifier/java:TextClassifierServiceLibNoManifest for javac [common apex30]
-[ 98% 121469/123798] //frameworks/base/packages/SettingsLib/IllustrationPreference:SettingsLibIllustrationPreference for javac [common]
-[ 98% 121470/123798] //packages/modules/ExtServices:ExtServices-core for javac [common apex30]
-[ 98% 121471/123798] //packages/modules/ExtServices:ExtServices for javac [common apex30]
-[ 98% 121472/123798] //external/tflite-support:tflite_support clang++ tensorflow_lite_support/cc/utils/common_utils.cc [apex30]
-[ 98% 121473/123798] //external/tflite-support:tflite_support clang++ tensorflow_lite_support/custom_ops/kernel/sentencepiece/sentencepiece_tokenizer_tflite.cc [apex30]
-[ 98% 121474/123798] //external/tflite-support:tflite_support clang++ tensorflow_lite_support/custom_ops/kernel/sentencepiece/optimized_encoder.cc [apex30]
-[ 98% 121475/123798] //external/tflite-support:tflite_support clang++ tensorflow_lite_support/custom_ops/kernel/ragged/ragged_range_tflite.cc [apex30]
-[ 98% 121476/123798] //external/tflite-support:tflite_support clang++ tensorflow_lite_support/custom_ops/kernel/ragged/ragged_tensor_to_tensor_tflite.cc [apex30]
-[ 98% 121477/123798] //external/tflite-support:tflite_support static link tflite_support.a [apex30]
-[ 98% 121478/123798] //external/libtextclassifier/native:libtextclassifier link libtextclassifier.so [apex30]
-[ 98% 121479/123798] Copy: out/target/product/c7ltechn/symbols/system/apex/com.android.extservices/priv-app/ExtServices/lib/arm64-v8a/libtextclassifier.so
-[ 98% 121480/123798] //frameworks/av/services/tuner:tv_tuner_frontend_info_aidl_interface-java turbine [common]
-[ 98% 121481/123798] //frameworks/av/services/tuner:tv_tuner_frontend_info_aidl_interface-java for turbine [common]
-[ 98% 121482/123798] //external/libtextclassifier/native:libtextclassifier strip libtextclassifier.so [apex30]
-[ 98% 121483/123798] //packages/modules/ExtServices:ExtServices zip jni libs [common apex30]
-[ 98% 121484/123798] //frameworks/base/media/java/android/media/tv/tunerresourcemanager:tv_tuner_resource_manager_aidl_interface-java turbine [common]
-[ 98% 121485/123798] //frameworks/base/media/java/android/media/tv/tunerresourcemanager:tv_tuner_resource_manager_aidl_interface-java for turbine [common]
-[ 98% 121486/123798] //frameworks/av/services/tuner:tv_tuner_frontend_info_aidl_interface-java javac [common]
-[ 98% 121487/123798] //frameworks/base/media/java/android/media/tv/tunerresourcemanager:tv_tuner_resource_manager_aidl_interface-java javac [common]
-[ 98% 121488/123798] //frameworks/base/media/java/android/media/tv/tunerresourcemanager:tv_tuner_resource_manager_aidl_interface-java for javac [common]
-[ 98% 121489/123798] //frameworks/base/apex/media/framework:updatable-media aidl [common apex29]
-[ 98% 121490/123798] //frameworks/base/apex/media/framework:updatable-media turbine [common apex29]
-[ 98% 121491/123798] //frameworks/base/apex/media/framework:updatable-media for turbine [common apex29]
-[ 98% 121492/123798] //frameworks/base/apex/media/framework:updatable-media jarjar [common apex29]
-[ 98% 121493/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/updatable-media.com.android.media_intermediates/classes-header.jar
-[ 98% 121494/123798] //frameworks/base/apex/media/framework:updatable-media javac [common apex29]
-[ 98% 121495/123798] //frameworks/base/apex/media/framework:updatable-media for javac [common apex29]
-[ 98% 121496/123798] //frameworks/base/apex/media/framework:updatable-media jarjar [common apex29]
-[ 98% 121497/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/updatable-media.com.android.media_intermediates/classes.jar
-[ 98% 121498/123798] //packages/modules/Wifi/service/proto:wifi-lite-protos turbine [common apex30]
-[ 98% 121499/123798] //packages/modules/Wifi/service/proto:wifi-lite-protos for turbine [common apex30]
-[ 98% 121500/123798] //packages/apps/Seedvault/storage/lib:seedvault-lib-storage kotlinc [common]
-[ 98% 121501/123798] //packages/modules/Wifi/service/proto:wifi-lite-protos javac [common apex30]
-[ 98% 121502/123798] //packages/modules/Wifi/service/proto:wifi-lite-protos for javac [common apex30]
-[ 98% 121503/123798] //frameworks/base:framework-minus-apex turbine [common]
-[ 98% 121504/123798] //frameworks/base:framework-minus-apex for turbine [common]
-[ 98% 121505/123798] //packages/modules/Wifi/service/proto:wifi-nano-protos turbine [common apex30]
-[ 98% 121506/123798] //packages/apps/Seedvault/storage/lib:seedvault-lib-storage javac [common]
-[ 98% 121507/123798] //frameworks/base:framework-minus-apex javac0 [common]
-[ 98% 121508/123798] //frameworks/base:framework-minus-apex jarjar [common]
-[ 98% 121509/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/framework-minus-apex_intermediates/classes-header.jar
-[ 98% 121510/123798] //frameworks/base:framework for turbine [common]
-[ 98% 121511/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/framework_intermediates/classes-header.jar
-[ 98% 121512/123798] //frameworks/base:framework-minus-apex javac2 [common]
-[ 98% 121513/123798] //packages/apps/Bluetooth:bluetooth.mapsapi turbine [common]
-[ 98% 121514/123798] //packages/apps/Bluetooth:bluetooth.mapsapi for turbine [common]
-[ 98% 121515/123798] //frameworks/base:framework-minus-apex javac1 [common]
-[ 98% 121516/123798] //packages/apps/Bluetooth:bluetooth.mapsapi javac [common]
-[ 98% 121517/123798] //frameworks/base/packages/BackupRestoreConfirmation:BackupRestoreConfirmation javac [common]
-[ 98% 121518/123798] Copy: out/target/common/obj/APPS/BackupRestoreConfirmation_intermediates/classes.jar
-[ 98% 121519/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/BackupRestoreConfirmation_intermediates/classes.jar
-[ 98% 121520/123798] //packages/apps/AudioFX:AudioFX javac [common]
-[ 98% 121521/123798] //packages/apps/AudioFX:AudioFX for javac [common]
-[ 98% 121522/123798] Copy: out/target/common/obj/APPS/AudioFX_intermediates/classes.jar
-[ 98% 121523/123798] //frameworks/base/packages/BackupRestoreConfirmation:BackupRestoreConfirmation r8 [common]
-[ 98% 121524/123798] Copy: out/target/common/obj/APPS/BackupRestoreConfirmation_intermediates/proguard_dictionary
-[ 98% 121525/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/BackupRestoreConfirmation_intermediates/proguard_dictionary
-[ 98% 121526/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_usage_intermediates/APPS/BackupRestoreConfirmation_intermediates/proguard_usage.zip
-[ 98% 121527/123798] //frameworks/base/packages/BackupRestoreConfirmation:BackupRestoreConfirmation align [common]
-[ 98% 121528/123798] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/frameworks/base/packages/BackupRestoreConfirmation/BackupRestoreConfirmation/android_common/BackupRestoreConfirmation-unsigned.apk out/soong/.intermediates/frameworks/base/packages/BackupRestoreConfirmation/BackupRestoreConfirmation/android_common/aligned/BackupRestoreConfirmation.jar out/soong/.intermediates/frameworks/base/packages/BackupRestoreConfirmation/BackupRestoreConfirmation/android_common/package-res.apk
-[ 98% 121529/123798] //frameworks/base/packages/BackupRestoreConfirmation:BackupRestoreConfirmation signapk [common]
-[ 98% 121530/123798] Copy: out/target/product/c7ltechn/obj/APPS/BackupRestoreConfirmation_intermediates/package.apk
-[ 98% 121531/123798] Install: out/target/product/c7ltechn/system/priv-app/BackupRestoreConfirmation/BackupRestoreConfirmation.apk
-[ 98% 121532/123798] //packages/apps/AudioFX:AudioFX d8 [common]
-[ 98% 121533/123798] //packages/apps/AudioFX:AudioFX align [common]
-[ 98% 121534/123798] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/packages/apps/AudioFX/AudioFX/android_common/AudioFX-unsigned.apk out/soong/.intermediates/packages/apps/AudioFX/AudioFX/android_common/aligned/AudioFX.jar out/soong/.intermediates/packages/apps/AudioFX/AudioFX/android_common/package-res.apk
-[ 98% 121535/123798] //packages/apps/AudioFX:AudioFX signapk [common]
-[ 98% 121536/123798] //packages/providers/BlockedNumberProvider:BlockedNumberProvider javac [common]
-[ 98% 121537/123798] //packages/providers/BlockedNumberProvider:BlockedNumberProvider for javac [common]
-[ 98% 121538/123798] Copy: out/target/common/obj/APPS/BlockedNumberProvider_intermediates/classes.jar
-[ 98% 121539/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/BlockedNumberProvider_intermediates/classes.jar
-[ 98% 121540/123798] //packages/screensavers/Basic:BasicDreams r8 [common]
-[ 98% 121541/123798] Copy: out/target/common/obj/APPS/BasicDreams_intermediates/proguard_dictionary
-[ 98% 121542/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/BasicDreams_intermediates/proguard_dictionary
-[ 98% 121543/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_usage_intermediates/APPS/BasicDreams_intermediates/proguard_usage.zip
-[ 98% 121544/123798] //packages/screensavers/Basic:BasicDreams align [common]
-[ 98% 121545/123798] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/packages/screensavers/Basic/BasicDreams/android_common/BasicDreams-unsigned.apk out/soong/.intermediates/packages/screensavers/Basic/BasicDreams/android_common/aligned/BasicDreams.jar out/soong/.intermediates/packages/screensavers/Basic/BasicDreams/android_common/package-res.apk
-[ 98% 121546/123798] //packages/screensavers/Basic:BasicDreams signapk [common]
-[ 98% 121547/123798] Copy: out/target/product/c7ltechn/obj/APPS/BasicDreams_intermediates/package.apk
-[ 98% 121548/123798] Install: out/target/product/c7ltechn/system/app/BasicDreams/BasicDreams.apk
-[ 98% 121549/123798] //frameworks/base/media/packages/BluetoothMidiService:BluetoothMidiService javac [common]
-[ 98% 121550/123798] Copy: out/target/common/obj/APPS/BluetoothMidiService_intermediates/classes.jar
-[ 98% 121551/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/BluetoothMidiService_intermediates/classes.jar
-[ 98% 121552/123798] //packages/providers/BlockedNumberProvider:BlockedNumberProvider r8 [common]
-Warning: Missing class com.google.errorprone.annotations.CanIgnoreReturnValue (referenced from: java.lang.Object com.google.common.base.AbstractIterator.endOfData() and 104 other contexts)
-Missing class com.google.errorprone.annotations.CompatibleWith (referenced from: boolean com.google.common.collect.Multimap.containsEntry(java.lang.Object, java.lang.Object) and 1 other context)
-Missing class com.google.errorprone.annotations.DoNotMock (referenced from: com.google.common.collect.ImmutableCollection$Builder and 5 other contexts)
-Missing class com.google.errorprone.annotations.ForOverride (referenced from: boolean com.google.common.base.Equivalence.doEquivalent(java.lang.Object, java.lang.Object) and 1 other context)
-Missing class com.google.errorprone.annotations.concurrent.GuardedBy (referenced from: void com.google.common.collect.MapMakerInternalMap$Segment.drainKeyReferenceQueue(java.lang.ref.ReferenceQueue) and 5 other contexts)
-Missing class com.google.errorprone.annotations.concurrent.LazyInit (referenced from: com.google.common.collect.ImmutableSet com.google.common.collect.ImmutableMap.entrySet and 5 other contexts)
-[ 98% 121553/123798] Copy: out/target/common/obj/APPS/BlockedNumberProvider_intermediates/proguard_dictionary
-[ 98% 121554/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/BlockedNumberProvider_intermediates/proguard_dictionary
-[ 98% 121555/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_usage_intermediates/APPS/BlockedNumberProvider_intermediates/proguard_usage.zip
-[ 98% 121556/123798] //packages/providers/BlockedNumberProvider:BlockedNumberProvider align [common]
-[ 98% 121557/123798] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/packages/providers/BlockedNumberProvider/BlockedNumberProvider/android_common/BlockedNumberProvider-unsigned.apk out/soong/.intermediates/packages/providers/BlockedNumberProvider/BlockedNumberProvider/android_common/aligned/BlockedNumberProvider.jar out/soong/.intermediates/packages/providers/BlockedNumberProvider/BlockedNumberProvider/android_common/package-res.apk
-[ 98% 121558/123798] //packages/providers/BlockedNumberProvider:BlockedNumberProvider signapk [common]
-[ 98% 121559/123798] Copy: out/target/product/c7ltechn/obj/APPS/BlockedNumberProvider_intermediates/package.apk
-[ 98% 121560/123798] Install: out/target/product/c7ltechn/system/priv-app/BlockedNumberProvider/BlockedNumberProvider.apk
-[ 98% 121561/123798] //packages/providers/BookmarkProvider:BookmarkProvider javac [common]
-[ 98% 121562/123798] Copy: out/target/common/obj/APPS/BookmarkProvider_intermediates/classes.jar
-[ 98% 121563/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/BookmarkProvider_intermediates/classes.jar
-[ 98% 121564/123798] //frameworks/base/media/packages/BluetoothMidiService:BluetoothMidiService r8 [common]
-[ 98% 121565/123798] Copy: out/target/common/obj/APPS/BluetoothMidiService_intermediates/proguard_dictionary
-[ 98% 121566/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/BluetoothMidiService_intermediates/proguard_dictionary
-[ 98% 121567/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_usage_intermediates/APPS/BluetoothMidiService_intermediates/proguard_usage.zip
-[ 98% 121568/123798] //frameworks/base/media/packages/BluetoothMidiService:BluetoothMidiService align [common]
-[ 98% 121569/123798] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/frameworks/base/media/packages/BluetoothMidiService/BluetoothMidiService/android_common/BluetoothMidiService-unsigned.apk out/soong/.intermediates/frameworks/base/media/packages/BluetoothMidiService/BluetoothMidiService/android_common/aligned/BluetoothMidiService.jar out/soong/.intermediates/frameworks/base/media/packages/BluetoothMidiService/BluetoothMidiService/android_common/package-res.apk
-[ 98% 121570/123798] //frameworks/base/media/packages/BluetoothMidiService:BluetoothMidiService signapk [common]
-[ 98% 121571/123798] Copy: out/target/product/c7ltechn/obj/APPS/BluetoothMidiService_intermediates/package.apk
-[ 98% 121572/123798] Install: out/target/product/c7ltechn/system/app/BluetoothMidiService/BluetoothMidiService.apk
-[ 98% 121573/123798] //packages/providers/CalendarProvider:CalendarProvider javac [common]
-[ 98% 121574/123798] //packages/providers/CalendarProvider:CalendarProvider for javac [common]
-[ 98% 121575/123798] Copy: out/target/common/obj/APPS/CalendarProvider_intermediates/classes.jar
-[ 98% 121576/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/CalendarProvider_intermediates/classes.jar
-[ 98% 121577/123798] //packages/providers/BookmarkProvider:BookmarkProvider r8 [common]
-[ 98% 121578/123798] Copy: out/target/common/obj/APPS/BookmarkProvider_intermediates/proguard_dictionary
-[ 98% 121579/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/BookmarkProvider_intermediates/proguard_dictionary
-[ 98% 121580/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_usage_intermediates/APPS/BookmarkProvider_intermediates/proguard_usage.zip
-[ 98% 121581/123798] //packages/providers/BookmarkProvider:BookmarkProvider align [common]
-[ 98% 121582/123798] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/packages/providers/BookmarkProvider/BookmarkProvider/android_common/BookmarkProvider-unsigned.apk out/soong/.intermediates/packages/providers/BookmarkProvider/BookmarkProvider/android_common/aligned/BookmarkProvider.jar out/soong/.intermediates/packages/providers/BookmarkProvider/BookmarkProvider/android_common/package-res.apk
-[ 98% 121583/123798] //packages/providers/BookmarkProvider:BookmarkProvider signapk [common]
-[ 98% 121584/123798] Copy: out/target/product/c7ltechn/obj/APPS/BookmarkProvider_intermediates/package.apk
-[ 98% 121585/123798] Install: out/target/product/c7ltechn/system/app/BookmarkProvider/BookmarkProvider.apk
-[ 98% 121586/123798] R8: out/target/common/obj/APPS/messaging_intermediates/dex/classes.dex
-Warning: Missing class com.google.errorprone.annotations.CanIgnoreReturnValue (referenced from: java.lang.Object com.google.common.base.AbstractIterator.endOfData() and 117 other contexts)
-Missing class com.google.errorprone.annotations.CompatibleWith (referenced from: boolean com.google.common.collect.Multimap.containsEntry(java.lang.Object, java.lang.Object) and 1 other context)
-Missing class com.google.errorprone.annotations.DoNotMock (referenced from: com.google.common.collect.ImmutableCollection$Builder and 6 other contexts)
-Missing class com.google.errorprone.annotations.ForOverride (referenced from: boolean com.google.common.base.Equivalence.doEquivalent(java.lang.Object, java.lang.Object) and 1 other context)
-Missing class com.google.errorprone.annotations.concurrent.GuardedBy (referenced from: void com.google.common.collect.MapMakerInternalMap$Segment.drainKeyReferenceQueue(java.lang.ref.ReferenceQueue) and 5 other contexts)
-Missing class com.google.errorprone.annotations.concurrent.LazyInit (referenced from: com.google.common.collect.ImmutableSet com.google.common.collect.ImmutableMap.entrySet and 5 other contexts)
-[ 98% 121587/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/messaging_intermediates/proguard_dictionary
-[ 98% 121588/123798] Copying: out/target/common/obj/APPS/messaging_intermediates/classes.dex
-[ 98% 121589/123798] //packages/providers/CallLogProvider:CallLogBackup javac [common]
-[ 98% 121590/123798] Copy: out/target/common/obj/APPS/CallLogBackup_intermediates/classes.jar
-[ 98% 121591/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/CallLogBackup_intermediates/classes.jar
-[ 98% 121592/123798] //frameworks/base/packages/services/CameraExtensionsProxy:CameraExtensionsProxy javac [common]
-[ 98% 121593/123798] Copy: out/target/common/obj/APPS/CameraExtensionsProxy_intermediates/classes.jar
-[ 98% 121594/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/CameraExtensionsProxy_intermediates/classes.jar
-[ 98% 121595/123798] //packages/providers/CalendarProvider:CalendarProvider r8 [common]
-Warning: Missing class com.google.errorprone.annotations.CanIgnoreReturnValue (referenced from: java.lang.Object com.google.common.base.AbstractIterator.endOfData() and 104 other contexts)
-Missing class com.google.errorprone.annotations.CompatibleWith (referenced from: boolean com.google.common.collect.Multimap.containsEntry(java.lang.Object, java.lang.Object) and 1 other context)
-Missing class com.google.errorprone.annotations.DoNotMock (referenced from: com.google.common.collect.ImmutableCollection$Builder and 5 other contexts)
-Missing class com.google.errorprone.annotations.ForOverride (referenced from: boolean com.google.common.base.Equivalence.doEquivalent(java.lang.Object, java.lang.Object) and 1 other context)
-Missing class com.google.errorprone.annotations.concurrent.GuardedBy (referenced from: void com.google.common.collect.MapMakerInternalMap$Segment.drainKeyReferenceQueue(java.lang.ref.ReferenceQueue) and 5 other contexts)
-Missing class com.google.errorprone.annotations.concurrent.LazyInit (referenced from: com.google.common.collect.ImmutableSet com.google.common.collect.ImmutableMap.entrySet and 5 other contexts)
-[ 98% 121596/123798] Copy: out/target/common/obj/APPS/CalendarProvider_intermediates/proguard_dictionary
-[ 98% 121597/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/CalendarProvider_intermediates/proguard_dictionary
-[ 98% 121598/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_usage_intermediates/APPS/CalendarProvider_intermediates/proguard_usage.zip
-[ 98% 121599/123798] //packages/providers/CalendarProvider:CalendarProvider align [common]
-[ 98% 121600/123798] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/packages/providers/CalendarProvider/CalendarProvider/android_common/CalendarProvider-unsigned.apk out/soong/.intermediates/packages/providers/CalendarProvider/CalendarProvider/android_common/aligned/CalendarProvider.jar out/soong/.intermediates/packages/providers/CalendarProvider/CalendarProvider/android_common/package-res.apk
-[ 98% 121601/123798] //packages/providers/CallLogProvider:CallLogBackup r8 [common]
-[ 98% 121602/123798] Copy: out/target/common/obj/APPS/CallLogBackup_intermediates/proguard_dictionary
-[ 98% 121603/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/CallLogBackup_intermediates/proguard_dictionary
-[ 98% 121604/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_usage_intermediates/APPS/CallLogBackup_intermediates/proguard_usage.zip
-[ 98% 121605/123798] //packages/providers/CallLogProvider:CallLogBackup align [common]
-[ 98% 121606/123798] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/packages/providers/CallLogProvider/CallLogBackup/android_common/CallLogBackup-unsigned.apk out/soong/.intermediates/packages/providers/CallLogProvider/CallLogBackup/android_common/aligned/CallLogBackup.jar out/soong/.intermediates/packages/providers/CallLogProvider/CallLogBackup/android_common/package-res.apk
-[ 98% 121607/123798] //frameworks/base/packages/services/CameraExtensionsProxy:CameraExtensionsProxy r8 [common]
-[ 98% 121608/123798] Copy: out/target/common/obj/APPS/CameraExtensionsProxy_intermediates/proguard_dictionary
-[ 98% 121609/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/CameraExtensionsProxy_intermediates/proguard_dictionary
-[ 98% 121610/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_usage_intermediates/APPS/CameraExtensionsProxy_intermediates/proguard_usage.zip
-[ 98% 121611/123798] //frameworks/base/packages/services/CameraExtensionsProxy:CameraExtensionsProxy align [common]
-[ 98% 121612/123798] //packages/providers/CalendarProvider:CalendarProvider signapk [common]
-[ 98% 121613/123798] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/frameworks/base/packages/services/CameraExtensionsProxy/CameraExtensionsProxy/android_common/CameraExtensionsProxy-unsigned.apk out/soong/.intermediates/frameworks/base/packages/services/CameraExtensionsProxy/CameraExtensionsProxy/android_common/aligned/CameraExtensionsProxy.jar out/soong/.intermediates/frameworks/base/packages/services/CameraExtensionsProxy/CameraExtensionsProxy/android_common/package-res.apk
-[ 98% 121614/123798] Copy: out/target/product/c7ltechn/obj/APPS/CalendarProvider_intermediates/package.apk
-[ 98% 121615/123798] Install: out/target/product/c7ltechn/system/priv-app/CalendarProvider/CalendarProvider.apk
-[ 98% 121616/123798] //packages/providers/CallLogProvider:CallLogBackup signapk [common]
-[ 98% 121617/123798] Copy: out/target/product/c7ltechn/obj/APPS/CallLogBackup_intermediates/package.apk
-[ 98% 121618/123798] Install: out/target/product/c7ltechn/system/priv-app/CallLogBackup/CallLogBackup.apk
-[ 98% 121619/123798] //frameworks/base/packages/services/CameraExtensionsProxy:CameraExtensionsProxy signapk [common]
-[ 98% 121620/123798] Copy: out/target/product/c7ltechn/obj/APPS/CameraExtensionsProxy_intermediates/package.apk
-[ 98% 121621/123798] Install: out/target/product/c7ltechn/system/app/CameraExtensionsProxy/CameraExtensionsProxy.apk
-[ 98% 121622/123798] //packages/apps/CarrierConfig:CarrierConfig javac [common]
-[ 98% 121623/123798] Copy: out/target/common/obj/APPS/CarrierConfig_intermediates/classes.jar
-[ 98% 121624/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/CarrierConfig_intermediates/classes.jar
-[ 98% 121625/123798] //frameworks/base/packages/CarrierDefaultApp:CarrierDefaultApp javac [common]
-[ 98% 121626/123798] Copy: out/target/common/obj/APPS/CarrierDefaultApp_intermediates/classes.jar
-[ 98% 121627/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/CarrierDefaultApp_intermediates/classes.jar
-[ 98% 121628/123798] //packages/apps/CarrierConfig:CarrierConfig r8 [common]
-[ 98% 121629/123798] Copy: out/target/common/obj/APPS/CarrierConfig_intermediates/proguard_dictionary
-[ 98% 121630/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/CarrierConfig_intermediates/proguard_dictionary
-[ 98% 121631/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_usage_intermediates/APPS/CarrierConfig_intermediates/proguard_usage.zip
-[ 98% 121632/123798] //packages/apps/CarrierConfig:CarrierConfig align [common]
-[ 98% 121633/123798] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/packages/apps/CarrierConfig/CarrierConfig/android_common/CarrierConfig-unsigned.apk out/soong/.intermediates/packages/apps/CarrierConfig/CarrierConfig/android_common/aligned/CarrierConfig.jar out/soong/.intermediates/packages/apps/CarrierConfig/CarrierConfig/android_common/package-res.apk
-[ 98% 121634/123798] //packages/apps/CarrierConfig:CarrierConfig signapk [common]
-[ 98% 121635/123798] //packages/modules/CaptivePortalLogin:CaptivePortalLogin r8 [common]
-[ 98% 121636/123798] Copy: out/target/common/obj/APPS/CaptivePortalLogin_intermediates/proguard_dictionary
-[ 98% 121637/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/CaptivePortalLogin_intermediates/proguard_dictionary
-[ 98% 121638/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_usage_intermediates/APPS/CaptivePortalLogin_intermediates/proguard_usage.zip
-[ 98% 121639/123798] //packages/modules/CaptivePortalLogin:CaptivePortalLogin align [common]
-[ 98% 121640/123798] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/packages/modules/CaptivePortalLogin/CaptivePortalLogin/android_common/CaptivePortalLogin-unsigned.apk out/soong/.intermediates/packages/modules/CaptivePortalLogin/CaptivePortalLogin/android_common/aligned/CaptivePortalLogin.jar out/soong/.intermediates/packages/modules/CaptivePortalLogin/CaptivePortalLogin/android_common/package-res.apk
-[ 98% 121641/123798] //frameworks/base/packages/CarrierDefaultApp:CarrierDefaultApp r8 [common]
-[ 98% 121642/123798] Copy: out/target/common/obj/APPS/CarrierDefaultApp_intermediates/proguard_dictionary
-[ 98% 121643/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/CarrierDefaultApp_intermediates/proguard_dictionary
-[ 98% 121644/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_usage_intermediates/APPS/CarrierDefaultApp_intermediates/proguard_usage.zip
-[ 98% 121645/123798] //frameworks/base/packages/CarrierDefaultApp:CarrierDefaultApp align [common]
-[ 98% 121646/123798] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/frameworks/base/packages/CarrierDefaultApp/CarrierDefaultApp/android_common/CarrierDefaultApp-unsigned.apk out/soong/.intermediates/frameworks/base/packages/CarrierDefaultApp/CarrierDefaultApp/android_common/aligned/CarrierDefaultApp.jar out/soong/.intermediates/frameworks/base/packages/CarrierDefaultApp/CarrierDefaultApp/android_common/package-res.apk
-[ 98% 121647/123798] //packages/modules/CaptivePortalLogin:CaptivePortalLogin signapk [common]
-[ 98% 121648/123798] Copy: out/target/product/c7ltechn/obj/APPS/CaptivePortalLogin_intermediates/package.apk
-[ 98% 121649/123798] Install: out/target/product/c7ltechn/system/app/CaptivePortalLogin/CaptivePortalLogin.apk
-[ 98% 121650/123798] //frameworks/base/packages/CarrierDefaultApp:CarrierDefaultApp signapk [common]
-[ 98% 121651/123798] Copy: out/target/product/c7ltechn/obj/APPS/CarrierDefaultApp_intermediates/package.apk
-[ 98% 121652/123798] Install: out/target/product/c7ltechn/system/app/CarrierDefaultApp/CarrierDefaultApp.apk
+/target/product/c7ltechn/system/app/CarrierDefaultApp/CarrierDefaultApp.apk
 [ 98% 121653/123798] //frameworks/base:test-api-stubs-docs-non-updatable metalava merged [common]
 
 frameworks/base/core/java/android/os/PackageTagsList.java:111: info: Method can be invoked as a "in" operator from Kotlin: `contains` (this is usually desirable; just make sure it makes sense for this type of object) [KotlinOperator]
@@ -2472,3 +2166,319 @@ Missing class com.google.errorprone.annotations.concurrent.LazyInit (referenced 
 [ 99% 123311/123798] Install: out/target/product/c7ltechn/system/framework/org.lineageos.platform.jar
 [ 99% 123312/123798] //packages/apps/WallpaperPicker2:wallpaper-common-deps turbine [common]
 [ 99% 123313/123798] //packages/apps/WallpaperPicker2:wallpaper-common-deps for turbine [common]
+[ 99% 123314/123798] //packages/apps/WallpaperPicker2:wallpaper-common-deps javac [common]
+[ 99% 123315/123798] //packages/apps/WallpaperPicker2:wallpaper-common-deps for javac [common]
+[ 99% 123316/123798] //packages/modules/Wifi/service/proto:wifi-nano-protos for turbine [common apex30]
+[ 99% 123317/123798] //frameworks/base/boot:platform-bootclasspath monolithic hidden API stub flags [common]
+[ 99% 123318/123798] //packages/modules/Wifi/service/proto:wifi-nano-protos javac [common apex30]
+[ 99% 123319/123798] //packages/apps/ThemePicker:ThemePicker kotlinc [common]
+warning: some JAR files in the classpath have the Kotlin Runtime library bundled into them. This may cause difficult to debug problems if there's a different version of the Kotlin Runtime library in the classpath. Consider removing these libraries from the classpath
+out/soong/.intermediates/packages/apps/WallpaperPicker2/wallpaper-common-deps/android_common/turbine-combined/wallpaper-common-deps.jar: warning: library has Kotlin runtime bundled into it
+packages/apps/WallpaperPicker2/src/com/android/wallpaper/util/DisplayUtils.kt:56:17: warning: 'getRealSize(Point!): Unit' is deprecated. Deprecated in Java
+        display.getRealSize(p)
+                ^
+[ 99% 123320/123798] //frameworks/base/boot:platform-bootclasspath monolithic hidden API stub flags validation [common]
+[ 99% 123321/123798] //packages/modules/Wifi/service/proto:wifi-nano-protos for javac [common apex30]
+[ 99% 123322/123798] //frameworks/base/boot:platform-bootclasspath intermediate hidden API flags [common]
+[ 99% 123323/123798] //packages/modules/Wifi/service:wifi-service-pre-jarjar turbine [common apex30]
+[ 99% 123324/123798] //packages/modules/Wifi/service:wifi-service-pre-jarjar for turbine [common apex30]
+[ 99% 123325/123798] //packages/modules/Wifi/service:service-wifi for turbine [common apex30]
+[ 99% 123326/123798] //packages/modules/Wifi/service:service-wifi jarjar [common apex30]
+[ 99% 123327/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/service-wifi.com.android.wifi_intermediates/classes-header.jar
+[ 99% 123328/123798] //packages/apps/ThemePicker:ThemePicker javac [common]
+[ 99% 123329/123798] //packages/apps/ThemePicker:ThemePicker for javac [common]
+[ 99% 123330/123798] Copy: out/target/common/obj/APPS/ThemePicker_intermediates/classes.jar
+[ 99% 123331/123798] //packages/modules/Wifi/service:wifi-service-pre-jarjar javac [common apex30]
+[ 99% 123332/123798] //packages/modules/Wifi/service:wifi-service-pre-jarjar for javac [common apex30]
+[ 99% 123333/123798] //frameworks/base/services:services d8 [common]
+[ 99% 123334/123798] //frameworks/base/services:services align [common]
+[ 99% 123335/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/services_intermediates/javalib.jar
+[ 99% 123336/123798] Copy: out/target/product/c7ltechn/obj/JAVA_LIBRARIES/services_intermediates/javalib.jar
+[ 99% 123337/123798] Install: out/target/product/c7ltechn/system/framework/services.jar
+[ 99% 123338/123798] //frameworks/base/boot:platform-bootclasspath monolithic hidden API flags [common]
+[ 99% 123339/123798] //frameworks/base/services:services-platform-compat-config Extract compat/compat_config.xml and install it [common]
+[ 99% 123340/123798] Copy: out/target/product/c7ltechn/obj/APPS/AudioFX_intermediates/package.apk
+[ 99% 123341/123798] Copy: out/target/product/c7ltechn/obj/APPS/CarrierConfig_intermediates/package.apk
+[ 99% 123342/123798] Copy: out/target/product/c7ltechn/obj/APPS/DeskClock_intermediates/package.apk
+[ 99% 123343/123798] Copy: out/target/product/c7ltechn/obj/APPS/Contacts_intermediates/package.apk
+[ 99% 123344/123798] //packages/modules/Wifi/service:service-wifi jarjar [common apex30]
+[ 99% 123345/123798] Copy: out/target/product/c7ltechn/obj/APPS/EmergencyInfo_intermediates/package.apk
+[ 99% 123346/123798] Copy: out/target/product/c7ltechn/obj/APPS/Etar_intermediates/package.apk
+[ 99% 123347/123798] Copy: out/target/product/c7ltechn/obj/APPS/ExactCalculator_intermediates/package.apk
+[ 99% 123348/123798] Copy: out/target/product/c7ltechn/obj/APPS/Jelly_intermediates/package.apk
+[ 99% 123349/123798] Copy: out/target/product/c7ltechn/obj/APPS/Gallery2_intermediates/package.apk
+[ 99% 123350/123798] Copy: out/target/product/c7ltechn/obj/APPS/LatinIME_intermediates/package.apk
+[ 99% 123351/123798] Copy: out/target/product/c7ltechn/obj/APPS/LineageSettingsProvider_intermediates/package.apk
+[ 99% 123352/123798] Copy: out/target/product/c7ltechn/obj/APPS/LocalContactsBackup_intermediates/package.apk
+[ 99% 123353/123798] Copy: out/target/product/c7ltechn/obj/APPS/LineageParts_intermediates/package.apk
+[ 99% 123354/123798] Copy: out/target/product/c7ltechn/obj/APPS/ModuleMetadata_intermediates/package.apk
+[ 99% 123355/123798] Copy: out/target/product/c7ltechn/obj/APPS/OneTimeInitializer_intermediates/package.apk
+[ 99% 123356/123798] Copy: out/target/product/c7ltechn/obj/APPS/PhotoTable_intermediates/package.apk
+[ 99% 123357/123798] Copy: out/target/product/c7ltechn/obj/APPS/QuickAccessWallet_intermediates/package.apk
+[ 99% 123358/123798] Copy: out/target/product/c7ltechn/obj/APPS/Profiles_intermediates/package.apk
+[ 99% 123359/123798] Copy: out/target/product/c7ltechn/obj/APPS/SettingsIntelligence_intermediates/package.apk
+[ 99% 123360/123798] Copy: out/target/product/c7ltechn/obj/APPS/Recorder_intermediates/package.apk
+[ 99% 123361/123798] Copy: out/target/product/c7ltechn/obj/APPS/Seedvault_intermediates/package.apk
+[ 99% 123362/123798] Copy: out/target/product/c7ltechn/obj/APPS/SimpleDeviceConfig_intermediates/package.apk
+[ 99% 123363/123798] Copy: out/target/product/c7ltechn/obj/APPS/StorageManager_intermediates/package.apk
+[ 99% 123364/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/service-wifi.com.android.wifi_intermediates/classes.jar
+[ 99% 123365/123798] Copy: out/target/product/c7ltechn/obj/APPS/WAPPushManager_intermediates/package.apk
+[ 99% 123366/123798] Copy: out/target/product/c7ltechn/obj/APPS/Updater_intermediates/package.apk
+[ 99% 123367/123798] //packages/apps/ThemePicker:ThemePicker d8 [common]
+Info: Stripped invalid locals information from 4 methods.
+Info in out/soong/.intermediates/packages/apps/ThemePicker/ThemePicker/android_common/combined/ThemePicker.jar:android/support/v4/media/AudioFocusHandler$AudioFocusHandlerImplBase$NoisyIntentReceiver.class:
+  Methods with invalid locals information:
+  void android.support.v4.media.AudioFocusHandler$AudioFocusHandlerImplBase$NoisyIntentReceiver.onReceive(android.content.Context, android.content.Intent)
+  Type information in locals-table is inconsistent. Cannot constrain type: INT for value: v37(usage) by constraint OBJECT.
+Info in out/soong/.intermediates/packages/apps/ThemePicker/ThemePicker/android_common/combined/ThemePicker.jar:android/support/v4/print/PrintHelper$PrintUriAdapter$1.class:
+  Methods with invalid locals information:
+  void android.support.v4.print.PrintHelper$PrintUriAdapter$1.onPostExecute(android.graphics.Bitmap)
+  Information in locals-table is invalid with respect to the stack map table. Local refers to non-present stack map type for register: 2 with constraint OBJECT.
+Info in out/soong/.intermediates/packages/apps/ThemePicker/ThemePicker/android_common/combined/ThemePicker.jar:android/support/v4/view/PagerTitleStrip.class:
+  Methods with invalid locals information:
+  void android.support.v4.view.PagerTitleStrip.updateTextPositions(int, float, boolean)
+  Information in locals-table is invalid with respect to the stack map table. Local refers to non-present stack map type for register: 37 with constraint INT.
+Info in out/soong/.intermediates/packages/apps/ThemePicker/ThemePicker/android_common/combined/ThemePicker.jar:kotlinx/coroutines/scheduling/WorkQueue.class:
+  Methods with invalid locals information:
+  void kotlinx.coroutines.scheduling.WorkQueue.offloadAllWork$kotlinx_coroutines_core(kotlinx.coroutines.scheduling.GlobalQueue)
+  Type information in locals-table is inconsistent. Cannot constrain type: BOTTOM (empty) for value: v15 by constraint INT.
+Info: Some warnings are typically a sign of using an outdated Java toolchain. To fix, recompile the source with an updated toolchain.
+[ 99% 123368/123798] target Package: Backgrounds (out/target/product/c7ltechn/obj/APPS/Backgrounds_intermediates/package.apk)
+[ 99% 123369/123798] target Package: LineageBlackTheme (out/target/product/c7ltechn/obj/APPS/LineageBlackTheme_intermediates/package.apk)
+[ 99% 123370/123798] target Package: LineageThemesStub (out/target/product/c7ltechn/obj/APPS/LineageThemesStub_intermediates/package.apk)
+[ 99% 123371/123798] target Package: LineageNavigationBarNoHint (out/target/product/c7ltechn/obj/APPS/LineageNavigationBarNoHint_intermediates/package.apk)
+[ 99% 123372/123798] Copy: out/target/product/c7ltechn/obj/ETC/DisplayCutoutEmulationCornerOverlay_intermediates/package.apk
+[ 99% 123373/123798] Install: out/target/product/c7ltechn/system/product/overlay/DisplayCutoutEmulationCorner/DisplayCutoutEmulationCornerOverlay.apk
+[ 99% 123374/123798] Copy: out/target/product/c7ltechn/obj/ETC/DisplayCutoutEmulationDoubleOverlay_intermediates/package.apk
+[ 99% 123375/123798] Install: out/target/product/c7ltechn/system/product/overlay/DisplayCutoutEmulationDouble/DisplayCutoutEmulationDoubleOverlay.apk
+[ 99% 123376/123798] Copy: out/target/product/c7ltechn/obj/ETC/DisplayCutoutEmulationTallOverlay_intermediates/package.apk
+[ 99% 123377/123798] Install: out/target/product/c7ltechn/system/product/overlay/DisplayCutoutEmulationTall/DisplayCutoutEmulationTallOverlay.apk
+[ 99% 123378/123798] Copy: out/target/product/c7ltechn/obj/ETC/DisplayCutoutEmulationHoleOverlay_intermediates/package.apk
+[ 99% 123379/123798] Install: out/target/product/c7ltechn/system/product/overlay/DisplayCutoutEmulationHole/DisplayCutoutEmulationHoleOverlay.apk
+[ 99% 123380/123798] Copy: out/target/product/c7ltechn/obj/ETC/DisplayCutoutEmulationWaterfallOverlay_intermediates/package.apk
+[ 99% 123381/123798] Install: out/target/product/c7ltechn/system/product/overlay/DisplayCutoutEmulationWaterfall/DisplayCutoutEmulationWaterfallOverlay.apk
+[ 99% 123382/123798] Copy: out/target/product/c7ltechn/obj/ETC/FontNotoSerifSourceOverlay_intermediates/package.apk
+[ 99% 123383/123798] Install: out/target/product/c7ltechn/system/product/overlay/FontNotoSerifSource/FontNotoSerifSourceOverlay.apk
+[ 99% 123384/123798] Copy: out/target/product/c7ltechn/obj/ETC/NavigationBarMode3ButtonOverlay_intermediates/package.apk
+[ 99% 123385/123798] Install: out/target/product/c7ltechn/system/product/overlay/NavigationBarMode3Button/NavigationBarMode3ButtonOverlay.apk
+[ 99% 123386/123798] Copy: out/target/product/c7ltechn/obj/ETC/NavigationBarModeGesturalOverlay_intermediates/package.apk
+[ 99% 123387/123798] Install: out/target/product/c7ltechn/system/product/overlay/NavigationBarModeGestural/NavigationBarModeGesturalOverlay.apk
+[ 99% 123388/123798] Copy: out/target/product/c7ltechn/obj/ETC/NavigationBarModeGesturalOverlayExtraWideBack_intermediates/package.apk
+[ 99% 123389/123798] Install: out/target/product/c7ltechn/system/product/overlay/NavigationBarModeGesturalExtraWideBack/NavigationBarModeGesturalOverlayExtraWideBack.apk
+[ 99% 123390/123798] target Prebuilt: services-platform-compat-config (out/target/product/c7ltechn/obj/ETC/services-platform-compat-config_intermediates/services-platform-compat-config)
+[ 99% 123391/123798] Install: out/target/product/c7ltechn/system/etc/compatconfig/services-platform-compat-config.xml
+[ 99% 123392/123798] Install: out/target/product/c7ltechn/system/product/app/Backgrounds/Backgrounds.apk
+[ 99% 123393/123798] Copy: out/target/product/c7ltechn/obj/ETC/NavigationBarModeGesturalOverlayNarrowBack_intermediates/package.apk
+[ 99% 123394/123798] Install: out/target/product/c7ltechn/system/product/overlay/NavigationBarModeGesturalNarrowBack/NavigationBarModeGesturalOverlayNarrowBack.apk
+[ 99% 123395/123798] Install: out/target/product/c7ltechn/system/product/app/DeskClock/DeskClock.apk
+[ 99% 123396/123798] Install: out/target/product/c7ltechn/system/product/app/Etar/Etar.apk
+[ 99% 123397/123798] Install: out/target/product/c7ltechn/system/product/app/ExactCalculator/ExactCalculator.apk
+[ 99% 123398/123798] Install: out/target/product/c7ltechn/system/product/app/Gallery2/Gallery2.apk
+[ 99% 123399/123798] Install: out/target/product/c7ltechn/system/product/app/Jelly/Jelly.apk
+[ 99% 123400/123798] Install: out/target/product/c7ltechn/system/product/app/LatinIME/LatinIME.apk
+[ 99% 123401/123798] Install: out/target/product/c7ltechn/system/product/app/LineageThemesStub/LineageThemesStub.apk
+[ 99% 123402/123798] Install: out/target/product/c7ltechn/system/product/app/LocalContactsBackup/LocalContactsBackup.apk
+[ 99% 123403/123798] Install: out/target/product/c7ltechn/system/product/app/ModuleMetadata/ModuleMetadata.apk
+[ 99% 123404/123798] Install: out/target/product/c7ltechn/system/product/app/PhotoTable/PhotoTable.apk
+[ 99% 123405/123798] Copy: out/target/product/c7ltechn/obj/ETC/NavigationBarModeGesturalOverlayWideBack_intermediates/package.apk
+[ 99% 123406/123798] Install: out/target/product/c7ltechn/system/product/overlay/NavigationBarModeGesturalWideBack/NavigationBarModeGesturalOverlayWideBack.apk
+[ 99% 123407/123798] Install: out/target/product/c7ltechn/system/product/app/Recorder/Recorder.apk
+[ 99% 123408/123798] Copy: out/target/product/c7ltechn/obj/ETC/OneHandedModeGesturalOverlay_intermediates/package.apk
+[ 99% 123409/123798] Install: out/target/product/c7ltechn/system/product/overlay/OneHandedModeGestural/OneHandedModeGesturalOverlay.apk
+[ 99% 123410/123798] Install: out/target/product/c7ltechn/fake_packages/frameworks-base-overlays-timestamp
+[ 99% 123411/123798] target Package: Camera2 (out/target/product/c7ltechn/obj/APPS/Camera2_intermediates/package.apk)
+[ 99% 123412/123798] Install: out/target/product/c7ltechn/system/product/app/Camera2/Camera2.apk
+[ 99% 123413/123798] Copy: out/target/product/c7ltechn/obj/ETC/FontLatoOverlay_intermediates/package.apk
+[ 99% 123414/123798] Install: out/target/product/c7ltechn/system/product/overlay/FontLato/FontLatoOverlay.apk
+[ 99% 123415/123798] Copy: out/target/product/c7ltechn/obj/ETC/FontRubikOverlay_intermediates/package.apk
+[ 99% 123416/123798] Install: out/target/product/c7ltechn/system/product/overlay/FontRubik/FontRubikOverlay.apk
+[ 99% 123417/123798] Copy: out/target/product/c7ltechn/obj/ETC/IconShapePebbleOverlay_intermediates/package.apk
+[ 99% 123418/123798] Install: out/target/product/c7ltechn/system/product/overlay/IconShapePebble/IconShapePebbleOverlay.apk
+[ 99% 123419/123798] target Package: messaging (out/target/product/c7ltechn/obj/APPS/messaging_intermediates/package.apk)
+[ 99% 123420/123798] Copy: out/target/product/c7ltechn/testcases/messaging/messaging.apk
+[ 99% 123421/123798] Install: out/target/product/c7ltechn/system/product/app/messaging/messaging.apk
+[ 99% 123422/123798] Copy: out/target/product/c7ltechn/obj/ETC/IconShapeRoundedRectOverlay_intermediates/package.apk
+[ 99% 123423/123798] Install: out/target/product/c7ltechn/system/product/overlay/IconShapeRoundedRect/IconShapeRoundedRectOverlay.apk
+[ 99% 123424/123798] Copy: out/target/product/c7ltechn/obj/ETC/IconShapeSquareOverlay_intermediates/package.apk
+[ 99% 123425/123798] Install: out/target/product/c7ltechn/system/product/overlay/IconShapeSquare/IconShapeSquareOverlay.apk
+[ 99% 123426/123798] Copy: out/target/product/c7ltechn/obj/ETC/IconShapeSquircleOverlay_intermediates/package.apk
+[ 99% 123427/123798] Install: out/target/product/c7ltechn/system/product/overlay/IconShapeSquircle/IconShapeSquircleOverlay.apk
+[ 99% 123428/123798] Copy: out/target/product/c7ltechn/obj/ETC/IconShapeTaperedRectOverlay_intermediates/package.apk
+[ 99% 123429/123798] Install: out/target/product/c7ltechn/system/product/overlay/IconShapeTaperedRect/IconShapeTaperedRectOverlay.apk
+[ 99% 123430/123798] Install: out/target/product/c7ltechn/system/product/overlay/LineageBlackTheme/LineageBlackTheme.apk
+[ 99% 123431/123798] Install: out/target/product/c7ltechn/system/product/overlay/LineageNavigationBarNoHint/LineageNavigationBarNoHint.apk
+[ 99% 123432/123798] target Prebuilt: webview (out/target/product/c7ltechn/obj/APPS/webview_intermediates/package.apk)
+[ 99% 123433/123798] Copy: out/target/product/c7ltechn/obj/ETC/IconShapeTeardropOverlay_intermediates/package.apk
+[ 99% 123434/123798] Install: out/target/product/c7ltechn/system/product/overlay/IconShapeTeardrop/IconShapeTeardropOverlay.apk
+[ 99% 123435/123798] Install: out/target/product/c7ltechn/system/product/app/webview/webview.apk
+[ 99% 123436/123798] Copy: out/target/product/c7ltechn/obj/ETC/IconShapeVesselOverlay_intermediates/package.apk
+[ 99% 123437/123798] Install: out/target/product/c7ltechn/system/product/overlay/IconShapeVessel/IconShapeVesselOverlay.apk
+[ 99% 123438/123798] Install: out/target/product/c7ltechn/system/product/priv-app/Contacts/Contacts.apk
+[ 99% 123439/123798] Install: out/target/product/c7ltechn/system/product/priv-app/OneTimeInitializer/OneTimeInitializer.apk
+[ 99% 123440/123798] Install: out/target/product/c7ltechn/system/product/priv-app/SettingsIntelligence/SettingsIntelligence.apk
+[ 99% 123441/123798] Install: out/target/product/c7ltechn/system/system_ext/app/Profiles/Profiles.apk
+[ 99% 123442/123798] Install: out/target/product/c7ltechn/system/system_ext/app/WAPPushManager/WAPPushManager.apk
+[ 99% 123443/123798] Install: out/target/product/c7ltechn/system/system_ext/priv-app/AudioFX/AudioFX.apk
+[ 99% 123444/123798] Install: out/target/product/c7ltechn/system/system_ext/priv-app/CarrierConfig/CarrierConfig.apk
+[ 99% 123445/123798] Install: out/target/product/c7ltechn/system/system_ext/priv-app/EmergencyInfo/EmergencyInfo.apk
+[ 99% 123446/123798] Install: out/target/product/c7ltechn/system/system_ext/priv-app/LineageParts/LineageParts.apk
+[ 99% 123447/123798] Install: out/target/product/c7ltechn/system/system_ext/priv-app/LineageSettingsProvider/LineageSettingsProvider.apk
+[ 99% 123448/123798] Install: out/target/product/c7ltechn/system/system_ext/priv-app/QuickAccessWallet/QuickAccessWallet.apk
+[ 99% 123449/123798] Install: out/target/product/c7ltechn/system/system_ext/priv-app/Seedvault/Seedvault.apk
+[ 99% 123450/123798] Install: out/target/product/c7ltechn/system/system_ext/priv-app/SimpleDeviceConfig/SimpleDeviceConfig.apk
+[ 99% 123451/123798] Install: out/target/product/c7ltechn/system/system_ext/priv-app/StorageManager/StorageManager.apk
+[ 99% 123452/123798] Copy: out/target/product/c7ltechn/obj/ETC/NavigationBarMode2ButtonOverlay_intermediates/package.apk
+[ 99% 123453/123798] Install: out/target/product/c7ltechn/system/product/overlay/NavigationBarMode2Button/NavigationBarMode2ButtonOverlay.apk
+[ 99% 123454/123798] Install: out/target/product/c7ltechn/system/system_ext/priv-app/Updater/Updater.apk
+[ 99% 123455/123798] //packages/apps/ThemePicker:ThemePicker align [common]
+[ 99% 123456/123798] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/packages/apps/ThemePicker/ThemePicker/android_common/ThemePicker-unsigned.apk out/soong/.intermediates/packages/apps/ThemePicker/ThemePicker/android_common/aligned/ThemePicker.jar out/soong/.intermediates/packages/apps/ThemePicker/ThemePicker/android_common/package-res.apk
+[ 99% 123457/123798] Copy: out/target/product/c7ltechn/obj/ETC/NetworkStackOverlay_intermediates/package.apk
+[ 99% 123458/123798] Install: out/target/product/c7ltechn/system/product/overlay/NetworkStackOverlay.apk
+[ 99% 123459/123798] Copy: out/target/product/c7ltechn/obj/ETC/TrebuchetOverlay_intermediates/package.apk
+[ 99% 123460/123798] Install: out/target/product/c7ltechn/system/product/overlay/TrebuchetOverlay.apk
+[ 99% 123461/123798] //packages/apps/ThemePicker:ThemePicker signapk [common]
+[ 99% 123462/123798] //frameworks/base:ext hiddenapi encode dex [common]
+[ 99% 123463/123798] //frameworks/base:ext align [common]
+[ 99% 123464/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/ext_intermediates/javalib.jar
+[ 99% 123465/123798] Copy: out/target/product/c7ltechn/obj/JAVA_LIBRARIES/ext_intermediates/javalib.jar
+[ 99% 123466/123798] //external/icu/android_icu4j:core-icu4j hiddenapi encode dex [common apex10000]
+[ 99% 123467/123798] //external/icu/android_icu4j:core-icu4j align [common apex10000]
+[ 99% 123468/123798] //frameworks/base/libs/hwui:framework-graphics hiddenapi encode dex [common]
+[ 99% 123469/123798] //frameworks/base/libs/hwui:framework-graphics align [common]
+[ 99% 123470/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/framework-graphics_intermediates/javalib.jar
+[ 99% 123471/123798] Copy: out/target/product/c7ltechn/obj/JAVA_LIBRARIES/framework-graphics_intermediates/javalib.jar
+[ 99% 123472/123798] //frameworks/base:framework-minus-apex hiddenapi encode dex [common]
+[ 99% 123473/123798] //frameworks/base:framework-minus-apex align [common]
+[ 99% 123474/123798] //frameworks/opt/net/ims:ims-common hiddenapi encode dex [common]
+[ 99% 123475/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/framework-minus-apex_intermediates/javalib.jar
+[ 99% 123476/123798] Copy: out/target/product/c7ltechn/obj/JAVA_LIBRARIES/framework-minus-apex_intermediates/javalib.jar
+[ 99% 123477/123798] //frameworks/opt/net/ims:ims-common align [common]
+[ 99% 123478/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/ims-common_intermediates/javalib.jar
+[ 99% 123479/123798] Copy: out/target/product/c7ltechn/obj/JAVA_LIBRARIES/ims-common_intermediates/javalib.jar
+[ 99% 123480/123798] //frameworks/base:framework-platform-compat-config Extract compat/compat_config.xml and install it [common]
+[ 99% 123481/123798] target Prebuilt: framework-platform-compat-config (out/target/product/c7ltechn/obj/ETC/framework-platform-compat-config_intermediates/framework-platform-compat-config)
+[ 99% 123482/123798] Install: out/target/product/c7ltechn/system/etc/compatconfig/framework-platform-compat-config.xml
+[ 99% 123483/123798] cp out/soong/c7ltechn/dex_bootjars_input/core-icu4j.jar
+[ 99% 123484/123798] cp out/soong/c7ltechn/dex_bootjars_input/ext.jar
+[ 99% 123485/123798] cp out/soong/c7ltechn/dex_bootjars_input/framework-graphics.jar
+[ 99% 123486/123798] cp out/soong/c7ltechn/dex_bootjars_input/framework.jar
+[ 99% 123487/123798] target Package: TrebuchetQuickStep (out/target/product/c7ltechn/obj/APPS/TrebuchetQuickStep_intermediates/package.apk)
+[ 99% 123488/123798] cp out/soong/c7ltechn/dex_bootjars_input/ims-common.jar
+[ 99% 123489/123798] Install: out/target/product/c7ltechn/system/system_ext/priv-app/TrebuchetQuickStep/TrebuchetQuickStep.apk
+[ 99% 123490/123798] Copy: out/target/product/c7ltechn/obj/APPS/ThemePicker_intermediates/package.apk
+[ 99% 123491/123798] Install: out/target/product/c7ltechn/system/system_ext/priv-app/ThemePicker/ThemePicker.apk
+[ 99% 123492/123798] //frameworks/opt/telephony:telephony-common hiddenapi encode dex [common]
+[ 99% 123493/123798] //frameworks/opt/telephony:telephony-common align [common]
+[ 99% 123494/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/telephony-common_intermediates/javalib.jar
+[ 99% 123495/123798] Copy: out/target/product/c7ltechn/obj/JAVA_LIBRARIES/telephony-common_intermediates/javalib.jar
+[ 99% 123496/123798] cp out/soong/c7ltechn/dex_bootjars_input/telephony-common.jar
+[ 99% 123497/123798] //frameworks/opt/net/voip:voip-common hiddenapi encode dex [common]
+[ 99% 123498/123798] //frameworks/opt/net/voip:voip-common align [common]
+[ 99% 123499/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/voip-common_intermediates/javalib.jar
+[ 99% 123500/123798] Copy: out/target/product/c7ltechn/obj/JAVA_LIBRARIES/voip-common_intermediates/javalib.jar
+[ 99% 123501/123798] Install: out/target/product/c7ltechn/apex/art_boot_images/javalib/arm/boot.art
+[ 99% 123502/123798] Install: out/target/product/c7ltechn/apex/art_boot_images/javalib/arm64/boot.art
+[ 99% 123503/123798] cp out/soong/c7ltechn/dex_bootjars_input/voip-common.jar
+[ 99% 123504/123798] //frameworks/base/boot:platform-bootclasspath profile boot framework jars [common]
+[ 99% 123505/123798] Copy: out/target/product/c7ltechn/system/etc/boot-image.bprof
+[ 99% 123506/123798] //frameworks/base/boot:platform-bootclasspath profile boot jars [common]
+[ 99% 123507/123798] Copy: out/target/product/c7ltechn/system/etc/boot-image.prof
+[ 99% 123508/123798] //frameworks/base/libs/WindowManager/Shell:wm_shell_protolog-groups javac [common]
+[ 99% 123509/123798] //frameworks/base/libs/WindowManager/Shell:generate-wm_shell_protolog.json generate wm_shell_protolog.json
+[ 99% 123510/123798] //frameworks/base/libs/WindowManager/Shell:WindowManager-Shell jar [common]
+[ 99% 123511/123798] //frameworks/base/boot:platform-bootclasspath monolithic hidden API flags validation [common]
+[ 99% 123512/123798] //frameworks/base/libs/WindowManager/Shell:wm_shell_protolog_src generate wm_shell_protolog.srcjar
+[ 99% 123513/123798] //frameworks/base/libs/WindowManager/Shell:WindowManager-Shell kapt [common]
+warning: some JAR files in the classpath have the Kotlin Runtime library bundled into them. This may cause difficult to debug problems if there's a different version of the Kotlin Runtime library in the classpath. Consider removing these libraries from the classpath
+out/soong/.intermediates/prebuilts/tools/common/m2/kotlinx-coroutines-core/android_common/turbine-combined/kotlinx-coroutines-core.jar: warning: library has Kotlin runtime bundled into it
+[ 99% 123514/123798] //frameworks/base/boot:platform-bootclasspath dexpreopt boot jars arm64 [common]
+[ 99% 123515/123798] Copy: out/target/product/c7ltechn/system/framework/boot-core-icu4j.vdex
+[ 99% 123516/123798] Symlink: out/target/product/c7ltechn/system/framework/arm/boot-core-icu4j.vdex -> ../boot-core-icu4j.vdex
+[ 99% 123517/123798] Copy: out/target/product/c7ltechn/system/framework/boot-ext.vdex
+[ 99% 123518/123798] Symlink: out/target/product/c7ltechn/system/framework/arm/boot-ext.vdex -> ../boot-ext.vdex
+[ 99% 123519/123798] Copy: out/target/product/c7ltechn/system/framework/boot-framework-graphics.vdex
+[ 99% 123520/123798] Symlink: out/target/product/c7ltechn/system/framework/arm/boot-framework-graphics.vdex -> ../boot-framework-graphics.vdex
+[ 99% 123521/123798] Copy: out/target/product/c7ltechn/system/framework/boot-framework.vdex
+[ 99% 123522/123798] Symlink: out/target/product/c7ltechn/system/framework/arm/boot-framework.vdex -> ../boot-framework.vdex
+[ 99% 123523/123798] Copy: out/target/product/c7ltechn/system/framework/boot-telephony-common.vdex
+[ 99% 123524/123798] Symlink: out/target/product/c7ltechn/system/framework/arm/boot-telephony-common.vdex -> ../boot-telephony-common.vdex
+[ 99% 123525/123798] Copy: out/target/product/c7ltechn/system/framework/boot-voip-common.vdex
+[ 99% 123526/123798] Symlink: out/target/product/c7ltechn/system/framework/arm/boot-voip-common.vdex -> ../boot-voip-common.vdex
+[ 99% 123527/123798] Copy: out/target/product/c7ltechn/system/framework/boot-ims-common.vdex
+[ 99% 123528/123798] Symlink: out/target/product/c7ltechn/system/framework/arm/boot-ims-common.vdex -> ../boot-ims-common.vdex
+[ 99% 123529/123798] Copy: out/target/product/c7ltechn/system/framework/arm64/boot-core-icu4j.art
+[ 99% 123530/123798] Copy: out/target/product/c7ltechn/system/framework/arm64/boot-core-icu4j.oat
+[ 99% 123531/123798] Symlink: out/target/product/c7ltechn/system/framework/arm64/boot-core-icu4j.vdex -> ../boot-core-icu4j.vdex
+[ 99% 123532/123798] Copy: out/target/product/c7ltechn/system/framework/arm64/boot-ext.art
+[ 99% 123533/123798] Copy: out/target/product/c7ltechn/system/framework/arm64/boot-ext.oat
+[ 99% 123534/123798] Symlink: out/target/product/c7ltechn/system/framework/arm64/boot-ext.vdex -> ../boot-ext.vdex
+[ 99% 123535/123798] Copy: out/target/product/c7ltechn/system/framework/arm64/boot-framework-graphics.art
+[ 99% 123536/123798] Copy: out/target/product/c7ltechn/system/framework/arm64/boot-framework-graphics.oat
+[ 99% 123537/123798] Symlink: out/target/product/c7ltechn/system/framework/arm64/boot-framework-graphics.vdex -> ../boot-framework-graphics.vdex
+[ 99% 123538/123798] Copy: out/target/product/c7ltechn/symbols/system/framework/arm64/boot-framework.oat
+[ 99% 123539/123798] Copy: out/target/product/c7ltechn/symbols/system/framework/arm64/boot-framework-graphics.oat
+[ 99% 123540/123798] Copy: out/target/product/c7ltechn/symbols/system/framework/arm64/boot-ext.oat
+[ 99% 123541/123798] Copy: out/target/product/c7ltechn/symbols/system/framework/arm64/boot-telephony-common.oat
+[ 99% 123542/123798] Copy: out/target/product/c7ltechn/symbols/system/framework/arm64/boot-voip-common.oat
+[ 99% 123543/123798] Copy: out/target/product/c7ltechn/symbols/system/framework/arm64/boot-ims-common.oat
+[ 99% 123544/123798] Copy: out/target/product/c7ltechn/symbols/system/framework/arm64/boot-core-icu4j.oat
+[ 99% 123545/123798] target Prebuilt: dexpreopt_bootjar.boot_arm64 (out/target/product/c7ltechn/obj/ETC/dexpreopt_bootjar.boot_arm64_intermediates/boot-framework.art)
+[ 99% 123546/123798] Copy: out/target/product/c7ltechn/system/framework/arm64/boot-framework.oat
+[ 99% 123547/123798] Copy: out/target/product/c7ltechn/system/framework/arm64/boot-telephony-common.art
+[ 99% 123548/123798] Copy: out/target/product/c7ltechn/system/framework/arm64/boot-telephony-common.oat
+[ 99% 123549/123798] Copy: out/target/product/c7ltechn/system/framework/arm64/boot-voip-common.art
+[ 99% 123550/123798] Copy: out/target/product/c7ltechn/system/framework/arm64/boot-voip-common.oat
+[ 99% 123551/123798] Copy: out/target/product/c7ltechn/system/framework/arm64/boot-ims-common.art
+[ 99% 123552/123798] Copy: out/target/product/c7ltechn/system/framework/arm64/boot-ims-common.oat
+[ 99% 123553/123798] Symlink: out/target/product/c7ltechn/system/framework/arm64/boot-framework.vdex -> ../boot-framework.vdex
+[ 99% 123554/123798] Symlink: out/target/product/c7ltechn/system/framework/arm64/boot-telephony-common.vdex -> ../boot-telephony-common.vdex
+[ 99% 123555/123798] Symlink: out/target/product/c7ltechn/system/framework/arm64/boot-voip-common.vdex -> ../boot-voip-common.vdex
+[ 99% 123556/123798] Symlink: out/target/product/c7ltechn/system/framework/arm64/boot-ims-common.vdex -> ../boot-ims-common.vdex
+[ 99% 123557/123798] Install: out/target/product/c7ltechn/system/framework/arm64/boot-framework.art
+[ 99% 123558/123798] //external/xz-java:xz-java turbine [common]
+[ 99% 123559/123798] //external/xz-java:xz-java for turbine [common]
+[ 99% 123560/123798] //frameworks/base/boot:platform-bootclasspath dexpreopt boot jars arm [common]
+[ 99% 123561/123798] Copy: out/target/product/c7ltechn/system/framework/arm/boot-core-icu4j.art
+[ 99% 123562/123798] Copy: out/target/product/c7ltechn/system/framework/arm/boot-core-icu4j.oat
+[ 99% 123563/123798] Copy: out/target/product/c7ltechn/system/framework/arm/boot-ext.art
+[ 99% 123564/123798] Copy: out/target/product/c7ltechn/system/framework/arm/boot-ext.oat
+[ 99% 123565/123798] Copy: out/target/product/c7ltechn/system/framework/arm/boot-framework-graphics.art
+[ 99% 123566/123798] Copy: out/target/product/c7ltechn/system/framework/arm/boot-framework-graphics.oat
+[ 99% 123567/123798] Copy: out/target/product/c7ltechn/symbols/system/framework/arm/boot-framework.oat
+[ 99% 123568/123798] Copy: out/target/product/c7ltechn/symbols/system/framework/arm/boot-framework-graphics.oat
+[ 99% 123569/123798] Copy: out/target/product/c7ltechn/symbols/system/framework/arm/boot-ext.oat
+[ 99% 123570/123798] Copy: out/target/product/c7ltechn/symbols/system/framework/arm/boot-telephony-common.oat
+[ 99% 123571/123798] Copy: out/target/product/c7ltechn/symbols/system/framework/arm/boot-voip-common.oat
+[ 99% 123572/123798] Copy: out/target/product/c7ltechn/symbols/system/framework/arm/boot-ims-common.oat
+[ 99% 123573/123798] Copy: out/target/product/c7ltechn/symbols/system/framework/arm/boot-core-icu4j.oat
+[ 99% 123574/123798] target Prebuilt: dexpreopt_bootjar.boot_arm (out/target/product/c7ltechn/obj/ETC/dexpreopt_bootjar.boot_arm_intermediates/boot-framework.art)
+[ 99% 123575/123798] Copy: out/target/product/c7ltechn/system/framework/arm/boot-framework.oat
+[ 99% 123576/123798] Copy: out/target/product/c7ltechn/system/framework/arm/boot-telephony-common.art
+[ 99% 123577/123798] Copy: out/target/product/c7ltechn/system/framework/arm/boot-telephony-common.oat
+[ 99% 123578/123798] Copy: out/target/product/c7ltechn/system/framework/arm/boot-voip-common.art
+[ 99% 123579/123798] Copy: out/target/product/c7ltechn/system/framework/arm/boot-voip-common.oat
+[ 99% 123580/123798] Copy: out/target/product/c7ltechn/system/framework/arm/boot-ims-common.art
+[ 99% 123581/123798] Copy: out/target/product/c7ltechn/system/framework/arm/boot-ims-common.oat
+[ 99% 123582/123798] Install: out/target/product/c7ltechn/system/framework/arm/boot-framework.art
+[ 99% 123583/123798] Install: out/target/product/c7ltechn/system/framework/ext.jar
+[ 99% 123584/123798] Install: out/target/product/c7ltechn/system/framework/framework-graphics.jar
+[ 99% 123585/123798] Install: out/target/product/c7ltechn/system/framework/ims-common.jar
+[ 99% 123586/123798] Install: out/target/product/c7ltechn/system/framework/telephony-common.jar
+[ 99% 123587/123798] Install: out/target/product/c7ltechn/system/framework/voip-common.jar
+[ 99% 123588/123798] //packages/modules/Wifi/service:service-wifi r8 [common apex30]
+Warning: Missing class android.compat.annotation.UnsupportedAppUsage (referenced from: void com.android.server.wifi.util.XmlUtilHelper.beginDocument(org.xmlpull.v1.XmlPullParser, java.lang.String) and 6 other contexts)
+Missing class com.google.errorprone.annotations.CompileTimeConstant (referenced from: com.android.server.wifi.WifiLog$LogMessage com.android.server.wifi.WifiLog.dump(java.lang.String) and 9 other contexts)
+Missing class javax.annotation.CheckReturnValue (referenced from: com.android.server.wifi.WifiLog$LogMessage com.android.server.wifi.WifiLog$LogMessage.c(char) and 10 other contexts)
+Missing class javax.annotation.Nullable (referenced from: android.net.wifi.SoftApConfiguration com.android.server.wifi.SoftApModeConfiguration.mSoftApConfig and 5 other contexts)
+Missing class javax.annotation.concurrent.GuardedBy (referenced from: android.app.AlarmManager$OnAlarmListener com.android.server.wifi.scanner.WificondScannerImpl.mScanTimeoutListener)
+Missing class javax.annotation.concurrent.NotThreadSafe (referenced from: com.android.server.wifi.NetworkSuggestionNominator and 5 other contexts)
+Missing class javax.annotation.concurrent.ThreadSafe (referenced from: com.android.server.wifi.Clock and 6 other contexts)
+[ 99% 123589/123798] //external/apache-commons-compress:apache-commons-compress turbine [common]
+[ 99% 123590/123798] //external/apache-commons-compress:apache-commons-compress for turbine [common]
+[ 99% 123591/123798] //frameworks/base/packages/PackageInstaller:PackageInstaller javac [common]
+[ 99% 123592/123798] //external/apache-commons-compress:apache-commons-compress javac [common]
+[ 99% 123593/123798] //packages/modules/Wifi/service:service-wifi align [common apex30]
+[ 99% 123594/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/service-wifi.com.android.wifi_intermediates/javalib.jar
+[ 99% 123595/123798] Copy: out/target/product/c7ltechn/obj/JAVA_LIBRARIES/service-wifi.com.android.wifi_intermediates/javalib.jar
+[ 99% 123596/123798] Install: out/target/product/c7ltechn/system/apex/com.android.wifi/javalib/service-wifi.jar
+[ 99% 123597/123798] Install: out/target/product/c7ltechn/fake_packages/com.android.wifi-timestamp
