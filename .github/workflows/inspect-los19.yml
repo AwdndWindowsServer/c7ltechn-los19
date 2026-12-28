@@ -39,7 +39,14 @@ jobs:
         run: |
           set -uo pipefail
           ls -lh dl
-          ( cd dl && sha256sum --strict -c SHA256SUMS )
+          (
+            cd dl || exit 1
+            test -s boot.img && test -s system.img.gz || exit 1
+            # sha256sum -c alone accepts a manifest covering only the logs.
+            awk 'NF != 2 || $2 !~ /^(boot[.]img|system[.]img[.]gz|build[.]log|resources[.]log|lineage-19[.]1-[A-Za-z0-9_.-]+[.]zip)$/ || ++seen[$2] != 1 {bad=1}
+                 END {exit (bad || !seen["boot.img"] || !seen["system.img.gz"])}' SHA256SUMS || exit 1
+            sha256sum --strict -c SHA256SUMS
+          )
           set +e
           python3 scripts/inspect-artifacts.py dl report.md 2>&1 | tee inspect.log
           rc=${PIPESTATUS[0]}
