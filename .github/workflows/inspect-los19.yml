@@ -39,8 +39,22 @@ jobs:
         run: |
           set -uo pipefail
           ls -lh dl
+          ( cd dl && sha256sum --strict -c SHA256SUMS )
+          set +e
           python3 scripts/inspect-artifacts.py dl report.md 2>&1 | tee inspect.log
-          cat report.md >> $GITHUB_STEP_SUMMARY || true
+          rc=${PIPESTATUS[0]}
+          cat report.md >> "$GITHUB_STEP_SUMMARY" 2>/dev/null || true
+          exit "$rc"
+
+      - name: Upload inspection evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: c7-inspection-${{ inputs.run_id }}
+          path: |
+            report.md
+            inspect.log
+          if-no-files-found: warn
 
       - name: Save report to branch
         if: always()
