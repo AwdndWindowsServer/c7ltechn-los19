@@ -1,0 +1,9 @@
+# Define the enabled RIL service before vendor's init.chip_special.rc and
+# rild.rc. Android init keeps the first definition of a service unless the
+# later one has "override", so parsing order matters.
+service ril-daemon /vendor/bin/hw/rild -l ${vendor.sec.rild.libpath}
+    class main
+    user radio
+    group radio cache inet misc audio log oem_2901 system drmrpc vpn readproc wakelock oem_5432
+    capabilities BLOCK_SUSPEND NET_ADMIN NET_RAW SYS_ADMIN CHOWN DAC_READ_SEARCH
+    socket sap_uim_socket1 stream 660 bluetooth bluetooth

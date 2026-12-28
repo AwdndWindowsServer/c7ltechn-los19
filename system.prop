@@ -1,0 +1,13 @@
+# Samsung Galaxy C7 (SM-C7000) stock radio properties
+
+# Modem firmware is mounted at /firmware-modem; /vendor is /system/vendor here.
+vendor.sec.rild.libpath=/vendor/lib64/libsec-ril.so
+vendor.sec.rild.libpath2=/vendor/lib64/libsec-ril-dsds.so
+telephony.lteOnCdmaDevice=1
+persist.radio.multisim.config=dsds
+persist.radio.lte_vrte_ltd=1
+persist.radio.apm_sim_not_pwdn=1
+persist.radio.add_power_save=1
+persist.radio.new.profid=true
+persist.radio.atfwd.start=true
+persist.radio.sib16_support=1

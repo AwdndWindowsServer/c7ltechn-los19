@@ -40,6 +40,7 @@ PRODUCT_COPY_FILES += \
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/fstab.qcom:$(TARGET_COPY_OUT_VENDOR)/etc/fstab.qcom \
     $(LOCAL_PATH)/init.qcom.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/init.qcom.rc \
+    $(LOCAL_PATH)/init.00_ril.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.00_ril.rc \
     $(LOCAL_PATH)/ueventd.qcom.rc:$(TARGET_COPY_OUT_VENDOR)/ueventd.rc
 
 # GPU zap firmware required by the kgsl-hyp blob; the stock vendor tree omits it.
@@ -60,6 +61,9 @@ PRODUCT_DEFAULT_PROPERTY_OVERRIDES += \
     ro.crypto.state=unencrypted \
     ro.kernel.ebpf.supported=false \
     debug.sf.disable_backpressure=1
+
+# Stock radio and modem properties (appended to build.prop).
+TARGET_SYSTEM_PROP += $(LOCAL_PATH)/system.prop
 
 # Audio: stock 32-bit audio.primary.msm8953.so blob is loaded by the HIDL
 # audio service (primary audio HAL 7.0).

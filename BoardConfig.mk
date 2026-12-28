@@ -50,6 +50,9 @@ BOARD_SYSTEMIMAGE_FILE_SYSTEM_TYPE := ext4
 TARGET_USERIMAGES_USE_EXT4 := true
 TARGET_USERIMAGES_USE_F2FS := true
 
+# Mount points used by the stock init scripts (outside fstab).
+BOARD_ROOT_EXTRA_FOLDERS += efs persist dsp firmware firmware-modem
+
 # Non-Treble: vendor inside system, no vendor partition and no VNDK.
 TARGET_COPY_OUT_VENDOR := system/vendor
 TARGET_COPY_OUT_PRODUCT := system/product
