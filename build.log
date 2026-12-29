@@ -1,25 +1,4 @@
-/obj/APPS/SecureElement_intermediates/package.apk
-[ 98% 122030/123798] Install: out/target/product/c7ltechn/system/app/SecureElement/SecureElement.apk
-[ 98% 122031/123798] //frameworks/base/packages/services/Proxy:ProxyHandler r8 [common]
-[ 98% 122032/123798] Copy: out/target/common/obj/APPS/ProxyHandler_intermediates/proguard_dictionary
-[ 98% 122033/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/ProxyHandler_intermediates/proguard_dictionary
-[ 98% 122034/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_usage_intermediates/APPS/ProxyHandler_intermediates/proguard_usage.zip
-[ 98% 122035/123798] //frameworks/base/packages/services/Proxy:ProxyHandler align [common]
-[ 98% 122036/123798] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/frameworks/base/packages/services/Proxy/ProxyHandler/android_common/ProxyHandler-unsigned.apk out/soong/.intermediates/frameworks/base/packages/services/Proxy/ProxyHandler/android_common/aligned/ProxyHandler.jar out/soong/.intermediates/frameworks/base/packages/services/Proxy/ProxyHandler/android_common/package-res.apk
-[ 98% 122037/123798] //frameworks/base/packages/services/Proxy:ProxyHandler signapk [common]
-[ 98% 122038/123798] Copy: out/target/product/c7ltechn/obj/APPS/ProxyHandler_intermediates/package.apk
-[ 98% 122039/123798] Install: out/target/product/c7ltechn/system/priv-app/ProxyHandler/ProxyHandler.apk
-[ 98% 122040/123798] //frameworks/base/packages/SettingsLib/DisplayDensityUtils:SettingsLibDisplayDensityUtils turbine [common]
-[ 98% 122041/123798] //frameworks/base/packages/SettingsLib/DisplayDensityUtils:SettingsLibDisplayDensityUtils for turbine [common]
-[ 98% 122042/123798] //frameworks/base/packages/SettingsLib/DisplayDensityUtils:SettingsLibDisplayDensityUtils javac [common]
-[ 98% 122043/123798] //frameworks/base/packages/SettingsLib/Tile:SettingsLibTile turbine [common]
-[ 98% 122044/123798] //frameworks/base/packages/SettingsLib/Tile:SettingsLibTile for turbine [common]
-[ 98% 122045/123798] //frameworks/base/packages/PrintSpooler:PrintSpooler r8 [common]
-[ 98% 122046/123798] Copy: out/target/common/obj/APPS/PrintSpooler_intermediates/proguard_dictionary
-[ 98% 122047/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/PrintSpooler_intermediates/proguard_dictionary
-[ 98% 122048/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_usage_intermediates/APPS/PrintSpooler_intermediates/proguard_usage.zip
-[ 98% 122049/123798] //frameworks/base/packages/PrintSpooler:PrintSpooler align [common]
-[ 98% 122050/123798] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/frameworks/base/packages/PrintSpooler/PrintSpooler/android_common/PrintSpooler-unsigned.apk out/soong/.intermediates/frameworks/base/packages/PrintSpooler/PrintSpooler/android_common/aligned/PrintSpooler.jar out/soong/.intermediates/frameworks/base/packages/PrintSpooler/PrintSpooler/android_common/package-res.apk
+ooler/PrintSpooler/android_common/PrintSpooler-unsigned.apk out/soong/.intermediates/frameworks/base/packages/PrintSpooler/PrintSpooler/android_common/aligned/PrintSpooler.jar out/soong/.intermediates/frameworks/base/packages/PrintSpooler/PrintSpooler/android_common/package-res.apk
 [ 98% 122051/123798] //frameworks/base/packages/SettingsLib/AdaptiveIcon:SettingsLibAdaptiveIcon turbine [common]
 [ 98% 122052/123798] //frameworks/base/packages/SettingsLib/AdaptiveIcon:SettingsLibAdaptiveIcon for turbine [common]
 [ 98% 122053/123798] //frameworks/base/packages/PrintSpooler:PrintSpooler signapk [common]
@@ -2551,3 +2530,28 @@ Missing class org.jetbrains.annotations.Nullable (referenced from: java.lang.Str
 [ 99% 123778/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/SystemUI_intermediates/classes.jar
 [ 99% 123779/123798] Copy: out/target/product/c7ltechn/obj/APPS/Settings_intermediates/package.apk
 [ 99% 123780/123798] Install: out/target/product/c7ltechn/system/system_ext/priv-app/Settings/Settings.apk
+[ 99% 123781/123798] //frameworks/base/packages/SystemUI:SystemUI r8 [common]
+Warning: Missing class android.compat.annotation.UnsupportedAppUsage (referenced from: void com.android.systemui.people.widget.PeopleBackupHelper.writeNewStateDescription(android.os.ParcelFileDescriptor))
+Missing class android.support.annotation.Keep (referenced from: kotlinx.coroutines.android.AndroidExceptionPreHandler)
+Missing class org.jetbrains.annotations.NotNull (referenced from: java.util.List com.android.keyguard.FontInterpolator$VarFontKey.sortedAxes and 4980 other contexts)
+Missing class org.jetbrains.annotations.Nullable (referenced from: android.graphics.fonts.Font com.android.keyguard.FontInterpolator$InterpKey.l and 1151 other contexts)
+[ 99% 123782/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_usage_intermediates/APPS/SystemUI_intermediates/proguard_usage.zip
+[ 99% 123783/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/SystemUI_intermediates/proguard_dictionary
+[ 99% 123784/123798] //frameworks/base/packages/SystemUI:SystemUI align [common]
+[ 99% 123785/123798] Copy: out/target/common/obj/APPS/SystemUI_intermediates/proguard_dictionary
+[ 99% 123786/123798] //frameworks/base/packages/SystemUI:SystemUI for dex resources [common]
+[ 99% 123787/123798] //frameworks/base/packages/SystemUI:SystemUI align [common]
+[ 99% 123788/123798] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/frameworks/base/packages/SystemUI/SystemUI/android_common/SystemUI-unsigned.apk out/soong/.intermediates/frameworks/base/packages/SystemUI/SystemUI/android_common/dex-withres-aligned/SystemUI.jar out/soong/.intermediates/frameworks/base/packages/SystemUI/SystemUI/android_common/package-res.apk
+[ 99% 123789/123798] //frameworks/base/packages/SystemUI:SystemUI signapk [common]
+[ 99% 123790/123798] Copy: out/target/product/c7ltechn/obj/APPS/SystemUI_intermediates/package.apk
+[ 99% 123791/123798] Install: out/target/product/c7ltechn/system/system_ext/priv-app/SystemUI/SystemUI.apk
+[ 99% 123792/123798] build out/target/product/c7ltechn/obj/NOTICE.txt
+[ 99% 123793/123798] build out/target/product/c7ltechn/obj/NOTICE.html.gz
+[ 99% 123794/123798] build out/target/product/c7ltechn/system/etc/NOTICE.html.gz
+[ 99% 123795/123798] build out/target/product/c7ltechn/system/etc/linker.config.pb
+[ 99% 123796/123798] Installed file list: out/target/product/c7ltechn/installed-files.txt
+[ 99% 123797/123798] Target system fs image: out/target/product/c7ltechn/obj/PACKAGING/systemimage_intermediates/system.img
+[100% 123798/123798] Install system fs image: out/target/product/c7ltechn/system.img
+
+#### build completed successfully (05:06:47 (hh:mm:ss)) ####
+
