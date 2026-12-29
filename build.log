@@ -1,233 +1,4 @@
-:libbt-bta clang++ hh/bta_hh_act.cc
-[ 81% 101119/123798] //system/bt/bta:libbt-bta clang++ hh/bta_hh_cfg.cc
-[ 81% 101120/123798] //system/bt/bta:libbt-bta clang++ hh/bta_hh_main.cc
-[ 81% 101121/123798] //system/bt/bta:libbt-bta clang++ hh/bta_hh_utils.cc
-[ 81% 101122/123798] //system/bt/bta:libbt-bta clang++ hd/bta_hd_act.cc
-[ 81% 101123/123798] //system/bt/bta:libbt-bta clang++ hh/bta_hh_le.cc
-[ 81% 101124/123798] //system/bt/bta:libbt-bta clang++ hd/bta_hd_api.cc
-[ 81% 101125/123798] //system/bt/bta:libbt-bta clang++ hd/bta_hd_main.cc
-[ 81% 101126/123798] //system/bt/bta:libbt-bta clang++ jv/bta_jv_cfg.cc
-[ 81% 101127/123798] //system/bt/bta:libbt-bta clang++ pan/bta_pan_act.cc
-[ 81% 101128/123798] //system/bt/bta:libbt-bta clang++ jv/bta_jv_act.cc
-[ 81% 101129/123798] //system/bt/bta:libbt-bta clang++ jv/bta_jv_api.cc
-[ 81% 101130/123798] //system/bt/bta:libbt-bta clang++ pan/bta_pan_api.cc
-[ 81% 101131/123798] //system/bt/bta:libbt-bta clang++ pan/bta_pan_ci.cc
-[ 81% 101132/123798] //system/bt/bta:libbt-bta clang++ pan/bta_pan_main.cc
-[ 81% 101133/123798] //system/bt/bta:libbt-bta clang++ sdp/bta_sdp.cc
-[ 81% 101134/123798] //system/bt/bta:libbt-bta clang++ sdp/bta_sdp_act.cc
-[ 81% 101135/123798] //system/bt/bta:libbt-bta clang++ sdp/bta_sdp_cfg.cc
-[ 81% 101136/123798] //system/bt/bta:libbt-bta clang++ sdp/bta_sdp_api.cc
-[ 81% 101137/123798] //system/bt/bta:libbt-bta clang++ sys/bta_sys_conn.cc
-[ 81% 101138/123798] //system/bt/bta:libbt-bta clang++ sys/utl.cc
-[ 81% 101139/123798] //system/bt/bta:libbt-bta clang++ sys/bta_sys_main.cc
-[ 81% 101140/123798] //system/bt/bta:libbt-bta static link libbt-bta.a
-[ 81% 101141/123798] //system/bt/bta:libbt-bta clang++ ag/bta_ag_act.cc [arm]
-[ 81% 101142/123798] //system/bt/bta:libbt-bta clang++ ag/bta_ag_at.cc [arm]
-[ 81% 101143/123798] //system/bt/bta:libbt-bta clang++ ag/bta_ag_api.cc [arm]
-[ 81% 101144/123798] //system/bt/bta:libbt-bta clang++ ag/bta_ag_cfg.cc [arm]
-[ 81% 101145/123798] //system/bt/bta:libbt-bta clang++ ag/bta_ag_main.cc [arm]
-[ 81% 101146/123798] //system/bt/bta:libbt-bta clang++ ag/bta_ag_cmd.cc [arm]
-[ 81% 101147/123798] //system/bt/bta:libbt-bta clang++ ag/bta_ag_rfc.cc [arm]
-[ 81% 101148/123798] //system/bt/bta:libbt-bta clang++ ag/bta_ag_sco.cc [arm]
-[ 81% 101149/123798] //system/bt/bta:libbt-bta clang++ ar/bta_ar.cc [arm]
-[ 81% 101150/123798] //system/bt/bta:libbt-bta clang++ ag/bta_ag_sdp.cc [arm]
-[ 81% 101151/123798] //system/bt/bta:libbt-bta clang++ av/bta_av_api.cc [arm]
-[ 81% 101152/123798] //system/bt/bta:libbt-bta clang++ av/bta_av_cfg.cc [arm]
-[ 81% 101153/123798] //system/bt/bta:libbt-bta clang++ av/bta_av_ci.cc [arm]
-[ 81% 101154/123798] //system/bt/bta:libbt-bta clang++ av/bta_av_act.cc [arm]
-[ 81% 101155/123798] //system/bt/bta:libbt-bta clang++ av/bta_av_aact.cc [arm]
-[ 81% 101156/123798] //system/bt/bta:libbt-bta clang++ av/bta_av_ssm.cc [arm]
-[ 81% 101157/123798] //system/bt/bta:libbt-bta clang++ av/bta_av_main.cc [arm]
-[ 81% 101158/123798] //system/bt/bta:libbt-bta clang++ dm/bta_dm_cfg.cc [arm]
-[ 81% 101159/123798] //system/bt/bta:libbt-bta clang++ dm/bta_dm_api.cc [arm]
-[ 81% 101160/123798] //system/bt/bta:libbt-bta clang++ dm/bta_dm_act.cc [arm]
-[ 81% 101161/123798] //system/bt/bta:libbt-bta clang++ dm/bta_dm_main.cc [arm]
-[ 81% 101162/123798] //system/bt/bta:libbt-bta clang++ dm/bta_dm_ci.cc [arm]
-[ 81% 101163/123798] //system/bt/bta:libbt-bta clang++ dm/bta_dm_pm.cc [arm]
-[ 81% 101164/123798] //system/bt/bta:libbt-bta clang++ gatt/bta_gattc_api.cc [arm]
-[ 81% 101165/123798] //system/bt/bta:libbt-bta clang++ gatt/bta_gattc_cache.cc [arm]
-[ 81% 101166/123798] //system/bt/bta:libbt-bta clang++ gatt/bta_gattc_act.cc [arm]
-[ 81% 101167/123798] //system/bt/bta:libbt-bta clang++ gatt/bta_gattc_main.cc [arm]
-[ 81% 101168/123798] //system/bt/bta:libbt-bta clang++ gatt/bta_gattc_queue.cc [arm]
-[ 81% 101169/123798] //system/bt/bta:libbt-bta clang++ gatt/bta_gattc_utils.cc [arm]
-[ 81% 101170/123798] //system/bt/bta:libbt-bta clang++ gatt/bta_gatts_act.cc [arm]
-[ 81% 101171/123798] //system/bt/bta:libbt-bta clang++ gatt/bta_gatts_main.cc [arm]
-[ 81% 101172/123798] //system/bt/bta:libbt-bta clang++ gatt/bta_gatts_api.cc [arm]
-[ 81% 101173/123798] //system/bt/bta:libbt-bta clang++ gatt/bta_gatts_utils.cc [arm]
-[ 81% 101174/123798] //system/bt/bta:libbt-bta clang++ gatt/database.cc [arm]
-[ 81% 101175/123798] //system/bt/bta:libbt-bta clang++ gatt/database_builder.cc [arm]
-[ 81% 101176/123798] //system/bt/bta:libbt-bta clang++ vc/device.cc [arm]
-[ 81% 101177/123798] //system/bt/bta:libbt-bta clang++ vc/vc.cc [arm]
-[ 81% 101178/123798] //system/bt/bta:libbt-bta clang++ hf_client/bta_hf_client_act.cc [arm]
-[ 81% 101179/123798] //system/bt/bta:libbt-bta clang++ hf_client/bta_hf_client_api.cc [arm]
-[ 81% 101180/123798] //system/bt/bta:libbt-bta clang++ hearing_aid/hearing_aid_audio_source.cc [arm]
-[ 81% 101181/123798] //system/bt/bta:libbt-bta clang++ hearing_aid/hearing_aid.cc [arm]
-[ 81% 101182/123798] //system/bt/bta:libbt-bta clang++ hf_client/bta_hf_client_main.cc [arm]
-[ 81% 101183/123798] //system/bt/bta:libbt-bta clang++ hf_client/bta_hf_client_at.cc [arm]
-[ 81% 101184/123798] //system/bt/bta:libbt-bta clang++ hf_client/bta_hf_client_rfc.cc [arm]
-[ 81% 101185/123798] //system/bt/bta:libbt-bta clang++ hf_client/bta_hf_client_sco.cc [arm]
-[ 81% 101186/123798] //system/bt/bta:libbt-bta clang++ hf_client/bta_hf_client_sdp.cc [arm]
-[ 81% 101187/123798] //system/bt/bta:libbt-bta clang++ hh/bta_hh_act.cc [arm]
-[ 81% 101188/123798] //system/bt/bta:libbt-bta clang++ hh/bta_hh_api.cc [arm]
-[ 81% 101189/123798] //system/bt/bta:libbt-bta clang++ hh/bta_hh_cfg.cc [arm]
-[ 81% 101190/123798] //system/bt/bta:libbt-bta clang++ hh/bta_hh_main.cc [arm]
-[ 81% 101191/123798] //system/bt/bta:libbt-bta clang++ hd/bta_hd_act.cc [arm]
-[ 81% 101192/123798] //system/bt/bta:libbt-bta clang++ hh/bta_hh_utils.cc [arm]
-[ 81% 101193/123798] //system/bt/bta:libbt-bta clang++ hh/bta_hh_le.cc [arm]
-[ 81% 101194/123798] //system/bt/bta:libbt-bta clang++ hd/bta_hd_api.cc [arm]
-[ 81% 101195/123798] //system/bt/bta:libbt-bta clang++ hd/bta_hd_main.cc [arm]
-[ 81% 101196/123798] //system/bt/bta:libbt-bta clang++ jv/bta_jv_cfg.cc [arm]
-[ 81% 101197/123798] //system/bt/bta:libbt-bta clang++ jv/bta_jv_act.cc [arm]
-[ 81% 101198/123798] //system/bt/bta:libbt-bta clang++ pan/bta_pan_act.cc [arm]
-[ 81% 101199/123798] //system/bt/bta:libbt-bta clang++ pan/bta_pan_api.cc [arm]
-[ 81% 101200/123798] //system/bt/bta:libbt-bta clang++ jv/bta_jv_api.cc [arm]
-[ 81% 101201/123798] //system/bt/bta:libbt-bta clang++ pan/bta_pan_ci.cc [arm]
-[ 81% 101202/123798] //system/bt/bta:libbt-bta clang++ pan/bta_pan_main.cc [arm]
-[ 81% 101203/123798] //system/bt/bta:libbt-bta clang++ sdp/bta_sdp.cc [arm]
-[ 81% 101204/123798] //system/bt/bta:libbt-bta clang++ sdp/bta_sdp_act.cc [arm]
-[ 81% 101205/123798] //system/bt/bta:libbt-bta clang++ sdp/bta_sdp_cfg.cc [arm]
-[ 81% 101206/123798] //system/bt/bta:libbt-bta clang++ sdp/bta_sdp_api.cc [arm]
-[ 81% 101207/123798] //system/bt/bta:libbt-bta clang++ sys/bta_sys_conn.cc [arm]
-[ 81% 101208/123798] //system/bt/bta:libbt-bta clang++ sys/utl.cc [arm]
-[ 81% 101209/123798] //system/bt/bta:libbt-bta clang++ sys/bta_sys_main.cc [arm]
-[ 81% 101210/123798] //system/bt/bta:libbt-bta static link libbt-bta.a [arm]
-[ 81% 101211/123798] //system/bt/common:libbt-common clang++ address_obfuscator.cc
-[ 81% 101212/123798] //system/bt/common:libbt-common clang++ message_loop_thread.cc
-[ 81% 101213/123798] //system/bt/common:libbt-common clang++ os_utils.cc
-[ 81% 101214/123798] //system/bt/common:libbt-common clang++ metric_id_allocator.cc
-[ 81% 101215/123798] //system/bt/common:libbt-common clang++ time_util.cc
-[ 81% 101216/123798] //system/bt/common:libbt-common clang++ once_timer.cc
-[ 81% 101217/123798] //system/bt/common:libbt-common clang++ stop_watch_legacy.cc
-[ 81% 101218/123798] //system/bt/common:libbt-common clang++ address_obfuscator.cc [arm]
-[ 81% 101219/123798] //system/bt/common:libbt-common clang++ repeating_timer.cc
-[ 81% 101220/123798] //system/bt/common:libbt-common clang++ metrics.cc
-[ 81% 101221/123798] //system/bt/common:libbt-common static link libbt-common.a
-[ 81% 101222/123798] //system/bt/common:libbt-common clang++ message_loop_thread.cc [arm]
-[ 81% 101223/123798] //system/bt/common:libbt-common clang++ os_utils.cc [arm]
-[ 81% 101224/123798] //system/bt/common:libbt-common clang++ metric_id_allocator.cc [arm]
-[ 81% 101225/123798] //system/bt/common:libbt-common clang++ time_util.cc [arm]
-[ 81% 101226/123798] //system/bt/common:libbt-common clang++ stop_watch_legacy.cc [arm]
-[ 81% 101227/123798] //system/bt/common:libbt-common clang++ once_timer.cc [arm]
-[ 81% 101228/123798] //system/bt/common:libbt-common clang++ repeating_timer.cc [arm]
-[ 81% 101229/123798] //system/bt/common:libbt-common clang++ metrics.cc [arm]
-[ 81% 101230/123798] //system/bt/hci:libbt-hci clang++ src/btsnoop_mem.cc
-[ 81% 101231/123798] //system/bt/common:libbt-common static link libbt-common.a [arm]
-[ 81% 101232/123798] //system/bt/hci:libbt-hci clang++ src/btsnoop_net.cc
-[ 81% 101233/123798] //system/bt/hci:libbt-hci clang++ src/buffer_allocator.cc
-[ 81% 101234/123798] //system/bt/hci:libbt-hci clang++ src/hci_inject.cc
-[ 81% 101235/123798] //system/bt/hci:libbt-hci clang++ src/btsnoop.cc
-[ 81% 101236/123798] //system/bt/hci:libbt-hci clang++ src/hci_packet_factory.cc
-[ 81% 101237/123798] //system/bt/hci:libbt-hci clang++ src/hci_layer_android.cc
-[ 81% 101238/123798] //system/bt/hci:libbt-hci clang++ src/hci_packet_parser.cc
-[ 81% 101239/123798] //system/bt/hci:libbt-hci clang++ src/hci_layer.cc
-[ 81% 101240/123798] //system/bt/hci:libbt-hci clang++ src/packet_fragmenter.cc
-[ 81% 101241/123798] //system/bt/hci:libbt-hci static link libbt-hci.a
-[ 81% 101242/123798] //system/bt/hci:libbt-hci clang++ src/btsnoop_mem.cc [arm]
-[ 81% 101243/123798] //system/bt/hci:libbt-hci clang++ src/btsnoop_net.cc [arm]
-[ 81% 101244/123798] //system/bt/hci:libbt-hci clang++ src/buffer_allocator.cc [arm]
-[ 81% 101245/123798] //system/bt/hci:libbt-hci clang++ src/hci_inject.cc [arm]
-[ 81% 101246/123798] //system/bt/hci:libbt-hci clang++ src/btsnoop.cc [arm]
-[ 81% 101247/123798] //system/bt/hci:libbt-hci clang++ src/hci_packet_factory.cc [arm]
-[ 81% 101248/123798] //system/bt/hci:libbt-hci clang++ src/hci_layer_android.cc [arm]
-[ 81% 101249/123798] //system/bt/embdrv/sbc/decoder:libbt-sbc-decoder clang srce/alloc.c
-[ 81% 101250/123798] //system/bt/hci:libbt-hci clang++ src/hci_packet_parser.cc [arm]
-[ 81% 101251/123798] //system/bt/embdrv/sbc/decoder:libbt-sbc-decoder clang srce/bitalloc.c
-[ 81% 101252/123798] //system/bt/embdrv/sbc/decoder:libbt-sbc-decoder clang srce/bitalloc-sbc.c
-[ 81% 101253/123798] //system/bt/embdrv/sbc/decoder:libbt-sbc-decoder clang srce/bitstream-decode.c
-[ 81% 101254/123798] //system/bt/embdrv/sbc/decoder:libbt-sbc-decoder clang srce/decoder-oina.c
-[ 81% 101255/123798] //system/bt/embdrv/sbc/decoder:libbt-sbc-decoder clang srce/decoder-private.c
-[ 81% 101256/123798] //system/bt/embdrv/sbc/decoder:libbt-sbc-decoder clang srce/dequant.c
-[ 81% 101257/123798] //system/bt/embdrv/sbc/decoder:libbt-sbc-decoder clang srce/decoder-sbc.c
-[ 81% 101258/123798] //system/bt/embdrv/sbc/decoder:libbt-sbc-decoder clang srce/framing-sbc.c
-[ 81% 101259/123798] //system/bt/embdrv/sbc/decoder:libbt-sbc-decoder clang srce/framing.c
-[ 81% 101260/123798] //system/bt/embdrv/sbc/decoder:libbt-sbc-decoder clang srce/oi_codec_version.c
-[ 81% 101261/123798] //system/bt/embdrv/sbc/decoder:libbt-sbc-decoder clang srce/synthesis-dct8.c
-[ 81% 101262/123798] //system/bt/embdrv/sbc/decoder:libbt-sbc-decoder clang srce/synthesis-sbc.c
-[ 81% 101263/123798] //system/bt/hci:libbt-hci clang++ src/hci_layer.cc [arm]
-[ 81% 101264/123798] //system/bt/embdrv/sbc/decoder:libbt-sbc-decoder clang srce/synthesis-8-generated.c
-[ 81% 101265/123798] //system/bt/embdrv/sbc/decoder:libbt-sbc-decoder static link libbt-sbc-decoder.a
-[ 81% 101266/123798] //system/bt/embdrv/sbc/decoder:libbt-sbc-decoder clang srce/alloc.c [arm]
-[ 81% 101267/123798] //system/bt/embdrv/sbc/decoder:libbt-sbc-decoder clang srce/bitalloc-sbc.c [arm]
-[ 81% 101268/123798] //system/bt/embdrv/sbc/decoder:libbt-sbc-decoder clang srce/bitstream-decode.c [arm]
-[ 81% 101269/123798] //system/bt/embdrv/sbc/decoder:libbt-sbc-decoder clang srce/bitalloc.c [arm]
-[ 81% 101270/123798] //system/bt/embdrv/sbc/decoder:libbt-sbc-decoder clang srce/decoder-oina.c [arm]
-[ 81% 101271/123798] //system/bt/embdrv/sbc/decoder:libbt-sbc-decoder clang srce/dequant.c [arm]
-[ 81% 101272/123798] //system/bt/embdrv/sbc/decoder:libbt-sbc-decoder clang srce/decoder-private.c [arm]
-[ 81% 101273/123798] //system/bt/embdrv/sbc/decoder:libbt-sbc-decoder clang srce/framing-sbc.c [arm]
-[ 81% 101274/123798] //system/bt/embdrv/sbc/decoder:libbt-sbc-decoder clang srce/framing.c [arm]
-[ 81% 101275/123798] //system/bt/embdrv/sbc/decoder:libbt-sbc-decoder clang srce/oi_codec_version.c [arm]
-[ 81% 101276/123798] //system/bt/embdrv/sbc/decoder:libbt-sbc-decoder clang srce/decoder-sbc.c [arm]
-[ 81% 101277/123798] //system/bt/embdrv/sbc/decoder:libbt-sbc-decoder clang srce/synthesis-dct8.c [arm]
-[ 81% 101278/123798] //system/bt/embdrv/sbc/decoder:libbt-sbc-decoder clang srce/synthesis-sbc.c [arm]
-[ 81% 101279/123798] //system/bt/embdrv/sbc/decoder:libbt-sbc-decoder clang srce/synthesis-8-generated.c [arm]
-[ 81% 101280/123798] //system/bt/embdrv/sbc/decoder:libbt-sbc-decoder static link libbt-sbc-decoder.a [arm]
-[ 81% 101281/123798] //system/bt/embdrv/sbc/encoder:libbt-sbc-encoder clang srce/sbc_dct_coeffs.c
-[ 81% 101282/123798] //system/bt/embdrv/sbc/encoder:libbt-sbc-encoder clang srce/sbc_dct.c
-[ 81% 101283/123798] //system/bt/embdrv/sbc/encoder:libbt-sbc-encoder clang srce/sbc_enc_bit_alloc_mono.c
-[ 81% 101284/123798] //system/bt/embdrv/sbc/encoder:libbt-sbc-encoder clang srce/sbc_enc_bit_alloc_ste.c
-[ 81% 101285/123798] //system/bt/hci:libbt-hci clang++ src/packet_fragmenter.cc [arm]
-[ 81% 101286/123798] //system/bt/embdrv/sbc/encoder:libbt-sbc-encoder clang srce/sbc_enc_coeffs.c
-[ 81% 101287/123798] //system/bt/hci:libbt-hci static link libbt-hci.a [arm]
-[ 81% 101288/123798] //system/bt/embdrv/sbc/encoder:libbt-sbc-encoder clang srce/sbc_encoder.c
-[ 81% 101289/123798] //system/bt/embdrv/sbc/encoder:libbt-sbc-encoder clang srce/sbc_packing.c
-[ 81% 101290/123798] //system/bt/embdrv/sbc/encoder:libbt-sbc-encoder clang srce/sbc_dct_coeffs.c [arm]
-[ 81% 101291/123798] //system/bt/embdrv/sbc/encoder:libbt-sbc-encoder clang srce/sbc_dct.c [arm]
-[ 81% 101292/123798] //system/bt/embdrv/sbc/encoder:libbt-sbc-encoder clang srce/sbc_enc_bit_alloc_mono.c [arm]
-[ 81% 101293/123798] //system/bt/embdrv/sbc/encoder:libbt-sbc-encoder clang srce/sbc_enc_bit_alloc_ste.c [arm]
-[ 81% 101294/123798] //system/bt/embdrv/sbc/encoder:libbt-sbc-encoder clang srce/sbc_enc_coeffs.c [arm]
-[ 81% 101295/123798] //system/bt/embdrv/sbc/encoder:libbt-sbc-encoder clang srce/sbc_encoder.c [arm]
-[ 81% 101296/123798] //system/bt/embdrv/sbc/encoder:libbt-sbc-encoder clang srce/sbc_packing.c [arm]
-[ 81% 101297/123798] //system/bt/embdrv/sbc/encoder:libbt-sbc-encoder clang srce/sbc_analysis.c
-[ 81% 101298/123798] //system/bt/embdrv/sbc/encoder:libbt-sbc-encoder clang srce/sbc_analysis.c [arm]
-[ 81% 101299/123798] //system/bt/embdrv/sbc/encoder:libbt-sbc-encoder static link libbt-sbc-encoder.a
-[ 81% 101300/123798] //system/bt/stack:libbt-stack clang++ crypto_toolbox/aes.cc
-[ 81% 101301/123798] //system/bt/embdrv/sbc/encoder:libbt-sbc-encoder static link libbt-sbc-encoder.a [arm]
-[ 81% 101302/123798] //system/bt/stack:libbt-stack clang++ crypto_toolbox/aes_cmac.cc
-[ 81% 101303/123798] //system/bt/stack:libbt-stack clang++ crypto_toolbox/crypto_toolbox.cc
-[ 81% 101304/123798] //system/bt/stack:libbt-stack clang++ a2dp/a2dp_aac_decoder.cc
-[ 81% 101305/123798] //system/bt/stack:libbt-stack clang++ a2dp/a2dp_aac.cc
-[ 81% 101306/123798] //system/bt/stack:libbt-stack clang++ a2dp/a2dp_aac_encoder.cc
-[ 81% 101307/123798] //system/bt/stack:libbt-stack clang++ a2dp/a2dp_api.cc
-[ 81% 101308/123798] //system/bt/stack:libbt-stack clang++ a2dp/a2dp_sbc_decoder.cc
-[ 81% 101309/123798] //system/bt/stack:libbt-stack clang++ a2dp/a2dp_sbc_up_sample.cc
-[ 81% 101310/123798] //system/bt/stack:libbt-stack clang++ a2dp/a2dp_sbc_encoder.cc
-[ 81% 101311/123798] //system/bt/stack:libbt-stack clang++ a2dp/a2dp_sbc.cc
-[ 81% 101312/123798] //system/bt/stack:libbt-stack clang++ a2dp/a2dp_codec_config.cc
-[ 81% 101313/123798] //system/bt/stack:libbt-stack clang++ a2dp/a2dp_vendor.cc
-[ 81% 101314/123798] //system/bt/stack:libbt-stack clang++ a2dp/a2dp_vendor_aptx_hd.cc
-[ 81% 101315/123798] //system/bt/stack:libbt-stack clang++ a2dp/a2dp_vendor_aptx.cc
-[ 81% 101316/123798] //system/bt/stack:libbt-stack clang++ a2dp/a2dp_vendor_aptx_encoder.cc
-[ 81% 101317/123798] //system/bt/stack:libbt-stack clang++ a2dp/a2dp_vendor_aptx_hd_encoder.cc
-[ 81% 101318/123798] //system/bt/stack:libbt-stack clang++ a2dp/a2dp_vendor_ldac_abr.cc
-[ 81% 101319/123798] //system/bt/stack:libbt-stack clang++ a2dp/a2dp_vendor_ldac_decoder.cc
-[ 81% 101320/123798] //system/bt/stack:libbt-stack clang++ avct/avct_api.cc
-[ 81% 101321/123798] //system/bt/stack:libbt-stack clang++ a2dp/a2dp_vendor_ldac.cc
-[ 81% 101322/123798] //system/bt/stack:libbt-stack clang++ a2dp/a2dp_vendor_ldac_encoder.cc
-[ 81% 101323/123798] //system/bt/stack:libbt-stack clang++ avct/avct_bcb_act.cc
-[ 81% 101324/123798] //system/bt/stack:libbt-stack clang++ avct/avct_ccb.cc
-[ 81% 101325/123798] //system/bt/stack:libbt-stack clang++ avct/avct_l2c_br.cc
-[ 81% 101326/123798] //system/bt/stack:libbt-stack clang++ avct/avct_l2c.cc
-[ 81% 101327/123798] //system/bt/stack:libbt-stack clang++ avct/avct_lcb.cc
-[ 81% 101328/123798] //system/bt/stack:libbt-stack clang++ avct/avct_lcb_act.cc
-[ 81% 101329/123798] //system/bt/stack:libbt-stack clang++ avdt/avdt_ad.cc
-[ 81% 101330/123798] //system/bt/stack:libbt-stack clang++ avdt/avdt_ccb.cc
-[ 81% 101331/123798] //system/bt/stack:libbt-stack clang++ avdt/avdt_ccb_act.cc
-[ 81% 101332/123798] //system/bt/stack:libbt-stack clang++ avdt/avdt_l2c.cc
-[ 81% 101333/123798] //system/bt/stack:libbt-stack clang++ avdt/avdt_api.cc
-[ 81% 101334/123798] //system/bt/stack:libbt-stack clang++ avdt/avdt_msg.cc
-[ 81% 101335/123798] //system/bt/stack:libbt-stack clang++ avdt/avdt_scb.cc
-[ 81% 101336/123798] //system/bt/stack:libbt-stack clang++ avdt/avdt_scb_act.cc
-[ 81% 101337/123798] //system/bt/stack:libbt-stack clang++ avrc/avrc_bld_ct.cc
-[ 81% 101338/123798] //system/bt/stack:libbt-stack clang++ avrc/avrc_api.cc
-[ 81% 101339/123798] //system/bt/stack:libbt-stack clang++ avrc/avrc_bld_tg.cc
-[ 81% 101340/123798] //system/bt/stack:libbt-stack clang++ avrc/avrc_opt.cc
-[ 81% 101341/123798] //system/bt/stack:libbt-stack clang++ avrc/avrc_pars_tg.cc
-[ 81% 101342/123798] //system/bt/stack:libbt-stack clang++ avrc/avrc_sdp.cc
-[ 81% 101343/123798] //system/bt/stack:libbt-stack clang++ avrc/avrc_pars_ct.cc
-[ 81% 101344/123798] //system/bt/stack:libbt-stack clang++ avrc/avrc_utils.cc
-[ 81% 101345/123798] //system/bt/stack:libbt-stack clang++ bnep/bnep_api.cc
-[ 81% 101346/123798] //system/bt/stack:libbt-stack clang++ bnep/bnep_main.cc
-[ 81% 101347/123798] //system/bt/stack:libbt-stack clang++ bnep/bnep_utils.cc
+c
 [ 81% 101348/123798] //system/bt/stack:libbt-stack clang++ btm/ble_advertiser_hci_interface.cc
 [ 81% 101349/123798] //system/bt/stack:libbt-stack clang++ acl/acl.cc
 [ 81% 101350/123798] //system/bt/stack:libbt-stack clang++ acl/ble_acl.cc
@@ -3033,3 +2804,213 @@ WARNING: All illegal access operations will be denied in a future release
 [ 84% 104098/123798] //external/junit:junit turbine [common]
 [ 84% 104099/123798] //external/junit:junit for turbine [common]
 [ 84% 104100/123798] //external/dagger2:dagger2 javac [common]
+[ 84% 104101/123798] //packages/inputmethods/LatinIME/common:latinime-common turbine [common]
+[ 84% 104102/123798] //packages/inputmethods/LatinIME/common:latinime-common for turbine [common]
+[ 84% 104103/123798] //external/exoplayer:exoplayer2-extractor javac [common apex29]
+[ 84% 104104/123798] //external/exoplayer:exoplayer2-extractor for javac [common apex29]
+[ 84% 104105/123798] //packages/inputmethods/LatinIME/common:latinime-common javac [common]
+[ 84% 104106/123798] //packages/inputmethods/LatinIME/common:latinime-common for javac [common]
+[ 84% 104107/123798] //external/exoplayer:exoplayer2-extractor jarjar [common apex29]
+[ 84% 104108/123798] //external/junit:junit javac [common]
+[ 84% 104109/123798] //external/junit:junit for javac [common]
+[ 84% 104110/123798] //external/icu/android_icu4j:legacy.i18n.module.platform.api.stubs turbine [common]
+[ 84% 104111/123798] //external/icu/android_icu4j:legacy.i18n.module.platform.api.stubs for turbine [common]
+[ 84% 104112/123798] //libcore/mmodules/core_platform_api:legacy.core.platform.api.stubs for turbine [common]
+[ 84% 104113/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/legacy.core.platform.api.stubs_intermediates/classes-header.jar
+[ 84% 104114/123798] //external/icu/android_icu4j:legacy.i18n.module.platform.api.stubs javac [common]
+[ 84% 104115/123798] //libcore/mmodules/core_platform_api:legacy.core.platform.api.stubs for javac [common]
+[ 84% 104116/123798] //libcore/mmodules/core_platform_api:legacy-core-platform-api-stubs-system-modules system modules [common]
+[ 84% 104117/123798] //system/apex/apexd:libapexd clang-tidy apexd_private.cpp
+out/soong/.intermediates/system/apex/proto/lib_apex_manifest_proto/android_arm64_armv8-a_cortex-a53_static/gen/proto/system/apex/proto/apex_manifest.pb.h:88:47: warning: operator=() does not handle self-assignment properly [cert-oop54-cpp]
+  inline ApexManifest_CompressedApexMetadata& operator=(const ApexManifest_CompressedApexMetadata& from) {
+                                              ^
+out/soong/.intermediates/system/apex/proto/lib_apex_manifest_proto/android_arm64_armv8-a_cortex-a53_static/gen/proto/system/apex/proto/apex_manifest.pb.h:225:24: warning: operator=() does not handle self-assignment properly [bugprone-unhandled-self-assignment,cert-oop54-cpp]
+  inline ApexManifest& operator=(const ApexManifest& from) {
+                       ^
+[ 84% 104118/123798] //external/icu/android_icu4j:legacy.i18n.module.platform.api.stubs d8 [common]
+[ 84% 104119/123798] //external/kotlinx.atomicfu:kotlinx_atomicfu kotlinc [common]
+[ 84% 104120/123798] //external/kotlinx.atomicfu:kotlinx_atomicfu for turbine [common]
+[ 84% 104121/123798] //external/kotlinx.atomicfu:kotlinx_atomicfu for javac [common]
+[ 84% 104122/123798] //system/apex/apexd:libapexd clang++ apexd_session.cpp
+[ 84% 104123/123798] //libcore/mmodules/core_platform_api:legacy.core.platform.api.stubs d8 [common]
+[ 84% 104124/123798] //system/apex/apexd:libapexd clang++ apexd_verity.cpp
+[ 84% 104125/123798] //system/apex/apexd:libapexd clang++ cpp/com_android_apex.cpp
+[ 84% 104126/123798] //system/apex/apexd:libapexd clang-tidy cpp/com_android_apex.cpp
+[ 84% 104127/123798] //system/apex/apexd:libapexd clang++ cpp/com_android_apex_enums.cpp
+[ 84% 104128/123798] //system/apex/apexd:libapexd clang-tidy cpp/com_android_apex_enums.cpp
+[ 84% 104129/123798] //system/apex/apexd:libapexd clang-tidy apexd_session.cpp
+out/soong/.intermediates/system/apex/proto/lib_apex_session_state_proto/android_arm64_armv8-a_cortex-a53_static/gen/proto/system/apex/proto/session_state.pb.h:117:24: warning: operator=() does not handle self-assignment properly [cert-oop54-cpp]
+  inline SessionState& operator=(const SessionState& from) {
+                       ^
+[ 84% 104130/123798] //system/apex/apexd:libapexd clang-tidy apexd_verity.cpp
+out/soong/.intermediates/system/apex/proto/lib_apex_manifest_proto/android_arm64_armv8-a_cortex-a53_static/gen/proto/system/apex/proto/apex_manifest.pb.h:88:47: warning: operator=() does not handle self-assignment properly [cert-oop54-cpp]
+  inline ApexManifest_CompressedApexMetadata& operator=(const ApexManifest_CompressedApexMetadata& from) {
+                                              ^
+out/soong/.intermediates/system/apex/proto/lib_apex_manifest_proto/android_arm64_armv8-a_cortex-a53_static/gen/proto/system/apex/proto/apex_manifest.pb.h:225:24: warning: operator=() does not handle self-assignment properly [bugprone-unhandled-self-assignment,cert-oop54-cpp]
+  inline ApexManifest& operator=(const ApexManifest& from) {
+                       ^
+[ 84% 104131/123798] //system/apex/apexd:libapexd static link libapexd.a
+[ 84% 104132/123798] //art/runtime:libart clang++ app_info.cc [apex31]
+[ 84% 104133/123798] //art/runtime:libart clang++ aot_class_linker.cc [apex31]
+[ 84% 104134/123798] //art/runtime:libart clang++ art_field.cc [apex31]
+[ 84% 104135/123798] //art/runtime:libart clang++ sdk_checker.cc [apex31]
+[ 84% 104136/123798] //art/runtime:libart clang++ barrier.cc [apex31]
+[ 84% 104137/123798] //art/runtime:libart clang++ backtrace_helper.cc [apex31]
+[ 84% 104138/123798] //art/runtime:libart clang++ base/mem_map_arena_pool.cc [apex31]
+[ 84% 104139/123798] //art/runtime:libart clang++ base/locks.cc [apex31]
+[ 84% 104140/123798] //art/runtime:libart clang++ base/quasi_atomic.cc [apex31]
+[ 84% 104141/123798] //art/runtime:libart clang++ base/mutex.cc [apex31]
+[ 84% 104142/123798] //art/runtime:libart clang++ art_method.cc [apex31]
+[ 84% 104143/123798] //art/runtime:libart clang++ base/timing_logger.cc [apex31]
+[ 84% 104144/123798] //art/runtime:libart clang++ cha.cc [apex31]
+[ 84% 104145/123798] //art/runtime:libart clang++ class_root.cc [apex31]
+[ 84% 104146/123798] //art/runtime:libart clang++ class_loader_context.cc [apex31]
+[ 84% 104147/123798] //art/runtime:libart clang++ class_table.cc [apex31]
+[ 84% 104148/123798] //art/runtime:libart clang++ compat_framework.cc [apex31]
+[ 84% 104149/123798] //art/runtime:libart clang++ common_throws.cc [apex31]
+[ 84% 104150/123798] //art/runtime:libart clang++ debug_print.cc [apex31]
+[ 84% 104151/123798] //art/runtime:libart clang++ class_linker.cc [apex31]
+[ 84% 104152/123798] //art/runtime:libart clang++ dex_register_location.cc [apex31]
+[ 84% 104153/123798] //art/runtime:libart clang++ debugger.cc [apex31]
+[ 84% 104154/123798] //art/runtime:libart clang++ elf_file.cc [apex31]
+[ 84% 104155/123798] //art/runtime:libart clang++ dex/dex_file_annotations.cc [apex31]
+[ 84% 104156/123798] //art/runtime:libart clang++ exec_utils.cc [apex31]
+[ 84% 104157/123798] //art/runtime:libart clang++ gc/allocator/dlmalloc.cc [apex31]
+[ 84% 104158/123798] //art/runtime:libart clang++ fault_handler.cc [apex31]
+[ 84% 104159/123798] //art/runtime:libart clang++ gc/allocation_record.cc [apex31]
+[ 84% 104160/123798] //art/runtime:libart clang++ gc/accounting/card_table.cc [apex31]
+[ 84% 104161/123798] //art/runtime:libart clang++ gc/allocator/rosalloc.cc [apex31]
+[ 84% 104162/123798] //art/runtime:libart clang++ gc/accounting/bitmap.cc [apex31]
+[ 84% 104163/123798] //art/runtime:libart clang++ gc/accounting/heap_bitmap.cc [apex31]
+[ 84% 104164/123798] //art/runtime:libart clang++ gc/accounting/space_bitmap.cc [apex31]
+[ 84% 104165/123798] //art/runtime:libart clang++ gc/accounting/mod_union_table.cc [apex31]
+[ 84% 104166/123798] //art/runtime:libart clang++ gc/accounting/remembered_set.cc [apex31]
+[ 84% 104167/123798] //art/runtime:libart clang++ gc/collector/immune_region.cc [apex31]
+[ 84% 104168/123798] //art/runtime:libart clang++ gc/collector/immune_spaces.cc [apex31]
+[ 84% 104169/123798] //art/runtime:libart clang++ gc/collector/garbage_collector.cc [apex31]
+[ 84% 104170/123798] //art/runtime:libart clang++ gc/collector/partial_mark_sweep.cc [apex31]
+[ 84% 104171/123798] //art/runtime:libart clang++ gc/collector/mark_sweep.cc [apex31]
+[ 84% 104172/123798] //art/runtime:libart clang++ gc/collector/concurrent_copying.cc [apex31]
+[ 84% 104173/123798] //art/runtime:libart clang++ gc/gc_cause.cc [apex31]
+[ 84% 104174/123798] //art/runtime:libart clang++ gc/collector/semi_space.cc [apex31]
+[ 84% 104175/123798] //external/kotlinx.coroutines:kotlinx_coroutines kotlinc [common]
+warning: some JAR files in the classpath have the Kotlin Runtime library bundled into them. This may cause difficult to debug problems if there's a different version of the Kotlin Runtime library in the classpath. Consider removing these libraries from the classpath
+out/soong/.intermediates/external/kotlinx.atomicfu/kotlinx_atomicfu/android_common/turbine-combined/kotlinx_atomicfu.jar: warning: library has Kotlin runtime bundled into it
+external/kotlinx.coroutines/kotlinx-coroutines-core/common/src/channels/ConflatedChannel.kt:129:79: warning: unchecked cast: Any? to E
+            onUndeliveredElement?.callUndeliveredElementCatchingException(old as E)
+                                                                              ^
+external/kotlinx.coroutines/kotlinx-coroutines-core/common/src/flow/SharedFlow.kt:436:14: warning: name shadowed: cont
+        for (cont in resumes) cont?.resume(Unit)
+             ^
+external/kotlinx.coroutines/kotlinx-coroutines-core/common/src/flow/operators/Delay.kt:241:24: warning: 'onReceiveOrNull: SelectClause1<E?>' is deprecated. Deprecated in favor of onReceiveOrClosed and onReceiveOrNull extension
+                values.onReceiveOrNull { value ->
+                       ^
+external/kotlinx.coroutines/kotlinx-coroutines-core/common/src/flow/operators/Delay.kt:289:24: warning: 'onReceiveOrNull: SelectClause1<E?>' is deprecated. Deprecated in favor of onReceiveOrClosed and onReceiveOrNull extension
+                values.onReceiveOrNull {
+                       ^
+external/kotlinx.coroutines/kotlinx-coroutines-core/common/src/flow/operators/Lint.kt:32:37: warning: parameter 'context' is never used
+public fun <T> SharedFlow<T>.flowOn(context: CoroutineContext): Flow<T> = noImpl()
+                                    ^
+external/kotlinx.coroutines/kotlinx-coroutines-core/common/src/flow/operators/Lint.kt:73:36: warning: parameter 'cause' is never used
+public fun FlowCollector<*>.cancel(cause: CancellationException? = null): Unit = noImpl()
+                                   ^
+external/kotlinx.coroutines/kotlinx-coroutines-core/common/src/internal/InlineList.kt:16:10: warning: the feature "inline classes" is experimental
+internal inline class InlineList<E>(private val holder: Any? = null) {
+         ^
+external/kotlinx.coroutines/kotlinx-coroutines-core/common/src/internal/StackTraceRecovery.common.kt:23:31: warning: extension is shadowed by a member: public open fun initCause(p0: Throwable!): Throwable!
+internal expect fun Throwable.initCause(cause: Throwable)
+                              ^
+external/kotlinx.coroutines/kotlinx-coroutines-core/jvm/src/CommonPool.kt:65:51: warning: unnecessary safe call on a non-null receiver of type Method!
+            Try { fjpClass.getMethod("commonPool")?.invoke(null) as? ExecutorService }
+                                                  ^
+external/kotlinx.coroutines/kotlinx-coroutines-core/jvm/src/ThreadContextElement.kt:136:59: warning: type mismatch: inferred type is T? but T was expected
+public fun <T> ThreadLocal<T>.asContextElement(value: T = get()): ThreadContextElement<T> =
+                                                          ^
+external/kotlinx.coroutines/kotlinx-coroutines-core/jvm/src/internal/FastServiceLoader.kt:55:30: warning: type mismatch: inferred type is ClassLoader? but ClassLoader was expected
+            return load(clz, clz.classLoader)
+                             ^
+external/kotlinx.coroutines/kotlinx-coroutines-core/jvm/src/internal/FastServiceLoader.kt:65:23: warning: type mismatch: inferred type is ClassLoader? but ClassLoader was expected
+            load(clz, clz.classLoader)
+                      ^
+external/kotlinx.coroutines/kotlinx-coroutines-core/jvm/src/internal/FastServiceLoader.kt:107:16: warning: type mismatch: inferred type is S? but S was expected
+        return service.cast(clazz.getDeclaredConstructor().newInstance())
+               ^
+external/kotlinx.coroutines/kotlinx-coroutines-core/jvm/src/internal/MainDispatchers.kt:38:23: warning: 'maxBy((T) -> R): T?' is deprecated. Use maxByOrNull instead.
+            factories.maxBy { it.loadPriority }?.tryCreateDispatcher(factories)
+                      ^
+external/kotlinx.coroutines/kotlinx-coroutines-core/jvm/src/internal/MainDispatchers.kt:73:16: warning: returning type parameter has been inferred to Nothing implicitly because Nothing is more specific than specified expected type. Please specify type arguments explicitly in accordance with expected type to hide this warning. Nothing can produce an exception at runtime. See KT-36776 for more details.
+        cause?.let { throw it } ?: throwMissingMainDispatcherException()
+               ^
+external/kotlinx.coroutines/kotlinx-coroutines-core/jvm/src/internal/StackTraceRecovery.kt:213:31: warning: extension is shadowed by a member: public open fun initCause(p0: Throwable!): Throwable!
+internal actual fun Throwable.initCause(cause: Throwable) {
+                              ^
+external/kotlinx.coroutines/kotlinx-coroutines-core/jvm/src/internal/ThreadContext.kt:113:16: warning: type mismatch: inferred type is T? but T was expected
+        return oldState
+               ^
+[ 84% 104176/123798] //external/kotlinx.coroutines:kotlinx_coroutines for turbine [common]
+[ 84% 104177/123798] //external/kotlinx.coroutines:kotlinx_coroutines for javac [common]
+[ 84% 104178/123798] //art/runtime:libart clang++ gc/collector/sticky_mark_sweep.cc [apex31]
+[ 84% 104179/123798] //art/runtime:libart clang++ gc/reference_queue.cc [apex31]
+[ 84% 104180/123798] //art/runtime:libart clang++ gc/reference_processor.cc [apex31]
+[ 84% 104181/123798] //art/runtime:libart clang++ gc/scoped_gc_critical_section.cc [apex31]
+[ 84% 104182/123798] //art/runtime:libart clang++ gc/space/bump_pointer_space.cc [apex31]
+[ 84% 104183/123798] //art/runtime:libart clang++ gc/heap.cc [apex31]
+[ 84% 104184/123798] //art/runtime:libart clang++ gc/space/dlmalloc_space.cc [apex31]
+[ 84% 104185/123798] //external/kotlinx.coroutines:kotlinx_coroutines_android kotlinc [common]
+warning: some JAR files in the classpath have the Kotlin Runtime library bundled into them. This may cause difficult to debug problems if there's a different version of the Kotlin Runtime library in the classpath. Consider removing these libraries from the classpath
+out/soong/.intermediates/external/kotlinx.coroutines/kotlinx_coroutines/android_common/turbine-combined/kotlinx_coroutines.jar: warning: library has Kotlin runtime bundled into it
+[ 84% 104186/123798] //external/kotlinx.coroutines:kotlinx_coroutines_android for turbine [common]
+[ 84% 104187/123798] //external/kotlinx.coroutines:kotlinx_coroutines_android for javac [common]
+[ 84% 104188/123798] //art/runtime:libart clang++ gc/space/large_object_space.cc [apex31]
+[ 84% 104189/123798] //art/runtime:libart clang++ gc/space/malloc_space.cc [apex31]
+[ 84% 104190/123798] //art/runtime:libart clang++ gc/space/space.cc [apex31]
+[ 84% 104191/123798] //art/runtime:libart clang++ gc/space/image_space.cc [apex31]
+[ 84% 104192/123798] //art/runtime:libart clang++ gc/space/region_space.cc [apex31]
+[ 84% 104193/123798] //art/runtime:libart clang++ gc/space/rosalloc_space.cc [apex31]
+[ 84% 104194/123798] //art/runtime:libart clang++ gc/space/zygote_space.cc [apex31]
+[ 84% 104195/123798] //art/runtime:libart clang++ gc/task_processor.cc [apex31]
+[ 84% 104196/123798] //art/runtime:libart clang++ handle.cc [apex31]
+[ 84% 104197/123798] //art/runtime:libart clang++ gc/verification.cc [apex31]
+[ 84% 104198/123798] //art/runtime:libart clang++ index_bss_mapping.cc [apex31]
+[ 84% 104199/123798] //art/runtime:libart clang++ hidden_api.cc [apex31]
+[ 84% 104200/123798] //art/runtime:libart clang++ image.cc [apex31]
+[ 84% 104201/123798] //art/runtime:libart clang++ hprof/hprof.cc [apex31]
+[ 84% 104202/123798] //art/runtime:libart clang++ indirect_reference_table.cc [apex31]
+[ 84% 104203/123798] //art/runtime:libart clang++ interpreter/interpreter_cache.cc [apex31]
+[ 84% 104204/123798] //art/runtime:libart clang++ intern_table.cc [apex31]
+[ 84% 104205/123798] //art/runtime:libart clang++ instrumentation.cc [apex31]
+[ 84% 104206/123798] //art/runtime:libart clang++ interpreter/interpreter.cc [apex31]
+[ 84% 104207/123798] //art/runtime:libart clang++ interpreter/interpreter_intrinsics.cc [apex31]
+[ 84% 104208/123798] //art/runtime:libart clang++ interpreter/interpreter_common.cc [apex31]
+[ 84% 104209/123798] //art/runtime:libart clang++ interpreter/interpreter_switch_impl0.cc [apex31]
+[ 84% 104210/123798] //art/runtime:libart clang++ interpreter/interpreter_switch_impl1.cc [apex31]
+[ 84% 104211/123798] //art/runtime:libart clang++ interpreter/lock_count_data.cc [apex31]
+[ 84% 104212/123798] //art/runtime:libart clang++ interpreter/shadow_frame.cc [apex31]
+[ 84% 104213/123798] //art/runtime:libart clang++ interpreter/interpreter_switch_impl2.cc [apex31]
+[ 84% 104214/123798] //art/runtime:libart clang++ java_frame_root_info.cc [apex31]
+[ 84% 104215/123798] //art/runtime:libart clang++ javaheapprof/javaheapsampler.cc [apex31]
+[ 84% 104216/123798] //art/runtime:libart clang++ interpreter/interpreter_switch_impl3.cc [apex31]
+[ 84% 104217/123798] //art/runtime:libart clang++ jit/debugger_interface.cc [apex31]
+[ 84% 104218/123798] //art/runtime:libart clang++ interpreter/unstarted_runtime.cc [apex31]
+[ 84% 104219/123798] //art/runtime:libart clang++ jit/jit_memory_region.cc [apex31]
+[ 84% 104220/123798] //art/runtime:libart clang++ jit/jit.cc [apex31]
+[ 84% 104221/123798] //art/runtime:libart clang++ jit/profiling_info.cc [apex31]
+[ 84% 104222/123798] //art/runtime:libart clang++ jit/jit_code_cache.cc [apex31]
+[ 84% 104223/123798] //art/runtime:libart clang++ jni/jni_env_ext.cc [apex31]
+[ 84% 104224/123798] //art/runtime:libart clang++ jit/profile_saver.cc [apex31]
+[ 84% 104225/123798] //art/runtime:libart clang++ jni/java_vm_ext.cc [apex31]
+[ 84% 104226/123798] //art/runtime:libart clang++ jni/check_jni.cc [apex31]
+[ 84% 104227/123798] //art/runtime:libart clang++ linear_alloc.cc [apex31]
+[ 84% 104228/123798] //art/runtime:libart clang++ jni/jni_id_manager.cc [apex31]
+[ 84% 104229/123798] //art/runtime:libart clang++ metrics/reporter.cc [apex31]
+[ 84% 104230/123798] //art/runtime:libart clang++ method_handles.cc [apex31]
+[ 84% 104231/123798] //art/runtime:libart clang++ mirror/array.cc [apex31]
+[ 84% 104232/123798] //art/runtime:libart clang++ mirror/class_ext.cc [apex31]
+[ 84% 104233/123798] //art/runtime:libart clang++ jni/jni_internal.cc [apex31]
+[ 84% 104234/123798] //art/runtime:libart clang++ mirror/class.cc [apex31]
+[ 84% 104235/123798] //art/runtime:libart clang++ mirror/dex_cache.cc [apex31]
+[ 84% 104236/123798] //art/runtime:libart clang++ mirror/executable.cc [apex31]
+[ 84% 104237/123798] //art/runtime:libart clang++ mirror/field.cc [apex31]
+[ 84% 104238/123798] //art/runtime:libart clang++ mirror/method.cc [apex31]
+[ 84% 104239/123798] //art/runtime:libart clang++ mirror/emulated_stack_frame.cc [apex31]
+[ 84% 104240/123798] //art/runtime:libart clang++ mirror/method_handle_impl.cc [apex31]
