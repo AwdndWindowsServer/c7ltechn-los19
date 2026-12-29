@@ -1,110 +1,4 @@
-ng: name shadowed: s
-    var s = s ?: return -1L
-        ^
-external/okio/okio/src/commonMain/kotlin/okio/internal/Buffer.kt:1320:9: warning: name shadowed: offset
-    var offset = offset
-        ^
-external/okio/okio/src/commonMain/kotlin/okio/internal/RealBufferedSink.kt:102:7: warning: name shadowed: byteCount
-  var byteCount = byteCount
-      ^
-external/okio/okio/src/commonMain/kotlin/okio/internal/RealBufferedSource.kt:298:7: warning: name shadowed: byteCount
-  var byteCount = byteCount
-      ^
-external/okio/okio/src/commonMain/kotlin/okio/internal/RealBufferedSource.kt:311:7: warning: name shadowed: fromIndex
-  var fromIndex = fromIndex
-      ^
-external/okio/okio/src/commonMain/kotlin/okio/internal/RealBufferedSource.kt:331:7: warning: name shadowed: fromIndex
-  var fromIndex = fromIndex
-      ^
-external/okio/okio/src/commonMain/kotlin/okio/internal/RealBufferedSource.kt:347:7: warning: name shadowed: fromIndex
-  var fromIndex = fromIndex
-      ^
-external/okio/okio/src/commonMain/kotlin/okio/internal/SegmentedByteString.kt:153:54: warning: name shadowed: offset
-  forEachSegment(offset, offset + byteCount) { data, offset, byteCount ->
-                                                     ^
-external/okio/okio/src/commonMain/kotlin/okio/internal/SegmentedByteString.kt:153:62: warning: name shadowed: byteCount
-  forEachSegment(offset, offset + byteCount) { data, offset, byteCount ->
-                                                             ^
-external/okio/okio/src/commonMain/kotlin/okio/internal/SegmentedByteString.kt:174:7: warning: name shadowed: otherOffset
-  var otherOffset = otherOffset
-      ^
-external/okio/okio/src/commonMain/kotlin/okio/internal/SegmentedByteString.kt:175:54: warning: name shadowed: offset
-  forEachSegment(offset, offset + byteCount) { data, offset, byteCount ->
-                                                     ^
-external/okio/okio/src/commonMain/kotlin/okio/internal/SegmentedByteString.kt:175:62: warning: name shadowed: byteCount
-  forEachSegment(offset, offset + byteCount) { data, offset, byteCount ->
-                                                             ^
-external/okio/okio/src/commonMain/kotlin/okio/internal/SegmentedByteString.kt:194:7: warning: name shadowed: otherOffset
-  var otherOffset = otherOffset
-      ^
-external/okio/okio/src/commonMain/kotlin/okio/internal/SegmentedByteString.kt:195:54: warning: name shadowed: offset
-  forEachSegment(offset, offset + byteCount) { data, offset, byteCount ->
-                                                     ^
-external/okio/okio/src/commonMain/kotlin/okio/internal/SegmentedByteString.kt:195:62: warning: name shadowed: byteCount
-  forEachSegment(offset, offset + byteCount) { data, offset, byteCount ->
-                                                             ^
-external/okio/okio/src/jvmMain/kotlin/okio/-DeprecatedUpgrade.kt:19:12: warning: '`-DeprecatedOkio`' is deprecated. changed in Okio 2.x
-val Okio = `-DeprecatedOkio`
-           ^
-external/okio/okio/src/jvmMain/kotlin/okio/-DeprecatedUpgrade.kt:20:12: warning: '`-DeprecatedUtf8`' is deprecated. changed in Okio 2.x
-val Utf8 = `-DeprecatedUtf8`
-           ^
-external/okio/okio/src/jvmMain/kotlin/okio/AsyncTimeout.kt:256:44: warning: this class shouldn't be used in Kotlin. Use kotlin.Any instead.
-              (AsyncTimeout::class.java as Object).notify()
-                                           ^
-external/okio/okio/src/jvmMain/kotlin/okio/AsyncTimeout.kt:302:38: warning: this class shouldn't be used in Kotlin. Use kotlin.Any instead.
-        (AsyncTimeout::class.java as Object).wait(IDLE_TIMEOUT_MILLIS)
-                                     ^
-external/okio/okio/src/jvmMain/kotlin/okio/AsyncTimeout.kt:318:38: warning: this class shouldn't be used in Kotlin. Use kotlin.Any instead.
-        (AsyncTimeout::class.java as Object).wait(waitMillis, waitNanos.toInt())
-                                     ^
-external/okio/okio/src/jvmMain/kotlin/okio/Buffer.kt:152:9: warning: name shadowed: offset
-    var offset = offset
-        ^
-external/okio/okio/src/jvmMain/kotlin/okio/Buffer.kt:153:9: warning: name shadowed: byteCount
-    var byteCount = byteCount
-        ^
-external/okio/okio/src/jvmMain/kotlin/okio/Buffer.kt:192:9: warning: name shadowed: byteCount
-    var byteCount = byteCount
-        ^
-external/okio/okio/src/jvmMain/kotlin/okio/Buffer.kt:232:9: warning: name shadowed: byteCount
-    var byteCount = byteCount
-        ^
-external/okio/okio/src/jvmMain/kotlin/okio/GzipSource.kt:175:9: warning: name shadowed: offset
-    var offset = offset
-        ^
-external/okio/okio/src/jvmMain/kotlin/okio/GzipSource.kt:176:9: warning: name shadowed: byteCount
-    var byteCount = byteCount
-        ^
-external/okio/okio/src/jvmMain/kotlin/okio/Pipe.kt:52:11: warning: name shadowed: byteCount
-      var byteCount = byteCount
-          ^
-external/okio/okio/src/jvmMain/kotlin/okio/Pipe.kt:76:22: warning: this class shouldn't be used in Kotlin. Use kotlin.Any instead.
-          (buffer as Object).notifyAll() // Notify the source that it can resume reading.
-                     ^
-external/okio/okio/src/jvmMain/kotlin/okio/Pipe.kt:114:20: warning: this class shouldn't be used in Kotlin. Use kotlin.Any instead.
-        (buffer as Object).notifyAll() // Notify the source that no more bytes are coming.
-                   ^
-external/okio/okio/src/jvmMain/kotlin/okio/Pipe.kt:139:20: warning: this class shouldn't be used in Kotlin. Use kotlin.Any instead.
-        (buffer as Object).notifyAll() // Notify the sink that it can resume writing.
-                   ^
-external/okio/okio/src/jvmMain/kotlin/okio/Pipe.kt:147:20: warning: this class shouldn't be used in Kotlin. Use kotlin.Any instead.
-        (buffer as Object).notifyAll() // Notify the sink that no more bytes are desired.
-                   ^
-external/okio/okio/src/jvmMain/kotlin/okio/Pipe.kt:186:20: warning: this class shouldn't be used in Kotlin. Use kotlin.Any instead.
-        (buffer as Object).notifyAll() // Notify the sink that it can resume writing.
-                   ^
-external/okio/okio/src/jvmMain/kotlin/okio/Pipe.kt:202:24: warning: this class shouldn't be used in Kotlin. Use kotlin.Any instead.
-            (buffer as Object).notifyAll() // Notify the sink that it can resume writing.
-                       ^
-external/okio/okio/src/jvmMain/kotlin/okio/Pipe.kt:246:18: warning: this class shouldn't be used in Kotlin. Use kotlin.Any instead.
-      (buffer as Object).notifyAll() // Notify the source and sink that they're canceled.
-                 ^
-external/okio/okio/src/jvmMain/kotlin/okio/Throttler.kt:66:16: warning: this class shouldn't be used in Kotlin. Use kotlin.Any instead.
-      (this as Object).notifyAll()
-               ^
-external/okio/okio/src/jvmMain/kotlin/okio/Throttler.kt:131:14: warning: this class shouldn't be used in Kotlin. Use kotlin.Any instead.
-    (this as Object).wait(millisToWait, remainderNanos.toInt())
+ct).wait(millisToWait, remainderNanos.toInt())
              ^
 external/okio/okio/src/jvmMain/kotlin/okio/Timeout.kt:148:21: warning: this class shouldn't be used in Kotlin. Use kotlin.Any instead.
         (monitor as Object).wait() // There is no timeout: wait forever.
@@ -2480,3 +2374,74 @@ Missing class com.google.errorprone.annotations.concurrent.LazyInit (referenced 
 [ 99% 123289/123798] Install: out/target/product/c7ltechn/fake_packages/com.android.media-timestamp
 [ 99% 123290/123798] //frameworks/opt/net/voip:voip-common for javac [common]
 [ 99% 123291/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/voip-common_intermediates/classes.jar
+[ 99% 123292/123798] //frameworks/opt/telephony:telephony-common d8 [common]
+[ 99% 123293/123798] //frameworks/opt/telephony:telephony-common align [common]
+[ 99% 123294/123798] //frameworks/opt/telephony:telephony-common for dex resources [common]
+[ 99% 123295/123798] //frameworks/opt/telephony:telephony-common align [common]
+[ 99% 123296/123798] //frameworks/base/cmds/vr:vr turbine [common]
+[ 99% 123297/123798] //frameworks/base/cmds/vr:vr for turbine [common]
+[ 99% 123298/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/vr_intermediates/classes-header.jar
+[ 99% 123299/123798] //frameworks/base/cmds/vr:vr javac [common]
+[ 99% 123300/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/vr_intermediates/classes.jar
+[ 99% 123301/123798] //frameworks/opt/net/voip:voip-common d8 [common]
+[ 99% 123302/123798] //frameworks/opt/net/voip:voip-common align [common]
+[ 99% 123303/123798] //frameworks/base/cmds/vr:vr d8 [common]
+[ 99% 123304/123798] //frameworks/base/cmds/vr:vr align [common]
+[ 99% 123305/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/vr_intermediates/javalib.jar
+[ 99% 123306/123798] Copy: out/target/product/c7ltechn/obj/JAVA_LIBRARIES/vr_intermediates/javalib.jar
+[ 99% 123307/123798] Install: out/target/product/c7ltechn/system/framework/vr.jar
+[ 99% 123308/123798] Install: out/target/product/c7ltechn/system/bin/vr
+[ 99% 123309/123798] //lineage-sdk:org.lineageos.platform d8 [common]
+[ 99% 123310/123798] //lineage-sdk:org.lineageos.platform align [common]
+[ 99% 123311/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/org.lineageos.platform_intermediates/javalib.jar
+[ 99% 123312/123798] Copy: out/target/product/c7ltechn/obj/JAVA_LIBRARIES/org.lineageos.platform_intermediates/javalib.jar
+[ 99% 123313/123798] Install: out/target/product/c7ltechn/system/framework/org.lineageos.platform.jar
+[ 99% 123314/123798] //packages/apps/WallpaperPicker2:wallpaper-common-deps turbine [common]
+[ 99% 123315/123798] //packages/apps/WallpaperPicker2:wallpaper-common-deps for turbine [common]
+[ 99% 123316/123798] //frameworks/base/boot:platform-bootclasspath monolithic hidden API stub flags [common]
+[ 99% 123317/123798] //packages/apps/WallpaperPicker2:wallpaper-common-deps javac [common]
+[ 99% 123318/123798] //frameworks/base/boot:platform-bootclasspath monolithic hidden API stub flags validation [common]
+[ 99% 123319/123798] //packages/apps/WallpaperPicker2:wallpaper-common-deps for javac [common]
+[ 99% 123320/123798] //packages/modules/Wifi/service/proto:wifi-nano-protos for javac [common apex30]
+[ 99% 123321/123798] //frameworks/base/boot:platform-bootclasspath intermediate hidden API flags [common]
+[ 99% 123322/123798] //packages/apps/ThemePicker:ThemePicker kotlinc [common]
+warning: some JAR files in the classpath have the Kotlin Runtime library bundled into them. This may cause difficult to debug problems if there's a different version of the Kotlin Runtime library in the classpath. Consider removing these libraries from the classpath
+out/soong/.intermediates/packages/apps/WallpaperPicker2/wallpaper-common-deps/android_common/turbine-combined/wallpaper-common-deps.jar: warning: library has Kotlin runtime bundled into it
+packages/apps/WallpaperPicker2/src/com/android/wallpaper/util/DisplayUtils.kt:56:17: warning: 'getRealSize(Point!): Unit' is deprecated. Deprecated in Java
+        display.getRealSize(p)
+                ^
+[ 99% 123323/123798] //packages/modules/Wifi/service:wifi-service-pre-jarjar turbine [common apex30]
+[ 99% 123324/123798] //packages/modules/Wifi/service:wifi-service-pre-jarjar for turbine [common apex30]
+[ 99% 123325/123798] //packages/modules/Wifi/service:service-wifi for turbine [common apex30]
+[ 99% 123326/123798] //packages/modules/Wifi/service:service-wifi jarjar [common apex30]
+[ 99% 123327/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/service-wifi.com.android.wifi_intermediates/classes-header.jar
+[ 99% 123328/123798] //packages/apps/ThemePicker:ThemePicker javac [common]
+[ 99% 123329/123798] //packages/apps/ThemePicker:ThemePicker for javac [common]
+[ 99% 123330/123798] Copy: out/target/common/obj/APPS/ThemePicker_intermediates/classes.jar
+[ 99% 123331/123798] //packages/modules/Wifi/service:wifi-service-pre-jarjar javac [common apex30]
+[ 99% 123332/123798] //packages/modules/Wifi/service:wifi-service-pre-jarjar for javac [common apex30]
+[ 99% 123333/123798] //frameworks/base/boot:platform-bootclasspath monolithic hidden API flags [common]
+[ 99% 123334/123798] //frameworks/base/services:services d8 [common]
+[ 99% 123335/123798] Copy: out/target/product/c7ltechn/obj/APPS/AudioFX_intermediates/package.apk
+[ 99% 123336/123798] Copy: out/target/product/c7ltechn/obj/APPS/CarrierConfig_intermediates/package.apk
+[ 99% 123337/123798] Copy: out/target/product/c7ltechn/obj/APPS/Contacts_intermediates/package.apk
+[ 99% 123338/123798] Copy: out/target/product/c7ltechn/obj/APPS/DeskClock_intermediates/package.apk
+[ 99% 123339/123798] Copy: out/target/product/c7ltechn/obj/APPS/EmergencyInfo_intermediates/package.apk
+[ 99% 123340/123798] Copy: out/target/product/c7ltechn/obj/APPS/Etar_intermediates/package.apk
+[ 99% 123341/123798] //packages/modules/Wifi/service:service-wifi jarjar [common apex30]
+[ 99% 123342/123798] Copy: out/target/product/c7ltechn/obj/APPS/ExactCalculator_intermediates/package.apk
+[ 99% 123343/123798] Copy: out/target/product/c7ltechn/obj/APPS/Jelly_intermediates/package.apk
+[ 99% 123344/123798] Copy: out/target/product/c7ltechn/obj/APPS/Gallery2_intermediates/package.apk
+[ 99% 123345/123798] Copy: out/target/product/c7ltechn/obj/APPS/LatinIME_intermediates/package.apk
+[ 99% 123346/123798] Copy: out/target/product/c7ltechn/obj/APPS/LineageSettingsProvider_intermediates/package.apk
+[ 99% 123347/123798] Copy: out/target/product/c7ltechn/obj/APPS/LineageParts_intermediates/package.apk
+[ 99% 123348/123798] Copy: out/target/product/c7ltechn/obj/APPS/LocalContactsBackup_intermediates/package.apk
+[ 99% 123349/123798] Copy: out/target/product/c7ltechn/obj/APPS/ModuleMetadata_intermediates/package.apk
+[ 99% 123350/123798] Copy: out/target/product/c7ltechn/obj/APPS/OneTimeInitializer_intermediates/package.apk
+[ 99% 123351/123798] Copy: out/target/product/c7ltechn/obj/APPS/PhotoTable_intermediates/package.apk
+[ 99% 123352/123798] Copy: out/target/product/c7ltechn/obj/APPS/Profiles_intermediates/package.apk
+[ 99% 123353/123798] Copy: out/target/product/c7ltechn/obj/APPS/QuickAccessWallet_intermediates/package.apk
+[ 99% 123354/123798] Copy: out/target/product/c7ltechn/obj/APPS/Recorder_intermediates/package.apk
+[ 99% 123355/123798] Copy: out/target/product/c7ltechn/obj/APPS/Seedvault_intermediates/package.apk
+[ 99% 123356/123798] Copy: out/target/product/c7ltechn/obj/APPS/SettingsIntelligence_intermediates/package.apk
+[ 99% 123357/123798] Copy: out/target/product/c7ltechn/obj/APPS/SimpleDeviceConfig_intermediates/package.apk
