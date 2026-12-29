@@ -1,370 +1,4 @@
-r/native:libtextclassifier clang++ lang_id/common/utf8.cc [apex30]
-[ 97% 120136/123798] //external/libtextclassifier/native:libtextclassifier clang++ lang_id/common/embedding-network.cc [apex30]
-[ 97% 120137/123798] //external/libtextclassifier/native:libtextclassifier clang++ lang_id/common/fel/feature-descriptors.cc [apex30]
-[ 97% 120138/123798] //external/libtextclassifier/native:libtextclassifier clang++ lang_id/common/fel/feature-extractor.cc [apex30]
-[ 97% 120139/123798] //external/libtextclassifier/native:libtextclassifier clang++ lang_id/common/fel/fel-parser.cc [apex30]
-[ 97% 120140/123798] //external/libtextclassifier/native:libtextclassifier clang++ lang_id/common/fel/task-context.cc [apex30]
-[ 97% 120141/123798] //external/libtextclassifier/native:libtextclassifier clang++ lang_id/common/fel/workspace.cc [apex30]
-[ 97% 120142/123798] //external/libtextclassifier/native:libtextclassifier clang++ lang_id/common/file/file-utils.cc [apex30]
-[ 97% 120143/123798] //external/libtextclassifier/native:libtextclassifier clang++ lang_id/common/file/mmap.cc [apex30]
-[ 97% 120144/123798] //external/libtextclassifier/native:libtextclassifier clang++ lang_id/common/lite_base/compact-logging-raw.cc [apex30]
-[ 97% 120145/123798] //external/libtextclassifier/native:libtextclassifier clang++ lang_id/common/lite_base/compact-logging.cc [apex30]
-[ 97% 120146/123798] //external/libtextclassifier/native:libtextclassifier clang++ lang_id/common/flatbuffers/model-utils.cc [apex30]
-[ 97% 120147/123798] //external/libtextclassifier/native:libtextclassifier clang++ lang_id/common/lite_strings/numbers.cc [apex30]
-[ 97% 120148/123798] //external/libtextclassifier/native:libtextclassifier clang++ lang_id/common/flatbuffers/embedding-network-params-from-flatbuffer.cc [apex30]
-[ 97% 120149/123798] //external/libtextclassifier/native:libtextclassifier clang++ lang_id/common/lite_strings/str-split.cc [apex30]
-[ 97% 120150/123798] //external/libtextclassifier/native:libtextclassifier clang++ lang_id/common/math/fastexp.cc [apex30]
-[ 97% 120151/123798] //external/libtextclassifier/native:libtextclassifier clang++ lang_id/common/math/hash.cc [apex30]
-[ 97% 120152/123798] //external/libtextclassifier/native:libtextclassifier clang++ lang_id/common/math/checksum.cc [apex30]
-[ 97% 120153/123798] //external/libtextclassifier/native:libtextclassifier clang++ lang_id/common/math/softmax.cc [apex30]
-[ 97% 120154/123798] //external/libtextclassifier/native:libtextclassifier clang++ lang_id/fb_model/lang-id-from-fb.cc [apex30]
-[ 97% 120155/123798] //external/libtextclassifier/native:libtextclassifier clang++ lang_id/features/char-ngram-feature.cc [apex30]
-[ 97% 120156/123798] //external/libtextclassifier/native:libtextclassifier clang++ lang_id/script/approx-script-data.cc [apex30]
-[ 97% 120157/123798] //external/libtextclassifier/native:libtextclassifier clang++ lang_id/fb_model/model-provider-from-fb.cc [apex30]
-[ 97% 120158/123798] //external/libtextclassifier/native:libtextclassifier clang++ lang_id/features/light-sentence-features.cc [apex30]
-[ 97% 120159/123798] //external/libtextclassifier/native:libtextclassifier clang++ lang_id/script/script-detector.cc [apex30]
-[ 97% 120160/123798] //external/libtextclassifier/native:libtextclassifier clang++ lang_id/script/approx-script.cc [apex30]
-[ 97% 120161/123798] //external/libtextclassifier/native:libtextclassifier clang++ lang_id/script/tiny-script-detector.cc [apex30]
-[ 97% 120162/123798] //external/libtextclassifier/native:libtextclassifier clang++ lang_id/features/relevant-script-feature.cc [apex30]
-[ 97% 120163/123798] //external/libtextclassifier/native:libtextclassifier clang++ utils/checksum.cc [apex30]
-[ 97% 120164/123798] //external/libtextclassifier/native:libtextclassifier clang++ utils/codepoint-range.cc [apex30]
-[ 97% 120165/123798] //external/libtextclassifier/native:libtextclassifier clang++ utils/normalization.cc [apex30]
-[ 97% 120166/123798] //external/libtextclassifier/native:libtextclassifier clang++ tensorflow_models/seq_flow_lite/tflite_ops/layer_norm.cc [apex30]
-[ 97% 120167/123798] //external/libtextclassifier/native:libtextclassifier clang++ utils/resources.cc [apex30]
-[ 97% 120168/123798] //external/libtextclassifier/native:libtextclassifier clang++ utils/tensor-view.cc [apex30]
-[ 97% 120169/123798] //external/libtextclassifier/native:libtextclassifier clang++ utils/bert_tokenizer.cc [apex30]
-[ 97% 120170/123798] //external/libtextclassifier/native:libtextclassifier clang++ utils/regex-match.cc [apex30]
-[ 97% 120171/123798] //external/libtextclassifier/native:libtextclassifier clang++ utils/tflite-model-executor.cc [apex30]
-[ 97% 120172/123798] //external/libtextclassifier/native:libtextclassifier clang++ utils/lua-utils.cc [apex30]
-[ 97% 120173/123798] //external/libtextclassifier/native:libtextclassifier clang++ utils/token-feature-extractor.cc [apex30]
-[ 97% 120174/123798] //external/libtextclassifier/native:libtextclassifier clang++ utils/variant.cc [apex30]
-[ 97% 120175/123798] //external/libtextclassifier/native:libtextclassifier clang++ utils/base/arena.cc [apex30]
-[ 97% 120176/123798] //external/libtextclassifier/native:libtextclassifier clang++ utils/tokenizer-utils.cc [apex30]
-[ 97% 120177/123798] //external/libtextclassifier/native:libtextclassifier clang++ utils/wordpiece_tokenizer.cc [apex30]
-[ 97% 120178/123798] //external/libtextclassifier/native:libtextclassifier clang++ utils/base/logging.cc [apex30]
-[ 97% 120179/123798] //external/libtextclassifier/native:libtextclassifier clang++ utils/base/logging_raw.cc [apex30]
-[ 97% 120180/123798] //external/libtextclassifier/native:libtextclassifier clang++ utils/base/status.cc [apex30]
-[ 97% 120181/123798] //external/libtextclassifier/native:libtextclassifier clang++ utils/tokenizer.cc [apex30]
-[ 97% 120182/123798] //external/libtextclassifier/native:libtextclassifier clang++ utils/container/bit-vector.cc [apex30]
-[ 97% 120183/123798] //external/libtextclassifier/native:libtextclassifier clang++ utils/container/double-array-trie.cc [apex30]
-[ 97% 120184/123798] //external/libtextclassifier/native:libtextclassifier clang++ utils/container/sorted-strings-table.cc [apex30]
-[ 97% 120185/123798] //external/libtextclassifier/native:libtextclassifier clang++ utils/flatbuffers/reflection.cc [apex30]
-[ 97% 120186/123798] //external/libtextclassifier/native:libtextclassifier clang++ utils/calendar/calendar-javaicu.cc [apex30]
-[ 97% 120187/123798] //external/libtextclassifier/native:libtextclassifier clang++ utils/grammar/rules-utils.cc [apex30]
-[ 97% 120188/123798] //external/libtextclassifier/native:libtextclassifier clang++ utils/grammar/analyzer.cc [apex30]
-[ 97% 120189/123798] //external/libtextclassifier/native:libtextclassifier clang++ utils/grammar/parsing/derivation.cc [apex30]
-[ 97% 120190/123798] //external/libtextclassifier/native:libtextclassifier clang++ utils/grammar/parsing/lexer.cc [apex30]
-[ 97% 120191/123798] //external/libtextclassifier/native:libtextclassifier clang++ utils/flatbuffers/mutable.cc [apex30]
-[ 97% 120192/123798] //external/libtextclassifier/native:libtextclassifier clang++ utils/grammar/parsing/matcher.cc [apex30]
-[ 97% 120193/123798] //external/libtextclassifier/native:libtextclassifier clang++ utils/grammar/parsing/parse-tree.cc [apex30]
-[ 97% 120194/123798] //external/libtextclassifier/native:libtextclassifier clang++ utils/grammar/parsing/parser.cc [apex30]
-[ 97% 120195/123798] //external/libtextclassifier/native:libtextclassifier clang++ utils/grammar/semantics/composer.cc [apex30]
-[ 97% 120196/123798] //external/libtextclassifier/native:libtextclassifier clang++ utils/grammar/semantics/evaluators/arithmetic-eval.cc [apex30]
-[ 97% 120197/123798] //external/libtextclassifier/native:libtextclassifier clang++ utils/grammar/semantics/evaluators/merge-values-eval.cc [apex30]
-[ 97% 120198/123798] //external/libtextclassifier/native:libtextclassifier clang++ utils/grammar/utils/locale-shard-map.cc [apex30]
-[ 97% 120199/123798] //external/libtextclassifier/native:libtextclassifier clang++ utils/hash/cityhash.cc [apex30]
-[ 97% 120200/123798] //external/libtextclassifier/native:libtextclassifier clang++ utils/grammar/semantics/evaluators/compose-eval.cc [apex30]
-[ 97% 120201/123798] //external/libtextclassifier/native:libtextclassifier clang++ utils/hash/farmhash.cc [apex30]
-[ 97% 120202/123798] //external/libtextclassifier/native:libtextclassifier clang++ utils/i18n/locale-list.cc [apex30]
-[ 97% 120203/123798] //external/libtextclassifier/native:libtextclassifier clang++ utils/i18n/locale.cc [apex30]
-[ 97% 120204/123798] //external/libtextclassifier/native:libtextclassifier clang++ utils/grammar/utils/rules.cc [apex30]
-[ 97% 120205/123798] //external/libtextclassifier/native:libtextclassifier clang++ utils/grammar/utils/ir.cc [apex30]
-[ 97% 120206/123798] //external/libtextclassifier/native:libtextclassifier clang++ utils/intents/intent-generator.cc [apex30]
-[ 97% 120207/123798] //external/libtextclassifier/native:libtextclassifier clang++ utils/intents/zlib-utils.cc [apex30]
-[ 97% 120208/123798] //external/libtextclassifier/native:libtextclassifier clang++ utils/java/jni-base.cc [apex30]
-[ 97% 120209/123798] //external/libtextclassifier/native:libtextclassifier clang++ utils/intents/jni-lua.cc [apex30]
-[ 97% 120210/123798] //external/libtextclassifier/native:libtextclassifier clang++ utils/java/jni-cache.cc [apex30]
-[ 97% 120211/123798] //external/libtextclassifier/native:libtextclassifier clang++ utils/java/jni-helper.cc [apex30]
-[ 97% 120212/123798] //external/libtextclassifier/native:libtextclassifier clang++ utils/math/fastexp.cc [apex30]
-[ 97% 120213/123798] //external/libtextclassifier/native:libtextclassifier clang++ utils/memory/mmap.cc [apex30]
-[ 97% 120214/123798] //external/libtextclassifier/native:libtextclassifier clang++ utils/math/softmax.cc [apex30]
-[ 97% 120215/123798] //external/libtextclassifier/native:libtextclassifier clang++ utils/sentencepiece/encoder.cc [apex30]
-[ 97% 120216/123798] //external/libtextclassifier/native:libtextclassifier clang++ utils/strings/append.cc [apex30]
-[ 97% 120217/123798] //external/libtextclassifier/native:libtextclassifier clang++ utils/sentencepiece/normalizer.cc [apex30]
-[ 97% 120218/123798] //external/libtextclassifier/native:libtextclassifier clang++ utils/strings/numbers.cc [apex30]
-[ 97% 120219/123798] //external/libtextclassifier/native:libtextclassifier clang++ utils/intents/jni.cc [apex30]
-[ 97% 120220/123798] //external/libtextclassifier/native:libtextclassifier clang++ utils/strings/split.cc [apex30]
-[ 97% 120221/123798] //external/libtextclassifier/native:libtextclassifier clang++ utils/strings/substitute.cc [apex30]
-[ 97% 120222/123798] //external/libtextclassifier/native:libtextclassifier clang++ utils/strings/utf8.cc [apex30]
-[ 97% 120223/123798] //external/libtextclassifier/native:libtextclassifier clang++ utils/tflite/blacklist.cc [apex30]
-[ 97% 120224/123798] //external/libtextclassifier/native:libtextclassifier clang++ utils/tflite/blacklist_base.cc [apex30]
-[ 97% 120225/123798] //external/libtextclassifier/native:libtextclassifier clang++ utils/tflite/encoder_common.cc [apex30]
-[ 97% 120226/123798] //external/libtextclassifier/native:libtextclassifier clang++ utils/tflite/dist_diversification.cc [apex30]
-[ 97% 120227/123798] //external/libtextclassifier/native:libtextclassifier clang++ utils/tflite/string_projection_base.cc [apex30]
-[ 97% 120228/123798] //external/libtextclassifier/native:libtextclassifier clang++ utils/tflite/skipgram_finder.cc [apex30]
-[ 97% 120229/123798] //external/libtextclassifier/native:libtextclassifier clang++ utils/tflite/string_projection.cc [apex30]
-[ 97% 120230/123798] //external/libtextclassifier/native:libtextclassifier clang++ utils/tflite/text_encoder.cc [apex30]
-[ 97% 120231/123798] //external/libtextclassifier/native:libtextclassifier clang++ utils/utf8/unicodetext.cc [apex30]
-[ 97% 120232/123798] //external/libtextclassifier/native:libtextclassifier clang++ utils/utf8/unilib-common.cc [apex30]
-[ 97% 120233/123798] //external/libtextclassifier/native:libtextclassifier clang++ utils/utf8/unilib-javaicu.cc [apex30]
-[ 97% 120234/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/base/inline_variable_test_a.cc [apex30]
-[ 97% 120235/123798] //external/libtextclassifier/native:libtextclassifier clang++ utils/tflite/token_encoder.cc [apex30]
-[ 97% 120236/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/base/inline_variable_test_b.cc [apex30]
-[ 97% 120237/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/base/internal/atomic_hook_test_helper.cc [apex30]
-[ 97% 120238/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/base/internal/cycleclock.cc [apex30]
-[ 97% 120239/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/base/internal/exception_safety_testing.cc [apex30]
-[ 97% 120240/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/base/log_severity.cc [apex30]
-[ 97% 120241/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/base/internal/exponential_biased.cc [apex30]
-[ 97% 120242/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/base/internal/periodic_sampler.cc [apex30]
-[ 97% 120243/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/base/internal/low_level_alloc.cc [apex30]
-[ 97% 120244/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/base/internal/raw_logging.cc [apex30]
-[ 97% 120245/123798] //external/libtextclassifier/native:libtextclassifier clang++ utils/zlib/zlib.cc [apex30]
-[ 97% 120246/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/base/internal/scoped_set_env.cc [apex30]
-[ 97% 120247/123798] //external/libtextclassifier/native:libtextclassifier clang++ utils/zlib/zlib_regex.cc [apex30]
-[ 97% 120248/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/base/internal/spinlock.cc [apex30]
-[ 97% 120249/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/base/internal/spinlock_wait.cc [apex30]
-[ 97% 120250/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/base/internal/strerror.cc [apex30]
-[ 97% 120251/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/base/internal/unscaledcycleclock.cc [apex30]
-[ 97% 120252/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/base/internal/throw_delegate.cc [apex30]
-[ 97% 120253/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/base/internal/sysinfo.cc [apex30]
-[ 97% 120254/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/base/internal/thread_identity.cc [apex30]
-[ 97% 120255/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/container/internal/hashtablez_sampler_force_weak_definition.cc [apex30]
-[ 97% 120256/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/container/internal/hashtablez_sampler.cc [apex30]
-[ 97% 120257/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/container/internal/hash_generator_testing.cc [apex30]
-[ 97% 120258/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/container/internal/raw_hash_set.cc [apex30]
-[ 97% 120259/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/debugging/leak_check_disable.cc [apex30]
-[ 97% 120260/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/debugging/leak_check.cc [apex30]
-[ 97% 120261/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/debugging/stacktrace.cc [apex30]
-[ 97% 120262/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/container/internal/test_instance_tracker.cc [apex30]
-[ 97% 120263/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/debugging/internal/address_is_readable.cc [apex30]
-[ 97% 120264/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/debugging/internal/elf_mem_image.cc [apex30]
-[ 97% 120265/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/debugging/symbolize.cc [apex30]
-[ 97% 120266/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/debugging/failure_signal_handler.cc [apex30]
-[ 97% 120267/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/debugging/internal/vdso_support.cc [apex30]
-[ 97% 120268/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/debugging/internal/stack_consumption.cc [apex30]
-[ 97% 120269/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/debugging/internal/examine_stack.cc [apex30]
-[ 97% 120270/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/flags/commandlineflag.cc [apex30]
-[ 97% 120271/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/debugging/internal/demangle.cc [apex30]
-[ 97% 120272/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/flags/flag.cc [apex30]
-[ 97% 120273/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/flags/flag_test_defs.cc [apex30]
-[ 97% 120274/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/flags/marshalling.cc [apex30]
-[ 97% 120275/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/flags/usage.cc [apex30]
-[ 97% 120276/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/flags/internal/commandlineflag.cc [apex30]
-[ 97% 120277/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/flags/reflection.cc [apex30]
-[ 97% 120278/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/flags/internal/flag.cc [apex30]
-[ 97% 120279/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/flags/usage_config.cc [apex30]
-[ 97% 120280/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/flags/parse.cc [apex30]
-[ 97% 120281/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/flags/internal/private_handle_accessor.cc [apex30]
-[ 97% 120282/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/flags/internal/program_name.cc [apex30]
-[ 97% 120283/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/hash/internal/city.cc [apex30]
-[ 97% 120284/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/hash/internal/hash.cc [apex30]
-[ 97% 120285/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/random/discrete_distribution.cc [apex30]
-[ 97% 120286/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/numeric/int128.cc [apex30]
-[ 97% 120287/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/random/gaussian_distribution.cc [apex30]
-[ 97% 120288/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/flags/internal/usage.cc [apex30]
-[ 97% 120289/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/random/seed_gen_exception.cc [apex30]
-[ 97% 120290/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/random/internal/chi_square.cc [apex30]
-[ 97% 120291/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/random/seed_sequences.cc [apex30]
-[ 97% 120292/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/random/internal/gaussian_distribution_gentables.cc [apex30]
-[ 97% 120293/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/random/internal/randen_detect.cc [apex30]
-[ 97% 120294/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/random/internal/randen.cc [apex30]
-[ 97% 120295/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/random/internal/pool_urbg.cc [apex30]
-[ 97% 120296/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/random/internal/randen_hwaes.cc [apex30]
-[ 97% 120297/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/random/internal/randen_round_keys.cc [apex30]
-[ 97% 120298/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/random/internal/randen_benchmarks.cc [apex30]
-[ 97% 120299/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/random/internal/randen_slow.cc [apex30]
-[ 97% 120300/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/status/status_payload_printer.cc [apex30]
-[ 97% 120301/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/random/internal/seed_material.cc [apex30]
-[ 97% 120302/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/strings/ascii.cc [apex30]
-[ 97% 120303/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/status/statusor.cc [apex30]
-[ 97% 120304/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/status/status.cc [apex30]
-[ 97% 120305/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/strings/charconv.cc [apex30]
-[ 97% 120306/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/strings/match.cc [apex30]
-[ 97% 120307/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/strings/escaping.cc [apex30]
-[ 97% 120308/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/strings/numbers.cc [apex30]
-[ 97% 120309/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/strings/str_cat.cc [apex30]
-[ 97% 120310/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/strings/str_replace.cc [apex30]
-[ 97% 120311/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/strings/string_view.cc [apex30]
-[ 97% 120312/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/strings/str_split.cc [apex30]
-[ 97% 120313/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/strings/cord.cc [apex30]
-[ 97% 120314/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/strings/substitute.cc [apex30]
-[ 97% 120315/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/strings/internal/charconv_parse.cc [apex30]
-[ 97% 120316/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/strings/internal/charconv_bigint.cc [apex30]
-[ 97% 120317/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/strings/internal/memutil.cc [apex30]
-[ 97% 120318/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/strings/internal/escaping.cc [apex30]
-[ 97% 120319/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/strings/internal/utf8.cc [apex30]
-[ 97% 120320/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/strings/internal/ostringstream.cc [apex30]
-[ 97% 120321/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/strings/internal/pow10_helper.cc [apex30]
-[ 97% 120322/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/strings/internal/str_format/extension.cc [apex30]
-[ 97% 120323/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/strings/internal/str_format/arg.cc [apex30]
-[ 97% 120324/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/strings/internal/str_format/bind.cc [apex30]
-[ 97% 120325/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/strings/internal/str_format/output.cc [apex30]
-[ 97% 120326/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/synchronization/barrier.cc [apex30]
-[ 97% 120327/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/synchronization/blocking_counter.cc [apex30]
-[ 97% 120328/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/strings/internal/str_format/float_conversion.cc [apex30]
-[ 97% 120329/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/strings/internal/str_format/parser.cc [apex30]
-[ 97% 120330/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/synchronization/notification.cc [apex30]
-[ 97% 120331/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/synchronization/internal/create_thread_identity.cc [apex30]
-[ 97% 120332/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/synchronization/mutex.cc [apex30]
-[ 97% 120333/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/synchronization/internal/per_thread_sem.cc [apex30]
-[ 97% 120334/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/synchronization/internal/graphcycles.cc [apex30]
-[ 97% 120335/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/synchronization/internal/waiter.cc [apex30]
-[ 97% 120336/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/time/clock.cc [apex30]
-[ 97% 120337/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/time/format.cc [apex30]
-[ 97% 120338/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/time/civil_time.cc [apex30]
-[ 97% 120339/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/time/duration.cc [apex30]
-[ 97% 120340/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/time/internal/cctz/src/time_zone_fixed.cc [apex30]
-[ 97% 120341/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/time/time.cc [apex30]
-[ 97% 120342/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/time/internal/cctz/src/civil_time_detail.cc [apex30]
-[ 97% 120343/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/time/internal/cctz/src/time_zone_if.cc [apex30]
-[ 97% 120344/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/time/internal/cctz/src/time_zone_format.cc [apex30]
-[ 97% 120345/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/time/internal/cctz/src/time_zone_impl.cc [apex30]
-[ 97% 120346/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/time/internal/cctz/src/time_zone_libc.cc [apex30]
-[ 97% 120347/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/time/internal/cctz/src/time_zone_lookup.cc [apex30]
-[ 97% 120348/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/time/internal/cctz/src/time_zone_posix.cc [apex30]
-[ 97% 120349/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/time/internal/cctz/src/zone_info_source.cc [apex30]
-[ 97% 120350/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/types/bad_any_cast.cc [apex30]
-[ 97% 120351/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/time/internal/cctz/src/time_zone_info.cc [apex30]
-[ 97% 120352/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/types/bad_optional_access.cc [apex30]
-[ 97% 120353/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil clang++ absl/types/bad_variant_access.cc [apex30]
-[ 97% 120354/123798] //external/libtextclassifier/abseil-cpp:libtextclassifier_abseil static link libtextclassifier_abseil.a [apex30]
-[ 97% 120355/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang c/common.c [apex30]
-[ 97% 120356/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ core/api/error_reporter.cc [apex30]
-[ 97% 120357/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ allocation.cc [apex30]
-[ 97% 120358/123798] //external/libtextclassifier/native:libtextclassifier_hash_static clang++ utils/hash/farmhash.cc [apex30]
-[ 97% 120359/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ core/api/tensor_utils.cc [apex30]
-[ 97% 120360/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ arena_planner.cc [apex30]
-[ 97% 120361/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ core/api/op_resolver.cc [apex30]
-[ 97% 120362/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ create_op_resolver_with_builtin_ops.cc [apex30]
-[ 97% 120363/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ core/api/flatbuffer_conversions.cc [apex30]
-[ 97% 120364/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ core/subgraph.cc [apex30]
-[ 97% 120365/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ delegates/nnapi/quant_lstm_sup.cc [apex30]
-[ 97% 120366/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ external_cpu_backend_context.cc [apex30]
-[ 97% 120367/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ experimental/resource/resource_variable.cc [apex30]
-[ 97% 120368/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ graph_info.cc [apex30]
-[ 97% 120369/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ interpreter.cc [apex30]
-[ 97% 120370/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ delegates/nnapi/nnapi_delegate.cc [apex30]
-[ 97% 120371/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ interpreter_builder.cc [apex30]
-[ 97% 120372/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/add_n.cc [apex30]
-[ 97% 120373/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/basic_rnn.cc [apex30]
-[ 97% 120374/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/add.cc [apex30]
-[ 97% 120375/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/arg_min_max.cc [apex30]
-[ 97% 120376/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/activations.cc [apex30]
-[ 97% 120377/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/bidirectional_sequence_lstm.cc [apex30]
-[ 97% 120378/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/bidirectional_sequence_rnn.cc [apex30]
-[ 97% 120379/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/call_once.cc [apex30]
-[ 97% 120380/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/broadcast_to.cc [apex30]
-[ 97% 120381/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/batch_to_space_nd.cc [apex30]
-[ 97% 120382/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/batch_matmul.cc [apex30]
-[ 97% 120383/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/complex_support.cc [apex30]
-[ 97% 120384/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/comparisons.cc [apex30]
-[ 97% 120385/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/ceil.cc [apex30]
-[ 97% 120386/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/cast.cc [apex30]
-[ 97% 120387/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/conv3d.cc [apex30]
-[ 97% 120388/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/cpu_backend_context.cc [apex30]
-[ 97% 120389/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/cpu_backend_gemm_eigen.cc [apex30]
-[ 97% 120390/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/concatenation.cc [apex30]
-[ 97% 120391/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/densify.cc [apex30]
-[ 97% 120392/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/cumsum.cc [apex30]
-[ 97% 120393/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/depth_to_space.cc [apex30]
-[ 97% 120394/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/dequantize.cc [apex30]
-[ 97% 120395/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/detection_postprocess.cc [apex30]
-[ 97% 120396/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/depthwise_conv.cc [apex30]
-[ 97% 120397/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/div.cc [apex30]
-[ 97% 120398/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/embedding_lookup.cc [apex30]
-[ 97% 120399/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/eigen_support.cc [apex30]
-[ 97% 120400/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/elementwise.cc [apex30]
-[ 97% 120401/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/embedding_lookup_sparse.cc [apex30]
-[ 97% 120402/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/exp.cc [apex30]
-[ 97% 120403/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/fake_quant.cc [apex30]
-[ 97% 120404/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/expand_dims.cc [apex30]
-[ 97% 120405/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/fill.cc [apex30]
-[ 97% 120406/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/floor_div.cc [apex30]
-[ 97% 120407/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/floor_mod.cc [apex30]
-[ 97% 120408/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/floor.cc [apex30]
-[ 97% 120409/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/gather.cc [apex30]
-[ 97% 120410/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/hashtable_lookup.cc [apex30]
-[ 97% 120411/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/if.cc [apex30]
-[ 97% 120412/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/gather_nd.cc [apex30]
-[ 97% 120413/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/internal/optimized/cpu_check.cc [apex30]
-[ 97% 120414/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/conv.cc [apex30]
-[ 97% 120415/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/internal/kernel_utils.cc [apex30]
-[ 97% 120416/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/internal/quantization_util.cc [apex30]
-[ 97% 120417/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/internal/optimized/sse_tensor_utils.cc [apex30]
-[ 97% 120418/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/internal/reference/portable_tensor_utils.cc [apex30]
-[ 97% 120419/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/internal/transpose_utils.cc [apex30]
-[ 97% 120420/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/internal/optimized/neon_tensor_utils.cc [apex30]
-[ 97% 120421/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/internal/tensor_utils.cc [apex30]
-[ 97% 120422/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/kernel_util.cc [apex30]
-[ 97% 120423/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/logical.cc [apex30]
-[ 97% 120424/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/lsh_projection.cc [apex30]
-[ 97% 120425/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/fully_connected.cc [apex30]
-[ 97% 120426/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/local_response_norm.cc [apex30]
-[ 97% 120427/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/l2norm.cc [apex30]
-[ 97% 120428/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/lstm_eval.cc [apex30]
-[ 97% 120429/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/matrix_diag.cc [apex30]
-[ 97% 120430/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/matrix_set_diag.cc [apex30]
-[ 97% 120431/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/maximum_minimum.cc [apex30]
-[ 97% 120432/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/lstm.cc [apex30]
-[ 97% 120433/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/non_max_suppression.cc [apex30]
-[ 97% 120434/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/mirror_pad.cc [apex30]
-[ 97% 120435/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/mul.cc [apex30]
-[ 97% 120436/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/one_hot.cc [apex30]
-[ 97% 120437/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/neg.cc [apex30]
-[ 97% 120438/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/pack.cc [apex30]
-[ 97% 120439/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/numeric_verify.cc [apex30]
-[ 97% 120440/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/pad.cc [apex30]
-[ 97% 120441/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/random_uniform.cc [apex30]
-[ 97% 120442/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/pooling.cc [apex30]
-[ 97% 120443/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/pow.cc [apex30]
-[ 97% 120444/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/rank.cc [apex30]
-[ 97% 120445/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/range.cc [apex30]
-[ 97% 120446/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/quantize.cc [apex30]
-[ 97% 120447/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/register.cc [apex30]
-[ 97% 120448/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/reshape.cc [apex30]
-[ 97% 120449/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/register_ref.cc [apex30]
-[ 97% 120450/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/reverse.cc [apex30]
-[ 97% 120451/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/resize_nearest_neighbor.cc [apex30]
-[ 97% 120452/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/reverse_sequence.cc [apex30]
-[ 97% 120453/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/reduce.cc [apex30]
-[ 97% 120454/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/resize_bilinear.cc [apex30]
-[ 97% 120455/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/segment_sum.cc [apex30]
-[ 97% 120456/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/shape.cc [apex30]
-[ 97% 120457/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/select.cc [apex30]
-[ 97% 120458/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/skip_gram.cc [apex30]
-[ 97% 120459/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/round.cc [apex30]
-[ 97% 120460/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/scatter_nd.cc [apex30]
-[ 97% 120461/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/sparse_to_dense.cc [apex30]
-[ 97% 120462/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/space_to_batch_nd.cc [apex30]
-[ 97% 120463/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/slice.cc [apex30]
-[ 97% 120464/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/space_to_depth.cc [apex30]
-[ 97% 120465/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/squeeze.cc [apex30]
-[ 97% 120466/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/split.cc [apex30]
-[ 97% 120467/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/squared_difference.cc [apex30]
-[ 97% 120468/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/split_v.cc [apex30]
-[ 97% 120469/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/svdf.cc [apex30]
-[ 97% 120470/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/test_delegate_providers.cc [apex30]
-[ 97% 120471/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/strided_slice.cc [apex30]
-[ 97% 120472/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/tile.cc [apex30]
-[ 97% 120473/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/topk_v2.cc [apex30]
-[ 97% 120474/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/unidirectional_sequence_lstm.cc [apex30]
-[ 97% 120475/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/unidirectional_sequence_rnn.cc [apex30]
-[ 97% 120476/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/sub.cc [apex30]
-[ 97% 120477/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/transpose.cc [apex30]
-[ 97% 120478/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/unpack.cc [apex30]
-[ 97% 120479/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/unique.cc [apex30]
-[ 97% 120480/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/while.cc [apex30]
-[ 97% 120481/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ minimal_logging.cc [apex30]
-[ 97% 120482/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ minimal_logging_android.cc [apex30]
-[ 97% 120483/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/zeros_like.cc [apex30]
-[ 97% 120484/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/where.cc [apex30]
-[ 97% 120485/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ mmap_allocation.cc [apex30]
-[ 97% 120486/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ kernels/transpose_conv.cc [apex30]
-[ 97% 120487/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ nnapi/nnapi_implementation.cc [apex30]
-[ 97% 120488/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ nnapi/nnapi_util.cc [apex30]
-[ 97% 120489/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ profiling/atrace_profiler.cc [apex30]
-[ 97% 120490/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ mutable_op_resolver.cc [apex30]
-[ 97% 120491/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ profiling/platform_profiler.cc [apex30]
-[ 97% 120492/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ model_builder.cc [apex30]
-[ 97% 120493/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ optional_debug_tools.cc [apex30]
-[ 97% 120494/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ stderr_reporter.cc [apex30]
-[ 97% 120495/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ simple_memory_arena.cc [apex30]
-[ 97% 120496/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ schema/schema_utils.cc [apex30]
-[ 97% 120497/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ schema/schema_conversion_utils.cc [apex30]
-[ 97% 120498/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ tflite_with_xnnpack_optional.cc [apex30]
-[ 97% 120499/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ string_util.cc [apex30]
-[ 97% 120500/123798] //external/tensorflow/tensorflow/lite:libtflite_static clang++ tools/tool_params.cc [apex30]
-[ 97% 120501/123798] //external/libutf:libutf clang rune.c [apex30]
+98] //external/libutf:libutf clang rune.c [apex30]
 [ 97% 120502/123798] //external/libutf:libutf clang runestrcat.c [apex30]
 [ 97% 120503/123798] //external/libutf:libutf clang runestrchr.c [apex30]
 [ 97% 120504/123798] //external/libutf:libutf clang runestrcmp.c [apex30]
@@ -2562,3 +2196,347 @@ packages/services/Car/car-lib/src/android/car/media/CarAudioManager.java:50: war
 packages/services/Car/car-lib/src/android/car/watchdog/CarWatchdogManager.java:50: warning: Public class android.car.watchdog.CarWatchdogManager stripped of unavailable superclass android.car.CarManagerBase [HiddenSuperclass]
 packages/services/Car/car-lib/src/android/car/drivingstate/CarUxRestrictions.java:167: warning: Builder must be final: android.car.drivingstate.CarUxRestrictions.Builder [StaticFinalBuilder]
 packages/services/Car/car-lib/src/android/car/drivingstate/CarUxRestrictions.java:186: warning: android.car.drivingstate.CarUxRestrictions does not declare a `getMaxStringLength()` method matching method android.car.drivingstate.CarUxRestrictions.Builder.setMaxStringLength(int) [MissingGetterMatchingBuilder]
+[ 98% 122279/123798] //packages/services/Car/car-lib:android.car-system-stubs-docs metalava merged [common]
+
+packages/services/Car/car-lib/src/android/car/evs/CarEvsManager.java:518: lint: Documentation mentions 'TODO' [Todo]
+packages/services/Car/car-lib/src/android/car/input/CarInputManager.java:292: lint: Method 'requestInputEventCapture' documentation mentions permissions already declared by @RequiresPermission [RequiresPermission]
+packages/services/Car/car-lib/src/android/car/admin/CarDevicePolicyManager.java:122: warning: When a method overload is needed to target a specific UserHandle, callers should be directed to use Context.createPackageContextAsUser() and re-obtain the relevant Manager, and no new API should be added [UserHandle]
+packages/services/Car/car-lib/src/android/car/cluster/renderer/InstrumentClusterRenderingService.java:240: warning: If implemented by developer, should follow the on<Something> style; otherwise consider marking final [OnNameExpected]
+packages/services/Car/car-lib/src/android/car/cluster/renderer/InstrumentClusterRenderingService.java:283: warning: If implemented by developer, should follow the on<Something> style; otherwise consider marking final [OnNameExpected]
+packages/services/Car/car-lib/src/android/car/cluster/renderer/InstrumentClusterRenderingService.java:651: warning: If implemented by developer, should follow the on<Something> style; otherwise consider marking final [OnNameExpected]
+packages/services/Car/car-lib/src/android/car/diagnostic/CarDiagnosticEvent.java:192: warning: Builder must be final: android.car.diagnostic.CarDiagnosticEvent.Builder [StaticFinalBuilder]
+packages/services/Car/car-lib/src/android/car/diagnostic/CarDiagnosticEvent.java:207: warning: Builder methods names should use setFoo() / addFoo() / clearFoo() style: method android.car.diagnostic.CarDiagnosticEvent.Builder.newLiveFrameBuilder() [BuilderSetStyle]
+packages/services/Car/car-lib/src/android/car/diagnostic/CarDiagnosticEvent.java:212: warning: Builder methods names should use setFoo() / addFoo() / clearFoo() style: method android.car.diagnostic.CarDiagnosticEvent.Builder.newFreezeFrameBuilder() [BuilderSetStyle]
+packages/services/Car/car-lib/src/android/car/diagnostic/CarDiagnosticEvent.java:227: warning: android.car.diagnostic.CarDiagnosticEvent does not declare a `getTimeStamp()` method matching method android.car.diagnostic.CarDiagnosticEvent.Builder.setTimeStamp(long) [MissingGetterMatchingBuilder]
+packages/services/Car/car-lib/src/android/car/diagnostic/CarDiagnosticEvent.java:247: warning: android.car.diagnostic.CarDiagnosticEvent does not declare a `getIntValue()` method matching method android.car.diagnostic.CarDiagnosticEvent.Builder.setIntValue(int,int) [MissingGetterMatchingBuilder]
+packages/services/Car/car-lib/src/android/car/diagnostic/CarDiagnosticEvent.java:268: warning: android.car.diagnostic.CarDiagnosticEvent does not declare a `getFloatValue()` method matching method android.car.diagnostic.CarDiagnosticEvent.Builder.setFloatValue(int,float) [MissingGetterMatchingBuilder]
+packages/services/Car/car-lib/src/android/car/diagnostic/CarDiagnosticEvent.java:289: warning: android.car.diagnostic.CarDiagnosticEvent does not declare a `getDtc()` method matching method android.car.diagnostic.CarDiagnosticEvent.Builder.setDtc(String) [MissingGetterMatchingBuilder]
+packages/services/Car/car-lib/src/android/car/hardware/CarPropertyConfig.java:510: warning: Builder must be final: android.car.hardware.CarPropertyConfig.Builder [StaticFinalBuilder]
+packages/services/Car/car-lib/src/android/car/hardware/CarPropertyConfig.java:539: warning: android.car.hardware.CarPropertyConfig does not declare a getter method matching method android.car.hardware.CarPropertyConfig.Builder.addAreas(int[]) (expected one of: [getAreas(), getAreases()]) [MissingGetterMatchingBuilder]
+packages/services/Car/car-lib/src/android/car/hardware/CarPropertyConfig.java:551: warning: android.car.hardware.CarPropertyConfig does not declare a `getAreas()` method matching method android.car.hardware.CarPropertyConfig.Builder.addArea(int) [MissingGetterMatchingBuilder]
+packages/services/Car/car-lib/src/android/car/hardware/CarPropertyConfig.java:560: warning: android.car.hardware.CarPropertyConfig does not declare a `getAreaConfigs()` method matching method android.car.hardware.CarPropertyConfig.Builder.addAreaConfig(int,T,T) [MissingGetterMatchingBuilder]
+packages/services/Car/car-lib/src/android/car/hardware/CarPropertyConfig.java:605: warning: android.car.hardware.CarPropertyConfig does not declare a `getConfigString()` method matching method android.car.hardware.CarPropertyConfig.Builder.setConfigString(String) [MissingGetterMatchingBuilder]
+packages/services/Car/car-lib/src/android/car/hardware/power/CarPowerManager.java:252: warning: Registration methods should have overload that accepts delivery Executor: `setListener` [ExecutorRegistration]
+packages/services/Car/car-lib/src/android/car/media/CarMediaManager.java:111: warning: Registration methods should have overload that accepts delivery Executor: `addMediaSourceListener` [ExecutorRegistration]
+packages/services/Car/car-lib/src/android/car/media/CarMediaManager.java:111: warning: SAM-compatible parameters (such as parameter 1, "callback", in android.car.media.CarMediaManager.addMediaSourceListener) should be last to improve Kotlin interoperability; see https://kotlinlang.org/docs/reference/java-interop.html#sam-conversions [SamShouldBeLast]
+packages/services/Car/car-lib/src/android/car/media/CarMediaManager.java:136: warning: SAM-compatible parameters (such as parameter 1, "callback", in android.car.media.CarMediaManager.removeMediaSourceListener) should be last to improve Kotlin interoperability; see https://kotlinlang.org/docs/reference/java-interop.html#sam-conversions [SamShouldBeLast]
+packages/services/Car/car-lib/src/android/car/projection/ProjectionStatus.java:203: warning: android.car.projection.ProjectionStatus does not declare a `getProjectionTransport()` method matching method android.car.projection.ProjectionStatus.Builder.setProjectionTransport(int) [MissingGetterMatchingBuilder]
+packages/services/Car/car-lib/src/android/car/projection/ProjectionStatus.java:215: warning: android.car.projection.ProjectionStatus does not declare a `getMobileDevices()` method matching method android.car.projection.ProjectionStatus.Builder.addMobileDevice(android.car.projection.ProjectionStatus.MobileDevice) [MissingGetterMatchingBuilder]
+packages/services/Car/car-lib/src/android/car/projection/ProjectionStatus.java:383: warning: android.car.projection.ProjectionStatus.MobileDevice does not declare a `getTransports()` method matching method android.car.projection.ProjectionStatus.MobileDevice.Builder.addTransport(int) [MissingGetterMatchingBuilder]
+packages/services/Car/car-lib/src/android/car/watchdog/CarWatchdogManager.java:242: warning: Registration methods should have overload that accepts delivery Executor: `tellClientAlive` [ExecutorRegistration]
+packages/services/Car/car-lib/src/android/car/watchdog/CarWatchdogManager.java:410: warning: When a method overload is needed to target a specific UserHandle, callers should be directed to use Context.createPackageContextAsUser() and re-obtain the relevant Manager, and no new API should be added [UserHandle]
+packages/services/Car/car-lib/src/android/car/watchdog/CarWatchdogManager.java:631: warning: When a method overload is needed to target a specific UserHandle, callers should be directed to use Context.createPackageContextAsUser() and re-obtain the relevant Manager, and no new API should be added [UserHandle]
+packages/services/Car/car-lib/src/android/car/watchdog/CarWatchdogManager.java:658: warning: When a method overload is needed to target a specific UserHandle, callers should be directed to use Context.createPackageContextAsUser() and re-obtain the relevant Manager, and no new API should be added [UserHandle]
+packages/services/Car/car-lib/src/android/car/watchdog/CarWatchdogManager.java:186: warning: Listeners should always be at end of argument list (method `registerClient`) [ListenerLast]
+packages/services/Car/car-lib/src/android/car/watchdog/CarWatchdogManager.java:254: warning: Listeners should always be at end of argument list (method `tellClientAlive`) [ListenerLast]
+packages/services/Car/car-lib/src/android/car/watchdog/CarWatchdogManager.java:713: warning: Return type of method android.car.watchdog.CarWatchdogManager.getResourceOveruseConfigurations(int) is a nullable collection (`java.util.List`); must be non-null [NullableCollection]
+[ 98% 122280/123798] //hardware/interfaces/biometrics/common/aidl:android.hardware.biometrics.common-V1-java turbine [common]
+[ 98% 122281/123798] //hardware/interfaces/biometrics/common/aidl:android.hardware.biometrics.common-V1-java for turbine [common]
+[ 98% 122282/123798] //packages/apps/Updater:Updater r8 [common]
+Warning: Missing class androidx.palette.graphics.Palette$Builder (referenced from: android.graphics.Bitmap androidx.mediarouter.app.MediaRouteControllerDialog$FetchArtTask.doInBackground(java.lang.Void[]) and 1 other context)
+Missing class androidx.palette.graphics.Palette$Swatch (referenced from: android.graphics.Bitmap androidx.mediarouter.app.MediaRouteControllerDialog$FetchArtTask.doInBackground(java.lang.Void[]) and 1 other context)
+Missing class androidx.palette.graphics.Palette (referenced from: android.graphics.Bitmap androidx.mediarouter.app.MediaRouteControllerDialog$FetchArtTask.doInBackground(java.lang.Void[]) and 1 other context)
+Missing class com.google.common.util.concurrent.ListenableFuture (referenced from: com.google.common.util.concurrent.ListenableFuture androidx.mediarouter.media.MediaRouter$PrepareTransferNotifier.mFuture and 3 other contexts)
+Missing class org.jetbrains.annotations.NotNull (referenced from: kotlin.Unit kotlin.Unit.INSTANCE and 179 other contexts)
+Missing class org.jetbrains.annotations.Nullable (referenced from: okio.Segment okio.Buffer.head and 18 other contexts)
+[ 98% 122283/123798] Copy: out/target/common/obj/APPS/Updater_intermediates/proguard_dictionary
+[ 98% 122284/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/Updater_intermediates/proguard_dictionary
+[ 98% 122285/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_usage_intermediates/APPS/Updater_intermediates/proguard_usage.zip
+[ 98% 122286/123798] //packages/apps/Updater:Updater align [common]
+[ 98% 122287/123798] //packages/apps/EmergencyInfo:EmergencyInfo r8 [common]
+Warning: Missing class androidx.palette.graphics.Palette$Builder (referenced from: android.graphics.Bitmap androidx.mediarouter.app.MediaRouteControllerDialog$FetchArtTask.doInBackground(java.lang.Void[]) and 1 other context)
+Missing class androidx.palette.graphics.Palette$Swatch (referenced from: android.graphics.Bitmap androidx.mediarouter.app.MediaRouteControllerDialog$FetchArtTask.doInBackground(java.lang.Void[]) and 1 other context)
+Missing class androidx.palette.graphics.Palette (referenced from: android.graphics.Bitmap androidx.mediarouter.app.MediaRouteControllerDialog$FetchArtTask.doInBackground(java.lang.Void[]) and 1 other context)
+Missing class com.google.errorprone.annotations.CanIgnoreReturnValue (referenced from: java.lang.Object com.google.common.base.AbstractIterator.endOfData() and 104 other contexts)
+Missing class com.google.errorprone.annotations.CompatibleWith (referenced from: boolean com.google.common.collect.Multimap.containsEntry(java.lang.Object, java.lang.Object) and 1 other context)
+Missing class com.google.errorprone.annotations.DoNotMock (referenced from: com.google.common.collect.ImmutableCollection$Builder and 6 other contexts)
+Missing class com.google.errorprone.annotations.ForOverride (referenced from: boolean com.google.common.base.Equivalence.doEquivalent(java.lang.Object, java.lang.Object) and 1 other context)
+Missing class com.google.errorprone.annotations.concurrent.GuardedBy (referenced from: void com.google.common.collect.MapMakerInternalMap$Segment.drainKeyReferenceQueue(java.lang.ref.ReferenceQueue) and 5 other contexts)
+Missing class com.google.errorprone.annotations.concurrent.LazyInit (referenced from: com.google.common.collect.ImmutableSet com.google.common.collect.ImmutableMap.entrySet and 5 other contexts)
+Missing class org.jetbrains.annotations.NotNull (referenced from: kotlin.Unit kotlin.Unit.INSTANCE and 179 other contexts)
+Missing class org.jetbrains.annotations.Nullable (referenced from: okio.Segment okio.Buffer.head and 18 other contexts)
+[ 98% 122288/123798] Copy: out/target/common/obj/APPS/EmergencyInfo_intermediates/proguard_dictionary
+[ 98% 122289/123798] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/packages/apps/Updater/Updater/android_common/Updater-unsigned.apk out/soong/.intermediates/packages/apps/Updater/Updater/android_common/aligned/Updater.jar out/soong/.intermediates/packages/apps/Updater/Updater/android_common/package-res.apk
+[ 98% 122290/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/EmergencyInfo_intermediates/proguard_dictionary
+[ 98% 122291/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_usage_intermediates/APPS/EmergencyInfo_intermediates/proguard_usage.zip
+[ 98% 122292/123798] //packages/apps/EmergencyInfo:EmergencyInfo align [common]
+[ 98% 122293/123798] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/packages/apps/EmergencyInfo/EmergencyInfo/android_common/EmergencyInfo-unsigned.apk out/soong/.intermediates/packages/apps/EmergencyInfo/EmergencyInfo/android_common/aligned/EmergencyInfo.jar out/soong/.intermediates/packages/apps/EmergencyInfo/EmergencyInfo/android_common/package-res.apk
+[ 98% 122294/123798] //hardware/interfaces/biometrics/common/aidl:android.hardware.biometrics.common-V1-java javac [common]
+[ 98% 122295/123798] //packages/apps/Updater:Updater signapk [common]
+[ 98% 122296/123798] //packages/apps/EmergencyInfo:EmergencyInfo signapk [common]
+[ 98% 122297/123798] //hardware/interfaces/gnss/aidl:android.hardware.gnss-V1-java turbine [common]
+[ 98% 122298/123798] //hardware/interfaces/gnss/aidl:android.hardware.gnss-V1-java for turbine [common]
+[ 98% 122299/123798] //packages/apps/StorageManager:StorageManager r8 [common]
+Warning: Missing class androidx.palette.graphics.Palette$Builder (referenced from: android.graphics.Bitmap androidx.mediarouter.app.MediaRouteControllerDialog$FetchArtTask.doInBackground(java.lang.Void[]) and 1 other context)
+Missing class androidx.palette.graphics.Palette$Swatch (referenced from: android.graphics.Bitmap androidx.mediarouter.app.MediaRouteControllerDialog$FetchArtTask.doInBackground(java.lang.Void[]) and 1 other context)
+Missing class androidx.palette.graphics.Palette (referenced from: android.graphics.Bitmap androidx.mediarouter.app.MediaRouteControllerDialog$FetchArtTask.doInBackground(java.lang.Void[]) and 1 other context)
+Missing class com.google.common.util.concurrent.ListenableFuture (referenced from: com.google.common.util.concurrent.ListenableFuture androidx.mediarouter.media.MediaRouter$PrepareTransferNotifier.mFuture and 3 other contexts)
+Missing class org.jetbrains.annotations.NotNull (referenced from: kotlin.Unit kotlin.Unit.INSTANCE and 179 other contexts)
+Missing class org.jetbrains.annotations.Nullable (referenced from: okio.Segment okio.Buffer.head and 18 other contexts)
+[ 98% 122300/123798] Copy: out/target/common/obj/APPS/StorageManager_intermediates/proguard_dictionary
+[ 98% 122301/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/StorageManager_intermediates/proguard_dictionary
+[ 98% 122302/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_usage_intermediates/APPS/StorageManager_intermediates/proguard_usage.zip
+[ 98% 122303/123798] //packages/apps/StorageManager:StorageManager align [common]
+[ 98% 122304/123798] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/packages/apps/StorageManager/StorageManager/android_common/StorageManager-unsigned.apk out/soong/.intermediates/packages/apps/StorageManager/StorageManager/android_common/aligned/StorageManager.jar out/soong/.intermediates/packages/apps/StorageManager/StorageManager/android_common/package-res.apk
+[ 98% 122305/123798] //hardware/interfaces/keymaster/aidl:android.hardware.keymaster-V3-java turbine [common]
+[ 98% 122306/123798] //hardware/interfaces/keymaster/aidl:android.hardware.keymaster-V3-java for turbine [common]
+[ 98% 122307/123798] //hardware/interfaces/power/aidl:android.hardware.power-V1-java turbine [common]
+[ 98% 122308/123798] //hardware/interfaces/keymaster/aidl:android.hardware.keymaster-V3-java javac [common]
+[ 98% 122309/123798] //packages/apps/StorageManager:StorageManager signapk [common]
+[ 98% 122310/123798] //hardware/interfaces/biometrics/face/aidl:android.hardware.biometrics.face-V1-java turbine [common]
+[ 98% 122311/123798] //hardware/interfaces/biometrics/face/aidl:android.hardware.biometrics.face-V1-java for turbine [common]
+[ 98% 122312/123798] //hardware/interfaces/power/aidl:android.hardware.power-V1-java for turbine [common]
+[ 98% 122313/123798] //hardware/interfaces/biometrics/fingerprint/aidl:android.hardware.biometrics.fingerprint-V1-java turbine [common]
+[ 98% 122314/123798] //hardware/interfaces/biometrics/fingerprint/aidl:android.hardware.biometrics.fingerprint-V1-java for turbine [common]
+[ 98% 122315/123798] //hardware/interfaces/power/stats/aidl:android.hardware.power.stats-V1-java turbine [common]
+[ 98% 122316/123798] //hardware/interfaces/power/stats/aidl:android.hardware.power.stats-V1-java for turbine [common]
+[ 98% 122317/123798] //hardware/interfaces/biometrics/face/aidl:android.hardware.biometrics.face-V1-java javac [common]
+[ 98% 122318/123798] //hardware/interfaces/biometrics/face/aidl:android.hardware.biometrics.face-V1-java for javac [common]
+[ 98% 122319/123798] //hardware/interfaces/biometrics/fingerprint/aidl:android.hardware.biometrics.fingerprint-V1-java javac [common]
+[ 98% 122320/123798] //hardware/interfaces/biometrics/fingerprint/aidl:android.hardware.biometrics.fingerprint-V1-java for javac [common]
+[ 98% 122321/123798] //hardware/interfaces/rebootescrow/aidl:android.hardware.rebootescrow-V1-java turbine [common]
+[ 98% 122322/123798] //hardware/interfaces/rebootescrow/aidl:android.hardware.rebootescrow-V1-java for turbine [common]
+[ 98% 122323/123798] //hardware/interfaces/power/stats/aidl:android.hardware.power.stats-V1-java javac [common]
+[ 98% 122324/123798] //frameworks/base/test-base:android.test.base turbine [common]
+[ 98% 122325/123798] //frameworks/base/test-base:android.test.base for turbine [common]
+[ 98% 122326/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/android.test.base_intermediates/classes-header.jar
+[ 98% 122327/123798] //hardware/interfaces/rebootescrow/aidl:android.hardware.rebootescrow-V1-java javac [common]
+[ 98% 122328/123798] //frameworks/base/test-base:android.test.base javac [common]
+[ 98% 122329/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/android.test.base_intermediates/classes.jar
+[ 98% 122330/123798] //frameworks/base/test-mock:android.test.mock turbine [common]
+[ 98% 122331/123798] //frameworks/base/test-mock:android.test.mock for turbine [common]
+[ 98% 122332/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/android.test.mock_intermediates/classes-header.jar
+[ 98% 122333/123798] //frameworks/base/test-base:android.test.base d8 [common]
+[ 98% 122334/123798] //frameworks/base/test-base:android.test.base align [common]
+[ 98% 122335/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/android.test.base_intermediates/javalib.jar
+[ 98% 122336/123798] Copy: out/target/product/c7ltechn/obj/JAVA_LIBRARIES/android.test.base_intermediates/javalib.jar
+[ 98% 122337/123798] Install: out/target/product/c7ltechn/system/framework/android.test.base.jar
+[ 98% 122338/123798] //frameworks/base:android_test_stubs_current for turbine [common]
+[ 98% 122339/123798] //frameworks/base:android_test_stubs_current for javac [common]
+[ 98% 122340/123798] //frameworks/base/test-mock:android.test.mock javac [common]
+[ 98% 122341/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/android.test.mock_intermediates/classes.jar
+[ 98% 122342/123798] //frameworks/base/test-base:android.test.base.stubs.source.system metalava merged [common]
+[ 98% 122343/123798] //frameworks/base/test-base:android.test.base.stubs.system turbine [common]
+[ 98% 122344/123798] //frameworks/base/test-base:android.test.base.stubs.system for turbine [common]
+[ 98% 122345/123798] //frameworks/base/cmds/appwidget:appwidget turbine [common]
+[ 98% 122346/123798] //frameworks/base/cmds/appwidget:appwidget for turbine [common]
+[ 98% 122347/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/appwidget_intermediates/classes-header.jar
+[ 98% 122348/123798] //frameworks/base/cmds/appwidget:appwidget javac [common]
+[ 98% 122349/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/appwidget_intermediates/classes.jar
+[ 98% 122350/123798] //frameworks/base/test-mock:android.test.mock d8 [common]
+[ 98% 122351/123798] //frameworks/base/test-mock:android.test.mock align [common]
+[ 98% 122352/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/android.test.mock_intermediates/javalib.jar
+[ 98% 122353/123798] Copy: out/target/product/c7ltechn/obj/JAVA_LIBRARIES/android.test.mock_intermediates/javalib.jar
+[ 98% 122354/123798] Install: out/target/product/c7ltechn/system/framework/android.test.mock.jar
+[ 98% 122355/123798] //frameworks/base/cmds/appwidget:appwidget d8 [common]
+[ 98% 122356/123798] //frameworks/base/cmds/appwidget:appwidget align [common]
+[ 98% 122357/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/appwidget_intermediates/javalib.jar
+[ 98% 122358/123798] Copy: out/target/product/c7ltechn/obj/JAVA_LIBRARIES/appwidget_intermediates/javalib.jar
+[ 98% 122359/123798] Install: out/target/product/c7ltechn/system/framework/appwidget.jar
+[ 98% 122360/123798] Install: out/target/product/c7ltechn/system/bin/appwidget
+[ 98% 122361/123798] //system/bt/gd/proto:bluetooth-protos-lite turbine [common]
+[ 98% 122362/123798] //system/bt/gd/proto:bluetooth-protos-lite for turbine [common]
+[ 98% 122363/123798] //frameworks/base/cmds/bmgr:bmgr turbine [common]
+[ 98% 122364/123798] //frameworks/base/cmds/bmgr:bmgr for turbine [common]
+[ 98% 122365/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/bmgr_intermediates/classes-header.jar
+[ 98% 122366/123798] //frameworks/base/test-mock:android.test.mock.stubs.source.system metalava merged [common]
+[ 98% 122367/123798] //system/bt/gd/proto:bluetooth-protos-lite javac [common]
+[ 98% 122368/123798] //system/bt/gd/proto:bluetooth-protos-lite for javac [common]
+[ 98% 122369/123798] //frameworks/base/test-mock:android.test.mock.stubs.system turbine [common]
+[ 98% 122370/123798] //frameworks/base/test-mock:android.test.mock.stubs.system for turbine [common]
+[ 98% 122371/123798] //frameworks/base/cmds/bu:bu turbine [common]
+[ 98% 122372/123798] //frameworks/base/cmds/bmgr:bmgr javac [common]
+[ 98% 122373/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/bmgr_intermediates/classes.jar
+[ 98% 122374/123798] //frameworks/base/test-runner:android.test.runner turbine [common]
+[ 98% 122375/123798] //frameworks/base/test-runner:android.test.runner for turbine [common]
+[ 98% 122376/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/android.test.runner_intermediates/classes-header.jar
+[ 98% 122377/123798] //frameworks/base:android_test_stubs_current d8 [common]
+[ 98% 122378/123798] //frameworks/base/cmds/bu:bu for turbine [common]
+[ 98% 122379/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/bu_intermediates/classes-header.jar
+[ 98% 122380/123798] //frameworks/base/test-runner:android.test.runner javac [common]
+[ 98% 122381/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/android.test.runner_intermediates/classes.jar
+[ 98% 122382/123798] //frameworks/base/cmds/bmgr:bmgr d8 [common]
+[ 98% 122383/123798] //frameworks/base/cmds/bmgr:bmgr align [common]
+[ 98% 122384/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/bmgr_intermediates/javalib.jar
+[ 98% 122385/123798] Copy: out/target/product/c7ltechn/obj/JAVA_LIBRARIES/bmgr_intermediates/javalib.jar
+[ 98% 122386/123798] Install: out/target/product/c7ltechn/system/framework/bmgr.jar
+[ 98% 122387/123798] Install: out/target/product/c7ltechn/system/bin/bmgr
+[ 98% 122388/123798] //frameworks/base/cmds/bu:bu javac [common]
+[ 98% 122389/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/bu_intermediates/classes.jar
+[ 98% 122390/123798] //packages/providers/CalendarProvider:calendar-provider-compat-config Extract compat/compat_config.xml and install it [common]
+[ 98% 122391/123798] target Prebuilt: calendar-provider-compat-config (out/target/product/c7ltechn/obj/ETC/calendar-provider-compat-config_intermediates/calendar-provider-compat-config)
+[ 98% 122392/123798] Install: out/target/product/c7ltechn/system/etc/compatconfig/calendar-provider-compat-config.xml
+[ 98% 122393/123798] //frameworks/base/cmds/bu:bu d8 [common]
+[ 98% 122394/123798] //frameworks/base/cmds/bu:bu align [common]
+[ 98% 122395/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/bu_intermediates/javalib.jar
+[ 98% 122396/123798] Copy: out/target/product/c7ltechn/obj/JAVA_LIBRARIES/bu_intermediates/javalib.jar
+[ 98% 122397/123798] Install: out/target/product/c7ltechn/system/framework/bu.jar
+[ 98% 122398/123798] Install: out/target/product/c7ltechn/system/bin/bu
+[ 98% 122399/123798] //frameworks/base/test-runner:android.test.runner d8 [common]
+[ 98% 122400/123798] //frameworks/base/test-runner:android.test.runner align [common]
+[ 98% 122401/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/android.test.runner_intermediates/javalib.jar
+[ 98% 122402/123798] Copy: out/target/product/c7ltechn/obj/JAVA_LIBRARIES/android.test.runner_intermediates/javalib.jar
+[ 98% 122403/123798] Install: out/target/product/c7ltechn/system/framework/android.test.runner.jar
+[ 98% 122404/123798] //packages/apps/Car/libs/car-ui-lib:car-ui-lib turbine [common apex30]
+[ 98% 122405/123798] //packages/apps/Car/libs/car-ui-lib:car-ui-lib for turbine [common apex30]
+[ 98% 122406/123798] //frameworks/base/test-runner:android.test.runner.stubs.source.system metalava merged [common]
+[ 98% 122407/123798] //frameworks/base/apex/appsearch:com.android.appsearch-bootclasspath-fragment modular hiddenapi stub flags [common apex10000]
+[ 98% 122408/123798] //frameworks/base/test-runner:android.test.runner.stubs.system turbine [common]
+[ 98% 122409/123798] //frameworks/base/test-runner:android.test.runner.stubs.system for turbine [common]
+[ 98% 122410/123798] //frameworks/base/apex/appsearch:com.android.appsearch-bootclasspath-fragment modular hiddenapi annotation flags [common apex10000]
+[ 98% 122411/123798] //frameworks/base/apex/appsearch:com.android.appsearch-bootclasspath-fragment modular hiddenapi all flags [common apex10000]
+[ 98% 122412/123798] //frameworks/base/apex/appsearch:com.android.appsearch-bootclasspath-fragment hiddenapi encode dex [common apex10000]
+[ 98% 122413/123798] //frameworks/base/apex/appsearch:com.android.appsearch-bootclasspath-fragment align [common apex10000]
+[ 98% 122414/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/framework-appsearch.com.android.appsearch_intermediates/javalib.jar
+[ 98% 122415/123798] Copy: out/target/product/c7ltechn/obj/JAVA_LIBRARIES/framework-appsearch.com.android.appsearch_intermediates/javalib.jar
+[ 98% 122416/123798] Install: out/target/product/c7ltechn/system/apex/com.android.appsearch/javalib/framework-appsearch.jar
+[ 98% 122417/123798] //frameworks/base/libs/usb:com.android.future.usb.accessory turbine [common]
+[ 98% 122418/123798] //frameworks/base/libs/usb:com.android.future.usb.accessory for turbine [common]
+[ 98% 122419/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/com.android.future.usb.accessory_intermediates/classes-header.jar
+[ 98% 122420/123798] //frameworks/base/libs/usb:com.android.future.usb.accessory javac [common]
+[ 98% 122421/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/com.android.future.usb.accessory_intermediates/classes.jar
+[ 98% 122422/123798] //packages/apps/Car/libs/car-ui-lib:car-ui-lib javac [common apex30]
+[ 98% 122423/123798] //packages/apps/Car/libs/car-ui-lib:car-ui-lib for javac [common apex30]
+[ 98% 122424/123798] //packages/modules/IPsec/apex:com.android.ipsec-bootclasspath-fragment modular hiddenapi stub flags [common com.android.ipsec]
+[ 98% 122425/123798] //frameworks/base/libs/usb:com.android.future.usb.accessory d8 [common]
+[ 98% 122426/123798] //frameworks/base/libs/usb:com.android.future.usb.accessory align [common]
+[ 98% 122427/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/com.android.future.usb.accessory_intermediates/javalib.jar
+[ 98% 122428/123798] Copy: out/target/product/c7ltechn/obj/JAVA_LIBRARIES/com.android.future.usb.accessory_intermediates/javalib.jar
+[ 98% 122429/123798] Install: out/target/product/c7ltechn/system/framework/com.android.future.usb.accessory.jar
+[ 98% 122430/123798] //packages/modules/IPsec/apex:com.android.ipsec-bootclasspath-fragment modular hiddenapi annotation flags [common com.android.ipsec]
+[ 98% 122431/123798] //frameworks/base/location/lib:com.android.location.provider turbine [common]
+[ 98% 122432/123798] //frameworks/base/location/lib:com.android.location.provider for turbine [common]
+[ 98% 122433/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/com.android.location.provider_intermediates/classes-header.jar
+[ 98% 122434/123798] //packages/modules/IPsec/apex:com.android.ipsec-bootclasspath-fragment modular hiddenapi all flags [common com.android.ipsec]
+[ 98% 122435/123798] //packages/modules/IPsec/apex:com.android.ipsec-bootclasspath-fragment hiddenapi encode dex [common com.android.ipsec]
+[ 98% 122436/123798] //packages/modules/IPsec/apex:com.android.ipsec-bootclasspath-fragment align [common com.android.ipsec]
+[ 98% 122437/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/android.net.ipsec.ike.com.android.ipsec_intermediates/javalib.jar
+[ 98% 122438/123798] Copy: out/target/product/c7ltechn/obj/JAVA_LIBRARIES/android.net.ipsec.ike.com.android.ipsec_intermediates/javalib.jar
+[ 98% 122439/123798] Install: out/target/product/c7ltechn/system/apex/com.android.ipsec/javalib/android.net.ipsec.ike.jar
+[ 98% 122440/123798] Install: out/target/product/c7ltechn/fake_packages/com.android.ipsec-timestamp
+[ 98% 122441/123798] //frameworks/base/media/lib/remotedisplay:com.android.media.remotedisplay turbine [common]
+[ 98% 122442/123798] //frameworks/base/media/lib/remotedisplay:com.android.media.remotedisplay for turbine [common]
+[ 98% 122443/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/com.android.media.remotedisplay_intermediates/classes-header.jar
+[ 98% 122444/123798] //frameworks/base/location/lib:com.android.location.provider javac [common]
+[ 98% 122445/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/com.android.location.provider_intermediates/classes.jar
+[ 98% 122446/123798] //frameworks/base/packages/FusedLocation:FusedLocation javac [common]
+[ 98% 122447/123798] Copy: out/target/common/obj/APPS/FusedLocation_intermediates/classes.jar
+[ 98% 122448/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/FusedLocation_intermediates/classes.jar
+[ 98% 122449/123798] //frameworks/base/media/lib/remotedisplay:com.android.media.remotedisplay javac [common]
+[ 98% 122450/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/com.android.media.remotedisplay_intermediates/classes.jar
+[ 98% 122451/123798] //frameworks/base/location/lib:com.android.location.provider d8 [common]
+[ 98% 122452/123798] //frameworks/base/location/lib:com.android.location.provider align [common]
+[ 98% 122453/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/com.android.location.provider_intermediates/javalib.jar
+[ 98% 122454/123798] Copy: out/target/product/c7ltechn/obj/JAVA_LIBRARIES/com.android.location.provider_intermediates/javalib.jar
+[ 98% 122455/123798] Install: out/target/product/c7ltechn/system/framework/com.android.location.provider.jar
+[ 98% 122456/123798] //frameworks/base/media/lib/signer:com.android.mediadrm.signer turbine [common]
+[ 98% 122457/123798] //frameworks/base/media/lib/signer:com.android.mediadrm.signer for turbine [common]
+[ 98% 122458/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/com.android.mediadrm.signer_intermediates/classes-header.jar
+[ 98% 122459/123798] //frameworks/base/media/lib/remotedisplay:com.android.media.remotedisplay d8 [common]
+[ 98% 122460/123798] //frameworks/base/media/lib/remotedisplay:com.android.media.remotedisplay align [common]
+[ 98% 122461/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/com.android.media.remotedisplay_intermediates/javalib.jar
+[ 98% 122462/123798] Copy: out/target/product/c7ltechn/obj/JAVA_LIBRARIES/com.android.media.remotedisplay_intermediates/javalib.jar
+[ 98% 122463/123798] Install: out/target/product/c7ltechn/system/framework/com.android.media.remotedisplay.jar
+[ 98% 122464/123798] //frameworks/base/media/lib/signer:com.android.mediadrm.signer javac [common]
+[ 98% 122465/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/com.android.mediadrm.signer_intermediates/classes.jar
+[ 98% 122466/123798] //frameworks/base/media/lib/signer:com.android.mediadrm.signer d8 [common]
+[ 98% 122467/123798] //frameworks/base/media/lib/signer:com.android.mediadrm.signer align [common]
+[ 98% 122468/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/com.android.mediadrm.signer_intermediates/javalib.jar
+[ 98% 122469/123798] Copy: out/target/product/c7ltechn/obj/JAVA_LIBRARIES/com.android.mediadrm.signer_intermediates/javalib.jar
+[ 98% 122470/123798] Install: out/target/product/c7ltechn/system/framework/com.android.mediadrm.signer.jar
+[ 98% 122471/123798] //packages/modules/StatsD/apex:com.android.os.statsd-bootclasspath-fragment modular hiddenapi stub flags [common apex30]
+[ 98% 122472/123798] //packages/modules/StatsD/apex:com.android.os.statsd-bootclasspath-fragment modular hiddenapi annotation flags [common apex30]
+[ 98% 122473/123798] //packages/modules/StatsD/apex:com.android.os.statsd-bootclasspath-fragment modular hiddenapi all flags [common apex30]
+[ 98% 122474/123798] //packages/modules/StatsD/apex:com.android.os.statsd-bootclasspath-fragment hiddenapi encode dex [common apex30]
+[ 98% 122475/123798] //packages/modules/StatsD/apex:com.android.os.statsd-bootclasspath-fragment align [common apex30]
+[ 98% 122476/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/framework-statsd.com.android.os.statsd_intermediates/javalib.jar
+[ 98% 122477/123798] Copy: out/target/product/c7ltechn/obj/JAVA_LIBRARIES/framework-statsd.com.android.os.statsd_intermediates/javalib.jar
+[ 98% 122478/123798] Install: out/target/product/c7ltechn/system/apex/com.android.os.statsd/javalib/framework-statsd.jar
+[ 98% 122479/123798] //packages/modules/Permission:com.android.permission-bootclasspath-fragment modular hiddenapi stub flags [common apex30]
+[ 98% 122480/123798] //packages/modules/Permission:com.android.permission-bootclasspath-fragment modular hiddenapi annotation flags [common apex30]
+[ 98% 122481/123798] //frameworks/base/packages/FusedLocation:FusedLocation r8 [common]
+[ 98% 122482/123798] Copy: out/target/common/obj/APPS/FusedLocation_intermediates/proguard_dictionary
+[ 98% 122483/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/FusedLocation_intermediates/proguard_dictionary
+[ 98% 122484/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_usage_intermediates/APPS/FusedLocation_intermediates/proguard_usage.zip
+[ 98% 122485/123798] //frameworks/base/packages/FusedLocation:FusedLocation align [common]
+[ 98% 122486/123798] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/frameworks/base/packages/FusedLocation/FusedLocation/android_common/FusedLocation-unsigned.apk out/soong/.intermediates/frameworks/base/packages/FusedLocation/FusedLocation/android_common/aligned/FusedLocation.jar out/soong/.intermediates/frameworks/base/packages/FusedLocation/FusedLocation/android_common/package-res.apk
+[ 98% 122487/123798] //packages/modules/Permission:com.android.permission-bootclasspath-fragment modular hiddenapi all flags [common apex30]
+[ 98% 122488/123798] //packages/modules/Permission:com.android.permission-bootclasspath-fragment hiddenapi encode dex [common apex30]
+[ 98% 122489/123798] //packages/modules/Permission:com.android.permission-bootclasspath-fragment align [common apex30]
+[ 98% 122490/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/framework-permission.com.android.permission_intermediates/javalib.jar
+[ 98% 122491/123798] Copy: out/target/product/c7ltechn/obj/JAVA_LIBRARIES/framework-permission.com.android.permission_intermediates/javalib.jar
+[ 98% 122492/123798] Install: out/target/product/c7ltechn/system/apex/com.android.permission/javalib/framework-permission.jar
+[ 98% 122493/123798] //packages/modules/Permission:com.android.permission-bootclasspath-fragment hiddenapi encode dex [common apex30]
+[ 98% 122494/123798] //packages/modules/Permission:com.android.permission-bootclasspath-fragment align [common apex30]
+[ 98% 122495/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/framework-permission-s.com.android.permission_intermediates/javalib.jar
+[ 98% 122496/123798] Copy: out/target/product/c7ltechn/obj/JAVA_LIBRARIES/framework-permission-s.com.android.permission_intermediates/javalib.jar
+[ 98% 122497/123798] Install: out/target/product/c7ltechn/system/apex/com.android.permission/javalib/framework-permission-s.jar
+[ 98% 122498/123798] //frameworks/base/packages/FusedLocation:FusedLocation signapk [common]
+[ 98% 122499/123798] Copy: out/target/product/c7ltechn/obj/APPS/FusedLocation_intermediates/package.apk
+[ 98% 122500/123798] //packages/modules/Scheduling/apex:com.android.scheduling-bootclasspath-fragment modular hiddenapi stub flags [common apex10000]
+[ 98% 122501/123798] Install: out/target/product/c7ltechn/system/priv-app/FusedLocation/FusedLocation.apk
+[ 98% 122502/123798] //packages/modules/Scheduling/apex:com.android.scheduling-bootclasspath-fragment modular hiddenapi annotation flags [common apex10000]
+[ 98% 122503/123798] //packages/modules/Scheduling/apex:com.android.scheduling-bootclasspath-fragment modular hiddenapi all flags [common apex10000]
+[ 98% 122504/123798] //packages/modules/Scheduling/apex:com.android.scheduling-bootclasspath-fragment hiddenapi encode dex [common apex10000]
+[ 98% 122505/123798] //packages/modules/Scheduling/apex:com.android.scheduling-bootclasspath-fragment align [common apex10000]
+[ 98% 122506/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/framework-scheduling.com.android.scheduling_intermediates/javalib.jar
+[ 98% 122507/123798] Copy: out/target/product/c7ltechn/obj/JAVA_LIBRARIES/framework-scheduling.com.android.scheduling_intermediates/javalib.jar
+[ 98% 122508/123798] Install: out/target/product/c7ltechn/system/apex/com.android.scheduling/javalib/framework-scheduling.jar
+[ 98% 122509/123798] //packages/modules/Connectivity/Tethering/apex:com.android.tethering-bootclasspath-fragment modular hiddenapi stub flags [common apex30]
+[ 98% 122510/123798] //packages/modules/Wifi/apex:com.android.wifi-bootclasspath-fragment modular hiddenapi stub flags [common apex30]
+[ 98% 122511/123798] //packages/modules/Connectivity/Tethering/apex:com.android.tethering-bootclasspath-fragment modular hiddenapi annotation flags [common apex30]
+[ 98% 122512/123798] //packages/modules/Connectivity/Tethering/apex:com.android.tethering-bootclasspath-fragment modular hiddenapi all flags [common apex30]
+[ 98% 122513/123798] //packages/modules/Connectivity/Tethering/apex:com.android.tethering-bootclasspath-fragment hiddenapi encode dex [common apex30]
+[ 98% 122514/123798] //packages/modules/Connectivity/Tethering/apex:com.android.tethering-bootclasspath-fragment align [common apex30]
+[ 98% 122515/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/framework-connectivity.com.android.tethering_intermediates/javalib.jar
+[ 98% 122516/123798] Copy: out/target/product/c7ltechn/obj/JAVA_LIBRARIES/framework-connectivity.com.android.tethering_intermediates/javalib.jar
+[ 98% 122517/123798] Install: out/target/product/c7ltechn/system/apex/com.android.tethering/javalib/framework-connectivity.jar
+[ 98% 122518/123798] //packages/modules/Wifi/apex:com.android.wifi-bootclasspath-fragment modular hiddenapi annotation flags [common apex30]
+[ 98% 122519/123798] //packages/modules/Connectivity/Tethering/apex:com.android.tethering-bootclasspath-fragment hiddenapi encode dex [common apex30]
+[ 98% 122520/123798] //packages/modules/Connectivity/Tethering/apex:com.android.tethering-bootclasspath-fragment align [common apex30]
+[ 98% 122521/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/framework-tethering.com.android.tethering_intermediates/javalib.jar
+[ 98% 122522/123798] Copy: out/target/product/c7ltechn/obj/JAVA_LIBRARIES/framework-tethering.com.android.tethering_intermediates/javalib.jar
+[ 98% 122523/123798] Install: out/target/product/c7ltechn/system/apex/com.android.tethering/javalib/framework-tethering.jar
+[ 98% 122524/123798] //packages/modules/Wifi/apex:com.android.wifi-bootclasspath-fragment modular hiddenapi all flags [common apex30]
+[ 98% 122525/123798] //packages/modules/Wifi/apex:com.android.wifi-bootclasspath-fragment hiddenapi encode dex [common apex30]
+[ 98% 122526/123798] //packages/modules/Wifi/apex:com.android.wifi-bootclasspath-fragment align [common apex30]
+[ 98% 122527/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/framework-wifi.com.android.wifi_intermediates/javalib.jar
+[ 98% 122528/123798] Copy: out/target/product/c7ltechn/obj/JAVA_LIBRARIES/framework-wifi.com.android.wifi_intermediates/javalib.jar
+[ 98% 122529/123798] Install: out/target/product/c7ltechn/system/apex/com.android.wifi/javalib/framework-wifi.jar
+[ 98% 122530/123798] //frameworks/base/api:combined-removed-dex generate combined-removed-dex.txt
+WARNING: An illegal reflective access operation has occurred
+WARNING: Illegal reflective access by com.intellij.util.ReflectionUtil (file:/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.temp/sbox/d472402c55a516c35feaba1eaf4287f5a5ca3343/tools/out/framework/metalava.jar) to method java.util.ResourceBundle.setParent(java.util.ResourceBundle)
+WARNING: Please consider reporting this to the maintainers of com.intellij.util.ReflectionUtil
+WARNING: Use --illegal-access=warn to enable warnings of further illegal reflective access operations
+WARNING: All illegal access operations will be denied in a future release
+WARNING: An illegal reflective access operation has occurred
+WARNING: Illegal reflective access by com.intellij.util.ReflectionUtil (file:/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.temp/sbox/d472402c55a516c35feaba1eaf4287f5a5ca3343/tools/out/framework/metalava.jar) to method java.util.ResourceBundle.setParent(java.util.ResourceBundle)
+WARNING: Please consider reporting this to the maintainers of com.intellij.util.ReflectionUtil
+WARNING: Use --illegal-access=warn to enable warnings of further illegal reflective access operations
+WARNING: All illegal access operations will be denied in a future release
+WARNING: An illegal reflective access operation has occurred
+WARNING: Illegal reflective access by com.intellij.util.ReflectionUtil (file:/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.temp/sbox/d472402c55a516c35feaba1eaf4287f5a5ca3343/tools/out/framework/metalava.jar) to method java.util.ResourceBundle.setParent(java.util.ResourceBundle)
+WARNING: Please consider reporting this to the maintainers of com.intellij.util.ReflectionUtil
+WARNING: Use --illegal-access=warn to enable warnings of further illegal reflective access operations
+WARNING: All illegal access operations will be denied in a future release
+WARNING: An illegal reflective access operation has occurred
+WARNING: Illegal reflective access by com.intellij.util.ReflectionUtil (file:/home/runner/work/c7ltechn-los19/c7ltechn-los19/src/out/soong/.temp/sbox/d472402c55a516c35feaba1eaf4287f5a5ca3343/tools/out/framework/metalava.jar) to method java.util.ResourceBundle.setParent(java.util.ResourceBundle)
+WARNING: Please consider reporting this to the maintainers of com.intellij.util.ReflectionUtil
+WARNING: Use --illegal-access=warn to enable warnings of further illegal reflective access operations
+WARNING: All illegal access operations will be denied in a future release
+[ 98% 122531/123798] //frameworks/base/cmds/content:content turbine [common]
+[ 98% 122532/123798] //frameworks/base/cmds/content:content for turbine [common]
+[ 98% 122533/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/content_intermediates/classes-header.jar
+[ 98% 122534/123798] //frameworks/base/cmds/content:content javac [common]
+[ 98% 122535/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/content_intermediates/classes.jar
+[ 98% 122536/123798] //packages/modules/Permission/PermissionController:PermissionController kapt [common apex30]
+WARN: The registry key 'java.correct.class.type.by.place.resolve.scope' accessed, but not loaded yet
+[ 98% 122537/123798] //frameworks/base/cmds/content:content d8 [common]
+[ 98% 122538/123798] //frameworks/base/cmds/content:content align [common]
+[ 98% 122539/123798] Copy: out/target/common/obj/JAVA_LIBRARIES/content_intermediates/javalib.jar
+[ 98% 122540/123798] Copy: out/target/product/c7ltechn/obj/JAVA_LIBRARIES/content_intermediates/javalib.jar
+[ 98% 122541/123798] Install: out/target/product/c7ltechn/system/framework/content.jar
+[ 98% 122542/123798] Install: out/target/product/c7ltechn/system/bin/content
+[ 98% 122543/123798] //frameworks/base:framework-minus-apex javac5 [common]
+[ 98% 122544/123798] //frameworks/base:framework-minus-apex javac6 [common]
+[ 98% 122545/123798] //frameworks/base:framework-minus-apex javac7 [common]
