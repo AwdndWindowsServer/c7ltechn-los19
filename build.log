@@ -1,428 +1,4 @@
-/hevc:libcodec2_soft_hevcdec link libcodec2_soft_hevcdec.so
-[ 92% 114217/123798] target Prebuilt: libcodec2_soft_mpeg2dec (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libcodec2_soft_mpeg2dec_intermediates/libcodec2_soft_mpeg2dec.so)
-[ 92% 114218/123798] Copy: out/target/product/c7ltechn/symbols/system/lib64/libcodec2_soft_hevcdec.so
-[ 92% 114219/123798] Install: out/target/product/c7ltechn/system/lib64/libcodec2_soft_mpeg2dec.so
-[ 92% 114220/123798] //frameworks/av/media/codec2/components/hevc:libcodec2_soft_hevcdec strip libcodec2_soft_hevcdec.so
-[ 92% 114221/123798] target Prebuilt: libcodec2_soft_hevcdec (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libcodec2_soft_hevcdec_intermediates/libcodec2_soft_hevcdec.so)
-[ 92% 114222/123798] Install: out/target/product/c7ltechn/system/lib64/libcodec2_soft_hevcdec.so
-[ 92% 114223/123798] //frameworks/av/media/codec2/components/gav1:libcodec2_soft_av1dec_gav1 link libcodec2_soft_av1dec_gav1.so
-[ 92% 114224/123798] Copy: out/target/product/c7ltechn/symbols/system/lib64/libcodec2_soft_av1dec_gav1.so
-[ 92% 114225/123798] //frameworks/av/media/codec2/components/mpeg4_h263:libcodec2_soft_mpeg4dec link libcodec2_soft_mpeg4dec.so
-[ 92% 114226/123798] Copy: out/target/product/c7ltechn/symbols/system/lib64/libcodec2_soft_mpeg4dec.so
-[ 92% 114227/123798] //frameworks/av/media/codec2/components/mpeg4_h263:libcodec2_soft_mpeg4dec strip libcodec2_soft_mpeg4dec.so
-[ 92% 114228/123798] //frameworks/av/media/codec2/components/gav1:libcodec2_soft_av1dec_gav1 strip libcodec2_soft_av1dec_gav1.so
-[ 92% 114229/123798] target Prebuilt: libcodec2_soft_mpeg4dec (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libcodec2_soft_mpeg4dec_intermediates/libcodec2_soft_mpeg4dec.so)
-[ 92% 114230/123798] target Prebuilt: libcodec2_soft_av1dec_gav1 (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libcodec2_soft_av1dec_gav1_intermediates/libcodec2_soft_av1dec_gav1.so)
-[ 92% 114231/123798] Install: out/target/product/c7ltechn/system/lib64/libcodec2_soft_mpeg4dec.so
-[ 92% 114232/123798] Install: out/target/product/c7ltechn/system/lib64/libcodec2_soft_av1dec_gav1.so
-[ 92% 114233/123798] //frameworks/av/media/codec2/components/mpeg4_h263:libcodec2_soft_mpeg4enc link libcodec2_soft_mpeg4enc.so
-[ 92% 114234/123798] Copy: out/target/product/c7ltechn/symbols/system/lib64/libcodec2_soft_mpeg4enc.so
-[ 92% 114235/123798] //frameworks/av/media/codec2/components/opus:libcodec2_soft_opusdec link libcodec2_soft_opusdec.so
-[ 92% 114236/123798] Copy: out/target/product/c7ltechn/symbols/system/lib64/libcodec2_soft_opusdec.so
-[ 92% 114237/123798] //frameworks/av/media/codec2/components/opus:libcodec2_soft_opusdec strip libcodec2_soft_opusdec.so
-[ 92% 114238/123798] target Prebuilt: libcodec2_soft_opusdec (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libcodec2_soft_opusdec_intermediates/libcodec2_soft_opusdec.so)
-[ 92% 114239/123798] Install: out/target/product/c7ltechn/system/lib64/libcodec2_soft_opusdec.so
-[ 92% 114240/123798] //frameworks/av/media/codec2/components/opus:libcodec2_soft_opusenc link libcodec2_soft_opusenc.so
-[ 92% 114241/123798] //frameworks/av/media/codec2/components/mpeg4_h263:libcodec2_soft_mpeg4enc strip libcodec2_soft_mpeg4enc.so
-[ 92% 114242/123798] Copy: out/target/product/c7ltechn/symbols/system/lib64/libcodec2_soft_opusenc.so
-[ 92% 114243/123798] target Prebuilt: libcodec2_soft_mpeg4enc (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libcodec2_soft_mpeg4enc_intermediates/libcodec2_soft_mpeg4enc.so)
-[ 92% 114244/123798] Install: out/target/product/c7ltechn/system/lib64/libcodec2_soft_mpeg4enc.so
-[ 92% 114245/123798] //frameworks/av/media/codec2/components/opus:libcodec2_soft_opusenc strip libcodec2_soft_opusenc.so
-[ 92% 114246/123798] target Prebuilt: libcodec2_soft_opusenc (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libcodec2_soft_opusenc_intermediates/libcodec2_soft_opusenc.so)
-[ 92% 114247/123798] Install: out/target/product/c7ltechn/system/lib64/libcodec2_soft_opusenc.so
-[ 92% 114248/123798] //frameworks/av/media/libstagefright:libstagefright_framecapture_utils strip libstagefright_framecapture_utils.so
-[ 92% 114249/123798] target Prebuilt: libstagefright_framecapture_utils (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libstagefright_framecapture_utils_intermediates/libstagefright_framecapture_utils.so)
-[ 92% 114250/123798] Install: out/target/product/c7ltechn/system/lib64/libstagefright_framecapture_utils.so
-[ 92% 114251/123798] //frameworks/av/media/libstagefright:libstagefright_framecapture_utils generate toc libstagefright_framecapture_utils.so
-[ 92% 114252/123798] //frameworks/av/media/codec2/components/raw:libcodec2_soft_rawdec link libcodec2_soft_rawdec.so
-[ 92% 114253/123798] Copy: out/target/product/c7ltechn/symbols/system/lib64/libcodec2_soft_rawdec.so
-[ 92% 114254/123798] //frameworks/av/media/libstagefright/omx:libstagefright_omx strip libstagefright_omx.so
-[ 92% 114255/123798] target Prebuilt: libstagefright_omx (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libstagefright_omx_intermediates/libstagefright_omx.so)
-[ 92% 114256/123798] Install: out/target/product/c7ltechn/system/lib64/libstagefright_omx.so
-[ 92% 114257/123798] //frameworks/av/media/codec2/components/raw:libcodec2_soft_rawdec strip libcodec2_soft_rawdec.so
-[ 92% 114258/123798] target Prebuilt: libcodec2_soft_rawdec (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libcodec2_soft_rawdec_intermediates/libcodec2_soft_rawdec.so)
-[ 92% 114259/123798] Install: out/target/product/c7ltechn/system/lib64/libcodec2_soft_rawdec.so
-[ 92% 114260/123798] //frameworks/av/media/libstagefright/omx:libstagefright_omx generate toc libstagefright_omx.so
-[ 92% 114261/123798] //system/core/libvndksupport:libvndksupport generate toc libvndksupport.so
-[ 92% 114262/123798] //frameworks/av/media/codec2/components/vorbis:libcodec2_soft_vorbisdec link libcodec2_soft_vorbisdec.so
-[ 92% 114263/123798] Copy: out/target/product/c7ltechn/symbols/system/lib64/libcodec2_soft_vorbisdec.so
-[ 92% 114264/123798] //frameworks/av/media/codec2/components/vorbis:libcodec2_soft_vorbisdec strip libcodec2_soft_vorbisdec.so
-[ 92% 114265/123798] target Prebuilt: libcodec2_soft_vorbisdec (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libcodec2_soft_vorbisdec_intermediates/libcodec2_soft_vorbisdec.so)
-[ 92% 114266/123798] Install: out/target/product/c7ltechn/system/lib64/libcodec2_soft_vorbisdec.so
-[ 92% 114267/123798] //system/core/libvndksupport:libvndksupport clang stub.c
-[ 92% 114268/123798] //system/core/libvndksupport:libvndksupport link libvndksupport.so
-[ 92% 114269/123798] //system/core/libvndksupport:libvndksupport generate toc libvndksupport.so
-[ 92% 114270/123798] //hardware/libhardware:libhardware link libhardware.so [apex29]
-[ 92% 114271/123798] //hardware/libhardware:libhardware strip libhardware.so [apex29]
-[ 92% 114272/123798] //hardware/libhardware:libhardware generate toc libhardware.so [apex29]
-[ 92% 114273/123798] //packages/modules/NeuralNetworks/runtime:libneuralnetworks link libneuralnetworks.so [com.android.neuralnetworks]
-[ 92% 114274/123798] Copy: out/target/product/c7ltechn/symbols/apex/com.android.neuralnetworks/lib64/libneuralnetworks.so
-[ 92% 114275/123798] //packages/modules/NeuralNetworks/runtime:libneuralnetworks strip libneuralnetworks.so [com.android.neuralnetworks]
-[ 92% 114276/123798] //frameworks/av/media/codec2/sfplugin:libsfplugin_ccodec link libsfplugin_ccodec.so
-[ 92% 114277/123798] Copy: out/target/product/c7ltechn/symbols/system/lib64/libsfplugin_ccodec.so
-[ 92% 114278/123798] //frameworks/av/media/codec2/sfplugin:libsfplugin_ccodec strip libsfplugin_ccodec.so
-[ 92% 114279/123798] target Prebuilt: libsfplugin_ccodec (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libsfplugin_ccodec_intermediates/libsfplugin_ccodec.so)
-[ 92% 114280/123798] Install: out/target/product/c7ltechn/system/lib64/libsfplugin_ccodec.so
-[ 92% 114281/123798] //frameworks/av/media/codec2/sfplugin:libsfplugin_ccodec generate toc libsfplugin_ccodec.so
-[ 92% 114282/123798] //system/core/libutils:libutils link libutils.so [apex29]
-[ 92% 114283/123798] //system/core/libutils:libutils strip libutils.so [apex29]
-[ 92% 114284/123798] //system/core/libutils:libutils generate toc libutils.so [apex29]
-[ 92% 114285/123798] //system/libfmq:libfmq link libfmq.so [apex29]
-[ 92% 114286/123798] //system/libfmq:libfmq strip libfmq.so [apex29]
-[ 92% 114287/123798] //frameworks/av/media/codec2/components/hevc:libcodec2_soft_hevcenc link libcodec2_soft_hevcenc.so
-[ 92% 114288/123798] Copy: out/target/product/c7ltechn/symbols/system/lib64/libcodec2_soft_hevcenc.so
-[ 92% 114289/123798] //system/libfmq:libfmq generate toc libfmq.so [apex29]
-[ 92% 114290/123798] //packages/modules/NeuralNetworks/runtime:libneuralnetworks header-abi-linker libneuralnetworks.so.lsdump [com.android.neuralnetworks]
-[ 92% 114291/123798] //frameworks/av/media/codec2/components/hevc:libcodec2_soft_hevcenc strip libcodec2_soft_hevcenc.so
-[ 92% 114292/123798] target Prebuilt: libcodec2_soft_hevcenc (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libcodec2_soft_hevcenc_intermediates/libcodec2_soft_hevcenc.so)
-[ 92% 114293/123798] Install: out/target/product/c7ltechn/system/lib64/libcodec2_soft_hevcenc.so
-[ 92% 114294/123798] //frameworks/av/media/libmediaformatshaper:libmediaformatshaper link libmediaformatshaper.so [apex29]
-[ 92% 114295/123798] Copy: out/target/product/c7ltechn/symbols/apex/com.android.media/lib64/libmediaformatshaper.so
-[ 92% 114296/123798] //frameworks/av/media/libmediaformatshaper:libmediaformatshaper strip libmediaformatshaper.so [apex29]
-[ 92% 114297/123798] target Prebuilt: libmediaformatshaper.com.android.media (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libmediaformatshaper.com.android.media_intermediates/libmediaformatshaper.so)
-[ 92% 114298/123798] Install: out/target/product/c7ltechn/system/apex/com.android.media/lib64/libmediaformatshaper.so
-[ 92% 114299/123798] //packages/modules/NeuralNetworks/runtime:libneuralnetworks header-abi-diff libneuralnetworks.so.abidiff [com.android.neuralnetworks]
-[ 92% 114300/123798] target Prebuilt: libneuralnetworks.com.android.neuralnetworks (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libneuralnetworks.com.android.neuralnetworks_intermediates/libneuralnetworks.so)
-[ 92% 114301/123798] Install: out/target/product/c7ltechn/system/apex/com.android.neuralnetworks/lib64/libneuralnetworks.so
-[ 92% 114302/123798] //frameworks/av/media/libmediatranscoding/transcoder:libmediatranscoder link libmediatranscoder.so [apex29]
-[ 92% 114303/123798] Copy: out/target/product/c7ltechn/symbols/apex/com.android.media/lib64/libmediatranscoder.so
-[ 92% 114304/123798] //frameworks/av/media/libmediatranscoding/transcoder:libmediatranscoder strip libmediatranscoder.so [apex29]
-[ 92% 114305/123798] target Prebuilt: libmediatranscoder.com.android.media (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libmediatranscoder.com.android.media_intermediates/libmediatranscoder.so)
-[ 92% 114306/123798] Install: out/target/product/c7ltechn/system/apex/com.android.media/lib64/libmediatranscoder.so
-[ 92% 114307/123798] //frameworks/av/media/libmediatranscoding/transcoder:libmediatranscoder generate toc libmediatranscoder.so [apex29]
-[ 92% 114308/123798] //system/libhidl:libhidlbase link libhidlbase.so [apex29]
-[ 92% 114309/123798] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation link libstagefright_foundation.so [apex29]
-[ 92% 114310/123798] //system/libhidl:libhidlbase strip libhidlbase.so [apex29]
-[ 92% 114311/123798] Copy: out/target/product/c7ltechn/symbols/apex/com.android.media.swcodec/lib64/libstagefright_foundation.so
-[ 92% 114312/123798] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation strip libstagefright_foundation.so [apex29]
-[ 92% 114313/123798] //system/libhidl:libhidlbase generate toc libhidlbase.so [apex29]
-[ 92% 114314/123798] target Prebuilt: libstagefright_foundation.com.android.media.swcodec (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libstagefright_foundation.com.android.media.swcodec_intermediates/libstagefright_foundation.so)
-[ 92% 114315/123798] Install: out/target/product/c7ltechn/system/apex/com.android.media.swcodec/lib64/libstagefright_foundation.so
-[ 92% 114316/123798] //hardware/interfaces/graphics/common/1.0:android.hardware.graphics.common@1.0 link android.hardware.graphics.common@1.0.so [apex29]
-[ 92% 114317/123798] //hardware/interfaces/graphics/common/1.0:android.hardware.graphics.common@1.0 strip android.hardware.graphics.common@1.0.so [apex29]
-[ 92% 114318/123798] //hardware/interfaces/media/bufferpool/2.0:android.hardware.media.bufferpool@2.0 link android.hardware.media.bufferpool@2.0.so [apex29]
-[ 92% 114319/123798] //hardware/interfaces/graphics/common/1.0:android.hardware.graphics.common@1.0 generate toc android.hardware.graphics.common@1.0.so [apex29]
-[ 92% 114320/123798] //hardware/interfaces/media/bufferpool/2.0:android.hardware.media.bufferpool@2.0 strip android.hardware.media.bufferpool@2.0.so [apex29]
-[ 92% 114321/123798] //hardware/interfaces/graphics/common/1.1:android.hardware.graphics.common@1.1 link android.hardware.graphics.common@1.1.so [apex29]
-[ 92% 114322/123798] //hardware/interfaces/graphics/mapper/2.0:android.hardware.graphics.mapper@2.0 link android.hardware.graphics.mapper@2.0.so [apex29]
-[ 92% 114323/123798] //hardware/interfaces/graphics/common/1.1:android.hardware.graphics.common@1.1 strip android.hardware.graphics.common@1.1.so [apex29]
-[ 92% 114324/123798] //hardware/interfaces/graphics/common/1.1:android.hardware.graphics.common@1.1 generate toc android.hardware.graphics.common@1.1.so [apex29]
-[ 92% 114325/123798] //hardware/interfaces/graphics/mapper/2.0:android.hardware.graphics.mapper@2.0 strip android.hardware.graphics.mapper@2.0.so [apex29]
-[ 92% 114326/123798] //hardware/interfaces/graphics/mapper/2.0:android.hardware.graphics.mapper@2.0 generate toc android.hardware.graphics.mapper@2.0.so [apex29]
-[ 92% 114327/123798] //hardware/interfaces/graphics/common/1.2:android.hardware.graphics.common@1.2 link android.hardware.graphics.common@1.2.so [apex29]
-[ 92% 114328/123798] //hardware/interfaces/graphics/allocator/2.0:android.hardware.graphics.allocator@2.0 link android.hardware.graphics.allocator@2.0.so [apex29]
-[ 92% 114329/123798] //hardware/interfaces/graphics/common/1.2:android.hardware.graphics.common@1.2 strip android.hardware.graphics.common@1.2.so [apex29]
-[ 92% 114330/123798] //hardware/interfaces/graphics/common/1.2:android.hardware.graphics.common@1.2 generate toc android.hardware.graphics.common@1.2.so [apex29]
-[ 92% 114331/123798] //hardware/interfaces/graphics/allocator/2.0:android.hardware.graphics.allocator@2.0 strip android.hardware.graphics.allocator@2.0.so [apex29]
-[ 92% 114332/123798] //hardware/interfaces/graphics/allocator/2.0:android.hardware.graphics.allocator@2.0 generate toc android.hardware.graphics.allocator@2.0.so [apex29]
-[ 92% 114333/123798] //hardware/interfaces/graphics/bufferqueue/2.0:android.hardware.graphics.bufferqueue@2.0 link android.hardware.graphics.bufferqueue@2.0.so [apex29]
-[ 92% 114334/123798] //hardware/interfaces/graphics/mapper/2.1:android.hardware.graphics.mapper@2.1 link android.hardware.graphics.mapper@2.1.so [apex29]
-[ 92% 114335/123798] //hardware/interfaces/graphics/bufferqueue/2.0:android.hardware.graphics.bufferqueue@2.0 strip android.hardware.graphics.bufferqueue@2.0.so [apex29]
-[ 92% 114336/123798] //hardware/interfaces/graphics/mapper/2.1:android.hardware.graphics.mapper@2.1 strip android.hardware.graphics.mapper@2.1.so [apex29]
-[ 92% 114337/123798] //hardware/interfaces/graphics/bufferqueue/2.0:android.hardware.graphics.bufferqueue@2.0 generate toc android.hardware.graphics.bufferqueue@2.0.so [apex29]
-[ 92% 114338/123798] //hardware/interfaces/graphics/mapper/2.1:android.hardware.graphics.mapper@2.1 generate toc android.hardware.graphics.mapper@2.1.so [apex29]
-[ 92% 114339/123798] //hardware/interfaces/graphics/mapper/3.0:android.hardware.graphics.mapper@3.0 link android.hardware.graphics.mapper@3.0.so [apex29]
-[ 92% 114340/123798] //hardware/interfaces/graphics/mapper/4.0:android.hardware.graphics.mapper@4.0 link android.hardware.graphics.mapper@4.0.so [apex29]
-[ 92% 114341/123798] //hardware/interfaces/graphics/mapper/3.0:android.hardware.graphics.mapper@3.0 strip android.hardware.graphics.mapper@3.0.so [apex29]
-[ 92% 114342/123798] //hardware/interfaces/graphics/mapper/4.0:android.hardware.graphics.mapper@4.0 strip android.hardware.graphics.mapper@4.0.so [apex29]
-[ 92% 114343/123798] //hardware/interfaces/graphics/mapper/3.0:android.hardware.graphics.mapper@3.0 generate toc android.hardware.graphics.mapper@3.0.so [apex29]
-[ 92% 114344/123798] //hardware/interfaces/graphics/mapper/4.0:android.hardware.graphics.mapper@4.0 generate toc android.hardware.graphics.mapper@4.0.so [apex29]
-[ 92% 114345/123798] //hardware/interfaces/graphics/allocator/3.0:android.hardware.graphics.allocator@3.0 link android.hardware.graphics.allocator@3.0.so [apex29]
-[ 92% 114346/123798] //hardware/interfaces/graphics/allocator/4.0:android.hardware.graphics.allocator@4.0 link android.hardware.graphics.allocator@4.0.so [apex29]
-[ 92% 114347/123798] //hardware/interfaces/graphics/allocator/3.0:android.hardware.graphics.allocator@3.0 strip android.hardware.graphics.allocator@3.0.so [apex29]
-[ 92% 114348/123798] //hardware/interfaces/graphics/allocator/4.0:android.hardware.graphics.allocator@4.0 strip android.hardware.graphics.allocator@4.0.so [apex29]
-[ 92% 114349/123798] //hardware/interfaces/graphics/allocator/3.0:android.hardware.graphics.allocator@3.0 generate toc android.hardware.graphics.allocator@3.0.so [apex29]
-[ 92% 114350/123798] //hardware/interfaces/graphics/allocator/4.0:android.hardware.graphics.allocator@4.0 generate toc android.hardware.graphics.allocator@4.0.so [apex29]
-[ 92% 114351/123798] //hardware/interfaces/media/bufferpool/2.0:android.hardware.media.bufferpool@2.0 generate toc android.hardware.media.bufferpool@2.0.so [apex29]
-[ 92% 114352/123798] //hardware/interfaces/media/1.0:android.hardware.media@1.0 link android.hardware.media@1.0.so [apex29]
-[ 92% 114353/123798] //system/libhidl/transport/memory/token/1.0:android.hidl.memory.token@1.0 link android.hidl.memory.token@1.0.so [apex29]
-[ 92% 114354/123798] //hardware/interfaces/media/1.0:android.hardware.media@1.0 strip android.hardware.media@1.0.so [apex29]
-[ 92% 114355/123798] //system/libhidl/transport/memory/token/1.0:android.hidl.memory.token@1.0 strip android.hidl.memory.token@1.0.so [apex29]
-[ 92% 114356/123798] //hardware/interfaces/media/1.0:android.hardware.media@1.0 generate toc android.hardware.media@1.0.so [apex29]
-[ 92% 114357/123798] //system/libhidl/transport/memory/token/1.0:android.hidl.memory.token@1.0 generate toc android.hidl.memory.token@1.0.so [apex29]
-[ 92% 114358/123798] //hardware/interfaces/graphics/bufferqueue/1.0:android.hardware.graphics.bufferqueue@1.0 link android.hardware.graphics.bufferqueue@1.0.so [apex29]
-[ 92% 114359/123798] //frameworks/av/media/libmediatranscoding:libmediatranscoding link libmediatranscoding.so [com.android.media]
-[ 92% 114360/123798] Copy: out/target/product/c7ltechn/symbols/apex/com.android.media/lib64/libmediatranscoding.so
-[ 92% 114361/123798] //system/libhidl/transport/memory/1.0:android.hidl.memory@1.0 link android.hidl.memory@1.0.so [apex29]
-[ 92% 114362/123798] //system/libhidl/transport/safe_union/1.0:android.hidl.safe_union@1.0 link android.hidl.safe_union@1.0.so [apex29]
-[ 92% 114363/123798] //hardware/interfaces/graphics/bufferqueue/1.0:android.hardware.graphics.bufferqueue@1.0 strip android.hardware.graphics.bufferqueue@1.0.so [apex29]
-[ 92% 114364/123798] //system/libhidl/transport/memory/1.0:android.hidl.memory@1.0 strip android.hidl.memory@1.0.so [apex29]
-[ 92% 114365/123798] //system/libhidl/transport/safe_union/1.0:android.hidl.safe_union@1.0 strip android.hidl.safe_union@1.0.so [apex29]
-[ 92% 114366/123798] //hardware/interfaces/graphics/bufferqueue/1.0:android.hardware.graphics.bufferqueue@1.0 generate toc android.hardware.graphics.bufferqueue@1.0.so [apex29]
-[ 92% 114367/123798] //system/libhidl/transport/memory/1.0:android.hidl.memory@1.0 generate toc android.hidl.memory@1.0.so [apex29]
-[ 92% 114368/123798] //system/libhidl/transport/safe_union/1.0:android.hidl.safe_union@1.0 generate toc android.hidl.safe_union@1.0.so [apex29]
-[ 92% 114369/123798] //system/libhidl/transport/token/1.0:android.hidl.token@1.0 link android.hidl.token@1.0.so [apex29]
-[ 92% 114370/123798] //frameworks/native/libs/gralloc/types:libgralloctypes link libgralloctypes.so [com.android.media.swcodec]
-[ 92% 114371/123798] //hardware/interfaces/media/omx/1.0:android.hardware.media.omx@1.0 link android.hardware.media.omx@1.0.so [apex29]
-[ 92% 114372/123798] //system/libhidl/transport/token/1.0:android.hidl.token@1.0 strip android.hidl.token@1.0.so [apex29]
-[ 92% 114373/123798] //frameworks/native/libs/gralloc/types:libgralloctypes strip libgralloctypes.so [com.android.media.swcodec]
-[ 92% 114374/123798] //system/libhidl/transport/token/1.0:android.hidl.token@1.0 generate toc android.hidl.token@1.0.so [apex29]
-[ 92% 114375/123798] //system/libhidl/transport/token/1.0/utils:android.hidl.token@1.0-utils link android.hidl.token@1.0-utils.so [apex29]
-[ 92% 114376/123798] //frameworks/native/libs/gralloc/types:libgralloctypes generate toc libgralloctypes.so [com.android.media.swcodec]
-[ 92% 114377/123798] //hardware/interfaces/media/omx/1.0:android.hardware.media.omx@1.0 strip android.hardware.media.omx@1.0.so [apex29]
-[ 92% 114378/123798] //system/libhidl/libhidlmemory:libhidlmemory link libhidlmemory.so [apex29]
-[ 92% 114379/123798] //system/libhidl/transport/token/1.0/utils:android.hidl.token@1.0-utils strip android.hidl.token@1.0-utils.so [apex29]
-[ 92% 114380/123798] //hardware/interfaces/media/omx/1.0:android.hardware.media.omx@1.0 generate toc android.hardware.media.omx@1.0.so [apex29]
-[ 92% 114381/123798] //system/libhidl/transport/token/1.0/utils:android.hidl.token@1.0-utils generate toc android.hidl.token@1.0-utils.so [apex29]
-[ 92% 114382/123798] //system/libhidl/libhidlmemory:libhidlmemory strip libhidlmemory.so [apex29]
-[ 92% 114383/123798] //system/libhidl/libhidlmemory:libhidlmemory generate toc libhidlmemory.so [apex29]
-[ 92% 114384/123798] //frameworks/av/media/libmediatranscoding:libmediatranscoding strip libmediatranscoding.so [com.android.media]
-[ 92% 114385/123798] target Prebuilt: libmediatranscoding.com.android.media (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libmediatranscoding.com.android.media_intermediates/libmediatranscoding.so)
-[ 92% 114386/123798] Install: out/target/product/c7ltechn/system/apex/com.android.media/lib64/libmediatranscoding.so
-[ 92% 114387/123798] //hardware/interfaces/media/c2/1.0:android.hardware.media.c2@1.0 link android.hardware.media.c2@1.0.so [apex29]
-[ 92% 114388/123798] //frameworks/av/media/libmediatranscoding:libmediatranscoding generate toc libmediatranscoding.so [com.android.media]
-[ 92% 114389/123798] //hardware/interfaces/media/c2/1.0:android.hardware.media.c2@1.0 strip android.hardware.media.c2@1.0.so [apex29]
-[ 92% 114390/123798] //hardware/interfaces/media/c2/1.0:android.hardware.media.c2@1.0 generate toc android.hardware.media.c2@1.0.so [apex29]
-[ 92% 114391/123798] //hardware/interfaces/media/c2/1.1:android.hardware.media.c2@1.1 link android.hardware.media.c2@1.1.so [apex29]
-[ 92% 114392/123798] //hardware/interfaces/media/c2/1.1:android.hardware.media.c2@1.1 strip android.hardware.media.c2@1.1.so [apex29]
-[ 92% 114393/123798] //hardware/interfaces/media/c2/1.1:android.hardware.media.c2@1.1 generate toc android.hardware.media.c2@1.1.so [apex29]
-[ 92% 114394/123798] //hardware/interfaces/media/c2/1.2:android.hardware.media.c2@1.2 link android.hardware.media.c2@1.2.so [apex29]
-[ 92% 114395/123798] //hardware/interfaces/media/c2/1.2:android.hardware.media.c2@1.2 strip android.hardware.media.c2@1.2.so [apex29]
-[ 92% 114396/123798] //hardware/interfaces/media/c2/1.2:android.hardware.media.c2@1.2 generate toc android.hardware.media.c2@1.2.so [apex29]
-[ 92% 114397/123798] //frameworks/av/services/mediatranscoding:libmediatranscodingservice link libmediatranscodingservice.so [com.android.media]
-[ 92% 114398/123798] Copy: out/target/product/c7ltechn/symbols/apex/com.android.media/lib64/libmediatranscodingservice.so
-[ 92% 114399/123798] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation generate toc libstagefright_foundation.so [apex29]
-[ 92% 114400/123798] //frameworks/av/services/mediatranscoding:libmediatranscodingservice strip libmediatranscodingservice.so [com.android.media]
-[ 92% 114401/123798] target Prebuilt: libmediatranscodingservice.com.android.media (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libmediatranscodingservice.com.android.media_intermediates/libmediatranscodingservice.so)
-[ 92% 114402/123798] //frameworks/native/libs/ui:libui link libui.so [com.android.media.swcodec]
-[ 92% 114403/123798] Install: out/target/product/c7ltechn/system/apex/com.android.media/lib64/libmediatranscodingservice.so
-[ 92% 114404/123798] //frameworks/av/services/mediatranscoding:libmediatranscodingservice generate toc libmediatranscodingservice.so [com.android.media]
-[ 92% 114405/123798] //frameworks/native/libs/ui:libui strip libui.so [com.android.media.swcodec]
-[ 92% 114406/123798] //system/core/libvndksupport:libvndksupport link libvndksupport.so [arm]
-[ 92% 114407/123798] Copy: out/target/product/c7ltechn/symbols/system/lib/libvndksupport.so
-[ 92% 114408/123798] //frameworks/native/libs/ui:libui generate toc libui.so [com.android.media.swcodec]
-[ 92% 114409/123798] //system/core/libvndksupport:libvndksupport strip libvndksupport.so [arm]
-[ 92% 114410/123798] target Prebuilt: libvndksupport_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libvndksupport_intermediates/libvndksupport.so)
-[ 92% 114411/123798] Install: out/target/product/c7ltechn/system/lib/libvndksupport.so
-[ 92% 114412/123798] //system/core/libvndksupport:libvndksupport generate toc libvndksupport.so [arm]
-[ 92% 114413/123798] //hardware/libhardware:libhardware link libhardware.so [arm]
-[ 92% 114414/123798] Copy: out/target/product/c7ltechn/symbols/system/lib/libhardware.so
-[ 92% 114415/123798] //hardware/libhardware:libhardware strip libhardware.so [arm]
-[ 92% 114416/123798] target Prebuilt: libhardware_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libhardware_intermediates/libhardware.so)
-[ 92% 114417/123798] Install: out/target/product/c7ltechn/system/lib/libhardware.so
-[ 92% 114418/123798] //frameworks/av/media/bufferpool/2.0:libstagefright_bufferpool@2.0.1 link libstagefright_bufferpool@2.0.1.so [apex29]
-[ 92% 114419/123798] //hardware/libhardware:libhardware generate toc libhardware.so [arm]
-[ 92% 114420/123798] Copy: out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libhardware_intermediates/libhardware.so.toc
-[ 92% 114421/123798] //frameworks/av/media/bufferpool/2.0:libstagefright_bufferpool@2.0.1 strip libstagefright_bufferpool@2.0.1.so [apex29]
-[ 92% 114422/123798] //system/core/libutils:libutils link libutils.so [arm]
-[ 92% 114423/123798] //frameworks/av/media/bufferpool/2.0:libstagefright_bufferpool@2.0.1 generate toc libstagefright_bufferpool@2.0.1.so [apex29]
-[ 92% 114424/123798] Copy: out/target/product/c7ltechn/symbols/system/lib/libutils.so
-[ 92% 114425/123798] //system/core/libutils:libutils strip libutils.so [arm]
-[ 92% 114426/123798] target Prebuilt: libutils_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libutils_intermediates/libutils.so)
-[ 92% 114427/123798] Install: out/target/product/c7ltechn/system/lib/libutils.so
-[ 92% 114428/123798] //system/core/libutils:libutils generate toc libutils.so [arm]
-[ 92% 114429/123798] Copy: out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libutils_intermediates/libutils.so.toc
-[ 92% 114430/123798] target SharedLib: libOmxAacEnc_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libOmxAacEnc_intermediates/LINKED/libOmxAacEnc.so)
-[ 92% 114431/123798] target Symbolic: libOmxAacEnc_32 (out/target/product/c7ltechn/symbols/system/vendor/lib/libOmxAacEnc.so)
-[ 92% 114432/123798] target Strip: libOmxAacEnc_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libOmxAacEnc_intermediates/libOmxAacEnc.so)
-[ 92% 114433/123798] Copy: out/target/product/c7ltechn/system/vendor/lib/libOmxAacEnc.so
-[ 92% 114434/123798] target SharedLib: libOmxAmrEnc_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libOmxAmrEnc_intermediates/LINKED/libOmxAmrEnc.so)
-[ 92% 114435/123798] target Symbolic: libOmxAmrEnc_32 (out/target/product/c7ltechn/symbols/system/vendor/lib/libOmxAmrEnc.so)
-[ 92% 114436/123798] target Strip: libOmxAmrEnc_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libOmxAmrEnc_intermediates/libOmxAmrEnc.so)
-[ 92% 114437/123798] Copy: out/target/product/c7ltechn/system/vendor/lib/libOmxAmrEnc.so
-[ 92% 114438/123798] target SharedLib: libOmxEvrcEnc_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libOmxEvrcEnc_intermediates/LINKED/libOmxEvrcEnc.so)
-[ 92% 114439/123798] target Symbolic: libOmxEvrcEnc_32 (out/target/product/c7ltechn/symbols/system/vendor/lib/libOmxEvrcEnc.so)
-[ 92% 114440/123798] target Strip: libOmxEvrcEnc_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libOmxEvrcEnc_intermediates/libOmxEvrcEnc.so)
-[ 92% 114441/123798] Copy: out/target/product/c7ltechn/system/vendor/lib/libOmxEvrcEnc.so
-[ 92% 114442/123798] target SharedLib: libOmxQcelp13Enc_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libOmxQcelp13Enc_intermediates/LINKED/libOmxQcelp13Enc.so)
-[ 92% 114443/123798] target Symbolic: libOmxQcelp13Enc_32 (out/target/product/c7ltechn/symbols/system/vendor/lib/libOmxQcelp13Enc.so)
-[ 92% 114444/123798] target Strip: libOmxQcelp13Enc_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libOmxQcelp13Enc_intermediates/libOmxQcelp13Enc.so)
-[ 92% 114445/123798] Copy: out/target/product/c7ltechn/system/vendor/lib/libOmxQcelp13Enc.so
-[ 92% 114446/123798] target SharedLib: libstagefrighthw_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libstagefrighthw_intermediates/LINKED/libstagefrighthw.so)
-[ 92% 114447/123798] target Symbolic: libstagefrighthw_32 (out/target/product/c7ltechn/symbols/system/vendor/lib/libstagefrighthw.so)
-[ 92% 114448/123798] target Strip: libstagefrighthw_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libstagefrighthw_intermediates/libstagefrighthw.so)
-[ 92% 114449/123798] Copy: out/target/product/c7ltechn/system/vendor/lib/libstagefrighthw.so
-[ 92% 114450/123798] //frameworks/av/media/libstagefright/bqhelper:libstagefright_bufferqueue_helper_novndk link libstagefright_bufferqueue_helper_novndk.so [com.android.media.swcodec]
-[ 92% 114451/123798] //hardware/qcom-caf/msm8996/display/libqdutils:libqdMetaData link libqdMetaData.so [arm]
-[ 92% 114452/123798] Copy: out/target/product/c7ltechn/symbols/system/vendor/lib/libqdMetaData.so
-[ 92% 114453/123798] //hardware/qcom-caf/msm8996/display/libqdutils:libqdMetaData strip libqdMetaData.so [arm]
-[ 92% 114454/123798] target Prebuilt: libqdMetaData_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libqdMetaData_intermediates/libqdMetaData.so)
-[ 92% 114455/123798] Copy: out/target/product/c7ltechn/system/vendor/lib/libqdMetaData.so
-[ 92% 114456/123798] //hardware/qcom-caf/msm8996/display/libqdutils:libqdMetaData generate toc libqdMetaData.so [arm]
-[ 92% 114457/123798] Copy: out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libqdMetaData_intermediates/libqdMetaData.so.toc
-[ 92% 114458/123798] target SharedLib: libOmxVenc_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libOmxVenc_intermediates/LINKED/libOmxVenc.so)
-[ 92% 114459/123798] target Symbolic: libOmxVenc_32 (out/target/product/c7ltechn/symbols/system/vendor/lib/libOmxVenc.so)
-[ 92% 114460/123798] target Strip: libOmxVenc_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libOmxVenc_intermediates/libOmxVenc.so)
-[ 92% 114461/123798] Copy: out/target/product/c7ltechn/system/vendor/lib/libOmxVenc.so
-[ 92% 114462/123798] //frameworks/native/libs/android_runtime_lazy:libandroid_runtime_lazy link libandroid_runtime_lazy.so [arm]
-[ 92% 114463/123798] Copy: out/target/product/c7ltechn/symbols/system/lib/libandroid_runtime_lazy.so
-[ 92% 114464/123798] //frameworks/native/libs/android_runtime_lazy:libandroid_runtime_lazy strip libandroid_runtime_lazy.so [arm]
-[ 92% 114465/123798] target Prebuilt: libandroid_runtime_lazy_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libandroid_runtime_lazy_intermediates/libandroid_runtime_lazy.so)
-[ 92% 114466/123798] Install: out/target/product/c7ltechn/system/lib/libandroid_runtime_lazy.so
-[ 92% 114467/123798] //frameworks/native/libs/android_runtime_lazy:libandroid_runtime_lazy generate toc libandroid_runtime_lazy.so [arm]
-[ 92% 114468/123798] //frameworks/av/media/libeffects/preprocessing:libaudiopreprocessing link libaudiopreprocessing.so [arm]
-[ 92% 114469/123798] Copy: out/target/product/c7ltechn/symbols/system/vendor/lib/soundfx/libaudiopreprocessing.so
-[ 92% 114470/123798] //frameworks/av/media/libeffects/preprocessing:libaudiopreprocessing strip libaudiopreprocessing.so [arm]
-[ 92% 114471/123798] target Prebuilt: libaudiopreprocessing_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libaudiopreprocessing_intermediates/libaudiopreprocessing.so)
-[ 92% 114472/123798] //frameworks/av/media/extractors/mpeg2:libmpeg2extractor link libmpeg2extractor.so [com.android.media]
-[ 92% 114473/123798] Copy: out/target/product/c7ltechn/system/vendor/lib/soundfx/libaudiopreprocessing.so
-[ 92% 114474/123798] Copy: out/target/product/c7ltechn/symbols/apex/com.android.media/lib64/extractors/libmpeg2extractor.so
-[ 92% 114475/123798] //system/media/audio_route:libaudioroute link libaudioroute.so [arm]
-[ 92% 114476/123798] Copy: out/target/product/c7ltechn/symbols/system/lib/libaudioroute.so
-[ 92% 114477/123798] //system/media/audio_route:libaudioroute strip libaudioroute.so [arm]
-[ 92% 114478/123798] target Prebuilt: libaudioroute_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libaudioroute_intermediates/libaudioroute.so)
-[ 92% 114479/123798] Install: out/target/product/c7ltechn/system/lib/libaudioroute.so
-[ 92% 114480/123798] //system/media/audio_route:libaudioroute generate toc libaudioroute.so [arm]
-[ 92% 114481/123798] Copy: out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libaudioroute_intermediates/libaudioroute.so.toc
-[ 92% 114482/123798] //frameworks/native/libs/binder:libbinder link libbinder.so [arm]
-[ 92% 114483/123798] Copy: out/target/product/c7ltechn/symbols/system/lib/libbinder.so
-[ 92% 114484/123798] //system/bpf/libbpf_android:libbpf_android link libbpf_android.so [arm]
-[ 92% 114485/123798] Copy: out/target/product/c7ltechn/symbols/system/lib/libbpf_android.so
-[ 92% 114486/123798] //frameworks/native/libs/binder:libbinder strip libbinder.so [arm]
-[ 92% 114487/123798] //system/bpf/libbpf_android:libbpf_android strip libbpf_android.so [arm]
-[ 92% 114488/123798] target Prebuilt: libbinder_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libbinder_intermediates/libbinder.so)
-[ 92% 114489/123798] target Prebuilt: libbpf_android_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libbpf_android_intermediates/libbpf_android.so)
-[ 92% 114490/123798] Install: out/target/product/c7ltechn/system/lib/libbinder.so
-[ 92% 114491/123798] Install: out/target/product/c7ltechn/system/lib/libbpf_android.so
-[ 92% 114492/123798] //system/bpf/libbpf_android:libbpf_android generate toc libbpf_android.so [arm]
-[ 92% 114493/123798] //frameworks/native/libs/binder:libbinder generate toc libbinder.so [arm]
-[ 92% 114494/123798] //system/incremental_delivery/libdataloader:libdataloader link libdataloader.so [arm]
-[ 92% 114495/123798] Copy: out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libbinder_intermediates/libbinder.so.toc
-[ 92% 114496/123798] Copy: out/target/product/c7ltechn/symbols/system/lib/libdataloader.so
-[ 92% 114497/123798] //hardware/qcom-caf/msm8996/display/libqservice:libqservice link libqservice.so [arm]
-[ 92% 114498/123798] Copy: out/target/product/c7ltechn/symbols/system/vendor/lib/libqservice.so
-[ 92% 114499/123798] target SharedLib: libwifi-hal_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libwifi-hal_intermediates/LINKED/libwifi-hal.so)
-[ 92% 114500/123798] //hardware/interfaces/gnss/aidl:android.hardware.gnss-V1-cpp link android.hardware.gnss-V1-cpp.so [arm]
-[ 92% 114501/123798] //hardware/qcom-caf/msm8996/display/libqservice:libqservice strip libqservice.so [arm]
-[ 92% 114502/123798] target Symbolic: libwifi-hal_32 (out/target/product/c7ltechn/symbols/system/vendor/lib/libwifi-hal.so)
-[ 92% 114503/123798] Copy: out/target/product/c7ltechn/symbols/system/lib/android.hardware.gnss-V1-cpp.so
-[ 92% 114504/123798] target Prebuilt: libqservice_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libqservice_intermediates/libqservice.so)
-[ 92% 114505/123798] Copy: out/target/product/c7ltechn/system/vendor/lib/libqservice.so
-[ 92% 114506/123798] //hardware/qcom-caf/msm8996/display/libqservice:libqservice generate toc libqservice.so [arm]
-[ 92% 114507/123798] Copy: out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libqservice_intermediates/libqservice.so.toc
-[ 92% 114508/123798] target Strip: libwifi-hal_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libwifi-hal_intermediates/libwifi-hal.so)
-[ 92% 114509/123798] //hardware/interfaces/gnss/aidl:android.hardware.gnss-V1-cpp strip android.hardware.gnss-V1-cpp.so [arm]
-[ 92% 114510/123798] Copy: out/target/product/c7ltechn/system/vendor/lib/libwifi-hal.so
-[ 92% 114511/123798] //hardware/qcom-caf/msm8996/display/libqdutils:libqdutils link libqdutils.so [arm]
-[ 92% 114512/123798] target Prebuilt: android.hardware.gnss-V1-cpp_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/android.hardware.gnss-V1-cpp_intermediates/android.hardware.gnss-V1-cpp.so)
-[ 92% 114513/123798] Copy: out/target/product/c7ltechn/symbols/system/vendor/lib/libqdutils.so
-[ 92% 114514/123798] Install: out/target/product/c7ltechn/system/lib/android.hardware.gnss-V1-cpp.so
-[ 92% 114515/123798] //hardware/interfaces/gnss/aidl:android.hardware.gnss-V1-cpp generate toc android.hardware.gnss-V1-cpp.so [arm]
-[ 92% 114516/123798] //hardware/interfaces/power/aidl:android.hardware.power-V2-cpp link android.hardware.power-V2-cpp.so [arm]
-[ 92% 114517/123798] //hardware/qcom-caf/msm8996/display/libqdutils:libqdutils strip libqdutils.so [arm]
-[ 92% 114518/123798] Copy: out/target/product/c7ltechn/symbols/system/lib/android.hardware.power-V2-cpp.so
-[ 92% 114519/123798] target Prebuilt: libqdutils_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libqdutils_intermediates/libqdutils.so)
-[ 92% 114520/123798] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp link android.hardware.vibrator-V2-cpp.so [arm]
-[ 92% 114521/123798] Copy: out/target/product/c7ltechn/system/vendor/lib/libqdutils.so
-[ 92% 114522/123798] Copy: out/target/product/c7ltechn/symbols/system/lib/android.hardware.vibrator-V2-cpp.so
-[ 92% 114523/123798] //hardware/qcom-caf/msm8996/display/libqdutils:libqdutils generate toc libqdutils.so [arm]
-[ 92% 114524/123798] Copy: out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libqdutils_intermediates/libqdutils.so.toc
-[ 92% 114525/123798] //hardware/interfaces/power/aidl:android.hardware.power-V2-cpp strip android.hardware.power-V2-cpp.so [arm]
-[ 92% 114526/123798] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp strip android.hardware.vibrator-V2-cpp.so [arm]
-[ 92% 114527/123798] target Prebuilt: android.hardware.power-V2-cpp_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/android.hardware.power-V2-cpp_intermediates/android.hardware.power-V2-cpp.so)
-[ 92% 114528/123798] target Prebuilt: android.hardware.vibrator-V2-cpp_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/android.hardware.vibrator-V2-cpp_intermediates/android.hardware.vibrator-V2-cpp.so)
-[ 92% 114529/123798] Install: out/target/product/c7ltechn/system/lib/android.hardware.power-V2-cpp.so
-[ 92% 114530/123798] target SharedLib: libOmxVdec_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libOmxVdec_intermediates/LINKED/libOmxVdec.so)
-[ 92% 114531/123798] Install: out/target/product/c7ltechn/system/lib/android.hardware.vibrator-V2-cpp.so
-[ 92% 114532/123798] target Symbolic: libOmxVdec_32 (out/target/product/c7ltechn/symbols/system/vendor/lib/libOmxVdec.so)
-[ 92% 114533/123798] //hardware/interfaces/power/aidl:android.hardware.power-V2-cpp generate toc android.hardware.power-V2-cpp.so [arm]
-[ 92% 114534/123798] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp generate toc android.hardware.vibrator-V2-cpp.so [arm]
-[ 92% 114535/123798] target Strip: libOmxVdec_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libOmxVdec_intermediates/libOmxVdec.so)
-[ 92% 114536/123798] //system/hardware/interfaces/suspend/aidl:android.system.suspend.control.internal-cpp link android.system.suspend.control.internal-cpp.so [arm]
-[ 92% 114537/123798] //system/hardware/interfaces/suspend/aidl:android.system.suspend.control-V1-cpp link android.system.suspend.control-V1-cpp.so [arm]
-[ 92% 114538/123798] Copy: out/target/product/c7ltechn/symbols/system/lib/android.system.suspend.control-V1-cpp.so
-[ 92% 114539/123798] Copy: out/target/product/c7ltechn/symbols/system/lib/android.system.suspend.control.internal-cpp.so
-[ 92% 114540/123798] Copy: out/target/product/c7ltechn/system/vendor/lib/libOmxVdec.so
-[ 92% 114541/123798] //frameworks/base/media:audio_common-aidl-cpp link audio_common-aidl-cpp.so [arm]
-[ 92% 114542/123798] //system/hardware/interfaces/suspend/aidl:android.system.suspend.control-V1-cpp strip android.system.suspend.control-V1-cpp.so [arm]
-[ 92% 114543/123798] //system/hardware/interfaces/suspend/aidl:android.system.suspend.control.internal-cpp strip android.system.suspend.control.internal-cpp.so [arm]
-[ 92% 114544/123798] Copy: out/target/product/c7ltechn/symbols/system/lib/audio_common-aidl-cpp.so
-[ 92% 114545/123798] target Prebuilt: android.system.suspend.control-V1-cpp_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/android.system.suspend.control-V1-cpp_intermediates/android.system.suspend.control-V1-cpp.so)
-[ 92% 114546/123798] target Prebuilt: android.system.suspend.control.internal-cpp_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/android.system.suspend.control.internal-cpp_intermediates/android.system.suspend.control.internal-cpp.so)
-[ 92% 114547/123798] Install: out/target/product/c7ltechn/system/lib/android.system.suspend.control-V1-cpp.so
-[ 92% 114548/123798] Install: out/target/product/c7ltechn/system/lib/android.system.suspend.control.internal-cpp.so
-[ 92% 114549/123798] //system/hardware/interfaces/suspend/aidl:android.system.suspend.control-V1-cpp generate toc android.system.suspend.control-V1-cpp.so [arm]
-[ 92% 114550/123798] //system/hardware/interfaces/suspend/aidl:android.system.suspend.control.internal-cpp generate toc android.system.suspend.control.internal-cpp.so [arm]
-[ 92% 114551/123798] //frameworks/base/media:audio_common-aidl-cpp strip audio_common-aidl-cpp.so [arm]
-[ 92% 114552/123798] target Prebuilt: audio_common-aidl-cpp_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/audio_common-aidl-cpp_intermediates/audio_common-aidl-cpp.so)
-[ 92% 114553/123798] //frameworks/av:av-types-aidl-cpp link av-types-aidl-cpp.so [arm]
-[ 92% 114554/123798] Install: out/target/product/c7ltechn/system/lib/audio_common-aidl-cpp.so
-[ 92% 114555/123798] Copy: out/target/product/c7ltechn/symbols/system/lib/av-types-aidl-cpp.so
-[ 92% 114556/123798] //frameworks/av/media/libaudioclient:capture_state_listener-aidl-cpp link capture_state_listener-aidl-cpp.so [arm]
-[ 92% 114557/123798] Copy: out/target/product/c7ltechn/symbols/system/lib/capture_state_listener-aidl-cpp.so
-[ 92% 114558/123798] //frameworks/base/media:audio_common-aidl-cpp generate toc audio_common-aidl-cpp.so [arm]
-[ 92% 114559/123798] //frameworks/av:av-types-aidl-cpp strip av-types-aidl-cpp.so [arm]
-[ 92% 114560/123798] //frameworks/av/media/libaudioclient:capture_state_listener-aidl-cpp strip capture_state_listener-aidl-cpp.so [arm]
-[ 92% 114561/123798] target Prebuilt: av-types-aidl-cpp_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/av-types-aidl-cpp_intermediates/av-types-aidl-cpp.so)
-[ 92% 114562/123798] target Prebuilt: capture_state_listener-aidl-cpp_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/capture_state_listener-aidl-cpp_intermediates/capture_state_listener-aidl-cpp.so)
-[ 92% 114563/123798] Install: out/target/product/c7ltechn/system/lib/av-types-aidl-cpp.so
-[ 92% 114564/123798] //frameworks/native/libs/permission:framework-permission-aidl-cpp link framework-permission-aidl-cpp.so [arm]
-[ 92% 114565/123798] Install: out/target/product/c7ltechn/system/lib/capture_state_listener-aidl-cpp.so
-[ 92% 114566/123798] Copy: out/target/product/c7ltechn/symbols/system/lib/framework-permission-aidl-cpp.so
-[ 92% 114567/123798] //frameworks/av:av-types-aidl-cpp generate toc av-types-aidl-cpp.so [arm]
-[ 92% 114568/123798] //frameworks/av/media/libaudioclient:capture_state_listener-aidl-cpp generate toc capture_state_listener-aidl-cpp.so [arm]
-[ 92% 114569/123798] //frameworks/native/libs/permission:framework-permission-aidl-cpp strip framework-permission-aidl-cpp.so [arm]
-[ 92% 114570/123798] target Prebuilt: framework-permission-aidl-cpp_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/framework-permission-aidl-cpp_intermediates/framework-permission-aidl-cpp.so)
-[ 92% 114571/123798] Install: out/target/product/c7ltechn/system/lib/framework-permission-aidl-cpp.so
-[ 92% 114572/123798] //frameworks/base/native/android:lib-platform-compat-native-api link lib-platform-compat-native-api.so [arm]
-[ 92% 114573/123798] //frameworks/native/libs/binder:libactivitymanager_aidl link libactivitymanager_aidl.so [arm]
-[ 92% 114574/123798] Copy: out/target/product/c7ltechn/symbols/system/lib/lib-platform-compat-native-api.so
-[ 92% 114575/123798] Copy: out/target/product/c7ltechn/symbols/system/lib/libactivitymanager_aidl.so
-[ 92% 114576/123798] //frameworks/native/libs/permission:framework-permission-aidl-cpp generate toc framework-permission-aidl-cpp.so [arm]
-[ 92% 114577/123798] //frameworks/base/native/android:lib-platform-compat-native-api strip lib-platform-compat-native-api.so [arm]
-[ 92% 114578/123798] //frameworks/native/libs/binder:libactivitymanager_aidl strip libactivitymanager_aidl.so [arm]
-[ 92% 114579/123798] target Prebuilt: lib-platform-compat-native-api_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/lib-platform-compat-native-api_intermediates/lib-platform-compat-native-api.so)
-[ 92% 114580/123798] target Prebuilt: libactivitymanager_aidl_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libactivitymanager_aidl_intermediates/libactivitymanager_aidl.so)
-[ 92% 114581/123798] Install: out/target/product/c7ltechn/system/lib/lib-platform-compat-native-api.so
-[ 92% 114582/123798] Install: out/target/product/c7ltechn/system/lib/libactivitymanager_aidl.so
-[ 92% 114583/123798] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp link audioclient-types-aidl-cpp.so [arm]
-[ 92% 114584/123798] //frameworks/base/native/android:lib-platform-compat-native-api generate toc lib-platform-compat-native-api.so [arm]
-[ 92% 114585/123798] Copy: out/target/product/c7ltechn/symbols/system/lib/audioclient-types-aidl-cpp.so
-[ 92% 114586/123798] //frameworks/native/libs/binder:libactivitymanager_aidl generate toc libactivitymanager_aidl.so [arm]
-[ 92% 114587/123798] //frameworks/native/services/audiomanager:libaudiomanager link libaudiomanager.so [arm]
-[ 92% 114588/123798] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp strip audioclient-types-aidl-cpp.so [arm]
-[ 92% 114589/123798] Copy: out/target/product/c7ltechn/symbols/system/lib/libaudiomanager.so
-[ 92% 114590/123798] //frameworks/native/libs/binder:libbatterystats_aidl link libbatterystats_aidl.so [arm]
-[ 92% 114591/123798] target Prebuilt: audioclient-types-aidl-cpp_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/audioclient-types-aidl-cpp_intermediates/audioclient-types-aidl-cpp.so)
-[ 92% 114592/123798] Copy: out/target/product/c7ltechn/symbols/system/lib/libbatterystats_aidl.so
-[ 92% 114593/123798] Install: out/target/product/c7ltechn/system/lib/audioclient-types-aidl-cpp.so
-[ 92% 114594/123798] //frameworks/av/media/libaudioclient:audioclient-types-aidl-cpp generate toc audioclient-types-aidl-cpp.so [arm]
-[ 92% 114595/123798] //frameworks/native/services/audiomanager:libaudiomanager strip libaudiomanager.so [arm]
-[ 92% 114596/123798] //frameworks/native/libs/binder:libbatterystats_aidl strip libbatterystats_aidl.so [arm]
-[ 92% 114597/123798] target Prebuilt: libaudiomanager_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libaudiomanager_intermediates/libaudiomanager.so)
-[ 92% 114598/123798] //frameworks/av/media/libaudioclient:audiopolicy-types-aidl-cpp link audiopolicy-types-aidl-cpp.so [arm]
-[ 92% 114599/123798] target Prebuilt: libbatterystats_aidl_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libbatterystats_aidl_intermediates/libbatterystats_aidl.so)
-[ 92% 114600/123798] Install: out/target/product/c7ltechn/system/lib/libaudiomanager.so
-[ 92% 114601/123798] Copy: out/target/product/c7ltechn/symbols/system/lib/audiopolicy-types-aidl-cpp.so
-[ 92% 114602/123798] Install: out/target/product/c7ltechn/system/lib/libbatterystats_aidl.so
-[ 92% 114603/123798] //frameworks/av/media/libaudioclient:audiopolicy-types-aidl-cpp strip audiopolicy-types-aidl-cpp.so [arm]
-[ 92% 114604/123798] //frameworks/native/services/audiomanager:libaudiomanager generate toc libaudiomanager.so [arm]
-[ 92% 114605/123798] //frameworks/native/libs/binder:libbatterystats_aidl generate toc libbatterystats_aidl.so [arm]
-[ 92% 114606/123798] target Prebuilt: audiopolicy-types-aidl-cpp_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/audiopolicy-types-aidl-cpp_intermediates/audiopolicy-types-aidl-cpp.so)
-[ 92% 114607/123798] Install: out/target/product/c7ltechn/system/lib/audiopolicy-types-aidl-cpp.so
-[ 92% 114608/123798] //frameworks/av/media/libaudioclient:audiopolicy-types-aidl-cpp generate toc audiopolicy-types-aidl-cpp.so [arm]
-[ 92% 114609/123798] //frameworks/native/libs/binder/ndk:libbinder_ndk link libbinder_ndk.so [arm]
-[ 92% 114610/123798] Copy: out/target/product/c7ltechn/symbols/system/lib/libbinder_ndk.so
-[ 92% 114611/123798] //system/incremental_delivery/libdataloader:libdataloader strip libdataloader.so [arm]
-[ 92% 114612/123798] target Prebuilt: libdataloader_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libdataloader_intermediates/libdataloader.so)
-[ 92% 114613/123798] //frameworks/av/drm/common:libdrmframeworkcommon link libdrmframeworkcommon.so [arm]
-[ 92% 114614/123798] Install: out/target/product/c7ltechn/system/lib/libdataloader.so
-[ 92% 114615/123798] Copy: out/target/product/c7ltechn/symbols/system/lib/libdrmframeworkcommon.so
-[ 92% 114616/123798] //frameworks/native/libs/binder/ndk:libbinder_ndk strip libbinder_ndk.so [arm]
-[ 92% 114617/123798] //system/incremental_delivery/libdataloader:libdataloader generate toc libdataloader.so [arm]
-[ 92% 114618/123798] //frameworks/native/libs/binder/ndk:libbinder_ndk generate toc libbinder_ndk.so [arm]
-[ 92% 114619/123798] //frameworks/av/drm/common:libdrmframeworkcommon strip libdrmframeworkcommon.so [arm]
-[ 92% 114620/123798] target Prebuilt: libdrmframeworkcommon_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libdrmframeworkcommon_intermediates/libdrmframeworkcommon.so)
-[ 92% 114621/123798] Install: out/target/product/c7ltechn/system/lib/libdrmframeworkcommon.so
-[ 92% 114622/123798] //frameworks/hardware/interfaces/stats/aidl:android.frameworks.stats-V1-ndk_platform link android.frameworks.stats-V1-ndk_platform.so [arm]
-[ 92% 114623/123798] Copy: out/target/product/c7ltechn/symbols/system/lib/android.frameworks.stats-V1-ndk_platform.so
-[ 92% 114624/123798] //frameworks/hardware/interfaces/stats/aidl:android.frameworks.stats-V1-ndk_platform strip android.frameworks.stats-V1-ndk_platform.so [arm]
-[ 92% 114625/123798] //hardware/interfaces/common/aidl:android.hardware.common-V2-ndk_platform link android.hardware.common-V2-ndk_platform.so [arm]
-[ 92% 114626/123798] target Prebuilt: android.frameworks.stats-V1-ndk_platform_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/android.frameworks.stats-V1-ndk_platform_intermediates/android.frameworks.stats-V1-ndk_platform.so)
-[ 92% 114627/123798] Copy: out/target/product/c7ltechn/symbols/system/lib/android.hardware.common-V2-ndk_platform.so
-[ 92% 114628/123798] //frameworks/hardware/interfaces/stats/aidl:android.frameworks.stats-V1-ndk_platform generate toc android.frameworks.stats-V1-ndk_platform.so [arm]
-[ 92% 114629/123798] //hardware/interfaces/common/aidl:android.hardware.common-V2-ndk_platform strip android.hardware.common-V2-ndk_platform.so [arm]
-[ 92% 114630/123798] target Prebuilt: android.hardware.common-V2-ndk_platform_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/android.hardware.common-V2-ndk_platform_intermediates/android.hardware.common-V2-ndk_platform.so)
-[ 92% 114631/123798] //hardware/interfaces/memtrack/aidl:android.hardware.memtrack-V1-ndk_platform link android.hardware.memtrack-V1-ndk_platform.so [arm]
-[ 92% 114632/123798] Copy: out/target/product/c7ltechn/symbols/system/lib/android.hardware.memtrack-V1-ndk_platform.so
-[ 92% 114633/123798] //hardware/interfaces/common/aidl:android.hardware.common-V2-ndk_platform generate toc android.hardware.common-V2-ndk_platform.so [arm]
-[ 92% 114634/123798] //hardware/interfaces/memtrack/aidl:android.hardware.memtrack-V1-ndk_platform strip android.hardware.memtrack-V1-ndk_platform.so [arm]
-[ 92% 114635/123798] //frameworks/native/libs/binder/ndk:libbinder_ndk header-abi-linker libbinder_ndk.so.lsdump [arm]
-[ 92% 114636/123798] //hardware/interfaces/graphics/common/aidl:android.hardware.graphics.common-V2-ndk_platform link android.hardware.graphics.common-V2-ndk_platform.so [arm]
-[ 92% 114637/123798] //frameworks/av/media/codec2/vndk:libcodec2_vndk link libcodec2_vndk.so [com.android.media.swcodec]
-[ 92% 114638/123798] target Prebuilt: android.hardware.memtrack-V1-ndk_platform_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/android.hardware.memtrack-V1-ndk_platform_intermediates/android.hardware.memtrack-V1-ndk_platform.so)
-[ 92% 114639/123798] Copy: out/target/product/c7ltechn/symbols/system/lib/android.hardware.graphics.common-V2-ndk_platform.so
-[ 92% 114640/123798] //hardware/interfaces/memtrack/aidl:android.hardware.memtrack-V1-ndk_platform generate toc android.hardware.memtrack-V1-ndk_platform.so [arm]
+orm.so [arm]
 [ 92% 114641/123798] //hardware/interfaces/graphics/common/aidl:android.hardware.graphics.common-V2-ndk_platform strip android.hardware.graphics.common-V2-ndk_platform.so [arm]
 [ 92% 114642/123798] //hardware/interfaces/power/stats/aidl:android.hardware.power.stats-V1-ndk_platform link android.hardware.power.stats-V1-ndk_platform.so [arm]
 [ 92% 114643/123798] //system/hardware/interfaces/suspend/aidl:android.system.suspend.control-V1-ndk link android.system.suspend.control-V1-ndk.so [arm]
@@ -2484,3 +2060,555 @@
 [ 94% 116699/123798] //external/zlib:libz.ndk link libz.so [arm]
 [ 94% 116700/123798] target Prebuilt: libz.ndk.20_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libz.ndk.20_intermediates/libz.so)
 [ 94% 116701/123798] Install: out/soong/ndk/platforms/android-20/arch-arm/usr/lib/libz.so
+[ 94% 116702/123798] //system/bt/gd/rust/hal:libbt_hal rustc src/lib.rs
+[ 94% 116703/123798] //external/zlib:libz.ndk generate stubs libz.map.txt [arm]
+[ 94% 116704/123798] //external/zlib:libz.ndk clang stub.c [arm]
+[ 94% 116705/123798] //external/zlib:libz.ndk link libz.so [arm]
+[ 94% 116706/123798] target Prebuilt: libz.ndk.21_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libz.ndk.21_intermediates/libz.so)
+[ 94% 116707/123798] Install: out/soong/ndk/platforms/android-21/arch-arm/usr/lib/libz.so
+[ 94% 116708/123798] //system/bt/gd/rust/hci:libbt_hci clippy src/lib.rs
+[ 94% 116709/123798] //external/zlib:libz.ndk generate stubs libz.map.txt [arm]
+[ 94% 116710/123798] //external/zlib:libz.ndk clang stub.c [arm]
+[ 94% 116711/123798] //external/zlib:libz.ndk link libz.so [arm]
+[ 94% 116712/123798] target Prebuilt: libz.ndk.22_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libz.ndk.22_intermediates/libz.so)
+[ 94% 116713/123798] Install: out/soong/ndk/platforms/android-22/arch-arm/usr/lib/libz.so
+[ 94% 116714/123798] //external/zlib:libz.ndk generate stubs libz.map.txt [arm]
+[ 94% 116715/123798] //external/zlib:libz.ndk clang stub.c [arm]
+[ 94% 116716/123798] //external/zlib:libz.ndk link libz.so [arm]
+[ 94% 116717/123798] target Prebuilt: libz.ndk.23_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libz.ndk.23_intermediates/libz.so)
+[ 94% 116718/123798] Install: out/soong/ndk/platforms/android-23/arch-arm/usr/lib/libz.so
+[ 94% 116719/123798] //external/zlib:libz.ndk generate stubs libz.map.txt [arm]
+[ 94% 116720/123798] //external/zlib:libz.ndk clang stub.c [arm]
+[ 94% 116721/123798] //external/zlib:libz.ndk link libz.so [arm]
+[ 94% 116722/123798] target Prebuilt: libz.ndk.24_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libz.ndk.24_intermediates/libz.so)
+[ 94% 116723/123798] Install: out/soong/ndk/platforms/android-24/arch-arm/usr/lib/libz.so
+[ 94% 116724/123798] //external/zlib:libz.ndk generate stubs libz.map.txt [arm]
+[ 94% 116725/123798] //external/zlib:libz.ndk clang stub.c [arm]
+[ 94% 116726/123798] //external/zlib:libz.ndk link libz.so [arm]
+[ 94% 116727/123798] target Prebuilt: libz.ndk.25_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libz.ndk.25_intermediates/libz.so)
+[ 94% 116728/123798] Install: out/soong/ndk/platforms/android-25/arch-arm/usr/lib/libz.so
+[ 94% 116729/123798] //external/zlib:libz.ndk generate stubs libz.map.txt [arm]
+[ 94% 116730/123798] //external/zlib:libz.ndk clang stub.c [arm]
+[ 94% 116731/123798] //external/zlib:libz.ndk link libz.so [arm]
+[ 94% 116732/123798] target Prebuilt: libz.ndk.26_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libz.ndk.26_intermediates/libz.so)
+[ 94% 116733/123798] Install: out/soong/ndk/platforms/android-26/arch-arm/usr/lib/libz.so
+[ 94% 116734/123798] //external/zlib:libz.ndk generate stubs libz.map.txt [arm]
+[ 94% 116735/123798] //external/zlib:libz.ndk clang stub.c [arm]
+[ 94% 116736/123798] //external/zlib:libz.ndk link libz.so [arm]
+[ 94% 116737/123798] target Prebuilt: libz.ndk.27_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libz.ndk.27_intermediates/libz.so)
+[ 94% 116738/123798] Install: out/soong/ndk/platforms/android-27/arch-arm/usr/lib/libz.so
+[ 94% 116739/123798] //system/bt/gd/rust/hal:libbt_hal rustc src/lib.rs [arm]
+[ 94% 116740/123798] //external/zlib:libz.ndk generate stubs libz.map.txt [arm]
+[ 94% 116741/123798] //system/bt/gd/rust/hci:libbt_hci clippy src/lib.rs [arm]
+[ 94% 116742/123798] //external/zlib:libz.ndk clang stub.c [arm]
+[ 94% 116743/123798] //external/zlib:libz.ndk link libz.so [arm]
+[ 94% 116744/123798] target Prebuilt: libz.ndk.28_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libz.ndk.28_intermediates/libz.so)
+[ 94% 116745/123798] Install: out/soong/ndk/platforms/android-28/arch-arm/usr/lib/libz.so
+[ 94% 116746/123798] //external/zlib:libz.ndk generate stubs libz.map.txt [arm]
+[ 94% 116747/123798] //external/zlib:libz.ndk clang stub.c [arm]
+[ 94% 116748/123798] //external/zlib:libz.ndk link libz.so [arm]
+[ 94% 116749/123798] target Prebuilt: libz.ndk.29_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libz.ndk.29_intermediates/libz.so)
+[ 94% 116750/123798] Install: out/soong/ndk/platforms/android-29/arch-arm/usr/lib/libz.so
+[ 94% 116751/123798] //external/zlib:libz.ndk generate stubs libz.map.txt [arm]
+[ 94% 116752/123798] //external/zlib:libz.ndk clang stub.c [arm]
+[ 94% 116753/123798] //external/zlib:libz.ndk link libz.so [arm]
+[ 94% 116754/123798] target Prebuilt: libz.ndk.30_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libz.ndk.30_intermediates/libz.so)
+[ 94% 116755/123798] Install: out/soong/ndk/platforms/android-30/arch-arm/usr/lib/libz.so
+[ 94% 116756/123798] //external/zlib:libz.ndk generate stubs libz.map.txt [arm]
+[ 94% 116757/123798] //external/zlib:libz.ndk clang stub.c [arm]
+[ 94% 116758/123798] //external/zlib:libz.ndk link libz.so [arm]
+[ 94% 116759/123798] target Prebuilt: libz.ndk.31_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libz.ndk.31_intermediates/libz.so)
+[ 94% 116760/123798] Install: out/soong/ndk/platforms/android-31/arch-arm/usr/lib/libz.so
+[ 94% 116761/123798] //external/zlib:libz.ndk generate stubs libz.map.txt [arm]
+[ 94% 116762/123798] //external/zlib:libz.ndk clang stub.c [arm]
+[ 94% 116763/123798] //external/zlib:libz.ndk link libz.so [arm]
+[ 94% 116764/123798] target Prebuilt: libz.ndk.32_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libz.ndk.32_intermediates/libz.so)
+[ 94% 116765/123798] Install: out/soong/ndk/platforms/android-32/arch-arm/usr/lib/libz.so
+[ 94% 116766/123798] //external/zlib:libz.ndk generate stubs libz.map.txt [arm]
+[ 94% 116767/123798] //external/zlib:libz.ndk clang stub.c [arm]
+[ 94% 116768/123798] //external/zlib:libz.ndk link libz.so [arm]
+[ 94% 116769/123798] target Prebuilt: libz.ndk.REL_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libz.ndk.REL_intermediates/libz.so)
+[ 94% 116770/123798] Install: out/soong/ndk/platforms/android-REL/arch-arm/usr/lib/libz.so
+[ 94% 116771/123798] //external/zlib:libz.ndk generate stubs libz.map.txt [arm]
+[ 94% 116772/123798] //external/zlib:libz.ndk clang stub.c [arm]
+[ 94% 116773/123798] //external/zlib:libz.ndk link libz.so [arm]
+[ 94% 116774/123798] target Prebuilt: libz.ndk.current_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libz.ndk.current_intermediates/libz.so)
+[ 94% 116775/123798] Install: out/soong/ndk/platforms/android-current/arch-arm/usr/lib/libz.so
+[ 94% 116776/123798] //external/zlib:libz_stable link libz_stable.so
+[ 94% 116777/123798] Copy: out/target/product/c7ltechn/symbols/system/lib64/libz_stable.so
+[ 94% 116778/123798] //external/zlib:libz_stable strip libz_stable.so
+[ 94% 116779/123798] target Prebuilt: libz_stable (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libz_stable_intermediates/libz_stable.so)
+[ 94% 116780/123798] Install: out/target/product/c7ltechn/system/lib64/libz_stable.so
+[ 94% 116781/123798] //external/zlib:libz_stable generate toc libz_stable.so
+[ 94% 116782/123798] //external/rust/crates/zip:libzip rustc src/lib.rs
+[ 94% 116783/123798] Copy: out/target/product/c7ltechn/symbols/system/lib64/libzip.dylib.so
+[ 94% 116784/123798] //external/rust/crates/zip:libzip strip libzip.dylib.so
+[ 94% 116785/123798] target Prebuilt: libzip (out/target/product/c7ltechn/obj/DYLIB_LIBRARIES/libzip_intermediates/libzip.dylib.so)
+[ 94% 116786/123798] Install: out/target/product/c7ltechn/system/lib64/libzip.dylib.so
+[ 94% 116787/123798] //system/libziparchive:libziparchive link libziparchive.so
+[ 94% 116788/123798] Copy: out/target/product/c7ltechn/symbols/system/lib64/libziparchive.so
+[ 94% 116789/123798] //system/libziparchive:libziparchive strip libziparchive.so
+[ 94% 116790/123798] target Prebuilt: libziparchive (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libziparchive_intermediates/libziparchive.so)
+[ 94% 116791/123798] Install: out/target/product/c7ltechn/system/lib64/libziparchive.so
+[ 94% 116792/123798] //system/libziparchive:libziparchive generate toc libziparchive.so
+[ 94% 116793/123798] //system/apex/apexd:apexd link apexd
+[ 94% 116794/123798] Copy: out/target/product/c7ltechn/symbols/system/bin/apexd
+[ 94% 116795/123798] //system/apex/apexd:apexd strip apexd
+[ 94% 116796/123798] target Prebuilt: apexd (out/target/product/c7ltechn/obj/EXECUTABLES/apexd_intermediates/apexd)
+[ 94% 116797/123798] Install: out/target/product/c7ltechn/system/bin/apexd
+[ 94% 116798/123798] //bootable/recovery/applypatch:applypatch link applypatch
+[ 94% 116799/123798] Copy: out/target/product/c7ltechn/symbols/system/vendor/bin/applypatch
+[ 94% 116800/123798] //bootable/recovery/applypatch:applypatch strip applypatch
+[ 94% 116801/123798] target Prebuilt: applypatch (out/target/product/c7ltechn/obj/EXECUTABLES/applypatch_intermediates/applypatch)
+[ 94% 116802/123798] Install: out/target/product/c7ltechn/system/vendor/bin/applypatch
+[ 94% 116803/123798] //frameworks/native/cmds/dumpstate:dumpstate link dumpstate
+[ 94% 116804/123798] Copy: out/target/product/c7ltechn/symbols/system/bin/dumpstate
+[ 94% 116805/123798] //frameworks/native/cmds/dumpstate:dumpstate strip dumpstate
+[ 94% 116806/123798] target Prebuilt: dumpstate (out/target/product/c7ltechn/obj/EXECUTABLES/dumpstate_intermediates/dumpstate)
+[ 94% 116807/123798] //frameworks/base/cmds/idmap2:libidmap2 link libidmap2.so
+[ 94% 116808/123798] Copy: out/target/product/c7ltechn/symbols/system/lib64/libidmap2.so
+[ 94% 116809/123798] //frameworks/base/cmds/idmap2:libidmap2 strip libidmap2.so
+[ 94% 116810/123798] target Prebuilt: libidmap2 (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libidmap2_intermediates/libidmap2.so)
+[ 94% 116811/123798] Install: out/target/product/c7ltechn/system/lib64/libidmap2.so
+[ 94% 116812/123798] //frameworks/base/cmds/idmap2:libidmap2 generate toc libidmap2.so
+[ 94% 116813/123798] //frameworks/base/cmds/idmap2:idmap2 link idmap2
+[ 94% 116814/123798] Copy: out/target/product/c7ltechn/symbols/system/bin/idmap2
+[ 94% 116815/123798] //frameworks/base/cmds/idmap2:idmap2 strip idmap2
+[ 94% 116816/123798] target Prebuilt: idmap2 (out/target/product/c7ltechn/obj/EXECUTABLES/idmap2_intermediates/idmap2)
+[ 94% 116817/123798] Install: out/target/product/c7ltechn/system/bin/idmap2
+[ 94% 116818/123798] //frameworks/base/cmds/idmap2:idmap2d link idmap2d
+[ 94% 116819/123798] Copy: out/target/product/c7ltechn/symbols/system/bin/idmap2d
+[ 94% 116820/123798] //frameworks/base/cmds/idmap2:idmap2d strip idmap2d
+[ 94% 116821/123798] target Prebuilt: idmap2d (out/target/product/c7ltechn/obj/EXECUTABLES/idmap2d_intermediates/idmap2d)
+[ 94% 116822/123798] Install: out/target/product/c7ltechn/system/bin/idmap2d
+[ 94% 116823/123798] //system/extras/simpleperf:libsimpleperf_profcollect link libsimpleperf_profcollect.so
+[ 94% 116824/123798] Copy: out/target/product/c7ltechn/symbols/system/lib64/libsimpleperf_profcollect.so
+[ 94% 116825/123798] //system/extras/simpleperf:libsimpleperf_profcollect strip libsimpleperf_profcollect.so
+[ 94% 116826/123798] target Prebuilt: libsimpleperf_profcollect (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libsimpleperf_profcollect_intermediates/libsimpleperf_profcollect.so)
+[ 94% 116827/123798] Install: out/target/product/c7ltechn/system/lib64/libsimpleperf_profcollect.so
+[ 94% 116828/123798] //system/extras/simpleperf:libsimpleperf_profcollect generate toc libsimpleperf_profcollect.so
+[ 94% 116829/123798] //system/extras/simpleperf:libsimpleperf_profcollect_rust clippy rust/lib.rs
+[ 94% 116830/123798] //system/extras/simpleperf:libsimpleperf_profcollect_rust rustc rust/lib.rs
+[ 94% 116831/123798] //frameworks/native/vulkan/libvulkan:libvulkan link libvulkan.so
+[ 94% 116832/123798] Copy: out/target/product/c7ltechn/symbols/system/lib64/libvulkan.so
+[ 94% 116833/123798] //system/bt/gd/rust/hci:libbt_hci rustc src/lib.rs
+[ 94% 116834/123798] //frameworks/native/vulkan/libvulkan:libvulkan strip libvulkan.so
+[ 94% 116835/123798] //frameworks/native/vulkan/libvulkan:libvulkan generate toc libvulkan.so
+[ 94% 116836/123798] //system/bt/gd/rust/main:libbt_main clippy src/lib.rs
+[ 94% 116837/123798] //frameworks/native/vulkan/vkjson:libvkjson link libvkjson.so
+[ 94% 116838/123798] Copy: out/target/product/c7ltechn/symbols/system/lib64/libvkjson.so
+[ 94% 116839/123798] //frameworks/native/vulkan/vkjson:libvkjson strip libvkjson.so
+[ 94% 116840/123798] target Prebuilt: libvkjson (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libvkjson_intermediates/libvkjson.so)
+[ 94% 116841/123798] //frameworks/native/vulkan/vkjson:libvkjson generate toc libvkjson.so
+[ 94% 116842/123798] //frameworks/native/services/gpuservice:libgpuservice link libgpuservice.so
+[ 94% 116843/123798] Copy: out/target/product/c7ltechn/symbols/system/lib64/libgpuservice.so
+[ 94% 116844/123798] //frameworks/native/services/gpuservice:libgpuservice strip libgpuservice.so
+[ 94% 116845/123798] target Prebuilt: libgpuservice (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libgpuservice_intermediates/libgpuservice.so)
+[ 94% 116846/123798] //frameworks/native/services/gpuservice:libgpuservice generate toc libgpuservice.so
+[ 94% 116847/123798] //frameworks/native/services/gpuservice:gpuservice link gpuservice
+[ 94% 116848/123798] Copy: out/target/product/c7ltechn/symbols/system/bin/gpuservice
+[ 94% 116849/123798] //frameworks/native/services/gpuservice:gpuservice strip gpuservice
+[ 94% 116850/123798] target Prebuilt: gpuservice (out/target/product/c7ltechn/obj/EXECUTABLES/gpuservice_intermediates/gpuservice)
+[ 94% 116851/123798] //system/bt/gd/rust/main:libbt_main rustc src/lib.rs
+[ 94% 116852/123798] //frameworks/native/vulkan/libvulkan:libvulkan header-abi-linker libvulkan.so.lsdump
+[ 94% 116853/123798] //frameworks/native/vulkan/libvulkan:libvulkan header-abi-diff libvulkan.so.abidiff
+[ 94% 116854/123798] target Prebuilt: libvulkan (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libvulkan_intermediates/libvulkan.so)
+[ 94% 116855/123798] Install: out/target/product/c7ltechn/system/lib64/libvulkan.so
+[ 94% 116856/123798] Install: out/target/product/c7ltechn/system/lib64/libvkjson.so
+[ 94% 116857/123798] Install: out/target/product/c7ltechn/system/lib64/libgpuservice.so
+[ 94% 116858/123798] Install: out/target/product/c7ltechn/system/bin/gpuservice
+[ 94% 116859/123798] //system/bt/gd/rust/shim:libbt_shim_ffi clippy src/lib.rs
+[ 94% 116860/123798] //system/libziparchive:libziparchive link libziparchive.so [apex31]
+[ 94% 116861/123798] //system/libziparchive:libziparchive strip libziparchive.so [apex31]
+[ 94% 116862/123798] //system/libziparchive:libziparchive generate toc libziparchive.so [apex31]
+[ 94% 116863/123798] //art/libartbase:libartbase link libartbase.so [apex31]
+[ 94% 116864/123798] Copy: out/target/product/c7ltechn/symbols/apex/com.android.art/lib64/libartbase.so
+[ 94% 116865/123798] //art/libartbase:libartbase strip libartbase.so [apex31]
+[ 94% 116866/123798] target Prebuilt: libartbase.com.android.art (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libartbase.com.android.art_intermediates/libartbase.so)
+[ 94% 116867/123798] Install: out/target/product/c7ltechn/system/apex/com.android.art/lib64/libartbase.so
+[ 94% 116868/123798] //art/libartbase:libartbase generate toc libartbase.so [apex31]
+[ 94% 116869/123798] //art/libdexfile:libdexfile link libdexfile.so [apex31]
+[ 94% 116870/123798] Copy: out/target/product/c7ltechn/symbols/apex/com.android.art/lib64/libdexfile.so
+[ 94% 116871/123798] //art/libdexfile:libdexfile strip libdexfile.so [apex31]
+[ 94% 116872/123798] //art/libdexfile:libdexfile generate toc libdexfile.so [apex31]
+[ 94% 116873/123798] //art/dexdump:dexdump link dexdump [apex31]
+[ 94% 116874/123798] Copy: out/target/product/c7ltechn/symbols/apex/com.android.art/bin/dexdump
+[ 94% 116875/123798] //art/dexdump:dexdump strip dexdump [apex31]
+[ 94% 116876/123798] target Prebuilt: dexdump.com.android.art (out/target/product/c7ltechn/obj/EXECUTABLES/dexdump.com.android.art_intermediates/dexdump)
+[ 94% 116877/123798] Install: out/target/product/c7ltechn/system/apex/com.android.art/bin/dexdump
+[ 94% 116878/123798] //art/dexlist:dexlist link dexlist [apex31]
+[ 94% 116879/123798] Copy: out/target/product/c7ltechn/symbols/apex/com.android.art/bin/dexlist
+[ 94% 116880/123798] //art/dexlist:dexlist strip dexlist [apex31]
+[ 94% 116881/123798] target Prebuilt: dexlist.com.android.art (out/target/product/c7ltechn/obj/EXECUTABLES/dexlist.com.android.art_intermediates/dexlist)
+[ 94% 116882/123798] Install: out/target/product/c7ltechn/system/apex/com.android.art/bin/dexlist
+[ 94% 116883/123798] //art/libdexfile:libdexfile header-abi-linker libdexfile.so.lsdump [apex31]
+[ 94% 116884/123798] //art/libdexfile:libdexfile header-abi-diff libdexfile.so.abidiff [apex31]
+[ 94% 116885/123798] target Prebuilt: libdexfile.com.android.art (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libdexfile.com.android.art_intermediates/libdexfile.so)
+[ 94% 116886/123798] Install: out/target/product/c7ltechn/system/apex/com.android.art/lib64/libdexfile.so
+[ 94% 116887/123798] //art/libprofile:libprofile link libprofile.so [apex31]
+[ 94% 116888/123798] Copy: out/target/product/c7ltechn/symbols/apex/com.android.art/lib64/libprofile.so
+[ 94% 116889/123798] //art/libprofile:libprofile strip libprofile.so [apex31]
+[ 94% 116890/123798] target Prebuilt: libprofile.com.android.art (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libprofile.com.android.art_intermediates/libprofile.so)
+[ 94% 116891/123798] Install: out/target/product/c7ltechn/system/apex/com.android.art/lib64/libprofile.so
+[ 94% 116892/123798] //art/libprofile:libprofile generate toc libprofile.so [apex31]
+[ 94% 116893/123798] //system/bt/gd/rust/hci:libbt_hci rustc src/lib.rs [arm]
+[ 94% 116894/123798] //art/dexlayout:libart-dexlayout link libart-dexlayout.so [apex31]
+[ 94% 116895/123798] Copy: out/target/product/c7ltechn/symbols/apex/com.android.art/lib64/libart-dexlayout.so
+[ 94% 116896/123798] //art/dexlayout:libart-dexlayout strip libart-dexlayout.so [apex31]
+[ 94% 116897/123798] target Prebuilt: libart-dexlayout.com.android.art (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libart-dexlayout.com.android.art_intermediates/libart-dexlayout.so)
+[ 94% 116898/123798] Install: out/target/product/c7ltechn/system/apex/com.android.art/lib64/libart-dexlayout.so
+[ 94% 116899/123798] //art/dexlayout:libart-dexlayout generate toc libart-dexlayout.so [apex31]
+[ 94% 116900/123798] //system/bt/gd/rust/main:libbt_main clippy src/lib.rs [arm]
+[ 94% 116901/123798] //system/bt/gd/rust/main:libbt_main rustc src/lib.rs [arm]
+[ 94% 116902/123798] //system/security/keystore2:libkeystore2 rustc src/lib.rs
+[ 94% 116903/123798] //system/bt/gd/rust/shim:libbt_shim_ffi clippy src/lib.rs [arm]
+[ 94% 116904/123798] //system/security/keystore2/legacykeystore:liblegacykeystore-rust clippy lib.rs
+[ 94% 116905/123798] //system/security/keystore2/legacykeystore:liblegacykeystore-rust rustc lib.rs
+[ 94% 116906/123798] //system/security/keystore2:keystore2 clippy src/keystore2_main.rs
+[ 94% 116907/123798] //system/security/keystore2:keystore2 rustc src/keystore2_main.rs
+[ 94% 116908/123798] Copy: out/target/product/c7ltechn/symbols/system/bin/keystore2
+[ 94% 116909/123798] //system/security/keystore2:keystore2 strip keystore2
+[ 94% 116910/123798] target Prebuilt: keystore2 (out/target/product/c7ltechn/obj/EXECUTABLES/keystore2_intermediates/keystore2)
+[ 94% 116911/123798] Install: out/target/product/c7ltechn/system/bin/keystore2
+[ 94% 116912/123798] //system/libziparchive:libziparchive link libziparchive.so [arm]
+[ 94% 116913/123798] Copy: out/target/product/c7ltechn/symbols/system/lib/libziparchive.so
+[ 94% 116914/123798] //system/libziparchive:libziparchive strip libziparchive.so [arm]
+[ 94% 116915/123798] target Prebuilt: libziparchive_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libziparchive_intermediates/libziparchive.so)
+[ 94% 116916/123798] Install: out/target/product/c7ltechn/system/lib/libziparchive.so
+[ 94% 116917/123798] //system/libziparchive:libziparchive generate toc libziparchive.so [arm]
+[ 94% 116918/123798] //frameworks/native/vulkan/libvulkan:libvulkan link libvulkan.so [arm]
+[ 94% 116919/123798] Copy: out/target/product/c7ltechn/symbols/system/lib/libvulkan.so
+[ 94% 116920/123798] //frameworks/native/vulkan/libvulkan:libvulkan strip libvulkan.so [arm]
+[ 94% 116921/123798] //frameworks/native/vulkan/libvulkan:libvulkan generate toc libvulkan.so [arm]
+[ 94% 116922/123798] //frameworks/native/vulkan/libvulkan:libvulkan header-abi-linker libvulkan.so.lsdump [arm]
+[ 94% 116923/123798] //frameworks/native/vulkan/libvulkan:libvulkan header-abi-diff libvulkan.so.abidiff [arm]
+[ 94% 116924/123798] target Prebuilt: libvulkan_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libvulkan_intermediates/libvulkan.so)
+[ 94% 116925/123798] Install: out/target/product/c7ltechn/system/lib/libvulkan.so
+[ 94% 116926/123798] //system/libziparchive:libziparchive link libziparchive.so [arm apex31]
+[ 94% 116927/123798] //system/libziparchive:libziparchive strip libziparchive.so [arm apex31]
+[ 94% 116928/123798] //system/libziparchive:libziparchive generate toc libziparchive.so [arm apex31]
+[ 94% 116929/123798] //art/libartbase:libartbase link libartbase.so [arm apex31]
+[ 94% 116930/123798] Copy: out/target/product/c7ltechn/symbols/apex/com.android.art/lib/libartbase.so
+[ 94% 116931/123798] //art/libartbase:libartbase strip libartbase.so [arm apex31]
+[ 94% 116932/123798] target Prebuilt: libartbase.com.android.art_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libartbase.com.android.art_intermediates/libartbase.so)
+[ 94% 116933/123798] Install: out/target/product/c7ltechn/system/apex/com.android.art/lib/libartbase.so
+[ 94% 116934/123798] //art/libartbase:libartbase generate toc libartbase.so [arm apex31]
+[ 94% 116935/123798] //art/libdexfile:libdexfile link libdexfile.so [arm apex31]
+[ 94% 116936/123798] Copy: out/target/product/c7ltechn/symbols/apex/com.android.art/lib/libdexfile.so
+[ 94% 116937/123798] //art/libdexfile:libdexfile strip libdexfile.so [arm apex31]
+[ 94% 116938/123798] //art/libdexfile:libdexfile generate toc libdexfile.so [arm apex31]
+[ 94% 116939/123798] //art/libdexfile:libdexfile header-abi-linker libdexfile.so.lsdump [arm apex31]
+[ 94% 116940/123798] //art/libdexfile:libdexfile header-abi-diff libdexfile.so.abidiff [arm apex31]
+[ 94% 116941/123798] target Prebuilt: libdexfile.com.android.art_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libdexfile.com.android.art_intermediates/libdexfile.so)
+[ 94% 116942/123798] Install: out/target/product/c7ltechn/system/apex/com.android.art/lib/libdexfile.so
+[ 94% 116943/123798] //art/libprofile:libprofile link libprofile.so [arm apex31]
+[ 94% 116944/123798] Copy: out/target/product/c7ltechn/symbols/apex/com.android.art/lib/libprofile.so
+[ 94% 116945/123798] //art/libprofile:libprofile strip libprofile.so [arm apex31]
+[ 94% 116946/123798] target Prebuilt: libprofile.com.android.art_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libprofile.com.android.art_intermediates/libprofile.so)
+[ 94% 116947/123798] Install: out/target/product/c7ltechn/system/apex/com.android.art/lib/libprofile.so
+[ 94% 116948/123798] //art/libprofile:libprofile generate toc libprofile.so [arm apex31]
+[ 94% 116949/123798] //system/bt/gd/rust/shim:libbt_shim_ffi rustc src/lib.rs
+[ 94% 116950/123798] //art/dexlayout:libart-dexlayout link libart-dexlayout.so [arm apex31]
+[ 94% 116951/123798] Copy: out/target/product/c7ltechn/symbols/apex/com.android.art/lib/libart-dexlayout.so
+[ 94% 116952/123798] //art/dexlayout:libart-dexlayout strip libart-dexlayout.so [arm apex31]
+[ 94% 116953/123798] target Prebuilt: libart-dexlayout.com.android.art_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libart-dexlayout.com.android.art_intermediates/libart-dexlayout.so)
+[ 94% 116954/123798] Install: out/target/product/c7ltechn/system/apex/com.android.art/lib/libart-dexlayout.so
+[ 94% 116955/123798] //art/dexlayout:libart-dexlayout generate toc libart-dexlayout.so [arm apex31]
+[ 94% 116956/123798] //system/bt/gd/rust/shim:libbluetooth_rust_interop static link libbluetooth_rust_interop.a
+[ 94% 116957/123798] //system/bt/gd/rust/shim:libbluetooth_rust_interop static link libbluetooth_rust_interop.a
+[ 94% 116958/123798] //system/bt/audio_a2dp_hw:audio.a2dp.default link audio.a2dp.default.so
+[ 94% 116959/123798] Copy: out/target/product/c7ltechn/symbols/system/lib64/hw/audio.a2dp.default.so
+[ 94% 116960/123798] //system/bt/audio_a2dp_hw:audio.a2dp.default strip audio.a2dp.default.so
+[ 94% 116961/123798] target Prebuilt: audio.a2dp.default (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/audio.a2dp.default_intermediates/audio.a2dp.default.so)
+[ 94% 116962/123798] Install: out/target/product/c7ltechn/system/lib64/hw/audio.a2dp.default.so
+[ 94% 116963/123798] //system/libziparchive:libziparchive link libziparchive.so
+[ 94% 116964/123798] Copy: out/target/product/c7ltechn/symbols/recovery/root/system/lib64/libziparchive.so
+[ 94% 116965/123798] //system/libziparchive:libziparchive strip libziparchive.so
+[ 94% 116966/123798] target Prebuilt: libziparchive.recovery (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libziparchive.recovery_intermediates/libziparchive.recovery.so)
+[ 94% 116967/123798] Install: out/target/product/c7ltechn/recovery/root/system/lib64/libziparchive.so
+[ 94% 116968/123798] //system/libziparchive:libziparchive generate toc libziparchive.so
+[ 94% 116969/123798] //external/zstd:libzstd link libzstd.so
+[ 94% 116970/123798] Copy: out/target/product/c7ltechn/symbols/system/system_ext/lib64/libzstd.so
+[ 94% 116971/123798] //external/zstd:libzstd strip libzstd.so
+[ 94% 116972/123798] target Prebuilt: libzstd (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libzstd_intermediates/libzstd.so)
+[ 94% 116973/123798] Install: out/target/product/c7ltechn/system/system_ext/lib64/libzstd.so
+[ 94% 116974/123798] //external/zstd:libzstd generate toc libzstd.so
+[ 94% 116975/123798] //system/core/llkd:llkd link llkd
+[ 94% 116976/123798] Copy: out/target/product/c7ltechn/symbols/system/bin/llkd
+[ 94% 116977/123798] //system/core/llkd:llkd strip llkd
+[ 94% 116978/123798] target Prebuilt: llkd (out/target/product/c7ltechn/obj/EXECUTABLES/llkd_intermediates/llkd)
+[ 94% 116979/123798] Install: out/target/product/c7ltechn/system/bin/llkd
+[ 94% 116980/123798] //system/memory/lmkd:lmkd link lmkd
+[ 94% 116981/123798] Copy: out/target/product/c7ltechn/symbols/system/bin/lmkd
+[ 94% 116982/123798] //system/memory/lmkd:lmkd strip lmkd
+[ 94% 116983/123798] target Prebuilt: lmkd (out/target/product/c7ltechn/obj/EXECUTABLES/lmkd_intermediates/lmkd)
+[ 94% 116984/123798] Install: out/target/product/c7ltechn/system/bin/lmkd
+[ 94% 116985/123798] //hardware/libhardware/modules/local_time:local_time.default link local_time.default.so
+[ 94% 116986/123798] Copy: out/target/product/c7ltechn/symbols/system/vendor/lib64/hw/local_time.default.so
+[ 94% 116987/123798] //hardware/libhardware/modules/local_time:local_time.default strip local_time.default.so
+[ 94% 116988/123798] target Prebuilt: local_time.default (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/local_time.default_intermediates/local_time.default.so)
+[ 94% 116989/123798] Install: out/target/product/c7ltechn/system/vendor/lib64/hw/local_time.default.so
+[ 94% 116990/123798] //hardware/libhardware/modules/local_time:local_time.default link local_time.default.so [arm]
+[ 94% 116991/123798] Copy: out/target/product/c7ltechn/symbols/system/vendor/lib/hw/local_time.default.so
+[ 94% 116992/123798] //hardware/libhardware/modules/local_time:local_time.default strip local_time.default.so [arm]
+[ 94% 116993/123798] target Prebuilt: local_time.default_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/local_time.default_intermediates/local_time.default.so)
+[ 94% 116994/123798] Install: out/target/product/c7ltechn/system/vendor/lib/hw/local_time.default.so
+[ 94% 116995/123798] //frameworks/base/tools/lock_agent:lockagent_crasher link lockagent_crasher
+[ 94% 116996/123798] Copy: out/target/product/c7ltechn/symbols/system/bin/lockagent_crasher
+[ 94% 116997/123798] //frameworks/base/tools/lock_agent:lockagent_crasher strip lockagent_crasher
+[ 94% 116998/123798] target Prebuilt: lockagent_crasher (out/target/product/c7ltechn/obj/EXECUTABLES/lockagent_crasher_intermediates/lockagent_crasher)
+[ 94% 116999/123798] Install: out/target/product/c7ltechn/system/bin/lockagent_crasher
+[ 94% 117000/123798] //system/logging/logcat:logcat link logcat
+[ 94% 117001/123798] Copy: out/target/product/c7ltechn/symbols/system/bin/logcat
+[ 94% 117002/123798] //system/logging/logcat:logcat strip logcat
+[ 94% 117003/123798] target Prebuilt: logcat (out/target/product/c7ltechn/obj/EXECUTABLES/logcat_intermediates/logcat)
+[ 94% 117004/123798] Install: out/target/product/c7ltechn/system/bin/logcat
+[ 94% 117005/123798] //system/bt/gd/rust/shim:libbt_shim_ffi rustc src/lib.rs [arm]
+[ 94% 117006/123798] //system/bt/gd/rust/shim:libbluetooth_rust_interop static link libbluetooth_rust_interop.a [arm]
+[ 94% 117007/123798] //system/bt/audio_a2dp_hw:audio.a2dp.default link audio.a2dp.default.so [arm]
+[ 94% 117008/123798] Copy: out/target/product/c7ltechn/symbols/system/lib/hw/audio.a2dp.default.so
+[ 94% 117009/123798] //system/bt/audio_a2dp_hw:audio.a2dp.default strip audio.a2dp.default.so [arm]
+[ 94% 117010/123798] target Prebuilt: audio.a2dp.default_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/audio.a2dp.default_intermediates/audio.a2dp.default.so)
+[ 94% 117011/123798] Install: out/target/product/c7ltechn/system/lib/hw/audio.a2dp.default.so
+[ 94% 117012/123798] //system/logging/logwrapper:logwrapper link logwrapper
+[ 94% 117013/123798] Copy: out/target/product/c7ltechn/symbols/system/bin/logwrapper
+[ 94% 117014/123798] //system/logging/logwrapper:logwrapper strip logwrapper
+[ 94% 117015/123798] target Prebuilt: logwrapper (out/target/product/c7ltechn/obj/EXECUTABLES/logwrapper_intermediates/logwrapper)
+[ 94% 117016/123798] Install: out/target/product/c7ltechn/system/bin/logwrapper
+[ 94% 117017/123798] //system/logging/logwrapper:logwrapper_vendor link logwrapper
+[ 94% 117018/123798] Copy: out/target/product/c7ltechn/symbols/system/vendor/bin/logwrapper
+[ 94% 117019/123798] //system/logging/logwrapper:logwrapper_vendor strip logwrapper
+[ 94% 117020/123798] target Prebuilt: logwrapper_vendor (out/target/product/c7ltechn/obj/EXECUTABLES/logwrapper_vendor_intermediates/logwrapper)
+[ 94% 117021/123798] Install: out/target/product/c7ltechn/system/vendor/bin/logwrapper
+[ 94% 117022/123798] //system/extras/partition_tools:lpdump link lpdump
+[ 94% 117023/123798] Copy: out/target/product/c7ltechn/symbols/system/bin/lpdump
+[ 94% 117024/123798] //system/extras/partition_tools:lpdump strip lpdump
+[ 94% 117025/123798] target Prebuilt: lpdump (out/target/product/c7ltechn/obj/EXECUTABLES/lpdump_intermediates/lpdump)
+[ 94% 117026/123798] //system/extras/partition_tools:lpdumpd link lpdumpd
+[ 94% 117027/123798] Copy: out/target/product/c7ltechn/symbols/system/bin/lpdumpd
+[ 94% 117028/123798] //system/extras/partition_tools:lpdumpd strip lpdumpd
+[ 94% 117029/123798] target Prebuilt: lpdumpd (out/target/product/c7ltechn/obj/EXECUTABLES/lpdumpd_intermediates/lpdumpd)
+[ 94% 117030/123798] Install: out/target/product/c7ltechn/system/bin/lpdumpd
+[ 94% 117031/123798] Install: out/target/product/c7ltechn/system/bin/lpdump
+[ 94% 117032/123798] //frameworks/native/cmds/lshal:lshal link lshal
+[ 94% 117033/123798] Copy: out/target/product/c7ltechn/symbols/system/bin/lshal
+[ 94% 117034/123798] //frameworks/native/cmds/lshal:lshal strip lshal
+[ 94% 117035/123798] target Prebuilt: lshal (out/target/product/c7ltechn/obj/EXECUTABLES/lshal_intermediates/lshal)
+[ 94% 117036/123798] Install: out/target/product/c7ltechn/system/bin/lshal
+[ 94% 117037/123798] //external/f2fs-tools:make_f2fs link make_f2fs
+[ 94% 117038/123798] Copy: out/target/product/c7ltechn/symbols/system/bin/make_f2fs
+[ 94% 117039/123798] //external/f2fs-tools:make_f2fs strip make_f2fs
+[ 94% 117040/123798] target Prebuilt: make_f2fs (out/target/product/c7ltechn/obj/EXECUTABLES/make_f2fs_intermediates/make_f2fs)
+[ 94% 117041/123798] Install: out/target/product/c7ltechn/system/bin/make_f2fs
+[ 94% 117042/123798] //external/f2fs-tools:make_f2fs link make_f2fs
+[ 94% 117043/123798] Copy: out/target/product/c7ltechn/symbols/recovery/root/system/bin/make_f2fs
+[ 94% 117044/123798] //external/f2fs-tools:make_f2fs strip make_f2fs
+[ 94% 117045/123798] target Prebuilt: make_f2fs.recovery (out/target/product/c7ltechn/obj/EXECUTABLES/make_f2fs.recovery_intermediates/make_f2fs)
+[ 94% 117046/123798] Install: out/target/product/c7ltechn/recovery/root/system/bin/make_f2fs
+[ 94% 117047/123798] //frameworks/base/media:media_permission-aidl-cpp link media_permission-aidl-cpp.so
+[ 94% 117048/123798] Copy: out/target/product/c7ltechn/symbols/system/lib64/media_permission-aidl-cpp.so
+[ 94% 117049/123798] //frameworks/base/media:media_permission-aidl-cpp strip media_permission-aidl-cpp.so
+[ 94% 117050/123798] target Prebuilt: media_permission-aidl-cpp (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/media_permission-aidl-cpp_intermediates/media_permission-aidl-cpp.so)
+[ 94% 117051/123798] Install: out/target/product/c7ltechn/system/lib64/media_permission-aidl-cpp.so
+[ 94% 117052/123798] //frameworks/base/media:media_permission-aidl-cpp generate toc media_permission-aidl-cpp.so
+[ 94% 117053/123798] //frameworks/av/media/libmediametrics:mediametricsservice-aidl-cpp link mediametricsservice-aidl-cpp.so
+[ 94% 117054/123798] Copy: out/target/product/c7ltechn/symbols/system/lib64/mediametricsservice-aidl-cpp.so
+[ 94% 117055/123798] //frameworks/av/media/libmediametrics:mediametricsservice-aidl-cpp strip mediametricsservice-aidl-cpp.so
+[ 94% 117056/123798] target Prebuilt: mediametricsservice-aidl-cpp (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/mediametricsservice-aidl-cpp_intermediates/mediametricsservice-aidl-cpp.so)
+[ 94% 117057/123798] Install: out/target/product/c7ltechn/system/lib64/mediametricsservice-aidl-cpp.so
+[ 94% 117058/123798] //frameworks/av/media/libmediametrics:mediametricsservice-aidl-cpp generate toc mediametricsservice-aidl-cpp.so
+[ 94% 117059/123798] //system/logging/logd:logd link logd
+[ 94% 117060/123798] Copy: out/target/product/c7ltechn/symbols/system/bin/logd
+[ 94% 117061/123798] //system/logging/logd:logd strip logd
+[ 94% 117062/123798] target Prebuilt: logd (out/target/product/c7ltechn/obj/EXECUTABLES/logd_intermediates/logd)
+[ 94% 117063/123798] Install: out/target/product/c7ltechn/system/bin/logd
+[ 94% 117064/123798] //frameworks/av/media/libmediametrics:mediametricsservice-aidl-cpp link mediametricsservice-aidl-cpp.so [arm]
+[ 94% 117065/123798] //frameworks/av/media/libmediametrics:libmediametrics link libmediametrics.so
+[ 94% 117066/123798] Copy: out/target/product/c7ltechn/symbols/system/lib/mediametricsservice-aidl-cpp.so
+[ 94% 117067/123798] Copy: out/target/product/c7ltechn/symbols/system/lib64/libmediametrics.so
+[ 94% 117068/123798] //frameworks/av/media/libmediametrics:mediametricsservice-aidl-cpp strip mediametricsservice-aidl-cpp.so [arm]
+[ 94% 117069/123798] //frameworks/av/media/libmediametrics:libmediametrics strip libmediametrics.so
+[ 94% 117070/123798] target Prebuilt: mediametricsservice-aidl-cpp_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/mediametricsservice-aidl-cpp_intermediates/mediametricsservice-aidl-cpp.so)
+[ 94% 117071/123798] Install: out/target/product/c7ltechn/system/lib/mediametricsservice-aidl-cpp.so
+[ 94% 117072/123798] //frameworks/av/media/libmediametrics:libmediametrics generate toc libmediametrics.so
+[ 94% 117073/123798] //frameworks/av/media/libmediametrics:libmediametrics header-abi-linker libmediametrics.so.lsdump
+[ 94% 117074/123798] //frameworks/av/drm/libmediadrm:libmediadrmmetrics_full link libmediadrmmetrics_full.so
+[ 94% 117075/123798] Copy: out/target/product/c7ltechn/symbols/system/lib64/libmediadrmmetrics_full.so
+[ 94% 117076/123798] //frameworks/av/drm/libmediadrm:libmediadrmmetrics_lite link libmediadrmmetrics_lite.so
+[ 94% 117077/123798] Copy: out/target/product/c7ltechn/symbols/system/lib64/libmediadrmmetrics_lite.so
+[ 94% 117078/123798] //frameworks/av/drm/libmediadrm:libmediadrmmetrics_full strip libmediadrmmetrics_full.so
+[ 94% 117079/123798] target Prebuilt: libmediadrmmetrics_full (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libmediadrmmetrics_full_intermediates/libmediadrmmetrics_full.so)
+[ 94% 117080/123798] //frameworks/av/drm/libmediadrm:libmediadrmmetrics_lite strip libmediadrmmetrics_lite.so
+[ 94% 117081/123798] target Prebuilt: libmediadrmmetrics_lite (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libmediadrmmetrics_lite_intermediates/libmediadrmmetrics_lite.so)
+[ 94% 117082/123798] //frameworks/av/drm/libmediadrm:libmediadrmmetrics_full generate toc libmediadrmmetrics_full.so
+[ 94% 117083/123798] //frameworks/av/drm/libmediadrm:libmediadrmmetrics_lite generate toc libmediadrmmetrics_lite.so
+[ 94% 117084/123798] //frameworks/av/media/libmediametrics:libmediametrics header-abi-diff libmediametrics.so.abidiff
+[ 94% 117085/123798] target Prebuilt: libmediametrics (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libmediametrics_intermediates/libmediametrics.so)
+[ 94% 117086/123798] Install: out/target/product/c7ltechn/system/lib64/libmediametrics.so
+[ 94% 117087/123798] Install: out/target/product/c7ltechn/system/lib64/libmediadrmmetrics_lite.so
+[ 94% 117088/123798] Install: out/target/product/c7ltechn/system/lib64/libmediadrmmetrics_full.so
+[ 94% 117089/123798] //frameworks/av/media/libmediametrics:mediametricsservice-aidl-cpp generate toc mediametricsservice-aidl-cpp.so [arm]
+[ 94% 117090/123798] //frameworks/av/media/libmediametrics:libmediametrics link libmediametrics.so [arm]
+[ 94% 117091/123798] Copy: out/target/product/c7ltechn/symbols/system/lib/libmediametrics.so
+[ 94% 117092/123798] //frameworks/av/media/libmediametrics:libmediametrics strip libmediametrics.so [arm]
+[ 94% 117093/123798] //frameworks/av/media/libmediametrics:libmediametrics generate toc libmediametrics.so [arm]
+[ 94% 117094/123798] //frameworks/av/drm/libmediadrm:libmediadrmmetrics_full link libmediadrmmetrics_full.so [arm]
+[ 94% 117095/123798] Copy: out/target/product/c7ltechn/symbols/system/lib/libmediadrmmetrics_full.so
+[ 94% 117096/123798] //frameworks/av/drm/libmediadrm:libmediadrmmetrics_full strip libmediadrmmetrics_full.so [arm]
+[ 94% 117097/123798] target Prebuilt: libmediadrmmetrics_full_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libmediadrmmetrics_full_intermediates/libmediadrmmetrics_full.so)
+[ 94% 117098/123798] //frameworks/av/drm/libmediadrm:libmediadrmmetrics_full generate toc libmediadrmmetrics_full.so [arm]
+[ 94% 117099/123798] //frameworks/av/drm/libmediadrm:libmediadrmmetrics_lite link libmediadrmmetrics_lite.so [arm]
+[ 94% 117100/123798] Copy: out/target/product/c7ltechn/symbols/system/lib/libmediadrmmetrics_lite.so
+[ 94% 117101/123798] //frameworks/av/drm/libmediadrm:libmediadrmmetrics_lite strip libmediadrmmetrics_lite.so [arm]
+[ 94% 117102/123798] target Prebuilt: libmediadrmmetrics_lite_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libmediadrmmetrics_lite_intermediates/libmediadrmmetrics_lite.so)
+[ 94% 117103/123798] //frameworks/av/drm/libmediadrm:libmediadrmmetrics_lite generate toc libmediadrmmetrics_lite.so [arm]
+[ 94% 117104/123798] //frameworks/av/media/libmediametrics:libmediametrics header-abi-linker libmediametrics.so.lsdump [arm]
+[ 94% 117105/123798] //frameworks/av/media/libnblog:libnblog link libnblog.so
+[ 94% 117106/123798] Copy: out/target/product/c7ltechn/symbols/system/lib64/libnblog.so
+[ 94% 117107/123798] //frameworks/av/media/libmediametrics:libmediametrics header-abi-diff libmediametrics.so.abidiff [arm]
+[ 94% 117108/123798] target Prebuilt: libmediametrics_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libmediametrics_intermediates/libmediametrics.so)
+[ 94% 117109/123798] Install: out/target/product/c7ltechn/system/lib/libmediametrics.so
+[ 94% 117110/123798] //frameworks/av/media/libnblog:libnblog strip libnblog.so
+[ 94% 117111/123798] Install: out/target/product/c7ltechn/system/lib/libmediadrmmetrics_lite.so
+[ 94% 117112/123798] target Prebuilt: libnblog (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/libnblog_intermediates/libnblog.so)
+[ 94% 117113/123798] Install: out/target/product/c7ltechn/system/lib/libmediadrmmetrics_full.so
+[ 94% 117114/123798] Install: out/target/product/c7ltechn/system/lib64/libnblog.so
+[ 94% 117115/123798] //frameworks/av/media/libnblog:libnblog generate toc libnblog.so
+[ 94% 117116/123798] //frameworks/av/media/libnblog:libnblog link libnblog.so [arm]
+[ 94% 117117/123798] Copy: out/target/product/c7ltechn/symbols/system/lib/libnblog.so
+[ 94% 117118/123798] //frameworks/av/services/mediacodec:mediaswcodec link mediaswcodec [com.android.media.swcodec]
+[ 94% 117119/123798] Copy: out/target/product/c7ltechn/symbols/apex/com.android.media.swcodec/bin/mediaswcodec
+[ 94% 117120/123798] //frameworks/av/media/libnblog:libnblog strip libnblog.so [arm]
+[ 94% 117121/123798] target Prebuilt: libnblog_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/libnblog_intermediates/libnblog.so)
+[ 94% 117122/123798] //frameworks/av/services/mediacodec:mediaswcodec strip mediaswcodec [com.android.media.swcodec]
+[ 94% 117123/123798] Install: out/target/product/c7ltechn/system/lib/libnblog.so
+[ 94% 117124/123798] target Prebuilt: mediaswcodec.com.android.media.swcodec (out/target/product/c7ltechn/obj/EXECUTABLES/mediaswcodec.com.android.media.swcodec_intermediates/mediaswcodec)
+[ 94% 117125/123798] Install: out/target/product/c7ltechn/system/apex/com.android.media.swcodec/bin/mediaswcodec
+[ 94% 117126/123798] //frameworks/av/media/libnblog:libnblog generate toc libnblog.so [arm]
+[ 94% 117127/123798] Install: out/target/product/c7ltechn/fake_packages/com.android.media.swcodec-timestamp
+[ 94% 117128/123798] //frameworks/av/services/mediatranscoding:mediatranscoding link mediatranscoding [com.android.media]
+[ 94% 117129/123798] Copy: out/target/product/c7ltechn/symbols/apex/com.android.media/bin/mediatranscoding
+[ 94% 117130/123798] //bootable/recovery/minadbd:minadbd link minadbd
+[ 94% 117131/123798] //frameworks/av/services/mediatranscoding:mediatranscoding strip mediatranscoding [com.android.media]
+[ 94% 117132/123798] Copy: out/target/product/c7ltechn/symbols/recovery/root/system/bin/minadbd
+[ 94% 117133/123798] target Prebuilt: mediatranscoding.com.android.media (out/target/product/c7ltechn/obj/EXECUTABLES/mediatranscoding.com.android.media_intermediates/mediatranscoding)
+[ 94% 117134/123798] Install: out/target/product/c7ltechn/system/apex/com.android.media/bin/mediatranscoding
+[ 94% 117135/123798] //bootable/recovery/minadbd:minadbd strip minadbd
+[ 94% 117136/123798] target Prebuilt: minadbd (out/target/product/c7ltechn/obj/EXECUTABLES/minadbd_intermediates/minadbd)
+[ 94% 117137/123798] //system/core/mini_keyctl:mini-keyctl link mini-keyctl
+[ 94% 117138/123798] Copy: out/target/product/c7ltechn/symbols/system/bin/mini-keyctl
+[ 94% 117139/123798] //external/e2fsprogs/misc:mke2fs link mke2fs
+[ 94% 117140/123798] Copy: out/target/product/c7ltechn/symbols/system/bin/mke2fs
+[ 94% 117141/123798] //system/core/mini_keyctl:mini-keyctl strip mini-keyctl
+[ 94% 117142/123798] target Prebuilt: mini-keyctl (out/target/product/c7ltechn/obj/EXECUTABLES/mini-keyctl_intermediates/mini-keyctl)
+[ 94% 117143/123798] Install: out/target/product/c7ltechn/system/bin/mini-keyctl
+[ 94% 117144/123798] //external/e2fsprogs/misc:mke2fs strip mke2fs
+[ 94% 117145/123798] target Prebuilt: mke2fs (out/target/product/c7ltechn/obj/EXECUTABLES/mke2fs_intermediates/mke2fs)
+[ 94% 117146/123798] //external/e2fsprogs/misc:mke2fs link mke2fs
+[ 94% 117147/123798] Install: out/target/product/c7ltechn/system/bin/mke2fs
+[ 94% 117148/123798] Copy: out/target/product/c7ltechn/symbols/recovery/root/system/bin/mke2fs
+[ 94% 117149/123798] Symlink: out/target/product/c7ltechn/system/bin/mkfs.ext2 -> mke2fs
+[ 94% 117150/123798] Symlink: out/target/product/c7ltechn/system/bin/mkfs.ext3 -> mke2fs
+[ 94% 117151/123798] Symlink: out/target/product/c7ltechn/system/bin/mkfs.ext4 -> mke2fs
+[ 94% 117152/123798] Install: out/target/product/c7ltechn/system/bin/gsid
+[ 94% 117153/123798] //external/e2fsprogs/misc:mke2fs strip mke2fs
+[ 94% 117154/123798] target Prebuilt: mke2fs.recovery (out/target/product/c7ltechn/obj/EXECUTABLES/mke2fs.recovery_intermediates/mke2fs)
+[ 94% 117155/123798] Install: out/target/product/c7ltechn/recovery/root/system/bin/mke2fs
+[ 94% 117156/123798] Symlink: out/target/product/c7ltechn/recovery/root/system/bin/mkfs.ext2 -> mke2fs
+[ 94% 117157/123798] Symlink: out/target/product/c7ltechn/recovery/root/system/bin/mkfs.ext3 -> mke2fs
+[ 94% 117158/123798] Symlink: out/target/product/c7ltechn/recovery/root/system/bin/mkfs.ext4 -> mke2fs
+[ 94% 117159/123798] Copy init script: out/target/product/c7ltechn/system/etc/init/gsid.rc
+[ 94% 117160/123798] //external/exfatprogs/mkfs:mkfs.exfat link mkfs.exfat
+[ 94% 117161/123798] //external/ntfs-3g:mkfs.ntfs link mkfs.ntfs
+[ 94% 117162/123798] Copy: out/target/product/c7ltechn/symbols/system/bin/mkfs.exfat
+[ 94% 117163/123798] Copy: out/target/product/c7ltechn/symbols/system/bin/mkfs.ntfs
+[ 94% 117164/123798] //external/exfatprogs/mkfs:mkfs.exfat strip mkfs.exfat
+[ 94% 117165/123798] //external/ntfs-3g:mkfs.ntfs strip mkfs.ntfs
+[ 94% 117166/123798] target Prebuilt: mkfs.exfat (out/target/product/c7ltechn/obj/EXECUTABLES/mkfs.exfat_intermediates/mkfs.exfat)
+[ 94% 117167/123798] target Prebuilt: mkfs.ntfs (out/target/product/c7ltechn/obj/EXECUTABLES/mkfs.ntfs_intermediates/mkfs.ntfs)
+[ 94% 117168/123798] Install: out/target/product/c7ltechn/system/bin/mkfs.exfat
+[ 94% 117169/123798] Install: out/target/product/c7ltechn/system/bin/mkfs.ntfs
+[ 94% 117170/123798] //hardware/lineage/interfaces/motorola_health/1.0:motorola.hardware.health-V1.0-java turbine [common]
+[ 94% 117171/123798] //hardware/lineage/interfaces/motorola_health/1.0:motorola.hardware.health-V1.0-java for turbine [common]
+[ 94% 117172/123798] //hardware/lineage/interfaces/motorola_health/1.0:motorola.hardware.health-V1.0-java javac [common]
+[ 94% 117173/123798] //hardware/lineage/interfaces/motorola_health/1.0:motorola.hardware.health-V1.0-java for javac [common]
+[ 94% 117174/123798] //external/ntfs-3g:mount.ntfs link mount.ntfs
+[ 94% 117175/123798] Copy: out/target/product/c7ltechn/symbols/system/bin/mount.ntfs
+[ 94% 117176/123798] //external/ntfs-3g:mount.ntfs strip mount.ntfs
+[ 94% 117177/123798] target Prebuilt: mount.ntfs (out/target/product/c7ltechn/obj/EXECUTABLES/mount.ntfs_intermediates/mount.ntfs)
+[ 94% 117178/123798] Install: out/target/product/c7ltechn/system/bin/mount.ntfs
+[ 94% 117179/123798] //external/mtpd:mtpd link mtpd
+[ 94% 117180/123798] Copy: out/target/product/c7ltechn/symbols/system/bin/mtpd
+[ 94% 117181/123798] //external/mtpd:mtpd strip mtpd
+[ 94% 117182/123798] target Prebuilt: mtpd (out/target/product/c7ltechn/obj/EXECUTABLES/mtpd_intermediates/mtpd)
+[ 94% 117183/123798] Install: out/target/product/c7ltechn/system/bin/mtpd
+[ 94% 117184/123798] //system/netd/server:netd_aidl_interface-V6-cpp link netd_aidl_interface-V6-cpp.so
+[ 94% 117185/123798] Copy: out/target/product/c7ltechn/symbols/system/lib64/netd_aidl_interface-V6-cpp.so
+[ 94% 117186/123798] //system/netd/server:netd_aidl_interface-V6-cpp strip netd_aidl_interface-V6-cpp.so
+[ 94% 117187/123798] target Prebuilt: netd_aidl_interface-V6-cpp (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/netd_aidl_interface-V6-cpp_intermediates/netd_aidl_interface-V6-cpp.so)
+[ 94% 117188/123798] Install: out/target/product/c7ltechn/system/lib64/netd_aidl_interface-V6-cpp.so
+[ 94% 117189/123798] //system/netd/server:netd_aidl_interface-V6-cpp generate toc netd_aidl_interface-V6-cpp.so
+[ 94% 117190/123798] //system/netd/server:netd_aidl_interface-V7-cpp link netd_aidl_interface-V7-cpp.so
+[ 94% 117191/123798] Copy: out/target/product/c7ltechn/symbols/system/lib64/netd_aidl_interface-V7-cpp.so
+[ 94% 117192/123798] //system/netd/server:netd_aidl_interface-V7-cpp strip netd_aidl_interface-V7-cpp.so
+[ 94% 117193/123798] target Prebuilt: netd_aidl_interface-V7-cpp (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/netd_aidl_interface-V7-cpp_intermediates/netd_aidl_interface-V7-cpp.so)
+[ 94% 117194/123798] Install: out/target/product/c7ltechn/system/lib64/netd_aidl_interface-V7-cpp.so
+[ 94% 117195/123798] //system/netd/server:netd_aidl_interface-V7-cpp generate toc netd_aidl_interface-V7-cpp.so
+[ 94% 117196/123798] //system/netd/server:netd_event_listener_interface-V1-cpp link netd_event_listener_interface-V1-cpp.so
+[ 94% 117197/123798] Copy: out/target/product/c7ltechn/symbols/system/lib64/netd_event_listener_interface-V1-cpp.so
+[ 94% 117198/123798] //system/netd/server:netd_event_listener_interface-V1-cpp strip netd_event_listener_interface-V1-cpp.so
+[ 94% 117199/123798] target Prebuilt: netd_event_listener_interface-V1-cpp (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/netd_event_listener_interface-V1-cpp_intermediates/netd_event_listener_interface-V1-cpp.so)
+[ 94% 117200/123798] Install: out/target/product/c7ltechn/system/lib64/netd_event_listener_interface-V1-cpp.so
+[ 94% 117201/123798] //system/netd/server:netd_event_listener_interface-V1-cpp generate toc netd_event_listener_interface-V1-cpp.so
+[ 94% 117202/123798] //packages/modules/DnsResolver:dnsresolver_aidl_interface-V7-cpp link dnsresolver_aidl_interface-V7-cpp.so
+[ 94% 117203/123798] Copy: out/target/product/c7ltechn/symbols/system/lib64/dnsresolver_aidl_interface-V7-cpp.so
+[ 94% 117204/123798] //packages/modules/DnsResolver:dnsresolver_aidl_interface-V7-cpp strip dnsresolver_aidl_interface-V7-cpp.so
+[ 94% 117205/123798] target Prebuilt: dnsresolver_aidl_interface-V7-cpp (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/dnsresolver_aidl_interface-V7-cpp_intermediates/dnsresolver_aidl_interface-V7-cpp.so)
+[ 94% 117206/123798] Install: out/target/product/c7ltechn/system/lib64/dnsresolver_aidl_interface-V7-cpp.so
+[ 94% 117207/123798] //packages/modules/DnsResolver:dnsresolver_aidl_interface-V7-cpp generate toc dnsresolver_aidl_interface-V7-cpp.so
+[ 94% 117208/123798] //system/netd/server:ndc link ndc
+[ 94% 117209/123798] Copy: out/target/product/c7ltechn/symbols/system/bin/ndc
+[ 94% 117210/123798] //system/netd/server:ndc strip ndc
+[ 94% 117211/123798] target Prebuilt: ndc (out/target/product/c7ltechn/obj/EXECUTABLES/ndc_intermediates/ndc)
+[ 94% 117212/123798] Install: out/target/product/c7ltechn/system/bin/ndc
+[ 94% 117213/123798] //system/netd/netutils_wrappers:netutils-wrapper-1.0 link netutils-wrapper-1.0
+[ 94% 117214/123798] Copy: out/target/product/c7ltechn/symbols/system/bin/netutils-wrapper-1.0
+[ 94% 117215/123798] //system/netd/netutils_wrappers:netutils-wrapper-1.0 strip netutils-wrapper-1.0
+[ 94% 117216/123798] target Prebuilt: netutils-wrapper-1.0 (out/target/product/c7ltechn/obj/EXECUTABLES/netutils-wrapper-1.0_intermediates/netutils-wrapper-1.0)
+[ 94% 117217/123798] Install: out/target/product/c7ltechn/system/bin/netutils-wrapper-1.0
+[ 94% 117218/123798] Symlink: out/target/product/c7ltechn/system/bin/ip-wrapper-1.0 -> netutils-wrapper-1.0
+[ 94% 117219/123798] Symlink: out/target/product/c7ltechn/system/bin/ip6tables-wrapper-1.0 -> netutils-wrapper-1.0
+[ 94% 117220/123798] Symlink: out/target/product/c7ltechn/system/bin/iptables-wrapper-1.0 -> netutils-wrapper-1.0
+[ 94% 117221/123798] Symlink: out/target/product/c7ltechn/system/bin/ndc-wrapper-1.0 -> netutils-wrapper-1.0
+[ 94% 117222/123798] Symlink: out/target/product/c7ltechn/system/bin/tc-wrapper-1.0 -> netutils-wrapper-1.0
+[ 94% 117223/123798] //external/newfs_msdos:newfs_msdos link newfs_msdos
+[ 94% 117224/123798] Copy: out/target/product/c7ltechn/symbols/system/bin/newfs_msdos
+[ 94% 117225/123798] //external/newfs_msdos:newfs_msdos strip newfs_msdos
+[ 94% 117226/123798] target Prebuilt: newfs_msdos (out/target/product/c7ltechn/obj/EXECUTABLES/newfs_msdos_intermediates/newfs_msdos)
+[ 94% 117227/123798] Install: out/target/product/c7ltechn/system/bin/newfs_msdos
+[ 94% 117228/123798] //hardware/libhardware/modules/nfc-nci:nfc_nci.default link nfc_nci.default.so
+[ 94% 117229/123798] Copy: out/target/product/c7ltechn/symbols/system/vendor/lib64/hw/nfc_nci.default.so
+[ 94% 117230/123798] //hardware/libhardware/modules/nfc-nci:nfc_nci.default strip nfc_nci.default.so
+[ 94% 117231/123798] target Prebuilt: nfc_nci.default (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/nfc_nci.default_intermediates/nfc_nci.default.so)
+[ 94% 117232/123798] Copy: out/target/product/c7ltechn/system/vendor/lib64/hw/nfc_nci.default.so
+[ 94% 117233/123798] //hardware/libhardware/modules/nfc-nci:nfc_nci.default link nfc_nci.default.so [arm]
+[ 94% 117234/123798] Copy: out/target/product/c7ltechn/symbols/system/vendor/lib/hw/nfc_nci.default.so
+[ 94% 117235/123798] //hardware/libhardware/modules/nfc-nci:nfc_nci.default strip nfc_nci.default.so [arm]
+[ 94% 117236/123798] target Prebuilt: nfc_nci.default_32 (out/target/product/c7ltechn/obj_arm/SHARED_LIBRARIES/nfc_nci.default_intermediates/nfc_nci.default.so)
+[ 94% 117237/123798] Copy: out/target/product/c7ltechn/system/vendor/lib/hw/nfc_nci.default.so
+[ 94% 117238/123798] //system/security/ondevice-signing:odsign link odsign
+[ 94% 117239/123798] Copy: out/target/product/c7ltechn/symbols/system/bin/odsign
+[ 94% 117240/123798] //system/security/ondevice-signing:odsign strip odsign
+[ 94% 117241/123798] target Prebuilt: odsign (out/target/product/c7ltechn/obj/EXECUTABLES/odsign_intermediates/odsign)
+[ 94% 117242/123798] Install: out/target/product/c7ltechn/system/bin/odsign
+[ 94% 117243/123798] //system/netd/server:oemnetd_aidl_interface-cpp link oemnetd_aidl_interface-cpp.so
+[ 94% 117244/123798] Copy: out/target/product/c7ltechn/symbols/system/lib64/oemnetd_aidl_interface-cpp.so
+[ 94% 117245/123798] //system/netd/server:oemnetd_aidl_interface-cpp strip oemnetd_aidl_interface-cpp.so
+[ 94% 117246/123798] target Prebuilt: oemnetd_aidl_interface-cpp (out/target/product/c7ltechn/obj/SHARED_LIBRARIES/oemnetd_aidl_interface-cpp_intermediates/oemnetd_aidl_interface-cpp.so)
+[ 94% 117247/123798] Install: out/target/product/c7ltechn/system/lib64/oemnetd_aidl_interface-cpp.so
+[ 94% 117248/123798] //system/netd/server:oemnetd_aidl_interface-cpp generate toc oemnetd_aidl_interface-cpp.so
+[ 94% 117249/123798] //system/netd/server:netd link netd
+[ 94% 117250/123798] Copy: out/target/product/c7ltechn/symbols/system/bin/netd
+[ 94% 117251/123798] //system/netd/server:netd strip netd
+[ 94% 117252/123798] target Prebuilt: netd (out/target/product/c7ltechn/obj/EXECUTABLES/netd_intermediates/netd)
+[ 94% 117253/123798] Install: out/target/product/c7ltechn/system/bin/netd
