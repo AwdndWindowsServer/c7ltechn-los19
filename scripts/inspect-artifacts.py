@@ -170,6 +170,29 @@ def inspect_webview(raw, sysprefix, work, out):
             out.append('ERROR: invalid installed WebView APK: %s' % exc)
 
 
+def inspect_mount_labels(raw, work, out):
+    # Check the actual ext4 xattrs, not just the source policy patterns.
+    with tempfile.TemporaryDirectory(dir=work) as tmp:
+        for name in ('dsp', 'persist', 'firmware', 'firmware-modem', 'efs'):
+            path = '/' + name
+            expected = 'u:object_r:%s:s0' % ('efs_file' if name == 'efs' else 'mnt_vendor_file')
+            dest = os.path.join(tmp, name)
+            rc, stat = debugfs(raw, 'stat ' + path)
+            if rc or 'Type: directory' not in stat:
+                out.append('ERROR: missing mount directory ' + path)
+                continue
+            rc, _ = debugfs(raw, 'ea_get -f "%s" %s security.selinux' % (dest, path))
+            if rc or not os.path.isfile(dest):
+                out.append('ERROR: cannot read security.selinux on ' + path)
+                continue
+            with open(dest, 'rb') as f:
+                label = f.read().removesuffix(b'\0').decode('ascii', 'replace')
+            if label != expected:
+                out.append('ERROR: %s label %r, expected %s' % (path, label, expected))
+            else:
+                out.append('- %s security.selinux: %s' % (path, label))
+
+
 def inspect_system(gzpath, work, out):
     out.append('## system image')
     raw = os.path.join(work, 'system.raw')
@@ -232,6 +255,7 @@ def inspect_system(gzpath, work, out):
     rc, sbuild = debugfs(raw, 'stat /system/build.prop')
     sysprefix = '/system' if 'Inode:' in sbuild else ''
     out.append('- image prefix: %r' % sysprefix)
+    inspect_mount_labels(raw, work, out)
     inspect_webview(raw, sysprefix, work, out)
     buildprop = sysprefix + '/build.prop'
     rc, bp = debugfs(raw, 'cat ' + buildprop)
