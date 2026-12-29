@@ -1,68 +1,4 @@
-tCalculator:ExactCalculator r8 [common]
-[ 98% 121777/123798] Copy: out/target/common/obj/APPS/ExactCalculator_intermediates/proguard_dictionary
-[ 98% 121778/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/ExactCalculator_intermediates/proguard_dictionary
-[ 98% 121779/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_usage_intermediates/APPS/ExactCalculator_intermediates/proguard_usage.zip
-[ 98% 121780/123798] //packages/apps/ExactCalculator:ExactCalculator align [common]
-[ 98% 121781/123798] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/packages/apps/ExactCalculator/ExactCalculator/android_common/ExactCalculator-unsigned.apk out/soong/.intermediates/packages/apps/ExactCalculator/ExactCalculator/android_common/aligned/ExactCalculator.jar out/soong/.intermediates/packages/apps/ExactCalculator/ExactCalculator/android_common/package-res.apk
-[ 98% 121782/123798] //packages/apps/ExactCalculator:ExactCalculator signapk [common]
-[ 98% 121783/123798] //frameworks/base/packages/EasterEgg:EasterEgg javac [common]
-[ 98% 121784/123798] //frameworks/base/packages/EasterEgg:EasterEgg for javac [common]
-[ 98% 121785/123798] Copy: out/target/common/obj/APPS/EasterEgg_intermediates/classes.jar
-[ 98% 121786/123798] //packages/modules/ExtServices:ExtServices r8 [common apex30]
-[ 98% 121787/123798] //packages/modules/ExtServices:ExtServices align [common apex30]
-[ 98% 121788/123798] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/packages/modules/ExtServices/ExtServices/android_common_apex30/ExtServices-unsigned.apk out/soong/.intermediates/packages/modules/ExtServices/ExtServices/android_common_apex30/aligned/ExtServices.jar out/soong/.intermediates/packages/modules/ExtServices/ExtServices/android_common_apex30/package-res.apk out/soong/.intermediates/packages/modules/ExtServices/ExtServices/android_common_apex30/jnilibs.zip
-[ 98% 121789/123798] //frameworks/base/packages/ExtShared:ExtShared r8 [common]
-[ 98% 121790/123798] Copy: out/target/common/obj/APPS/ExtShared_intermediates/proguard_dictionary
-[ 98% 121791/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/ExtShared_intermediates/proguard_dictionary
-[ 98% 121792/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_usage_intermediates/APPS/ExtShared_intermediates/proguard_usage.zip
-[ 98% 121793/123798] //frameworks/base/packages/ExtShared:ExtShared align [common]
-[ 98% 121794/123798] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/frameworks/base/packages/ExtShared/ExtShared/android_common/ExtShared-unsigned.apk out/soong/.intermediates/frameworks/base/packages/ExtShared/ExtShared/android_common/aligned/ExtShared.jar out/soong/.intermediates/frameworks/base/packages/ExtShared/ExtShared/android_common/package-res.apk
-[ 98% 121795/123798] //packages/modules/ExtServices:ExtServices signapk [common apex30]
-[ 98% 121796/123798] Copy: out/target/product/c7ltechn/obj/ETC/ExtServices.com.android.extservices_intermediates/package.apk
-[ 98% 121797/123798] Install: out/target/product/c7ltechn/system/apex/com.android.extservices/priv-app/ExtServices/ExtServices.apk
-[ 98% 121798/123798] Install: out/target/product/c7ltechn/fake_packages/com.android.extservices-timestamp
-[ 98% 121799/123798] //frameworks/base/packages/ExtShared:ExtShared signapk [common]
-[ 98% 121800/123798] Copy: out/target/product/c7ltechn/obj/APPS/ExtShared_intermediates/package.apk
-[ 98% 121801/123798] Install: out/target/product/c7ltechn/system/app/ExtShared/ExtShared.apk
-[ 98% 121802/123798] //frameworks/base/packages/ExternalStorageProvider:ExternalStorageProvider javac [common]
-[ 98% 121803/123798] Copy: out/target/common/obj/APPS/ExternalStorageProvider_intermediates/classes.jar
-[ 98% 121804/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/ExternalStorageProvider_intermediates/classes.jar
-[ 98% 121805/123798] //packages/apps/HTMLViewer:HTMLViewer r8 [common]
-[ 98% 121806/123798] Copy: out/target/common/obj/APPS/HTMLViewer_intermediates/proguard_dictionary
-[ 98% 121807/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/HTMLViewer_intermediates/proguard_dictionary
-[ 98% 121808/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_usage_intermediates/APPS/HTMLViewer_intermediates/proguard_usage.zip
-[ 98% 121809/123798] //packages/apps/HTMLViewer:HTMLViewer align [common]
-[ 98% 121810/123798] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/packages/apps/HTMLViewer/HTMLViewer/android_common/HTMLViewer-unsigned.apk out/soong/.intermediates/packages/apps/HTMLViewer/HTMLViewer/android_common/aligned/HTMLViewer.jar out/soong/.intermediates/packages/apps/HTMLViewer/HTMLViewer/android_common/package-res.apk
-[ 98% 121811/123798] //packages/apps/HTMLViewer:HTMLViewer signapk [common]
-[ 98% 121812/123798] Copy: out/target/product/c7ltechn/obj/APPS/HTMLViewer_intermediates/package.apk
-[ 98% 121813/123798] Install: out/target/product/c7ltechn/system/app/HTMLViewer/HTMLViewer.apk
-[ 98% 121814/123798] //frameworks/base/packages/EasterEgg:EasterEgg d8 [common]
-Info: Stripped invalid locals information from 1 method.
-Info in out/soong/.intermediates/frameworks/base/packages/EasterEgg/EasterEgg/android_common/combined/EasterEgg.jar:kotlinx/coroutines/scheduling/WorkQueue.class:
-  Methods with invalid locals information:
-  void kotlinx.coroutines.scheduling.WorkQueue.offloadAllWork$kotlinx_coroutines_core(kotlinx.coroutines.scheduling.GlobalQueue)
-  Type information in locals-table is inconsistent. Cannot constrain type: BOTTOM (empty) for value: v15 by constraint INT.
-Info: Some warnings are typically a sign of using an outdated Java toolchain. To fix, recompile the source with an updated toolchain.
-[ 98% 121815/123798] //frameworks/base/packages/EasterEgg:EasterEgg align [common]
-[ 98% 121816/123798] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/frameworks/base/packages/EasterEgg/EasterEgg/android_common/EasterEgg-unsigned.apk out/soong/.intermediates/frameworks/base/packages/EasterEgg/EasterEgg/android_common/aligned/EasterEgg.jar out/soong/.intermediates/frameworks/base/packages/EasterEgg/EasterEgg/android_common/package-res.apk
-[ 98% 121817/123798] //frameworks/base/packages/EasterEgg:EasterEgg signapk [common]
-[ 98% 121818/123798] Copy: out/target/product/c7ltechn/obj/APPS/EasterEgg_intermediates/package.apk
-[ 98% 121819/123798] Install: out/target/product/c7ltechn/system/app/EasterEgg/EasterEgg.apk
-[ 98% 121820/123798] //packages/apps/Etar:Etar r8 [common]
-Warning: Missing class android.support.annotation.Keep (referenced from: kotlinx.coroutines.android.AndroidExceptionPreHandler)
-Missing class android.support.annotation.VisibleForTesting (referenced from: android.os.Handler kotlinx.coroutines.android.HandlerDispatcherKt.asHandler(android.os.Looper, boolean))
-[ 98% 121821/123798] Copy: out/target/common/obj/APPS/Etar_intermediates/proguard_dictionary
-[ 98% 121822/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/Etar_intermediates/proguard_dictionary
-[ 98% 121823/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_usage_intermediates/APPS/Etar_intermediates/proguard_usage.zip
-[ 98% 121824/123798] //packages/apps/Etar:Etar align [common]
-[ 98% 121825/123798] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/packages/apps/Etar/Etar/android_common/Etar-unsigned.apk out/soong/.intermediates/packages/apps/Etar/Etar/android_common/aligned/Etar.jar out/soong/.intermediates/packages/apps/Etar/Etar/android_common/package-res.apk
-[ 98% 121826/123798] //frameworks/base/packages/ExternalStorageProvider:ExternalStorageProvider r8 [common]
-[ 98% 121827/123798] Copy: out/target/common/obj/APPS/ExternalStorageProvider_intermediates/proguard_dictionary
-[ 98% 121828/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/ExternalStorageProvider_intermediates/proguard_dictionary
-[ 98% 121829/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_usage_intermediates/APPS/ExternalStorageProvider_intermediates/proguard_usage.zip
-[ 98% 121830/123798] //frameworks/base/packages/ExternalStorageProvider:ExternalStorageProvider align [common]
-[ 98% 121831/123798] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/frameworks/base/packages/ExternalStorageProvider/ExternalStorageProvider/android_common/ExternalStorageProvider-unsigned.apk out/soong/.intermediates/frameworks/base/packages/ExternalStorageProvider/ExternalStorageProvider/android_common/aligned/ExternalStorageProvider.jar out/soong/.intermediates/frameworks/base/packages/ExternalStorageProvider/ExternalStorageProvider/android_common/package-res.apk
-[ 98% 121832/123798] //packages/apps/Etar:Etar signapk [common]
+ages/apps/Etar:Etar signapk [common]
 [ 98% 121833/123798] //frameworks/base/packages/ExternalStorageProvider:ExternalStorageProvider signapk [common]
 [ 98% 121834/123798] Copy: out/target/product/c7ltechn/obj/APPS/ExternalStorageProvider_intermediates/package.apk
 [ 98% 121835/123798] Install: out/target/product/c7ltechn/system/priv-app/ExternalStorageProvider/ExternalStorageProvider.apk
@@ -2465,3 +2401,73 @@ public interface TvGlobalRootComponent extends GlobalRootComponent {
 [ 99% 123698/123798] //packages/apps/ImsServiceEntitlement:ImsServiceEntitlement for javac [common]
 [ 99% 123699/123798] Copy: out/target/common/obj/APPS/ImsServiceEntitlement_intermediates/classes.jar
 [ 99% 123700/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/ImsServiceEntitlement_intermediates/classes.jar
+[ 99% 123701/123798] //packages/apps/Settings:Settings-core javac [common]
+warning: Supported source version 'RELEASE_8' from annotation processor 'com.android.settingslib.search.IndexableProcessor' less than -source '9'
+1 warning
+[ 99% 123702/123798] //packages/apps/SetupWizard:LineageSetupWizard for javac [common]
+[ 99% 123703/123798] Copy: out/target/common/obj/APPS/LineageSetupWizard_intermediates/classes.jar
+[ 99% 123704/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/LineageSetupWizard_intermediates/classes.jar
+[ 99% 123705/123798] R8: out/target/common/obj/APPS/Dialer_intermediates/dex/classes.dex
+Warning: Missing class androidx.annotation.CallSuper (referenced from: void com.android.volley.Request.cancel())
+Missing class androidx.annotation.GuardedBy (referenced from: boolean com.android.volley.Request.mCanceled and 4 other contexts)
+Missing class androidx.annotation.NonNull (referenced from: void com.android.volley.WaitingRequestManager.<init>(com.android.volley.CacheDispatcher, java.util.concurrent.BlockingQueue, com.android.volley.ResponseDelivery))
+Missing class androidx.annotation.Nullable (referenced from: java.util.List com.android.volley.NetworkResponse.allHeaders and 32 other contexts)
+Missing class androidx.annotation.VisibleForTesting (referenced from: float com.android.volley.toolbox.DiskBasedCache.HYSTERESIS_FACTOR and 9 other contexts)
+[ 99% 123706/123798] Copying: out/target/common/obj/APPS/Dialer_intermediates/classes.dex
+[ 99% 123707/123798] //packages/apps/ImsServiceEntitlement:ImsServiceEntitlement r8 [common]
+Warning: Missing class com.google.errorprone.annotations.CanIgnoreReturnValue (referenced from: java.lang.Object com.google.common.base.AbstractIterator.endOfData() and 120 other contexts)
+Missing class com.google.errorprone.annotations.CompatibleWith (referenced from: boolean com.google.common.collect.Multimap.containsEntry(java.lang.Object, java.lang.Object) and 1 other context)
+Missing class com.google.errorprone.annotations.DoNotMock (referenced from: com.google.common.collect.ImmutableCollection$Builder and 8 other contexts)
+Missing class com.google.errorprone.annotations.ForOverride (referenced from: boolean com.google.common.base.Equivalence.doEquivalent(java.lang.Object, java.lang.Object) and 2 other contexts)
+Missing class com.google.errorprone.annotations.concurrent.GuardedBy (referenced from: void com.google.common.collect.MapMakerInternalMap$Segment.drainKeyReferenceQueue(java.lang.ref.ReferenceQueue) and 5 other contexts)
+Missing class com.google.errorprone.annotations.concurrent.LazyInit (referenced from: com.google.common.collect.ImmutableSet com.google.common.collect.ImmutableMap.entrySet and 5 other contexts)
+Missing class com.google.firebase.annotations.DeferredApi (referenced from: void com.google.firebase.inject.Deferred$DeferredHandler.handle(com.google.firebase.inject.Provider))
+[ 99% 123708/123798] Copy: out/target/common/obj/APPS/ImsServiceEntitlement_intermediates/proguard_dictionary
+[ 99% 123709/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/ImsServiceEntitlement_intermediates/proguard_dictionary
+[ 99% 123710/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_usage_intermediates/APPS/ImsServiceEntitlement_intermediates/proguard_usage.zip
+[ 99% 123711/123798] //packages/apps/ImsServiceEntitlement:ImsServiceEntitlement align [common]
+[ 99% 123712/123798] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/packages/apps/ImsServiceEntitlement/ImsServiceEntitlement/android_common/ImsServiceEntitlement-unsigned.apk out/soong/.intermediates/packages/apps/ImsServiceEntitlement/ImsServiceEntitlement/android_common/aligned/ImsServiceEntitlement.jar out/soong/.intermediates/packages/apps/ImsServiceEntitlement/ImsServiceEntitlement/android_common/package-res.apk
+[ 99% 123713/123798] //packages/apps/ImsServiceEntitlement:ImsServiceEntitlement signapk [common]
+[ 99% 123714/123798] target Package: Dialer (out/target/product/c7ltechn/obj/APPS/Dialer_intermediates/package.apk)
+[ 99% 123715/123798] Install: out/target/product/c7ltechn/system/product/priv-app/Dialer/Dialer.apk
+[ 99% 123716/123798] //packages/apps/Settings:Settings-core for javac [common]
+[ 99% 123717/123798] Copy: out/target/product/c7ltechn/obj/APPS/ImsServiceEntitlement_intermediates/package.apk
+[ 99% 123718/123798] Install: out/target/product/c7ltechn/system/product/priv-app/ImsServiceEntitlement/ImsServiceEntitlement.apk
+[ 99% 123719/123798] //packages/apps/Settings:Settings for javac [common]
+[ 99% 123720/123798] Copy: out/target/common/obj/APPS/Settings_intermediates/classes.jar
+[ 99% 123721/123798] //packages/apps/Settings:settings-platform-compat-config Extract compat/compat_config.xml and install it [common]
+[ 99% 123722/123798] target Prebuilt: settings-platform-compat-config (out/target/product/c7ltechn/obj/ETC/settings-platform-compat-config_intermediates/settings-platform-compat-config)
+[ 99% 123723/123798] Install: out/target/product/c7ltechn/system/system_ext/etc/compatconfig/settings-platform-compat-config.xml
+[ 99% 123724/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/Settings_intermediates/classes.jar
+[ 99% 123725/123798] //external/setupdesign/lottie_loading_layout:setupdesign-lottie-loading-layout turbine [common]
+[ 99% 123726/123798] //external/setupdesign/lottie_loading_layout:setupdesign-lottie-loading-layout for turbine [common]
+[ 99% 123727/123798] //packages/apps/SetupWizard:LineageSetupWizard r8 [common]
+Warning: Missing class org.jetbrains.annotations.NotNull (referenced from: kotlin.Unit kotlin.Unit.INSTANCE and 179 other contexts)
+Missing class org.jetbrains.annotations.Nullable (referenced from: okio.Segment okio.Buffer.head and 18 other contexts)
+[ 99% 123728/123798] Copy: out/target/common/obj/APPS/LineageSetupWizard_intermediates/proguard_dictionary
+[ 99% 123729/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/LineageSetupWizard_intermediates/proguard_dictionary
+[ 99% 123730/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_usage_intermediates/APPS/LineageSetupWizard_intermediates/proguard_usage.zip
+[ 99% 123731/123798] //packages/apps/SetupWizard:LineageSetupWizard align [common]
+[ 99% 123732/123798] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/packages/apps/SetupWizard/LineageSetupWizard/android_common/LineageSetupWizard-unsigned.apk out/soong/.intermediates/packages/apps/SetupWizard/LineageSetupWizard/android_common/aligned/LineageSetupWizard.jar out/soong/.intermediates/packages/apps/SetupWizard/LineageSetupWizard/android_common/package-res.apk
+[ 99% 123733/123798] //packages/apps/ManagedProvisioning:ManagedProvisioning javac [common]
+[ 99% 123734/123798] //packages/apps/SetupWizard:LineageSetupWizard signapk [common]
+[ 99% 123735/123798] Copy: out/target/product/c7ltechn/obj/APPS/LineageSetupWizard_intermediates/package.apk
+[ 99% 123736/123798] Install: out/target/product/c7ltechn/system/system_ext/priv-app/LineageSetupWizard/LineageSetupWizard.apk
+[ 99% 123737/123798] generate api_fingerprint.txt
+[ 99% 123738/123798] build out/target/product/c7ltechn/obj/PACKAGING/system_build_prop_intermediates/buildinfo.prop
+[ 99% 123739/123798] Building out/target/product/c7ltechn/system/build.prop
+[ 99% 123740/123798] //external/setupdesign/lottie_loading_layout:setupdesign-lottie-loading-layout javac [common]
+[ 99% 123741/123798] Building out/target/product/c7ltechn/system/vendor/build.prop
+[ 99% 123742/123798] Building out/target/product/c7ltechn/system/product/etc/build.prop
+[ 99% 123743/123798] Building out/target/product/c7ltechn/system/vendor/odm/etc/build.prop
+[ 99% 123744/123798] Building out/target/product/c7ltechn/system/vendor/vendor_dlkm/etc/build.prop
+[ 99% 123745/123798] Building out/target/product/c7ltechn/system/vendor/odm_dlkm/etc/build.prop
+[ 99% 123746/123798] Building out/target/product/c7ltechn/system/system_ext/etc/build.prop
+[ 99% 123747/123798] //external/setupdesign/lottie_loading_layout:setupdesign-lottie-loading-layout for javac [common]
+[ 99% 123748/123798] Building out/target/product/c7ltechn/ramdisk/system/etc/ramdisk/build.prop
+[ 99% 123749/123798] Installed file list: out/target/product/c7ltechn/installed-files-ramdisk.txt
+[ 99% 123750/123798] //packages/apps/ManagedProvisioning:ManagedProvisioning for javac [common]
+[ 99% 123751/123798] Copy: out/target/common/obj/APPS/ManagedProvisioning_intermediates/classes.jar
+[ 99% 123752/123798] Target ramdisk: out/target/product/c7ltechn/ramdisk.img
+[ 99% 123753/123798] Copy: out/target/product/c7ltechn/obj/PACKAGING/proguard_dictionary_intermediates/APPS/ManagedProvisioning_intermediates/classes.jar
+[ 99% 123754/123798] Target boot image: out/target/product/c7ltechn/boot.img
